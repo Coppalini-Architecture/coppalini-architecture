@@ -49,6 +49,14 @@ Language Mechanics isolates the minimum foundation of fit and function in writte
 
 The extension *Tool & Technique: Stopping Point & The Theory of Enough* is retained at the CA-03 repository address: [PDF](papers/language-mechanics/ca-03-tool-and-technique/CA_01_Tool_and_Technique_Stopping_Point_Theory_of_Enough_v0_1.pdf) · [LaTeX](papers/language-mechanics/ca-03-tool-and-technique/CA_01_Tool_and_Technique_Stopping_Point_Theory_of_Enough_v0_1.tex).
 
+## Lean source access · Minimum Mechanics 010a–010u
+
+The complete 45-module Lean source chain is directly materialized in
+[`proofs/`](proofs/). The
+[`010 source index`](proofs/010_SOURCE_INDEX.md) supplies exact file URLs,
+the commit-pinned source snapshot, file hashes, priority order, and compilation
+carrier for automated and local readers.
+
 ## Principal papers
 
 | Paper | Edition | PDF | Source |

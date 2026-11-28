@@ -68,7 +68,8 @@ The following are **integrity records**, not additional papers or formal maps:
 | Validator Kit B2 v0.1 | [`Validator_Kit_B2_v0_1.zip`](RELEASES/2026-11-10-exact-validation-and-adapter-records/Validator_Kit_B2_v0_1.zip) | hash-gated 12-card runner |
 | W-0 / W-1 electroweak adapters | [release register](RELEASES/2026-11-10-exact-validation-and-adapter-records.md) | declared-model and carrier-map receipts |
 | Native Domain Adapter Atlas v0.3 | [`NATIVE_DOMAIN_ADAPTER_ATLAS_v0_3.zip`](RELEASES/2026-11-10-native-domain-reference-contact/NATIVE_DOMAIN_ADAPTER_ATLAS_v0_3.zip) | interface and residual map |
-| A1/H v0.5 and CODATA custody | [A1/H release](RELEASES/2026-11-10-native-domain-reference-contact-v0.5/RELEASE_MANIFEST.md) | frozen source-reference protocol and raw-source custody; no numeric outcome entered |
+| Minimum Mechanics 010a–010u source mirror | [direct source index](proofs/010_SOURCE_INDEX.md) · [release receipt](RELEASES/2026-11-28-minimum-mechanics-010-source-mirror.md) | direct-source access and integrity record for the 45-module Lean chain |
+| A1/H v0.5 and CODATA custody | [protocol](RELEASES/2026-11-10-native-domain-reference-contact-v0.5/A1H_PREREGISTRATION_v0_5.md) · [release manifest](RELEASES/2026-11-10-native-domain-reference-contact-v0.5/RELEASE_MANIFEST.md) | frozen source-reference protocol and raw-source custody; no numeric outcome entered |
 
 ## Open construction
 
