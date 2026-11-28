@@ -1,6 +1,6 @@
 # Repository Status
 
-**Coordinated archive edition: 10 November 2026**
+**Coordinated archive edition: 28 November 2026**
 
 ## Current public surface
 
@@ -15,6 +15,8 @@
 - 1 versioned exact-validation and adapter register, including Suture Audit v0.2, the 12-card Validator Kit B2, W-0/W-1 adapter packets, the Native Domain Adapter Atlas v0.3, and the frozen A1/H v0.5 source-reference protocol.
 
 The current deposited synthesis is *The Structure of Survival*, Review Edition v66: [10.5281/zenodo.23697265](https://doi.org/10.5281/zenodo.23697265).
+
+The current selected edition of *The Theory of Everything* is [v9](papers/theory-of-everything/v9/README.md), with R27 and the earlier formal edition retained at their original paths.
 
 ## Source boundaries
 

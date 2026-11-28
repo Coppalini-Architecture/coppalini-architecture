@@ -116,7 +116,7 @@ The following newer editions are held in versioned folders; they supplement the 
 | Physical Reality Inside Constraint | [Final PDF](papers/physical-reality-inside-constraint/physical_reality_inside_constraint_final.pdf) | [Source / verification](papers/physical-reality-inside-constraint/README.md) |
 | Suture Field | [PDF](papers/suture-field/pdf/05_suture_field.pdf) | [Source, receipt, and verification](papers/suture-field/README.md) |
 | Suture Field Dynamics | [PDF](papers/suture-field-dynamics/pdf/05a_suture_field_dynamics.pdf) | [Source, receipt, and verification](papers/suture-field-dynamics/README.md) |
-| The Theory of Everything | [R27](papers/theory-of-everything/r27/The_Theory_Of_Everything_R27.pdf) | [Version register, sources and receipts](papers/theory-of-everything/README.md) |
+| The Theory of Everything | [v9 PDF](papers/theory-of-everything/v9/the_theory_of_everything_v9.pdf) | [Version register, archive and receipts](papers/theory-of-everything/README.md) |
 | The Condition of Trust | [PDF](papers/condition-of-trust/The_Condition_Of_Trust.pdf) | [Source / verification](papers/condition-of-trust/README.md) |
 | Gauge & Matter Laboratory | [Standalone v0.5.2 HTML](programs/gauge-matter-laboratory/clear-onyx-gauge-laboratory-v0.5.2.html) | [Full implementation and tests](programs/gauge-matter-laboratory/REPOSITORY_ENTRY.md) |
 
