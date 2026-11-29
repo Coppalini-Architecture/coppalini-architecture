@@ -1,0 +1,483 @@
+﻿2026-11-29T18:27:37.5932538Z Current runner version: '2.338.2'
+2026-11-29T18:27:37.5953121Z ##[group]Runner Image Provisioner
+2026-11-29T18:27:37.5953910Z Hosted Compute Agent
+2026-11-29T18:27:37.5954345Z Version: 20261111.635
+2026-11-29T18:27:37.5954825Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-29T18:27:37.5955455Z Build Date: 2026-11-11T01:49:01Z
+2026-11-29T18:27:37.5955961Z Worker ID: {a90f318f-0dd2-4516-bd8d-f95a857cbd00}
+2026-11-29T18:27:37.5956552Z Region: us-east-1
+2026-11-29T18:27:37.5956959Z Cloud: AWS
+2026-11-29T18:27:37.5957364Z ##[endgroup]
+2026-11-29T18:27:37.5958415Z ##[group]Operating System
+2026-11-29T18:27:37.5958901Z Ubuntu
+2026-11-29T18:27:37.5959274Z 26.04.1
+2026-11-29T18:27:37.5959632Z LTS
+2026-11-29T18:27:37.5960030Z ##[endgroup]
+2026-11-29T18:27:37.5960443Z ##[group]Runner Image
+2026-11-29T18:27:37.5960882Z Image: ubuntu-26.04
+2026-11-29T18:27:37.5961329Z Version: 20261122.9.1
+2026-11-29T18:27:37.5962482Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-29T18:27:37.5963768Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-11-29T18:27:37.5964564Z ##[endgroup]
+2026-11-29T18:27:37.5965449Z ##[group]GITHUB_TOKEN Permissions
+2026-11-29T18:27:37.5967274Z Contents: read
+2026-11-29T18:27:37.5967744Z Metadata: read
+2026-11-29T18:27:37.5968166Z ##[endgroup]
+2026-11-29T18:27:37.5969708Z Secret source: Actions
+2026-11-29T18:27:37.5970378Z Cache mode: write
+2026-11-29T18:27:37.5970933Z Prepare workflow directory
+2026-11-29T18:27:37.6203510Z Prepare all required actions
+2026-11-29T18:27:37.6247836Z Getting action download info
+2026-11-29T18:27:37.7696165Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-29T18:27:38.4453190Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-29T18:27:38.7211355Z Complete job name: lean
+2026-11-29T18:27:38.8024697Z ##[group]Run actions/checkout@v4
+2026-11-29T18:27:38.8025867Z with:
+2026-11-29T18:27:38.8026890Z   repository: Coppalini-Architecture/coppalini-architecture
+2026-11-29T18:27:38.8033744Z   token: ***
+2026-11-29T18:27:38.8034587Z   ssh-strict: true
+2026-11-29T18:27:38.8035378Z   ssh-user: git
+2026-11-29T18:27:38.8036171Z   persist-credentials: true
+2026-11-29T18:27:38.8037050Z   clean: true
+2026-11-29T18:27:38.8037865Z   sparse-checkout-cone-mode: true
+2026-11-29T18:27:38.8038763Z   fetch-depth: 1
+2026-11-29T18:27:38.8039651Z   fetch-tags: false
+2026-11-29T18:27:38.8040489Z   show-progress: true
+2026-11-29T18:27:38.8041294Z   lfs: false
+2026-11-29T18:27:38.8042237Z   submodules: false
+2026-11-29T18:27:38.8043079Z   set-safe-directory: true
+2026-11-29T18:27:38.8044049Z   allow-unsafe-pr-checkout: false
+2026-11-29T18:27:38.8045180Z ##[endgroup]
+2026-11-29T18:27:41.0051915Z Syncing repository: Coppalini-Architecture/coppalini-architecture
+2026-11-29T18:27:41.0054518Z ##[group]Getting Git version info
+2026-11-29T18:27:41.0055295Z Working directory is '/home/runner/work/coppalini-architecture/coppalini-architecture'
+2026-11-29T18:27:41.0056326Z [command]/usr/bin/git version
+2026-11-29T18:27:41.0056823Z git version 2.56.1
+2026-11-29T18:27:41.0070989Z ##[endgroup]
+2026-11-29T18:27:41.0082734Z Temporarily overriding HOME='/home/runner/work/_temp/2539f90c-4c37-4693-80e6-c68d25f25c67' before making global git config changes
+2026-11-29T18:27:41.0083462Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-29T18:27:41.0086337Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/coppalini-architecture/coppalini-architecture
+2026-11-29T18:27:41.0416439Z Deleting the contents of '/home/runner/work/coppalini-architecture/coppalini-architecture'
+2026-11-29T18:27:41.0417936Z ##[group]Initializing the repository
+2026-11-29T18:27:41.0418591Z [command]/usr/bin/git init /home/runner/work/coppalini-architecture/coppalini-architecture
+2026-11-29T18:27:41.0826614Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-29T18:27:41.0827940Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-29T18:27:41.0828586Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-29T18:27:41.0829018Z hint: call:
+2026-11-29T18:27:41.0829277Z hint:
+2026-11-29T18:27:41.0829653Z hint: 	git config --global init.defaultBranch <name>
+2026-11-29T18:27:41.0829961Z hint:
+2026-11-29T18:27:41.0830316Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-29T18:27:41.0830821Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-29T18:27:41.0831193Z hint:
+2026-11-29T18:27:41.0831489Z hint: 	git branch -m <name>
+2026-11-29T18:27:41.0831758Z hint:
+2026-11-29T18:27:41.0832349Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-29T18:27:41.0845084Z Initialized empty Git repository in /home/runner/work/coppalini-architecture/coppalini-architecture/.git/
+2026-11-29T18:27:41.0856403Z [command]/usr/bin/git remote add origin https://github.com/Coppalini-Architecture/coppalini-architecture
+2026-11-29T18:27:41.0913322Z ##[endgroup]
+2026-11-29T18:27:41.0913922Z ##[group]Disabling automatic garbage collection
+2026-11-29T18:27:41.0916553Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-29T18:27:41.0941394Z ##[endgroup]
+2026-11-29T18:27:41.0942002Z ##[group]Setting up auth
+2026-11-29T18:27:41.0947259Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-29T18:27:41.0971890Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-29T18:27:41.2665024Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-29T18:27:41.2688628Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-29T18:27:41.2864987Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-29T18:27:41.2887614Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-29T18:27:41.3063634Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-29T18:27:41.3089103Z ##[endgroup]
+2026-11-29T18:27:41.3089663Z ##[group]Fetching the repository
+2026-11-29T18:27:41.3094991Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd:refs/remotes/origin/main
+2026-11-29T18:27:41.8118100Z From https://github.com/Coppalini-Architecture/coppalini-architecture
+2026-11-29T18:27:41.8118784Z  * [new ref]         1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd -> origin/main
+2026-11-29T18:27:41.8121415Z ##[endgroup]
+2026-11-29T18:27:41.8121895Z ##[group]Determining the checkout info
+2026-11-29T18:27:41.8125061Z ##[endgroup]
+2026-11-29T18:27:41.8129182Z [command]/usr/bin/git sparse-checkout disable
+2026-11-29T18:27:41.8180173Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-29T18:27:41.8201279Z ##[group]Checking out the ref
+2026-11-29T18:27:41.8214003Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-11-29T18:27:41.9036598Z Switched to a new branch 'main'
+2026-11-29T18:27:41.9043997Z branch 'main' set up to track 'origin/main'.
+2026-11-29T18:27:41.9053391Z ##[endgroup]
+2026-11-29T18:27:41.9096592Z [command]/usr/bin/git log -1 --format=%H
+2026-11-29T18:27:41.9116605Z 1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd
+2026-11-29T18:27:41.9285363Z ##[group]Run python3 scripts/test_replay_lean_011.py
+2026-11-29T18:27:41.9285791Z [36;1mpython3 scripts/test_replay_lean_011.py[0m
+2026-11-29T18:27:42.1071338Z shell: /usr/bin/bash -e {0}
+2026-11-29T18:27:42.1071823Z ##[endgroup]
+2026-11-29T18:27:42.2841130Z Replaying proofs.RootToPhysicsManifest011j with Lean's fresh-environment checker
+2026-11-29T18:27:42.3003754Z 011 KERNEL REPLAY PASS: build/011-leanchecker-receipt.json
+2026-11-29T18:27:42.3004232Z Log SHA-256: 6ab09c0e38c263784e76fb5c11153f5650f84dc7efd165e104b305d04aada783
+2026-11-29T18:27:42.3009291Z 011 KERNEL REPLAY FAIL: LAKE UNAVAILABLE: kernel replay was not run
+2026-11-29T18:27:42.3011469Z 011 KERNEL REPLAY FAIL: build/011-leanchecker-receipt.json
+2026-11-29T18:27:42.3011900Z Log SHA-256: e23c7026f0edef98a74379d3f014ffe428841439908ac658d79d4249d65eef2d
+2026-11-29T18:27:42.3027672Z .011 KERNEL REPLAY FAIL: Missing compiled target: build/proofs/RootToPhysicsManifest011j.olean
+2026-11-29T18:27:42.3029214Z 011 KERNEL REPLAY FAIL: build/011-leanchecker-receipt.json
+2026-11-29T18:27:42.3029639Z Log SHA-256: 7fa63d17e7770c0d73e4115d63e9ab94858b4c8151019bc41f34852e98f87671
+2026-11-29T18:27:42.3045753Z Replaying proofs.RootToPhysicsManifest011j with Lean's fresh-environment checker
+2026-11-29T18:27:42.3206762Z .011 KERNEL REPLAY FAIL: Kernel replay exited 7
+2026-11-29T18:27:42.3209295Z 011 KERNEL REPLAY FAIL: build/011-leanchecker-receipt.json
+2026-11-29T18:27:42.3210023Z Log SHA-256: 36b6a968b8dc06af15660d3b3d024d07687558abb7ea30d4e3f53c51c4baa709
+2026-11-29T18:27:42.3233480Z Replaying proofs.RootToPhysicsManifest011j with Lean's fresh-environment checker
+2026-11-29T18:27:42.3398000Z 011 KERNEL REPLAY PASS: build/011-leanchecker-receipt.json
+2026-11-29T18:27:42.3398452Z Log SHA-256: 6ab09c0e38c263784e76fb5c11153f5650f84dc7efd165e104b305d04aada783
+2026-11-29T18:27:42.3422690Z Replaying proofs.RootToPhysicsManifest011j with Lean's fresh-environment checker
+2026-11-29T18:27:43.3441285Z ..011 KERNEL REPLAY FAIL: Kernel replay exceeded 1 seconds
+2026-11-29T18:27:43.3445141Z 011 KERNEL REPLAY FAIL: build/011-leanchecker-receipt.json
+2026-11-29T18:27:43.3445713Z Log SHA-256: 8dfa1cff995ca8dae44db4ad4952300f5c56c2bccb3fbd52e3d3664dfc4fe0a1
+2026-11-29T18:27:43.3452901Z .
+2026-11-29T18:27:43.3453379Z ----------------------------------------------------------------------
+2026-11-29T18:27:43.3453927Z Ran 5 tests in 1.063s
+2026-11-29T18:27:43.3454105Z 
+2026-11-29T18:27:43.3454244Z OK
+2026-11-29T18:27:43.3630677Z ##[group]Run curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+2026-11-29T18:27:43.3631355Z [36;1mcurl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh[0m
+2026-11-29T18:27:43.3631873Z [36;1msh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.33.0[0m
+2026-11-29T18:27:43.3632435Z [36;1mecho "$HOME/.elan/bin" >> "$GITHUB_PATH"[0m
+2026-11-29T18:27:43.3665599Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-29T18:27:43.3665944Z ##[endgroup]
+2026-11-29T18:27:43.4669344Z info: downloading installer
+2026-11-29T18:27:43.8196750Z info: default toolchain set to 'leanprover/lean4:v4.33.0'
+2026-11-29T18:27:43.8280098Z ##[group]Run python3 scripts/verify_archive.py
+2026-11-29T18:27:43.8280465Z [36;1mpython3 scripts/verify_archive.py[0m
+2026-11-29T18:27:43.8314334Z shell: /usr/bin/bash -e {0}
+2026-11-29T18:27:43.8314756Z ##[endgroup]
+2026-11-29T18:27:43.8810113Z PASS: 445 tracked files match SHA256SUMS
+2026-11-29T18:27:43.8810990Z PASS: 2 declared aliases match canonical files
+2026-11-29T18:27:43.8888151Z ##[group]Run MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
+2026-11-29T18:27:43.8888570Z [36;1mMATHLIB_NO_CACHE_ON_UPDATE=1 lake update[0m
+2026-11-29T18:27:43.8888939Z [36;1mlake exe cache get Mathlib.Geometry.Manifold.Instances.Real[0m
+2026-11-29T18:27:43.8889368Z [36;1m# `lake update` materializes the pinned dependency worktrees, but may[0m
+2026-11-29T18:27:43.8889783Z [36;1m# rewrite the manifest with equivalent resolved metadata.  The[0m
+2026-11-29T18:27:43.8890170Z [36;1m# certificate is defined against the tracked manifest bytes, so put[0m
+2026-11-29T18:27:43.8890561Z [36;1m# those bytes back before the source/hash receipt is checked.[0m
+2026-11-29T18:27:43.8891007Z [36;1mgit checkout -- lake-manifest.json[0m
+2026-11-29T18:27:43.8920148Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-29T18:27:43.8920480Z ##[endgroup]
+2026-11-29T18:27:44.1626550Z info: downloading https://releases.lean-lang.org/lean4/v4.33.0/lean-4.33.0-linux.tar.zst
+2026-11-29T18:27:49.4028777Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.33.0
+2026-11-29T18:27:54.5731776Z info: mathlib: cloning https://github.com/leanprover-community/mathlib4.git
+2026-11-29T18:28:17.3752979Z info: mathlib: checking out revision 'db584cd6d46c92f209a44c0f1c829460d327499d'
+2026-11-29T18:28:18.1956099Z info: toolchain not updated; already up-to-date
+2026-11-29T18:28:18.7106038Z info: plausible: cloning https://github.com/leanprover-community/plausible
+2026-11-29T18:28:18.8537555Z info: plausible: checking out revision 'b7eb3304aeae834b12dda98993a37f6a41f6f0bb'
+2026-11-29T18:28:18.8633943Z info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+2026-11-29T18:28:18.9770253Z info: LeanSearchClient: checking out revision '5f4d51b81cbd3f6b32b156bfad9056621a040404'
+2026-11-29T18:28:18.9869569Z info: importGraph: cloning https://github.com/leanprover-community/import-graph
+2026-11-29T18:28:19.1640687Z info: importGraph: checking out revision '16f02aa7642864af59f1ff0e384a015994db9118'
+2026-11-29T18:28:19.1773301Z info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+2026-11-29T18:28:19.4371711Z info: proofwidgets: checking out revision '4be2e3d5087eeb272cf5a8853b8f9dd025ef5957'
+2026-11-29T18:28:19.9056183Z info: aesop: cloning https://github.com/leanprover-community/aesop
+2026-11-29T18:28:20.1917816Z info: aesop: checking out revision '3448c0bcc5ce01b2d1546e483ec3620e32df3d0e'
+2026-11-29T18:28:20.2052986Z info: Qq: cloning https://github.com/leanprover-community/quote4
+2026-11-29T18:28:20.3500346Z info: Qq: checking out revision '92c15be17b7caf78c2ad767ec40f89052d908d81'
+2026-11-29T18:28:20.3598435Z info: batteries: cloning https://github.com/leanprover-community/batteries
+2026-11-29T18:28:22.2903523Z info: batteries: checking out revision '4488d40d070b9700d4d5a6aa342f0d40c31b2a2d'
+2026-11-29T18:28:22.3156764Z info: Cli: cloning https://github.com/leanprover/lean4-cli
+2026-11-29T18:28:22.4849002Z info: Cli: checking out revision '6130a47896ce867c6a4a55373441e59e565bad0f'
+2026-11-29T18:28:22.4951196Z info: mathlib: running post-update hooks
+2026-11-29T18:28:23.3864204Z ✔ [4/26] Built Cache.Cli (339ms)
+2026-11-29T18:28:23.3923834Z ✔ [5/26] Built Cache.Lean (371ms)
+2026-11-29T18:28:23.5851084Z ✔ [6/26] Built Cache.Infra (404ms)
+2026-11-29T18:28:23.5856535Z ✔ [7/26] Built Cache.Cli:c.o (215ms)
+2026-11-29T18:28:23.6847199Z ✔ [8/26] Built Cache.Lean:c.o (229ms)
+2026-11-29T18:28:23.7848201Z ✔ [9/26] Built Cache.Infra:c.o (236ms)
+2026-11-29T18:28:23.9850818Z ✔ [10/26] Built Batteries.Tactic.OpenPrivate (834ms)
+2026-11-29T18:28:24.8862300Z ✔ [11/26] Built Cache.IO (959ms)
+2026-11-29T18:28:24.8883687Z ✔ [12/26] Built Batteries.Tactic.OpenPrivate:c.o (891ms)
+2026-11-29T18:28:25.4866915Z ✔ [13/26] Built Cache.Hashing (544ms)
+2026-11-29T18:28:25.8893821Z ✔ [14/26] Built Cache.Hashing:c.o (428ms)
+2026-11-29T18:28:26.1873156Z ✔ [15/26] Built Cache.IO:c.o (1.3s)
+2026-11-29T18:28:26.8879006Z ✔ [16/26] Built Cache.Requests (1.4s)
+2026-11-29T18:28:27.2886753Z ✔ [17/26] Built Cache.Marker (382ms)
+2026-11-29T18:28:27.3887301Z ✔ [18/26] Built Cache.Marker:c.o (106ms)
+2026-11-29T18:28:27.7892330Z ✔ [19/26] Built Cache.Query (510ms)
+2026-11-29T18:28:27.9895097Z ✔ [20/26] Built Cache.Query:c.o (210ms)
+2026-11-29T18:28:28.2887226Z ✔ [21/26] Built Cache.Warning (504ms)
+2026-11-29T18:28:28.4889817Z ✔ [22/26] Built Cache.Warning:c.o (183ms)
+2026-11-29T18:28:28.9895549Z ✔ [23/26] Built Cache.Requests:c.o (2.1s)
+2026-11-29T18:28:29.0885712Z ✔ [24/26] Built Cache.Main (833ms)
+2026-11-29T18:28:29.7896018Z ✔ [25/26] Built Cache.Main:c.o (647ms)
+2026-11-29T18:28:30.2908225Z ✔ [26/26] Built cache:exe (584ms)
+2026-11-29T18:28:31.6604731Z Current branch: HEAD
+2026-11-29T18:28:31.6605238Z Using cache from origin: (some leanprover-community/mathlib4)
+2026-11-29T18:28:31.6605908Z Attempting to download 2470 file(s) from leanprover-community/mathlib4 cache at https://lakecache.blob.core.windows.net/mathlib4-master
+2026-11-29T18:28:32.1144840Z 
+2026-11-29T18:28:32.2154746Z Downloaded: 1 file(s) [attempted 1/2470 = 0%, 134 KB/s], Decompressed: 0
+2026-11-29T18:28:32.3160662Z Downloaded: 67 file(s) [attempted 67/2470 = 2%, 159 KB/s], Decompressed: 27
+2026-11-29T18:28:32.4273536Z Downloaded: 171 file(s) [attempted 171/2470 = 6%, 1083 KB/s], Decompressed: 44
+2026-11-29T18:28:32.5260313Z Downloaded: 266 file(s) [attempted 266/2470 = 10%, 203 KB/s], Decompressed: 79
+2026-11-29T18:28:32.6274832Z Downloaded: 383 file(s) [attempted 383/2470 = 15%, 346 KB/s], Decompressed: 79
+2026-11-29T18:28:32.7289828Z Downloaded: 492 file(s) [attempted 492/2470 = 19%, 5102 KB/s], Decompressed: 172
+2026-11-29T18:28:32.8294209Z Downloaded: 618 file(s) [attempted 618/2470 = 25%, 2281 KB/s], Decompressed: 172
+2026-11-29T18:28:32.9306450Z Downloaded: 741 file(s) [attempted 741/2470 = 30%, 1537 KB/s], Decompressed: 172
+2026-11-29T18:28:33.0323299Z Downloaded: 834 file(s) [attempted 834/2470 = 33%, 553 KB/s], Decompressed: 172
+2026-11-29T18:28:33.1389145Z Downloaded: 965 file(s) [attempted 965/2470 = 39%, 1084 KB/s], Decompressed: 172
+2026-11-29T18:28:33.2393516Z Downloaded: 1104 file(s) [attempted 1104/2470 = 44%, 500 KB/s], Decompressed: 172
+2026-11-29T18:28:33.3603119Z Downloaded: 1249 file(s) [attempted 1249/2470 = 50%, 1595 KB/s], Decompressed: 172
+2026-11-29T18:28:33.4601468Z Downloaded: 1366 file(s) [attempted 1366/2470 = 55%, 1230 KB/s], Decompressed: 434
+2026-11-29T18:28:33.5643725Z Downloaded: 1495 file(s) [attempted 1495/2470 = 60%, 766 KB/s], Decompressed: 434
+2026-11-29T18:28:33.6638678Z Downloaded: 1632 file(s) [attempted 1632/2470 = 66%, 2691 KB/s], Decompressed: 434
+2026-11-29T18:28:33.7681917Z Downloaded: 1776 file(s) [attempted 1776/2470 = 71%, 656 KB/s], Decompressed: 434
+2026-11-29T18:28:33.8679522Z Downloaded: 1911 file(s) [attempted 1911/2470 = 77%, 1240 KB/s], Decompressed: 434
+2026-11-29T18:28:33.9977446Z Downloaded: 2051 file(s) [attempted 2051/2470 = 83%, 4829 KB/s], Decompressed: 434
+2026-11-29T18:28:34.1173794Z Downloaded: 2184 file(s) [attempted 2184/2470 = 88%, 878 KB/s], Decompressed: 434
+2026-11-29T18:28:34.2166899Z Downloaded: 2282 file(s) [attempted 2282/2470 = 92%, 4173 KB/s], Decompressed: 434
+2026-11-29T18:28:34.3233604Z Downloaded: 2373 file(s) [attempted 2373/2470 = 96%, 1887 KB/s], Decompressed: 434
+2026-11-29T18:28:34.4723353Z Downloaded: 2464 file(s) [attempted 2464/2470 = 99%, 7982 KB/s], Decompressed: 434
+2026-11-29T18:28:34.4762746Z Downloaded: 2470 file(s) [attempted 2470/2470 = 100%, 617 KB/s], Decompressed: 434
+2026-11-29T18:28:34.4765743Z Downloaded: 2470 file(s) [attempted 2470/2470 = 100%, 617 KB/s], Decompressed: 434
+2026-11-29T18:28:38.3617824Z Decompressed 2470 file(s)
+2026-11-29T18:28:38.3618234Z Already decompressed 2470 file(s)
+2026-11-29T18:28:38.5059588Z ##[group]Run lean --version
+2026-11-29T18:28:38.5059906Z [36;1mlean --version[0m
+2026-11-29T18:28:38.5060158Z [36;1mpython3 scripts/compile_lean_011.py[0m
+2026-11-29T18:28:38.5091287Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-29T18:28:38.5091606Z ##[endgroup]
+2026-11-29T18:28:38.5483516Z Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+2026-11-29T18:28:38.5727919Z 011 composition import closure (11): RootCarrier, ProjectiveReturn, RootProjectiveAdapters, RootFieldLift011a, SutureSignature011b, HiggsMass, GaugeMatterTrunk011f, YMGapRefusal010r, QuantumStateBoundary011g, ObservableExposure011h, GlobalCoverage011i
+2026-11-29T18:28:38.5925484Z 010u import closure: 45
+2026-11-29T18:28:39.0058013Z LEAN PASS proofs.SutureDirac010a
+2026-11-29T18:28:39.3128300Z LEAN PASS proofs.Maxwell010b
+2026-11-29T18:28:39.8052523Z LEAN PASS proofs.ADMGravity010c
+2026-11-29T18:28:40.1058128Z LEAN PASS proofs.ADMFunctional010d
+2026-11-29T18:28:40.6191212Z LEAN PASS proofs.JetStokes010e
+2026-11-29T18:28:40.9063370Z LEAN PASS proofs.FourierTorus010e
+2026-11-29T18:28:41.6451298Z LEAN PASS proofs.LaurentPoisson010g
+2026-11-29T18:28:42.1412374Z LEAN PASS proofs.ConnectionPalatini010h
+2026-11-29T18:28:42.4417155Z LEAN PASS proofs.FourierPairing010g
+2026-11-29T18:28:43.3024232Z LEAN PASS proofs.FlatEH010h
+2026-11-29T18:28:43.4928737Z LEAN PASS proofs.FlatEHFunctional010h
+2026-11-29T18:28:43.7919155Z LEAN PASS proofs.MetricInverse010i
+2026-11-29T18:28:45.4102516Z LEAN PASS proofs.MetricDeterminant010i
+2026-11-29T18:28:45.9615293Z LEAN PASS proofs.CurvedEH010i
+2026-11-29T18:28:46.3977935Z LEAN PASS proofs.PalatiniBoundary010i
+2026-11-29T18:30:18.4436522Z LEAN PASS proofs.ContractedPalatini010j
+2026-11-29T18:30:18.6614068Z LEAN PASS proofs.CurvedEHVariation010j
+2026-11-29T18:30:18.9363353Z LEAN PASS proofs.MetricVolume010k
+2026-11-29T18:30:19.2523609Z LEAN PASS proofs.CovariantStokes010k
+2026-11-29T18:30:19.8307442Z LEAN PASS proofs.DoubleStokes010l
+2026-11-29T18:30:20.0902979Z LEAN PASS proofs.SmoothTransport010o
+2026-11-29T18:30:20.3324157Z LEAN PASS proofs.CotangentLift010o
+2026-11-29T18:30:20.7759856Z LEAN PASS proofs.ImprovedMaxwell010o
+2026-11-29T18:30:21.0431923Z LEAN PASS proofs.SinglePoisson010o
+2026-11-29T18:30:21.3438753Z LEAN PASS proofs.FunctionalClosure010o
+2026-11-29T18:30:21.6145920Z LEAN PASS proofs.DeWittCovariant010p
+2026-11-29T18:30:22.7624922Z LEAN PASS proofs.MetricShift010p
+2026-11-29T18:30:23.0368419Z LEAN PASS proofs.ADMGradient010p
+2026-11-29T18:30:23.2349207Z LEAN PASS proofs.GaugeEnergy010o
+2026-11-29T18:30:23.4330942Z LEAN PASS proofs.FieldAttachment010s
+2026-11-29T18:30:23.6728353Z LEAN PASS proofs.PrimeRationalSymplectic010t
+2026-11-29T18:30:23.9518271Z LEAN PASS YMDiracGapAudit010q
+2026-11-29T18:30:24.1451916Z LEAN PASS YMGapRefusal010r
+2026-11-29T18:30:24.4929699Z LEAN PASS proofs.FourierCanonical010n
+2026-11-29T18:30:24.9609402Z LEAN PASS proofs.FourierHamiltonian010n
+2026-11-29T18:30:25.6271496Z LEAN PASS proofs.FourierNormalBracket010n
+2026-11-29T18:30:25.9054444Z LEAN PASS proofs.FourierGradient010n
+2026-11-29T18:30:26.7564326Z LEAN PASS proofs.CanonicalTwoSite010m
+2026-11-29T18:30:27.3198141Z LEAN PASS proofs.QuadraticTransport010m
+2026-11-29T18:30:29.9246179Z LEAN PASS proofs.LeviCivitaCurrent010k
+2026-11-29T18:30:32.5691597Z LEAN PASS proofs.FourierDiffeo010l
+2026-11-29T18:30:32.8049825Z LEAN PASS proofs.FourierConstraints010l
+2026-11-29T18:30:33.1679713Z LEAN PASS proofs.CanonicalPoisson010f
+2026-11-29T18:30:33.6069721Z LEAN PASS proofs.LinearTransport010f
+2026-11-29T18:30:33.8687759Z LEAN PASS proofs.UniversalClosure010u
+2026-11-29T18:30:33.8688945Z 010u verified transitive source compilation
+2026-11-29T18:30:36.1478654Z Lean RootCarrier PASS
+2026-11-29T18:30:36.4393238Z Lean ProjectiveReturn PASS
+2026-11-29T18:30:36.8596447Z Lean RootProjectiveAdapters PASS
+2026-11-29T18:30:38.1077450Z Lean RootFieldLift011a PASS
+2026-11-29T18:30:38.5987139Z Lean SutureSignature011b PASS
+2026-11-29T18:30:38.9115266Z Lean HiggsMass PASS
+2026-11-29T18:30:39.3350934Z Lean GaugeMatterTrunk011f PASS
+2026-11-29T18:30:39.5136183Z Lean YMGapRefusal010r PASS
+2026-11-29T18:30:39.7686608Z Lean QuantumStateBoundary011g PASS
+2026-11-29T18:30:40.1644494Z Lean ObservableExposure011h PASS
+2026-11-29T18:30:40.4589614Z Lean GlobalCoverage011i PASS
+2026-11-29T18:30:42.4088449Z Lean SmoothSuture011c PASS
+2026-11-29T18:30:45.6394483Z Lean SutureCovariance011c PASS
+2026-11-29T18:30:52.1812786Z Lean SutureRegular011c PASS
+2026-11-29T18:30:53.9751055Z Lean SutureOpenBranch011c PASS
+2026-11-29T18:30:55.9181521Z Lean SutureActualMinor011c PASS
+2026-11-29T18:30:57.7519376Z Lean SutureLDU011c PASS
+2026-11-29T18:31:04.9976083Z Lean SutureLDUCertificate011c PASS
+2026-11-29T18:31:11.5476943Z Lean SutureLDUWitness011c PASS
+2026-11-29T18:32:24.6153130Z Lean SutureLDUEntries011c PASS
+2026-11-29T18:32:26.4198106Z Lean SutureClassical011d PASS
+2026-11-29T18:32:28.2372555Z Lean SutureS02Unconditional011e PASS
+2026-11-29T18:32:30.2349432Z Lean RootToPhysicsManifest011j PASS
+2026-11-29T18:32:30.2351569Z 010a--010u + 011a--011j compilation PASSED. Log: build/011-lean.log
+2026-11-29T18:32:30.2437527Z ##[group]Run python3 scripts/verify_lean_011.py --log build/011-lean.log
+2026-11-29T18:32:30.2438009Z [36;1mpython3 scripts/verify_lean_011.py --log build/011-lean.log[0m
+2026-11-29T18:32:30.2472742Z shell: /usr/bin/bash -e {0}
+2026-11-29T18:32:30.2473204Z ##[endgroup]
+2026-11-29T18:32:30.3042972Z 011 PASS: 23 closure sources scanned; 106 theorem audits checked; 26 pinned hashes verified
+2026-11-29T18:32:30.3146498Z ##[group]Run python3 scripts/report_root_usage_011.py
+2026-11-29T18:32:30.3146851Z [36;1mpython3 scripts/report_root_usage_011.py[0m
+2026-11-29T18:32:30.3176735Z shell: /usr/bin/bash -e {0}
+2026-11-29T18:32:30.3177021Z ##[endgroup]
+2026-11-29T18:32:43.6441940Z ROOT-USAGE PASS: 68 theorems across 20 claims; 99 inventory definitions
+2026-11-29T18:32:43.6570676Z ##[group]Run python3 scripts/replay_lean_011.py
+2026-11-29T18:32:43.6571063Z [36;1mpython3 scripts/replay_lean_011.py[0m
+2026-11-29T18:32:43.6601012Z shell: /usr/bin/bash -e {0}
+2026-11-29T18:32:43.6601383Z ##[endgroup]
+2026-11-29T18:32:44.7644632Z Replaying proofs.RootToPhysicsManifest011j with Lean's fresh-environment checker
+2026-11-29T18:38:22.0954773Z 011 KERNEL REPLAY PASS: build/011-leanchecker-receipt.json
+2026-11-29T18:38:22.0955292Z Log SHA-256: f090f40651f87452f63ba8d7fb7aec113752d0e2b26fc6866dd468b3fc546691
+2026-11-29T18:38:22.1071321Z ##[group]Run printf 'import proofs.SutureActualMinor011c\n#print axioms RootFieldLift011a.finiteSeed_carries_root\n#print axioms RootFieldLift011a.finiteSeed_regular\n#print axioms RootFieldLift011a.compose_preserves_origins\n#print axioms RootFieldLift011a.imported_is_not_root_only\n#print axioms RootFieldLift011a.coefficientLedger_covers_declared_offices\n#print axioms SutureSignature011b.root_eta_matches_SF7\n#print axioms SutureSignature011b.pi0_has_left_inverse\n#print axioms SutureSignature011b.finite_flux_alternating\n#print axioms SutureSignature011b.finite_scaled_derivative_certificate\n#print axioms SutureSignature011b.finiteSignatureBinding_is_not_root_only\n#print axioms SmoothSuture011c.euclideanManifold_witness\n#print axioms SmoothSuture011c.rootCoframe_has_left_inverse\n#print axioms SmoothSuture011c.smoothSplitCoframe_witness\n#print axioms SmoothSuture011c.localMetric_coordinates\n#print axioms SmoothSuture011c.localFlux_coordinates\n#print axioms SmoothSuture011c.finiteInducedSignature_witness\n#print axioms SmoothSuture011c.localMetricAttachment_witness\n#print axioms SmoothSuture011c.localFluxAttachment_witness\n#print axioms SutureCovariance011c.rho_tau_pow_seven\n#print axioms SutureCovariance011c.rho_tau_preserves_eta\n#print axioms SutureCovariance011c.rho_tau_preserves_chat\n#print axioms SutureCovariance011c.mirror_preserves_eta\n#print axioms SutureCovariance011c.mirror_reverses_chat\n#print axioms SutureCovariance011c.mirror_conjugates_rho_tau\n#print axioms SutureCovariance011c.cyclicFourierCovariance_witness\n#print axioms SutureCovariance011c.mirrorFourierCovariance_witness\n#print axioms SutureRegular011c.regularMinor_determinant\n#print axioms SutureRegular011c.regularMinor_nonzero\n#print axioms SutureOpenBranch011c.certifiedMinor_real\n#print axioms SutureOpenBranch011c.piStar_regular\n#print axioms SutureOpenBranch011c.regularBranch_isOpen\n#print axioms SutureOpenBranch011c.smooth_regular_branch\n#print axioms SutureActualMinor011c.entry_continuous\n#print axioms SutureActualMinor011c.actualMinor_continuous\n#print axioms SutureActualMinor011c.actualMinor_open_regular_branch\n' > /tmp/011-axioms.lean
+2026-11-29T18:38:22.1081947Z [36;1mprintf 'import proofs.SutureActualMinor011c\n#print axioms RootFieldLift011a.finiteSeed_carries_root\n#print axioms RootFieldLift011a.finiteSeed_regular\n#print axioms RootFieldLift011a.compose_preserves_origins\n#print axioms RootFieldLift011a.imported_is_not_root_only\n#print axioms RootFieldLift011a.coefficientLedger_covers_declared_offices\n#print axioms SutureSignature011b.root_eta_matches_SF7\n#print axioms SutureSignature011b.pi0_has_left_inverse\n#print axioms SutureSignature011b.finite_flux_alternating\n#print axioms SutureSignature011b.finite_scaled_derivative_certificate\n#print axioms SutureSignature011b.finiteSignatureBinding_is_not_root_only\n#print axioms SmoothSuture011c.euclideanManifold_witness\n#print axioms SmoothSuture011c.rootCoframe_has_left_inverse\n#print axioms SmoothSuture011c.smoothSplitCoframe_witness\n#print axioms SmoothSuture011c.localMetric_coordinates\n#print axioms SmoothSuture011c.localFlux_coordinates\n#print axioms SmoothSuture011c.finiteInducedSignature_witness\n#print axioms SmoothSuture011c.localMetricAttachment_witness\n#print axioms SmoothSuture011c.localFluxAttachment_witness\n#print axioms SutureCovariance011c.rho_tau_pow_seven\n#print axioms SutureCovariance011c.rho_tau_preserves_eta\n#print axioms SutureCovariance011c.rho_tau_preserves_chat\n#print axioms SutureCovariance011c.mirror_preserves_eta\n#print axioms SutureCovariance011c.mirror_reverses_chat\n#print axioms SutureCovariance011c.mirror_conjugates_rho_tau\n#print axioms SutureCovariance011c.cyclicFourierCovariance_witness\n#print axioms SutureCovariance011c.mirrorFourierCovariance_witness\n#print axioms SutureRegular011c.regularMinor_determinant\n#print axioms SutureRegular011c.regularMinor_nonzero\n#print axioms SutureOpenBranch011c.certifiedMinor_real\n#print axioms SutureOpenBranch011c.piStar_regular\n#print axioms SutureOpenBranch011c.regularBranch_isOpen\n#print axioms SutureOpenBranch011c.smooth_regular_branch\n#print axioms SutureActualMinor011c.entry_continuous\n#print axioms SutureActualMinor011c.actualMinor_continuous\n#print axioms SutureActualMinor011c.actualMinor_open_regular_branch\n' > /tmp/011-axioms.lean[0m
+2026-11-29T18:38:22.1087681Z [36;1mLEAN_PATH=build:proofs lake env lean --root=. /tmp/011-axioms.lean[0m
+2026-11-29T18:38:22.1089042Z [36;1msha256sum proofs/RootFieldLift011a.lean proofs/SutureSignature011b.lean proofs/SmoothSuture011c.lean proofs/SutureCovariance011c.lean proofs/SutureRegular011c.lean proofs/SutureOpenBranch011c.lean proofs/SutureActualMinor011c.lean proofs/011_ROOT_TO_PHYSICS_INDEX.md lakefile.lean lake-manifest.json lean-toolchain scripts/compile_lean_011.py scripts/verify_lean_011.py .github/workflows/lean-root-to-physics-011.yml[0m
+2026-11-29T18:38:22.1090274Z [36;1mgit rev-parse HEAD[0m
+2026-11-29T18:38:22.1120288Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-29T18:38:22.1120828Z ##[endgroup]
+2026-11-29T18:38:23.7129880Z 'RootFieldLift011a.finiteSeed_carries_root' does not depend on any axioms
+2026-11-29T18:38:23.7130859Z 'RootFieldLift011a.finiteSeed_regular' depends on axioms: [propext]
+2026-11-29T18:38:23.7131474Z 'RootFieldLift011a.compose_preserves_origins' depends on axioms: [propext]
+2026-11-29T18:38:23.7132237Z 'RootFieldLift011a.imported_is_not_root_only' depends on axioms: [propext]
+2026-11-29T18:38:23.7132911Z 'RootFieldLift011a.coefficientLedger_covers_declared_offices' does not depend on any axioms
+2026-11-29T18:38:23.7133615Z 'SutureSignature011b.root_eta_matches_SF7' does not depend on any axioms
+2026-11-29T18:38:23.7134254Z 'SutureSignature011b.pi0_has_left_inverse' depends on axioms: [propext]
+2026-11-29T18:38:23.7134807Z 'SutureSignature011b.finite_flux_alternating' depends on axioms: [propext]
+2026-11-29T18:38:23.7135403Z 'SutureSignature011b.finite_scaled_derivative_certificate' depends on axioms: [propext]
+2026-11-29T18:38:23.7135994Z 'SutureSignature011b.finiteSignatureBinding_is_not_root_only' depends on axioms: [propext]
+2026-11-29T18:38:23.7136550Z 'SmoothSuture011c.euclideanManifold_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7137130Z 'SmoothSuture011c.rootCoframe_has_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7137728Z 'SmoothSuture011c.smoothSplitCoframe_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7138301Z 'SmoothSuture011c.localMetric_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7139144Z 'SmoothSuture011c.localFlux_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7140041Z 'SmoothSuture011c.finiteInducedSignature_witness' depends on axioms: [propext]
+2026-11-29T18:38:23.7140601Z 'SmoothSuture011c.localMetricAttachment_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7141180Z 'SmoothSuture011c.localFluxAttachment_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7141770Z 'SutureCovariance011c.rho_tau_pow_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7142524Z 'SutureCovariance011c.rho_tau_preserves_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7143153Z 'SutureCovariance011c.rho_tau_preserves_chat' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7143842Z 'SutureCovariance011c.mirror_preserves_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7144522Z 'SutureCovariance011c.mirror_reverses_chat' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7145176Z 'SutureCovariance011c.mirror_conjugates_rho_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7146019Z 'SutureCovariance011c.cyclicFourierCovariance_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7146743Z 'SutureCovariance011c.mirrorFourierCovariance_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7147358Z 'SutureRegular011c.regularMinor_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7147893Z 'SutureRegular011c.regularMinor_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7148445Z 'SutureOpenBranch011c.certifiedMinor_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7148988Z 'SutureOpenBranch011c.piStar_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7149515Z 'SutureOpenBranch011c.regularBranch_isOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7150130Z 'SutureOpenBranch011c.smooth_regular_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7150670Z 'SutureActualMinor011c.entry_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7151543Z 'SutureActualMinor011c.actualMinor_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7152321Z 'SutureActualMinor011c.actualMinor_open_regular_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:23.7956332Z 74f272efe5507678e3463672d2c5fd71a15002f63c0f3b4cfa5dc8ff9e15947c  proofs/RootFieldLift011a.lean
+2026-11-29T18:38:23.7957182Z e6ec4e37a1c96bb4c510b8905b04183ce4b6ec7d36ebfcae07e973ecee8fa7ae  proofs/SutureSignature011b.lean
+2026-11-29T18:38:23.7957841Z 33b8aa442da975bcff85425dbea8dea09e86219cbf5ba407f45283ad9475df99  proofs/SmoothSuture011c.lean
+2026-11-29T18:38:23.7958558Z 1bdee7a80d6c094d5c4e5243b62fd6608949c7629871c83deb6e6aabf1d3a88a  proofs/SutureCovariance011c.lean
+2026-11-29T18:38:23.7959251Z 6d7b48da0d88b98410286a954312dcf3427fe4ec1cdaf1d23a9b0fcb39871f52  proofs/SutureRegular011c.lean
+2026-11-29T18:38:23.7959824Z cf87f7ebb9b3e426475ab16db539deeee6db1774dd90a1e01db6b1cc57ecc7b8  proofs/SutureOpenBranch011c.lean
+2026-11-29T18:38:23.7960417Z f0541ba474e80dd3164c635f0aace47aaa46533e59631a5ccac7cb69d4fdbdeb  proofs/SutureActualMinor011c.lean
+2026-11-29T18:38:23.7961062Z 5618e47ca1b1a5ded601e61ab3bfe285ba3203068cfc00b7c555583ac00dbe46  proofs/011_ROOT_TO_PHYSICS_INDEX.md
+2026-11-29T18:38:23.7961626Z 8dbff0069c42ed59000498401a782febdb352bd6be63605c2c20550770099618  lakefile.lean
+2026-11-29T18:38:23.7962246Z 4bdcc69c8d10478d66dbebf9b5d29d8475f6fec44461e2c181ac19e497386764  lake-manifest.json
+2026-11-29T18:38:23.7963032Z 302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b  lean-toolchain
+2026-11-29T18:38:23.7963617Z 4c22b1cf614fb64f0b15444a3b2a19dba6d9a62e2e3fa58fec86a59dd0222e31  scripts/compile_lean_011.py
+2026-11-29T18:38:23.7964129Z b44164399f2001ea635e1c29f0c01c414ca5c095ac61a8d170aef8c5fde5c9ca  scripts/verify_lean_011.py
+2026-11-29T18:38:23.7964711Z 5ab8b082cc2b546b44a1a37b0f0731355876778f2d0d806be053ba735b4b5966  .github/workflows/lean-root-to-physics-011.yml
+2026-11-29T18:38:23.7969182Z 1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd
+2026-11-29T18:38:23.7999206Z ##[group]Run printf 'import proofs.SutureS02Unconditional011e\n#print axioms SutureLDUWitness011c.lowerQ_mul_upperQ\n#print axioms SutureLDUWitness011c.lowerR_mul_upperR\n#print axioms SutureLDUWitness011c.lowerR_det\n#print axioms SutureLDUWitness011c.upperR_det\n#print axioms SutureLDUWitness011c.actualMinor_piStar_value\n#print axioms SutureLDUEntries011c.entries_identified\n#print axioms SutureLDUEntries011c.actualMinor_piStar_eq_368640\n#print axioms SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.sd5_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.s02_regular_branch_open_of_completion\n#print axioms SutureS02Unconditional011e.six_brackets_of_completion\n#print axioms SutureS02Unconditional011e.s02_conditional_exact\n#print axioms SutureS02Unconditional011e.s02_obligations_complete\n' > /tmp/011-sd5-axioms.lean
+2026-11-29T18:38:23.8004462Z [36;1mprintf 'import proofs.SutureS02Unconditional011e\n#print axioms SutureLDUWitness011c.lowerQ_mul_upperQ\n#print axioms SutureLDUWitness011c.lowerR_mul_upperR\n#print axioms SutureLDUWitness011c.lowerR_det\n#print axioms SutureLDUWitness011c.upperR_det\n#print axioms SutureLDUWitness011c.actualMinor_piStar_value\n#print axioms SutureLDUEntries011c.entries_identified\n#print axioms SutureLDUEntries011c.actualMinor_piStar_eq_368640\n#print axioms SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.sd5_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.s02_regular_branch_open_of_completion\n#print axioms SutureS02Unconditional011e.six_brackets_of_completion\n#print axioms SutureS02Unconditional011e.s02_conditional_exact\n#print axioms SutureS02Unconditional011e.s02_obligations_complete\n' > /tmp/011-sd5-axioms.lean[0m
+2026-11-29T18:38:23.8006856Z [36;1mLEAN_PATH=build:proofs lake env lean --root=. /tmp/011-sd5-axioms.lean[0m
+2026-11-29T18:38:23.8034967Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-29T18:38:23.8035366Z ##[endgroup]
+2026-11-29T18:38:25.4122547Z 'SutureLDUWitness011c.lowerQ_mul_upperQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4123533Z 'SutureLDUWitness011c.lowerR_mul_upperR' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4124365Z 'SutureLDUWitness011c.lowerR_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4125093Z 'SutureLDUWitness011c.upperR_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4125788Z 'SutureLDUWitness011c.actualMinor_piStar_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4126686Z 'SutureLDUEntries011c.entries_identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4127426Z 'SutureLDUEntries011c.actualMinor_piStar_eq_368640' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4128233Z 'SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional' depends on axioms: [propext,
+2026-11-29T18:38:25.4128802Z  Classical.choice,
+2026-11-29T18:38:25.4129927Z  Quot.sound]
+2026-11-29T18:38:25.4130563Z 'SutureS02Unconditional011e.sd5_regular_branch_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4131280Z 'SutureS02Unconditional011e.s02_regular_branch_open_of_completion' depends on axioms: [propext,
+2026-11-29T18:38:25.4131857Z  Classical.choice,
+2026-11-29T18:38:25.4132736Z  Quot.sound]
+2026-11-29T18:38:25.4133305Z 'SutureS02Unconditional011e.six_brackets_of_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4134123Z 'SutureS02Unconditional011e.s02_conditional_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:25.4134837Z 'SutureS02Unconditional011e.s02_obligations_complete' depends on axioms: [propext]
+2026-11-29T18:38:25.4975447Z ##[group]Run printf 'import proofs.RootToPhysicsManifest011j\n#print axioms GaugeMatterTrunk011f.standard_model_trunk_exact\n#print axioms GaugeMatterTrunk011f.root_and_trunk_provenance\n#print axioms GaugeMatterTrunk011f.trunk_is_not_root_only\n#print axioms GaugeMatterTrunk011f.parameter_register_scope_exact\n#print axioms GaugeMatterTrunk011f.selector_complete_length\n#print axioms GaugeMatterTrunk011f.selector_complete_selects_every_coordinate\n#print axioms GaugeMatterTrunk011f.repeated_selector_never_complete\n#print axioms GaugeMatterTrunk011f.s03_obligations_complete\n#print axioms QuantumStateBoundary011g.commutator_profile_exact\n#print axioms QuantumStateBoundary011g.commutator_profile_boundary_exact\n#print axioms QuantumStateBoundary011g.s04_obligations_complete\n#print axioms ObservableExposure011h.pass_means_bound_complete_within_tolerance\n#print axioms ObservableExposure011h.void_marks_unbound_or_incomplete\n#print axioms ObservableExposure011h.freeze_identity_determines_declaration\n#print axioms ObservableExposure011h.edited_declaration_voids_receipt\n#print axioms ObservableExposure011h.observable_exposure_exact\n#print axioms ObservableExposure011h.s05_obligations_complete\n#print axioms GlobalCoverage011i.coverage_ledger_lists_each_sector_once\n#print axioms GlobalCoverage011i.global_coverage_ledger_exact\n#print axioms GlobalCoverage011i.s06_obligations_exact\n#print axioms RootToPhysicsManifest011j.remaining_offices_exact_composition\n#print axioms RootToPhysicsManifest011j.reported_offices_exact\n#print axioms RootToPhysicsManifest011j.root_to_physics_statement_exact\n#print axioms RootToPhysicsManifest011j.manifest_retains_remaining_offices\n' > /tmp/011-root-to-physics-axioms.lean
+2026-11-29T18:38:25.4989543Z [36;1mprintf 'import proofs.RootToPhysicsManifest011j\n#print axioms GaugeMatterTrunk011f.standard_model_trunk_exact\n#print axioms GaugeMatterTrunk011f.root_and_trunk_provenance\n#print axioms GaugeMatterTrunk011f.trunk_is_not_root_only\n#print axioms GaugeMatterTrunk011f.parameter_register_scope_exact\n#print axioms GaugeMatterTrunk011f.selector_complete_length\n#print axioms GaugeMatterTrunk011f.selector_complete_selects_every_coordinate\n#print axioms GaugeMatterTrunk011f.repeated_selector_never_complete\n#print axioms GaugeMatterTrunk011f.s03_obligations_complete\n#print axioms QuantumStateBoundary011g.commutator_profile_exact\n#print axioms QuantumStateBoundary011g.commutator_profile_boundary_exact\n#print axioms QuantumStateBoundary011g.s04_obligations_complete\n#print axioms ObservableExposure011h.pass_means_bound_complete_within_tolerance\n#print axioms ObservableExposure011h.void_marks_unbound_or_incomplete\n#print axioms ObservableExposure011h.freeze_identity_determines_declaration\n#print axioms ObservableExposure011h.edited_declaration_voids_receipt\n#print axioms ObservableExposure011h.observable_exposure_exact\n#print axioms ObservableExposure011h.s05_obligations_complete\n#print axioms GlobalCoverage011i.coverage_ledger_lists_each_sector_once\n#print axioms GlobalCoverage011i.global_coverage_ledger_exact\n#print axioms GlobalCoverage011i.s06_obligations_exact\n#print axioms RootToPhysicsManifest011j.remaining_offices_exact_composition\n#print axioms RootToPhysicsManifest011j.reported_offices_exact\n#print axioms RootToPhysicsManifest011j.root_to_physics_statement_exact\n#print axioms RootToPhysicsManifest011j.manifest_retains_remaining_offices\n' > /tmp/011-root-to-physics-axioms.lean[0m
+2026-11-29T18:38:25.4997097Z [36;1mLEAN_PATH=build:proofs lake env lean --root=. /tmp/011-root-to-physics-axioms.lean[0m
+2026-11-29T18:38:25.5028883Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-29T18:38:25.5029296Z ##[endgroup]
+2026-11-29T18:38:27.1150044Z 'GaugeMatterTrunk011f.standard_model_trunk_exact' depends on axioms: [propext]
+2026-11-29T18:38:27.1150910Z 'GaugeMatterTrunk011f.root_and_trunk_provenance' depends on axioms: [propext]
+2026-11-29T18:38:27.1151827Z 'GaugeMatterTrunk011f.trunk_is_not_root_only' depends on axioms: [propext]
+2026-11-29T18:38:27.1152675Z 'GaugeMatterTrunk011f.parameter_register_scope_exact' does not depend on any axioms
+2026-11-29T18:38:27.1153242Z 'GaugeMatterTrunk011f.selector_complete_length' depends on axioms: [propext]
+2026-11-29T18:38:27.1153757Z 'GaugeMatterTrunk011f.selector_complete_selects_every_coordinate' depends on axioms: [propext, Quot.sound]
+2026-11-29T18:38:27.1154317Z 'GaugeMatterTrunk011f.repeated_selector_never_complete' depends on axioms: [propext, Quot.sound]
+2026-11-29T18:38:27.1154802Z 'GaugeMatterTrunk011f.s03_obligations_complete' depends on axioms: [propext]
+2026-11-29T18:38:27.1155277Z 'QuantumStateBoundary011g.commutator_profile_exact' depends on axioms: [propext, Quot.sound]
+2026-11-29T18:38:27.1155799Z 'QuantumStateBoundary011g.commutator_profile_boundary_exact' depends on axioms: [propext, Quot.sound]
+2026-11-29T18:38:27.1156296Z 'QuantumStateBoundary011g.s04_obligations_complete' depends on axioms: [propext]
+2026-11-29T18:38:27.1156774Z 'ObservableExposure011h.pass_means_bound_complete_within_tolerance' depends on axioms: [propext]
+2026-11-29T18:38:27.1157291Z 'ObservableExposure011h.void_marks_unbound_or_incomplete' depends on axioms: [propext]
+2026-11-29T18:38:27.1157770Z 'ObservableExposure011h.freeze_identity_determines_declaration' does not depend on any axioms
+2026-11-29T18:38:27.1158258Z 'ObservableExposure011h.edited_declaration_voids_receipt' depends on axioms: [propext]
+2026-11-29T18:38:27.1158730Z 'ObservableExposure011h.observable_exposure_exact' depends on axioms: [propext, Quot.sound]
+2026-11-29T18:38:27.1159208Z 'ObservableExposure011h.s05_obligations_complete' depends on axioms: [propext]
+2026-11-29T18:38:27.1159674Z 'GlobalCoverage011i.coverage_ledger_lists_each_sector_once' does not depend on any axioms
+2026-11-29T18:38:27.1160135Z 'GlobalCoverage011i.global_coverage_ledger_exact' depends on axioms: [propext, Quot.sound]
+2026-11-29T18:38:27.1160684Z 'GlobalCoverage011i.s06_obligations_exact' does not depend on any axioms
+2026-11-29T18:38:27.1161163Z 'RootToPhysicsManifest011j.remaining_offices_exact_composition' depends on axioms: [propext]
+2026-11-29T18:38:27.1161670Z 'RootToPhysicsManifest011j.reported_offices_exact' depends on axioms: [propext]
+2026-11-29T18:38:27.1162374Z 'RootToPhysicsManifest011j.root_to_physics_statement_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-11-29T18:38:27.1162941Z 'RootToPhysicsManifest011j.manifest_retains_remaining_offices' depends on axioms: [propext,
+2026-11-29T18:38:27.1163367Z  Classical.choice,
+2026-11-29T18:38:27.1163591Z  Quot.sound]
+2026-11-29T18:38:27.2007408Z ##[group]Run actions/upload-artifact@v4
+2026-11-29T18:38:27.2007701Z with:
+2026-11-29T18:38:27.2007932Z   name: 011-verification-46295340324-1
+2026-11-29T18:38:27.2008212Z   if-no-files-found: warn
+2026-11-29T18:38:27.2008587Z   path: build/010u-lean.log
+build/011-lean.log
+build/011-leanchecker*
+build/011-root-usage*
+
+2026-11-29T18:38:27.2008954Z   compression-level: 6
+2026-11-29T18:38:27.2009210Z   overwrite: false
+2026-11-29T18:38:27.2009444Z   include-hidden-files: false
+2026-11-29T18:38:27.2009779Z ##[endgroup]
+2026-11-29T18:38:27.3246402Z (node:4617) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-29T18:38:27.3246955Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-29T18:38:27.3304182Z With the provided path, there will be 11 files uploaded
+2026-11-29T18:38:27.3308544Z Artifact name is valid!
+2026-11-29T18:38:27.3308906Z Root directory input is valid!
+2026-11-29T18:38:27.5326997Z Beginning upload of artifact content to blob storage
+2026-11-29T18:38:27.9505764Z (node:4617) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-29T18:38:28.1402300Z Uploaded bytes 1899427
+2026-11-29T18:38:28.1570889Z Finished uploading artifact content to blob storage!
+2026-11-29T18:38:28.1571467Z SHA256 digest of uploaded artifact zip is 428b4b479e6810ecdfe1295d7c07a06608a15ef8f5bb89c8c9e0dd201c8d4232
+2026-11-29T18:38:28.1573390Z Finalizing artifact upload
+2026-11-29T18:38:28.5132244Z Artifact 011-verification-46295340324-1.zip successfully finalized. Artifact ID 15324546150
+2026-11-29T18:38:28.5133039Z Artifact 011-verification-46295340324-1 has been successfully uploaded! Final size is 1899427 bytes. Artifact ID is 15324546150
+2026-11-29T18:38:28.5137783Z Artifact download URL: https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46295340324/artifacts/15324546150
+2026-11-29T18:38:28.5328866Z Post job cleanup.
+2026-11-29T18:38:28.5991699Z [command]/usr/bin/git version
+2026-11-29T18:38:28.6024921Z git version 2.56.1
+2026-11-29T18:38:28.6049496Z Temporarily overriding HOME='/home/runner/work/_temp/84e97b8b-0262-49c7-bb16-74aa81ece6b1' before making global git config changes
+2026-11-29T18:38:28.6050749Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-29T18:38:28.6052200Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/coppalini-architecture/coppalini-architecture
+2026-11-29T18:38:28.6082389Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-29T18:38:28.6107133Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-29T18:38:28.6312550Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-29T18:38:28.6336654Z http.https://github.com/.extraheader
+2026-11-29T18:38:28.6340878Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-29T18:38:28.6366210Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-29T18:38:28.6591540Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-29T18:38:28.6613063Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-29T18:38:28.6918628Z Cleaning up orphan processes
+2026-11-29T18:38:28.7168385Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+

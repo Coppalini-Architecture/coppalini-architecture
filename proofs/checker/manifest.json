@@ -37,8 +37,8 @@
   "handle": {
     "HANDLE.md": {
       "url": "https://eulershiddenl.ink/proofs/checker/HANDLE.md",
-      "sha256": "911dfb3a2b028e0a77c3717d474d13f9a3f836ee58c86b4a60555a0cfb1fad7b",
-      "bytes": 27064
+      "sha256": "b5f0539b1e88bab5b11890adce13fef0d460e80547fa7aa7e412134da03e9e06",
+      "bytes": 34379
     },
     "EXTERNAL_AUDIT_2026-11-29.md": {
       "url": "https://eulershiddenl.ink/proofs/checker/EXTERNAL_AUDIT_2026-11-29.md",
@@ -627,5 +627,10 @@
       "sha256": "5618e47ca1b1a5ded601e61ab3bfe285ba3203068cfc00b7c555583ac00dbe46",
       "bytes": 18219
     }
-  ]
+  ],
+  "audit_followup": {
+    "url": "https://eulershiddenl.ink/proofs/checker/followup/receipt.json",
+    "sha256": "0959cbfe0e739190dc63d369d3cea27d2365a3bf33772cf13c88fa0b60f841c1",
+    "bytes": 4657
+  }
 }

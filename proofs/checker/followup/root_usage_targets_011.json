@@ -1,0 +1,932 @@
+{
+  "schema": "CoppaliniArchitecture.RootUsageTargets/v1",
+  "target_module": "proofs.RootToPhysicsManifest011j",
+  "checker_source_commit": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+  "claims_source_url": "https://eulershiddenl.ink/proofs/checker/claims.json",
+  "claims_source_sha256": "8ba413bc2153b76aec4d876186040b4412e999a49dd828d53284c399b1eb284c",
+  "inventory_policy": "All top-level def declarations in RootCarrier, RootProjectiveAdapters and ProjectiveReturn, plus listed finite/smooth lifts and separately encoded matrices in 011b/011c. The categories preserve the difference between root matrix values, lifts, and generic support operations. Q and Omega are not declared root generators in this checked source inventory; no syntactic dependence on them is inferred from equal numerical values.",
+  "claims": [
+    {
+      "id": "s01-root-finite-seed",
+      "stage": "S-01 / 011a",
+      "theorems": [
+        "RootFieldLift011a.finiteSeed_carries_root",
+        "RootFieldLift011a.finiteSeed_regular"
+      ],
+      "certified_origins": [
+        "rootDerived"
+      ],
+      "certificate_terms": [
+        "RootFieldLift011a.finiteCarrierCertificate",
+        "RootFieldLift011a.finiteRegularCertificate"
+      ]
+    },
+    {
+      "id": "s01-provenance-kernel",
+      "stage": "S-01 / 011a",
+      "theorems": [
+        "RootFieldLift011a.compose_preserves_origins",
+        "RootFieldLift011a.imported_is_not_root_only"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s01-signature-binding",
+      "stage": "S-01 / 011b",
+      "theorems": [
+        "SutureSignature011b.root_eta_matches_SF7",
+        "SutureSignature011b.pi0_has_left_inverse",
+        "SutureSignature011b.finite_flux_alternating",
+        "SutureSignature011b.finite_scaled_derivative_certificate",
+        "SutureSignature011b.finiteSignatureBinding_is_not_root_only"
+      ],
+      "certified_origins": [
+        "consistencyFixed",
+        "rootDerived"
+      ],
+      "certificate_terms": [
+        "SutureSignature011b.finiteSignatureBinding"
+      ]
+    },
+    {
+      "id": "s01-smooth-local-witness",
+      "stage": "S-01 / 011c",
+      "theorems": [
+        "SmoothSuture011c.euclideanManifold_witness",
+        "SmoothSuture011c.rootCoframe_has_left_inverse",
+        "SmoothSuture011c.smoothSplitCoframe_witness",
+        "SmoothSuture011c.localMetricAttachment_witness",
+        "SmoothSuture011c.localFluxAttachment_witness"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s01-finite-covariance",
+      "stage": "S-01 / 011c.1",
+      "theorems": [
+        "SutureCovariance011c.rho_tau_pow_seven",
+        "SutureCovariance011c.rho_tau_preserves_eta",
+        "SutureCovariance011c.rho_tau_preserves_chat",
+        "SutureCovariance011c.mirror_preserves_eta",
+        "SutureCovariance011c.mirror_reverses_chat",
+        "SutureCovariance011c.mirror_conjugates_rho_tau",
+        "SutureCovariance011c.cyclicFourierCovariance_witness",
+        "SutureCovariance011c.mirrorFourierCovariance_witness"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s01-sd5-minor-certificate",
+      "stage": "S-01 / 011c.2",
+      "theorems": [
+        "SutureRegular011c.regularMinor_determinant",
+        "SutureRegular011c.regularMinor_nonzero",
+        "SutureOpenBranch011c.certifiedMinor_real"
+      ],
+      "certified_origins": [
+        "consistencyFixed"
+      ],
+      "certificate_terms": [
+        "SutureRegular011c.regularSutureCertificate"
+      ]
+    },
+    {
+      "id": "s01-open-branch-composition",
+      "stage": "S-01 / 011c.3",
+      "theorems": [
+        "SutureOpenBranch011c.piStar_regular",
+        "SutureOpenBranch011c.regularBranch_isOpen",
+        "SutureOpenBranch011c.smooth_regular_branch"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s01-sd4-actual-minor-continuity",
+      "stage": "S-01 / 011c.4",
+      "theorems": [
+        "SutureActualMinor011c.entry_continuous",
+        "SutureActualMinor011c.actualMinor_continuous",
+        "SutureActualMinor011c.actualMinor_open_regular_branch"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s01-ldu-rational-factorization",
+      "stage": "S-01 / 011c.5",
+      "theorems": [
+        "SutureLDUWitness011c.lowerQ_mul_upperQ",
+        "SutureLDUWitness011c.lowerR_mul_upperR",
+        "SutureLDUWitness011c.lowerR_det",
+        "SutureLDUWitness011c.upperR_det"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s01-sd4-actual-minor-value",
+      "stage": "S-01 / 011c.6",
+      "theorems": [
+        "SutureLDUWitness011c.actualMinor_piStar_value",
+        "SutureLDUEntries011c.entries_identified",
+        "SutureLDUEntries011c.actualMinor_piStar_eq_368640"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s01-sd5-open-regular-branch",
+      "stage": "S-01 / 011c.7",
+      "theorems": [
+        "SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional",
+        "SutureS02Unconditional011e.sd5_regular_branch_unconditional"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s02-conditional-six-brackets",
+      "stage": "S-02 / 011e",
+      "theorems": [
+        "SutureS02Unconditional011e.s02_conditional_exact",
+        "SutureS02Unconditional011e.six_brackets_of_completion",
+        "SutureS02Unconditional011e.s02_regular_branch_open_of_completion"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s02-obligation-type",
+      "stage": "S-02 / 011e",
+      "theorems": [
+        "SutureS02Unconditional011e.s02_obligations_complete"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s03-standard-model-trunk",
+      "stage": "S-03 / 011f",
+      "theorems": [
+        "GaugeMatterTrunk011f.standard_model_trunk_exact",
+        "GaugeMatterTrunk011f.root_and_trunk_provenance",
+        "GaugeMatterTrunk011f.trunk_is_not_root_only"
+      ],
+      "certified_origins": [
+        "consistencyFixed",
+        "rootDerived"
+      ],
+      "certificate_terms": [
+        "GaugeMatterTrunk011f.rootAndTrunkCertificate"
+      ]
+    },
+    {
+      "id": "s03-selector-completeness",
+      "stage": "S-03 / 011f",
+      "theorems": [
+        "GaugeMatterTrunk011f.parameter_register_scope_exact",
+        "GaugeMatterTrunk011f.selector_complete_length",
+        "GaugeMatterTrunk011f.selector_complete_selects_every_coordinate",
+        "GaugeMatterTrunk011f.repeated_selector_never_complete",
+        "GaugeMatterTrunk011f.s03_obligations_complete"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s04-commutator-profile",
+      "stage": "S-04 / 011g",
+      "theorems": [
+        "QuantumStateBoundary011g.commutator_profile_exact"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s04-boundary-with-trunk",
+      "stage": "S-04 / 011g",
+      "theorems": [
+        "QuantumStateBoundary011g.commutator_profile_boundary_exact",
+        "QuantumStateBoundary011g.s04_obligations_complete"
+      ],
+      "certified_origins": [
+        "consistencyFixed",
+        "rootDerived"
+      ],
+      "certificate_terms": [
+        "GaugeMatterTrunk011f.rootAndTrunkCertificate"
+      ]
+    },
+    {
+      "id": "s05-receipt-contract",
+      "stage": "S-05 / 011h",
+      "theorems": [
+        "ObservableExposure011h.pass_means_bound_complete_within_tolerance",
+        "ObservableExposure011h.void_marks_unbound_or_incomplete",
+        "ObservableExposure011h.freeze_identity_determines_declaration",
+        "ObservableExposure011h.edited_declaration_voids_receipt",
+        "ObservableExposure011h.observable_exposure_exact",
+        "ObservableExposure011h.s05_obligations_complete"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s06-coverage-status-ledger",
+      "stage": "S-06 / 011i",
+      "theorems": [
+        "GlobalCoverage011i.coverage_ledger_lists_each_sector_once",
+        "GlobalCoverage011i.global_coverage_ledger_exact",
+        "GlobalCoverage011i.s06_obligations_exact"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    },
+    {
+      "id": "s07-manifest-composition",
+      "stage": "011j",
+      "theorems": [
+        "RootToPhysicsManifest011j.root_to_physics_statement_exact",
+        "RootToPhysicsManifest011j.remaining_offices_exact_composition",
+        "RootToPhysicsManifest011j.reported_offices_exact",
+        "RootToPhysicsManifest011j.manifest_retains_remaining_offices"
+      ],
+      "certified_origins": null,
+      "certificate_terms": []
+    }
+  ],
+  "root_inventory": [
+    {
+      "name": "RootCarrier.col",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 31
+    },
+    {
+      "name": "RootCarrier.dot",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 33
+    },
+    {
+      "name": "RootCarrier.tr",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 36
+    },
+    {
+      "name": "RootCarrier.mmul",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 39
+    },
+    {
+      "name": "RootCarrier.madd",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 42
+    },
+    {
+      "name": "RootCarrier.mscale",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 45
+    },
+    {
+      "name": "RootCarrier.idMat",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 48
+    },
+    {
+      "name": "RootCarrier.zerosMat",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 51
+    },
+    {
+      "name": "RootCarrier.blk",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 54
+    },
+    {
+      "name": "RootCarrier.G2",
+      "category": "root_matrix",
+      "source": "proofs/RootCarrier.lean",
+      "line": 57
+    },
+    {
+      "name": "RootCarrier.C2",
+      "category": "root_matrix",
+      "source": "proofs/RootCarrier.lean",
+      "line": 58
+    },
+    {
+      "name": "RootCarrier.eta",
+      "category": "finite_lift",
+      "source": "proofs/RootCarrier.lean",
+      "line": 60
+    },
+    {
+      "name": "RootCarrier.Chat",
+      "category": "finite_lift",
+      "source": "proofs/RootCarrier.lean",
+      "line": 61
+    },
+    {
+      "name": "RootCarrier.Pi0",
+      "category": "finite_lift",
+      "source": "proofs/RootCarrier.lean",
+      "line": 63
+    },
+    {
+      "name": "RootCarrier.h",
+      "category": "finite_lift",
+      "source": "proofs/RootCarrier.lean",
+      "line": 73
+    },
+    {
+      "name": "RootCarrier.det2",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 78
+    },
+    {
+      "name": "RootCarrier.T",
+      "category": "finite_lift",
+      "source": "proofs/RootCarrier.lean",
+      "line": 82
+    },
+    {
+      "name": "RootCarrier.Tadj",
+      "category": "finite_lift",
+      "source": "proofs/RootCarrier.lean",
+      "line": 84
+    },
+    {
+      "name": "RootCarrier.entriesUpper",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 97
+    },
+    {
+      "name": "RootCarrier.entriesStrict",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 101
+    },
+    {
+      "name": "RootCarrier.dS",
+      "category": "finite_lift",
+      "source": "proofs/RootCarrier.lean",
+      "line": 106
+    },
+    {
+      "name": "RootCarrier.unitScaled",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootCarrier.lean",
+      "line": 111
+    },
+    {
+      "name": "RootCarrier.preimages",
+      "category": "finite_lift",
+      "source": "proofs/RootCarrier.lean",
+      "line": 114
+    },
+    {
+      "name": "RootCarrier.Xw",
+      "category": "finite_lift",
+      "source": "proofs/RootCarrier.lean",
+      "line": 137
+    },
+    {
+      "name": "RootProjectiveAdapters.z5OfInt",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 45
+    },
+    {
+      "name": "RootProjectiveAdapters.z5Add",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 46
+    },
+    {
+      "name": "RootProjectiveAdapters.z5Mul",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 47
+    },
+    {
+      "name": "RootProjectiveAdapters.z5MatMul",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 57
+    },
+    {
+      "name": "RootProjectiveAdapters.z5MatScale",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 63
+    },
+    {
+      "name": "RootProjectiveAdapters.z5Lift",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 66
+    },
+    {
+      "name": "RootProjectiveAdapters.zI",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 69
+    },
+    {
+      "name": "RootProjectiveAdapters.zM",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 70
+    },
+    {
+      "name": "RootProjectiveAdapters.zG",
+      "category": "root_matrix",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 71
+    },
+    {
+      "name": "RootProjectiveAdapters.zSqrt5",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 72
+    },
+    {
+      "name": "RootProjectiveAdapters.zP",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 74
+    },
+    {
+      "name": "RootProjectiveAdapters.qZero",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 90
+    },
+    {
+      "name": "RootProjectiveAdapters.qOne",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 91
+    },
+    {
+      "name": "RootProjectiveAdapters.qSqrt5",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 92
+    },
+    {
+      "name": "RootProjectiveAdapters.qInvSqrt5",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 93
+    },
+    {
+      "name": "RootProjectiveAdapters.qOfInt",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 95
+    },
+    {
+      "name": "RootProjectiveAdapters.qAdd",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 97
+    },
+    {
+      "name": "RootProjectiveAdapters.qNeg",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 100
+    },
+    {
+      "name": "RootProjectiveAdapters.qSub",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 103
+    },
+    {
+      "name": "RootProjectiveAdapters.qMul",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 106
+    },
+    {
+      "name": "RootProjectiveAdapters.qMatMul",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 121
+    },
+    {
+      "name": "RootProjectiveAdapters.qMatScale",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 127
+    },
+    {
+      "name": "RootProjectiveAdapters.qDeterminant",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 130
+    },
+    {
+      "name": "RootProjectiveAdapters.qLiftIntMat",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 133
+    },
+    {
+      "name": "RootProjectiveAdapters.qI",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 136
+    },
+    {
+      "name": "RootProjectiveAdapters.qM",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 138
+    },
+    {
+      "name": "RootProjectiveAdapters.GInt",
+      "category": "root_matrix",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 141
+    },
+    {
+      "name": "RootProjectiveAdapters.qG",
+      "category": "root_matrix",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 142
+    },
+    {
+      "name": "RootProjectiveAdapters.qH",
+      "category": "root_matrix",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 144
+    },
+    {
+      "name": "RootProjectiveAdapters.P",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 147
+    },
+    {
+      "name": "RootProjectiveAdapters.PInv",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 152
+    },
+    {
+      "name": "RootProjectiveAdapters.C",
+      "category": "root_matrix",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 181
+    },
+    {
+      "name": "RootProjectiveAdapters.gC",
+      "category": "root_matrix",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 183
+    },
+    {
+      "name": "RootProjectiveAdapters.Z",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 186
+    },
+    {
+      "name": "RootProjectiveAdapters.ZInv",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/RootProjectiveAdapters.lean",
+      "line": 191
+    },
+    {
+      "name": "ProjectiveReturn.mul",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 28
+    },
+    {
+      "name": "ProjectiveReturn.act",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 32
+    },
+    {
+      "name": "ProjectiveReturn.scale",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 35
+    },
+    {
+      "name": "ProjectiveReturn.infinity",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 39
+    },
+    {
+      "name": "ProjectiveReturn.zero",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 40
+    },
+    {
+      "name": "ProjectiveReturn.one",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 41
+    },
+    {
+      "name": "ProjectiveReturn.two",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 42
+    },
+    {
+      "name": "ProjectiveReturn.M",
+      "category": "root_matrix",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 45
+    },
+    {
+      "name": "ProjectiveReturn.I",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 46
+    },
+    {
+      "name": "ProjectiveReturn.SameProjective",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 49
+    },
+    {
+      "name": "ProjectiveReturn.ProjectiveTriple",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 76
+    },
+    {
+      "name": "ProjectiveReturn.determinant",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 101
+    },
+    {
+      "name": "ProjectiveReturn.zeroMatrix",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 106
+    },
+    {
+      "name": "ProjectiveReturn.matAdd",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 108
+    },
+    {
+      "name": "ProjectiveReturn.matNeg",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 111
+    },
+    {
+      "name": "ProjectiveReturn.gMul",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 119
+    },
+    {
+      "name": "ProjectiveReturn.gI",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 123
+    },
+    {
+      "name": "ProjectiveReturn.gNegI",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 124
+    },
+    {
+      "name": "ProjectiveReturn.iM",
+      "category": "root_matrix",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 125
+    },
+    {
+      "name": "ProjectiveReturn.occurrenceStep",
+      "category": "arithmetic_or_adapter_support",
+      "source": "proofs/ProjectiveReturn.lean",
+      "line": 140
+    },
+    {
+      "name": "RootFieldLift011a.finiteSeed",
+      "category": "finite_lift",
+      "source": "proofs/RootFieldLift011a.lean",
+      "line": 44
+    },
+    {
+      "name": "RootFieldLift011a.CarriesRoot",
+      "category": "finite_lift",
+      "source": "proofs/RootFieldLift011a.lean",
+      "line": 47
+    },
+    {
+      "name": "RootFieldLift011a.RegularAt",
+      "category": "finite_lift",
+      "source": "proofs/RootFieldLift011a.lean",
+      "line": 52
+    },
+    {
+      "name": "SutureSignature011b.sutureEta",
+      "category": "separate_signature_encoding",
+      "source": "proofs/SutureSignature011b.lean",
+      "line": 42
+    },
+    {
+      "name": "SutureSignature011b.sutureChat",
+      "category": "separate_signature_encoding",
+      "source": "proofs/SutureSignature011b.lean",
+      "line": 49
+    },
+    {
+      "name": "SutureSignature011b.finiteRootSutureSignature",
+      "category": "finite_lift",
+      "source": "proofs/SutureSignature011b.lean",
+      "line": 151
+    },
+    {
+      "name": "SmoothSuture011c.rootCoframe",
+      "category": "smooth_lift",
+      "source": "proofs/SmoothSuture011c.lean",
+      "line": 64
+    },
+    {
+      "name": "SmoothSuture011c.rootRetract",
+      "category": "smooth_lift",
+      "source": "proofs/SmoothSuture011c.lean",
+      "line": 71
+    },
+    {
+      "name": "SmoothSuture011c.rootCoframeCoordinates",
+      "category": "smooth_lift",
+      "source": "proofs/SmoothSuture011c.lean",
+      "line": 81
+    },
+    {
+      "name": "SmoothSuture011c.rootCoframeField",
+      "category": "smooth_lift",
+      "source": "proofs/SmoothSuture011c.lean",
+      "line": 104
+    },
+    {
+      "name": "SmoothSuture011c.localMetric",
+      "category": "smooth_lift",
+      "source": "proofs/SmoothSuture011c.lean",
+      "line": 115
+    },
+    {
+      "name": "SmoothSuture011c.localFlux",
+      "category": "smooth_lift",
+      "source": "proofs/SmoothSuture011c.lean",
+      "line": 123
+    },
+    {
+      "name": "SutureCovariance011c.mC",
+      "category": "separate_root_matrix_encoding",
+      "source": "proofs/SutureCovariance011c.lean",
+      "line": 36
+    },
+    {
+      "name": "SutureCovariance011c.mG",
+      "category": "separate_root_matrix_encoding",
+      "source": "proofs/SutureCovariance011c.lean",
+      "line": 38
+    },
+    {
+      "name": "SutureCovariance011c.mH",
+      "category": "separate_root_matrix_encoding",
+      "source": "proofs/SutureCovariance011c.lean",
+      "line": 39
+    },
+    {
+      "name": "SutureCovariance011c.etaHat",
+      "category": "separate_signature_encoding",
+      "source": "proofs/SutureCovariance011c.lean",
+      "line": 192
+    },
+    {
+      "name": "SutureCovariance011c.cHat",
+      "category": "separate_signature_encoding",
+      "source": "proofs/SutureCovariance011c.lean",
+      "line": 193
+    },
+    {
+      "name": "SutureCovariance011c.mirror",
+      "category": "separate_signature_encoding",
+      "source": "proofs/SutureCovariance011c.lean",
+      "line": 194
+    },
+    {
+      "name": "SutureActualMinor011c.eta",
+      "category": "separate_signature_encoding",
+      "source": "proofs/SutureActualMinor011c.lean",
+      "line": 21
+    },
+    {
+      "name": "SutureActualMinor011c.chat",
+      "category": "separate_signature_encoding",
+      "source": "proofs/SutureActualMinor011c.lean",
+      "line": 28
+    }
+  ],
+  "source_pins": {
+    "proofs/ADMFunctional010d.lean": "193f96f3cae8403393c73f13334d6a99ce6aa2e9c2876a9083de505184106fd7",
+    "proofs/ADMGradient010p.lean": "a692f5ef46d5015ab7f7e2574675f436b076e2cccf52c48774b2c1e888e30e75",
+    "proofs/ADMGravity010c.lean": "e64876b68f11b718002318b391e7a430e9ffb9fae54037475efcdf14430f5ea3",
+    "proofs/CHSH.lean": "bea123b7643911b1aaffd75f753819b2ad42d28465212c13d2614f67640ff72e",
+    "proofs/CanonicalPoisson010f.lean": "231a54e4519335e98949e764d3e842e44499e2cc8ec2d19cfea2adc024301a60",
+    "proofs/CanonicalTwoSite010m.lean": "939b920992b6b535c6a2d1209935f638d388caa3c66aa94137e087e95c6af043",
+    "proofs/ConnectionPalatini010h.lean": "abb84e969eef63fb68f06c4cdceb719cacc140dbbaca28dd97bb0634931f5398",
+    "proofs/ContractedPalatini010j.lean": "06b6c2dec37050d36112314d651a5b2499e96e04ee03b13d64cfbf7def80ed4c",
+    "proofs/CotangentLift010o.lean": "95e97d36b87e0efdecf069db6c39ce08336546aa9da7c6c3dac8690b0290c6f9",
+    "proofs/CovariantStokes010k.lean": "02457baf9a057746e796ffb52a1dc6856f42e3d7cb914d0cd00840171402f2b1",
+    "proofs/CurvedEH010i.lean": "725bd9431b3503cbb138e4b2f6e25ccb78c0bf6e61e166f88e68c5020cf15d11",
+    "proofs/CurvedEHVariation010j.lean": "f375ba13170c17970cfbd2746a65ab0d385eb5a3e07cda03178874fc63142519",
+    "proofs/DeWittCovariant010p.lean": "e0df9969bdf0803964fcab76a69434dcf61100097e4ef330231b7bcc7aa1825c",
+    "proofs/DoubleStokes010l.lean": "9e9dc73171e7e6fc9072c5cd50dff01172c5b24db174924d9b68293a4e4ab5a6",
+    "proofs/FieldAttachment010s.lean": "6e9fc1160730a479043d01be40321970e5b760387f562c0031846c5fbd36ffd2",
+    "proofs/FlatEH010h.lean": "b02cda9fc203242dbdd3c37fa209bf859ea06697908ecbbd67c9336fc5746d08",
+    "proofs/FlatEHFunctional010h.lean": "6ecf0ccbdf6a8293798efb8cffcc0934d1f3d61ff24be93e780e7a1b2fbff00b",
+    "proofs/FourierCanonical010n.lean": "d73f45651b142b0e9003747584fb53c17b6e68f53af96769763da0a62ae87098",
+    "proofs/FourierConstraints010l.lean": "328fd03d776dcd1da735a9ede1872e19de84e52fb908972464cebaebae5c0c57",
+    "proofs/FourierDiffeo010l.lean": "dc8c3611ca75c40a381f17762bd35a219c88ba6e5894a5d685420beb7f57aef4",
+    "proofs/FourierGradient010n.lean": "9733b574e102fbbe6cbf9e4e204c08ce578a514d2199a8b3ae8cb4336d139b0e",
+    "proofs/FourierHamiltonian010n.lean": "c60c9433de8bff0ac9b65182140dc0fd5166f03e06b169f3872b1d1df6414c92",
+    "proofs/FourierNormalBracket010n.lean": "b883e899384c2096177daa88d159f546bedc157eada4f5dfb723047291e17b63",
+    "proofs/FourierPairing010g.lean": "c242c40ec52e03e8a42137b4081e5ff9a41542c7da684a735a9fc798ef758059",
+    "proofs/FourierTorus010e.lean": "4b498e2091c12fb47f84784f94248dad2198bc6947cfb38328857e0c4963e2bc",
+    "proofs/FunctionalClosure010o.lean": "c1dbd89a1cd68d3241146a6ff720fdf98052819a9a227b80cf445022abc26e13",
+    "proofs/GaugeEnergy010o.lean": "3cdae9ebbf99347ffa9081fb88733a80afa55c0423c497129199dfec63f9e711",
+    "proofs/GaugeMatterTrunk011f.lean": "f274a6163d6695ae72828eb8fce01cca452e39a68df432628864dcdf1a9a6e58",
+    "proofs/GlobalCoverage011i.lean": "cde03df861bdc36366cb1505dd47c6177e16b1e195d9431cad5b0f5f03a859c5",
+    "proofs/HiggsMass.lean": "168eea9a2c00b24946a819acc05ad87187971471b80bfe756392a80654d0247e",
+    "proofs/ImprovedMaxwell010o.lean": "67fc2401ae0bd04e40385e38c87dc759c9090097a59094aff4809090b114c687",
+    "proofs/JetStokes010e.lean": "14ef71bffd92b4e2abf44601a389fb0bcae6841a724e32b6a61cc6ca51b857bb",
+    "proofs/LaurentPoisson010g.lean": "02a28107ff158de46e7fd38fda3e1e39ddb15176860218f7f8c51b2ca37a801e",
+    "proofs/LeviCivitaCurrent010k.lean": "bedabb92d9f738fee27da5acd2e053a0b1496af9a205769d4cc61ebf8b558c01",
+    "proofs/LinearTransport010f.lean": "1b04c29c8023e7f6a1c9dc3718e273d203f1c6cca08fdc3593066377e7f31b36",
+    "proofs/MagneticValueAtPi0.lean": "7dfd4d163acb0a6b8089b393e9fe2f676d2d158c93be83ca5b8a7f05b495d1e6",
+    "proofs/Maxwell010b.lean": "32dabac0f2c1e8756619b32fb90a66c58e1aa6e36445422edfe0c3e3982e9c8a",
+    "proofs/MetricDeterminant010i.lean": "a5736ce3655276db9a36731c92d67a133bf99a9a6b5daf4c1c51cc63675677e2",
+    "proofs/MetricInverse010i.lean": "3e05175a6f73a9c10cfaf55c7b800919cf19af020a58face7261626dce928543",
+    "proofs/MetricShift010p.lean": "51b30c66816935a23cf7500892b11252c0230c5208e481a36e86ef0f9cf09f25",
+    "proofs/MetricVolume010k.lean": "5e01b99cabd6d799e13b800f349481b381696d24b723e0f86d7310cc50eac4cc",
+    "proofs/MultiplierElimination.lean": "dcdc6cf3720db36f75b0a4756f19e79a5e98244ba2b381da01f5111cdabb5baa",
+    "proofs/ObservableExposure011h.lean": "cedb17868f06775dc990effd2bf3465773aa82b1df5ffeb350540af58006cc32",
+    "proofs/PalatiniBoundary010i.lean": "74eaf612949f27f353f530aa9f32ca873acbe5d0e0ab081ecc848c6e7c6714ed",
+    "proofs/PrimeRationalSymplectic010t.lean": "8a922b874f02a70d2e24f17a3e754f1e3d9e6278e46435da6b95101ac81a4982",
+    "proofs/ProjectiveReturn.lean": "c26e6948eb26e0f3081ab37b35732f029c33a37acc4eb02090cfcf6203f320b2",
+    "proofs/QuadraticTransport010m.lean": "e23fb177f3a24c1d4efc320c4fbfee8ebb4d5c0f0dea1d6f55057da5106fe093",
+    "proofs/QuantumStateBoundary011g.lean": "3941f8bae64d20231bede50c8a03a50b27d1f950aa0824d3a69569e2013aaa5f",
+    "proofs/RootCarrier.lean": "9a73b710327f166734179b25867ddfbb796b8b5c1595c6c6f60a9d3eda1723bb",
+    "proofs/RootFieldLift011a.lean": "74f272efe5507678e3463672d2c5fd71a15002f63c0f3b4cfa5dc8ff9e15947c",
+    "proofs/RootProjectiveAdapters.lean": "46975cb01e96ddad4c716749c5d5f127ee664a76add6155ead0fbe80eb6890b4",
+    "proofs/RootProjectiveAdapters_v2.lean": "4ed76fa8c5292e82db70f4c916b27406f234c7fdee53456d6eb6c533dc8bdfb3",
+    "proofs/RootToPhysicsManifest011j.lean": "8dfad7019d94343af5aba2cee26d02483092ae022ded18cc7cbcc849337cda22",
+    "proofs/SinglePoisson010o.lean": "bcabecaf0830477ce453bf36a6c9cc414dc6334b2f19850261125135fea78f14",
+    "proofs/SmoothSuture011c.lean": "33b8aa442da975bcff85425dbea8dea09e86219cbf5ba407f45283ad9475df99",
+    "proofs/SmoothTransport010o.lean": "12d7e2f88ed68e9d959077bb849b23a10024f32776493c48694fc29d8c59b635",
+    "proofs/StabilizerDim.lean": "acd44a43dbcc88a93ab29602f74256f90876309ab55c675cd57109e9564fd8e7",
+    "proofs/SutureActualMinor011c.lean": "f0541ba474e80dd3164c635f0aace47aaa46533e59631a5ccac7cb69d4fdbdeb",
+    "proofs/SutureClassical011d.lean": "7dc92e7c5fa1ec8eb41265048166f2f3cb0fb422f5a8a98bc8cfeb4a002d368b",
+    "proofs/SutureCovariance011c.lean": "1bdee7a80d6c094d5c4e5243b62fd6608949c7629871c83deb6e6aabf1d3a88a",
+    "proofs/SutureDirac010a.lean": "36507e0cca26a7f699128f5866def6632ce3b3fdb776489186a11d08733bb8bd",
+    "proofs/SutureLDU011c.lean": "71d6b5d2eeb3ec0a5d7373f73dbaf53366da3339f98f596bb09ad06d64134cfd",
+    "proofs/SutureLDUCertificate011c.lean": "88ac0b9813a49f031cb54f17eb2a976d33974515c415d6982813ce595e633231",
+    "proofs/SutureLDUEntries011c.lean": "1f0604d78c638b1651c5c9349f2c0b11c9b33d25f2b5947207e3597880756c34",
+    "proofs/SutureLDUWitness011c.lean": "1415a43bf55327d037a0eac9e0268060403cb3b0ac368622f7b8adf73fb86580",
+    "proofs/SutureOpenBranch011c.lean": "cf87f7ebb9b3e426475ab16db539deeee6db1774dd90a1e01db6b1cc57ecc7b8",
+    "proofs/SutureRegular011c.lean": "6d7b48da0d88b98410286a954312dcf3427fe4ec1cdaf1d23a9b0fcb39871f52",
+    "proofs/SutureS02Unconditional011e.lean": "4764d6ea1937019ea5263ff5d831c791f06677b0632e12f215fc31a51b51f53d",
+    "proofs/SutureSignature011b.lean": "e6ec4e37a1c96bb4c510b8905b04183ce4b6ec7d36ebfcae07e973ecee8fa7ae",
+    "proofs/UniversalClosure010u.lean": "47aeccb2ac51e3a79b13c9777f34c1bf000d8833c19c1f597c15a1862e3e4ed7",
+    "proofs/YMDiracGapAudit010q.lean": "3b404faf2e086c462b09e681855d5c17f3e8865e4a0b7b337348410135d9e25a",
+    "proofs/YMGapRefusal010r.lean": "4be5e5128e7557606b544b60ee4c605044cf81a41f0948683c9d5751a59269fa"
+  }
+}

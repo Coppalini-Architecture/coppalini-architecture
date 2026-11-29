@@ -2,12 +2,14 @@
 
 Date: 2026-11-29 · Pinned commit: `7737212b27eb4d1d36d2bd6644a7541a3ebe0883` · One file. Every fact below carries its own hash, URL or command; no other document is needed to inspect it.
 
-## 0. State
+## 0. Original release snapshot
+
+The pinned release and its original audit disposition are retained below. Current verification receipts and their precise scope are in [§8](#8-current-receipts--29-november-2026).
 
 - The Lean chain 010a–010u + 011a–011j is at commit `7737212b27eb…`. CI run 46281928019 (Lean 4.33.0, clean checkout) is green. Bundle, archive, receipt, CI log and all 72 sources are served at `https://eulershiddenl.ink/proofs/checker/`.
 - The Theory of Everything v9 (rev c) is a separate artifact (PDF + tar) on GitHub `main`. Its Appendix A.12 pins an earlier commit, `b9e939d514a63fb021592f79a316f70cbc70ed8a`, and cites 14 Lean files. All 14 are byte-identical at `7737212b27eb…` (§4).
 - An outside cold audit of the paper and the 011j packet is carried verbatim in `EXTERNAL_AUDIT_2026-11-29.md` (sha256 `8d67951e74176422fe23071dce4a9b14943f911e583a7da28e2c64a18ed8f0c7`). Its points are dispositioned in §5.
-- Open: independent kernel replay, root-usage report, live re-hash of the two large downloads (§7).
+- Original outstanding verification items: kernel replay, root-usage report, and public-download rehash (§7). Their current disposition is recorded in §8.
 
 ## 1. Identifiers
 
@@ -221,6 +223,8 @@ Status words: **MET** (evidence in this release) · **PARTIAL** · **OPEN** · *
 
 ### 5b. Conditions to sign typed closure (audit "A")
 
+This table records the original release. The later receipts for A1 replay, A2 naming, and A3 root usage are appended in §8.
+
 | Audit item | Status | Evidence / boundary |
 |---|---|---|
 | A1 CI receipt for the committed SHA | MET | `receipt.json`, `ci-log.txt`, `ci-run.json` |
@@ -261,7 +265,7 @@ The manifest (`RootToPhysicsManifest011j`) retains 31 offices: S-02 5, S-03 5, S
 ## 6. Observations made while building this handle
 
 - **O1.** `receipt/check_hamiltonian.py` imports `sympy` and `mpmath` (lines 8–9). The paper's README and the release record state the readers use only the Python 3 standard library. `check.py` does. The statement is accurate for one reader. The shipped artifacts are unchanged (their hashes are in §2c); a correction to the in-archive README would be a new revision.
-- **O2.** The `rootDerived` naming fix is unmapped (§5b).
+- **O2, original observation.** The `rootDerived` naming item was unmapped (§5b). Its explicit mapping is now recorded in §8.
 - **O3.** The paper's 31 and 7 (sub-jurisdictions of J₀) and the manifest's 31 and 7 (offices; open sectors) are different counts (§4).
 
 ## 7. Boundary and open items
@@ -276,7 +280,7 @@ This release does not claim:
 
 It does not claim the physics target. The 31 offices in §5c are the explicit list of what stays open. It makes no claim about the v9 paper's register verdict ("Closed and Complete", "Derived = false"), which is the paper's own.
 
-Open items:
+Original open-item record (current receipts follow in §8):
 
 1. Independent kernel replay (`lean4checker`) of the 011 closure: not run.
 2. Root-usage report per headline theorem: not built.
@@ -286,6 +290,118 @@ Open items:
 6. Per-theorem axiom reports for the 010 files are not in this release's log (§4).
 7. The `rootDerived` naming fix is unmapped (§5b).
 8. `verify_moonlight_receipts.py` (a different release line) prints "DRAFT: two admitted-input self-rejection regressions are present and block promotion". Not produced by this work.
+
+## 8. Current receipts — 29 November 2026
+
+The checker sources remain pinned to `7737212b27eb4d1d36d2bd6644a7541a3ebe0883`.
+The follow-up tooling is committed at
+[`1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd`](https://github.com/Coppalini-Architecture/coppalini-architecture/commit/1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd).
+All 72 proof-source files retain the original bytes. The current paper is
+[v10, DOI 10.5281/zenodo.24658632](https://zenodo.org/records/24658632);
+§§1–7 retain the original v9 checker snapshot and its paper comparison.
+The byte-exact [original handle](https://eulershiddenl.ink/proofs/checker/followup/HANDLE_7737212.md)
+is retained separately (27,064 bytes; SHA-256
+`911dfb3a2b028e0a77c3717d474d13f9a3f836ee58c86b4a60555a0cfb1fad7b`).
+
+The consolidated follow-up record is
+[`followup/receipt.json`](https://eulershiddenl.ink/proofs/checker/followup/receipt.json).
+
+| Audit item | Current status | Receipt |
+|---|---|---|
+| A1 fresh kernel replay | **PASS** | [CI run 46295340324](https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46295340324); [replay receipt](https://eulershiddenl.ink/proofs/checker/followup/011-leanchecker-receipt.json); [log](https://eulershiddenl.ink/proofs/checker/followup/011-leanchecker.log), SHA-256 `f090f40651f87452f63ba8d7fb7aec113752d0e2b26fc6866dd468b3fc546691` |
+| A3 root usage per headline theorem | **MET** | [Readable report](https://eulershiddenl.ink/proofs/checker/followup/011-root-usage.md); [JSON](https://eulershiddenl.ink/proofs/checker/followup/011-root-usage.json), SHA-256 `5a8b9afa500f73cb3ad3b768fe5247e7e682d9212ff7a531b816c8b3d70774c0`; 20 claims, 68 distinct theorems, 99 inventoried definitions |
+| A2 `rootDerived` naming item | **MAPPED** | [Exact mapping and retained namespace](https://eulershiddenl.ink/proofs/checker/followup/ROOT_DERIVED_MAPPING.md) |
+| Public-download SHA-256 verification | **PASS** | [Download receipt](https://eulershiddenl.ink/proofs/checker/followup/download-hash-receipt.json), SHA-256 `395c70f22013881ffe493acd4b43e3ed723c9ee1ed459175cb332d1464579556` |
+
+### 8a. Replay scope
+
+Lean 4.33.0 includes the successor to `lean4checker` as `leanchecker`. The
+recorded command is:
+
+```sh
+LEAN_PATH=build:proofs lake env leanchecker --fresh --verbose proofs.RootToPhysicsManifest011j
+```
+
+CI run 46295340324, attempt 1, completed successfully at 18:38:28 UTC.
+The replay ran from 18:32:43 to 18:38:22 UTC with exit 0, a clean worktree,
+and unchanged inputs. It replays the target and imported declarations into
+a fresh environment under `leanchecker`'s safe-declaration rules, using the
+pinned Lean kernel. This supplies a separate kernel replay pass;
+the implementation remains Lean's own kernel. The source scan and
+per-theorem axiom checks remain part of the CI chain. The replay receipt
+records the checked commit, toolchain, Mathlib revision, compiled-input
+hashes, command, exit status, run identity, and log hash.
+
+### 8b. Root usage and the naming map
+
+The report reads the compiled theorem statements and proof values. It retains
+statement references, proof references, a shortest reference path to each
+reported definition, and additional inductive-family references separately.
+The inventory distinguishes root matrix values, finite and smooth lifts,
+separate signature encodings, and arithmetic support. These are syntactic
+dependencies within that declared inventory.
+
+Three concrete readings locate the result:
+
+- `GaugeMatterTrunk011f.standard_model_trunk_exact` has no references to the
+  inventory in its statement or proof. Its separate paired carrier
+  certificate carries the root-provenance contribution.
+- `SutureS02Unconditional011e.s02_conditional_exact` reaches
+  `SutureActualMinor011c.eta` and `.chat`, the separately encoded SD.4
+  signature functions.
+- `RootToPhysicsManifest011j.root_to_physics_statement_exact` reaches those
+  SD.4 functions and the `RootCarrier.G2`/`C2` finite-seed branch.
+
+`rootDerived` retains its existing Lean name and means **root-certificate
+provenance**, introduced through the closed `RootCertificate` family.
+Composite certificates retain their full origin lists. The retained audit
+named a correction without supplying a replacement identifier; the mapping
+records the exact referents and the reason for preserving this namespace.
+It records no outside-reader acceptance.
+
+**Root necessity remains OPEN:** a syntactic dependency report does not
+supply the audit's B3 counterfactual theorem about replacement carriers.
+The paper's `Derived` predicate retains its own definition.
+
+### 8c. Download observations
+
+The download receipt was completed at 18:09:37 UTC on 29 November 2026.
+All nine files were freshly downloaded from Zenodo record 24658632: eight
+payloads and `ZENODO_SHA256SUMS`. The command
+`sha256sum -c ZENODO_SHA256SUMS` returned eight payload entries OK. The
+manifest's observed SHA-256 is
+`6ecf04fb24deda2b0eb99306ae0692951888f21460513cc09deb9c57cc0732fa`.
+
+At that observation, all seven corresponding website payloads matched the
+same manifest. The original handle from that check is preserved at
+[`followup/HANDLE_7737212.md`](https://eulershiddenl.ink/proofs/checker/followup/HANDLE_7737212.md);
+this current handle carries the subsequent receipt addendum. Both public
+hosts supplied the bundle and archive with the exact
+hashes in §2a. The release-surface ZIP and Zenodo checksum manifest belong to
+the Zenodo packaging. This observation closes §7 item 3 for the actual
+publicly downloaded bytes.
+
+The sampled source `RootFieldLift011a.lean` returned HTTP 200 and
+`text/plain; charset=utf-8` at 18:09:37 UTC on 29 November 2026, with the
+12,459-byte hash in §2b. This supplies the source-response observation in
+§7 item 4.
+
+### 8d. Remaining work
+
+The 31 construction offices in §5c retain their stated scope. The
+author-chosen demands and generic Euler-adapter reading in §5d remain routed
+to a later paper revision. The current v10 paper already corrects the M14
+wording of Theorem 4.2 and the README’s reader-dependency declaration.
+A fresh kernel replay and root-usage report supply verification evidence;
+they add no witness for an outstanding construction office.
+
+Software Heritage repository-save request **2706939** completed. Snapshot
+[`swh:1:snp:813f19685fccf1c342a881eeea16b72a6490c4c4`](https://archive.softwareheritage.org/swh:1:snp:813f19685fccf1c342a881eeea16b72a6490c4c4/)
+preserves `main` at `1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd` and the
+original checker commit `7737212b27eb4d1d36d2bd6644a7541a3ebe0883`.
+The [archive receipt](https://eulershiddenl.ink/proofs/checker/followup/archive-save-attempts.json)
+retains the completed visit and verified branch targets. Wayback submission
+reached an authentication requirement; no archived-page timestamp is recorded here.
 
 Handle hash: listed in `CHECKER_SHA256SUMS` and `manifest.json` (`handle`); not self-stated.
 

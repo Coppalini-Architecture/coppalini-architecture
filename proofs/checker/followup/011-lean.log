@@ -1,0 +1,148 @@
+'RootCarrier.dS_onto_certificate' depends on axioms: [propext]
+'RootCarrier.h_congruence' depends on axioms: [propext]
+'RootCarrier.Xw_kills_Pi0' depends on axioms: [propext]
+proofs/RootFieldLift011a.lean:116:0: warning: Definition `RootCertificate.proof` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'RootFieldLift011a.finiteSeed_carries_root' does not depend on any axioms
+'RootFieldLift011a.finiteSeed_regular' depends on axioms: [propext]
+'RootFieldLift011a.compose_preserves_origins' depends on axioms: [propext]
+'RootFieldLift011a.imported_is_not_root_only' depends on axioms: [propext]
+'RootFieldLift011a.coefficientLedger_covers_declared_offices' does not depend on any axioms
+'SutureSignature011b.root_eta_matches_SF7' does not depend on any axioms
+'SutureSignature011b.root_chat_matches_SF7' does not depend on any axioms
+'SutureSignature011b.pi0_has_left_inverse' depends on axioms: [propext]
+'SutureSignature011b.finite_metric_value' depends on axioms: [propext]
+'SutureSignature011b.finite_flux_value' depends on axioms: [propext]
+'SutureSignature011b.finite_flux_alternating' depends on axioms: [propext]
+'SutureSignature011b.finite_signature_carries_root' depends on axioms: [propext]
+'SutureSignature011b.finite_scaled_derivative_certificate' depends on axioms: [propext]
+'SutureSignature011b.suture_action_import_is_not_root_only' depends on axioms: [propext]
+'SutureSignature011b.suture_calibration_is_not_root_only' depends on axioms: [propext]
+'SutureSignature011b.finiteSignatureBinding_origins' depends on axioms: [propext]
+'SutureSignature011b.finiteSignatureBinding_is_not_root_only' depends on axioms: [propext]
+'HiggsMass.M4_gram' depends on axioms: [propext]
+'HiggsMass.photon_kernel' does not depend on any axioms
+'HiggsMass.massive_u' does not depend on any axioms
+'HiggsMass.R_minor_is_g_cubed' depends on axioms: [propext]
+'GaugeMatterTrunk011f.gauge_dimension_exact' does not depend on any axioms
+'GaugeMatterTrunk011f.declared_bracket_kernel_dimension_exact' does not depend on any axioms
+'GaugeMatterTrunk011f.higgs_tree_exact' depends on axioms: [propext]
+'GaugeMatterTrunk011f.parameter_total_exact' does not depend on any axioms
+'GaugeMatterTrunk011f.parameter_register_scope_exact' does not depend on any axioms
+'GaugeMatterTrunk011f.all_coordinates_nodup' does not depend on any axioms
+'GaugeMatterTrunk011f.selector_complete_length' depends on axioms: [propext]
+'GaugeMatterTrunk011f.selector_complete_selects_every_coordinate' depends on axioms: [propext, Quot.sound]
+'GaugeMatterTrunk011f.repeated_selector_never_complete' depends on axioms: [propext, Quot.sound]
+'GaugeMatterTrunk011f.s03_obligations_complete' depends on axioms: [propext]
+'GaugeMatterTrunk011f.standard_model_trunk_exact' depends on axioms: [propext]
+'GaugeMatterTrunk011f.root_and_trunk_provenance' depends on axioms: [propext]
+'GaugeMatterTrunk011f.trunk_is_not_root_only' depends on axioms: [propext]
+'GaugeMatterTrunk011f.s03_record_carries_all_parameter_offices' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.both_denominator_profiles_positive' depends on axioms: [propext]
+'YMGapRefusal010r.constant_excitation_gap' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.accumulating_excitation_no_gap' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.same_gauss_commutators_admit_both_profiles' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.fixed_nonabelian_gauss' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.commutators_do_not_force_positive_gap' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.commutators_do_not_force_gaplessness' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.vacuum_and_excited_addresses_remain_distinct' depends on axioms: [propext]
+'QuantumStateBoundary011g.quantum_offices_complete' depends on axioms: [propext]
+'QuantumStateBoundary011g.s04_obligations_cover_offices' depends on axioms: [propext, Quot.sound]
+'QuantumStateBoundary011g.s04_obligations_complete' depends on axioms: [propext]
+'QuantumStateBoundary011g.commutator_profile_exact' depends on axioms: [propext, Quot.sound]
+'QuantumStateBoundary011g.commutator_profile_boundary_exact' depends on axioms: [propext, Quot.sound]
+'QuantumStateBoundary011g.s04_record_retains_every_quantum_office' depends on axioms: [propext, Quot.sound]
+'ObservableExposure011h.decision_is_exhaustive' depends on axioms: [propext]
+'ObservableExposure011h.pass_means_bound_complete_within_tolerance' depends on axioms: [propext]
+'ObservableExposure011h.void_marks_unbound_or_incomplete' depends on axioms: [propext]
+'ObservableExposure011h.pass_is_attainable' does not depend on any axioms
+'ObservableExposure011h.freeze_identity_determines_declaration' does not depend on any axioms
+'ObservableExposure011h.edited_declaration_voids_receipt' depends on axioms: [propext]
+'ObservableExposure011h.observable_exposure_exact' depends on axioms: [propext, Quot.sound]
+'ObservableExposure011h.s05_obligations_complete' depends on axioms: [propext]
+'ObservableExposure011h.s05_record_carries_every_observable_office' depends on axioms: [propext, Quot.sound]
+'GlobalCoverage011i.all_sectors_complete' depends on axioms: [propext]
+'GlobalCoverage011i.coverage_ledger_lists_each_sector_once' does not depend on any axioms
+'GlobalCoverage011i.local_regular_branch_is_covered_at_carrier' does not depend on any axioms
+'GlobalCoverage011i.global_bundle_sector_is_visible' does not depend on any axioms
+'GlobalCoverage011i.cosmological_sector_is_visible' does not depend on any axioms
+'GlobalCoverage011i.s06_obligations_exact' does not depend on any axioms
+'GlobalCoverage011i.global_coverage_ledger_exact' depends on axioms: [propext, Quot.sound]
+'GlobalCoverage011i.s06_record_preserves_global_statuses' depends on axioms: [propext, Quot.sound]
+'SmoothSuture011c.euclideanManifold_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSuture011c.rootCoframe_has_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSuture011c.smoothSplitCoframe_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSuture011c.localMetric_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSuture011c.localFlux_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSuture011c.finiteInducedSignature_witness' depends on axioms: [propext]
+'SmoothSuture011c.localMetricAttachment_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothSuture011c.localFluxAttachment_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'SutureCovariance011c.rho_tau_pow_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureCovariance011c.rho_tau_preserves_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureCovariance011c.rho_tau_preserves_chat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureCovariance011c.mirror_preserves_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureCovariance011c.mirror_reverses_chat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureCovariance011c.mirror_conjugates_rho_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureCovariance011c.cyclicFourierCovariance_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureCovariance011c.mirrorFourierCovariance_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureRegular011c.regularMinor_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureRegular011c.regularMinor_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureOpenBranch011c.certifiedMinor_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureOpenBranch011c.piStar_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureOpenBranch011c.regularBranch_isOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureOpenBranch011c.smooth_regular_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureActualMinor011c.entry_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureActualMinor011c.actualMinor_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureActualMinor011c.actualMinor_open_regular_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDU011c.pivotProduct_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDU011c.determinant_of_LDU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDU011c.determinant_of_LDU_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUCertificate011c.A_shape' does not depend on any axioms
+'SutureLDUCertificate011c.lower_entries_strict' does not depend on any axioms
+'SutureLDUCertificate011c.upper_entries_triangular' does not depend on any axioms
+'SutureLDUCertificate011c.lower_entries_reduced' does not depend on any axioms
+'SutureLDUCertificate011c.upper_entries_reduced' does not depend on any axioms
+'SutureLDUCertificate011c.lower_coordinates_distinct' does not depend on any axioms
+'SutureLDUCertificate011c.upper_coordinates_distinct' does not depend on any axioms
+'SutureLDUCertificate011c.L_zero_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUCertificate011c.L_unit_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUCertificate011c.U_zero_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUCertificate011c.LU_eq_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUCertificate011c.U_diagonal_is_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUCertificate011c.pivot_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUWitness011c.A_eq_regularMinor' does not depend on any axioms
+'SutureLDUWitness011c.lowerQ_mul_upperQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUWitness011c.upper_diagonal_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUWitness011c.lowerR_mul_upperR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUWitness011c.lowerR_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUWitness011c.upperR_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUWitness011c.actualMinor_piStar_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUWitness011c.actualMinor_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUEntries011c.entries_identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUEntries011c.actualMinor_piStar_eq_368640' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SutureClassical011d.s02_regular_branch_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureClassical011d.s02_six_secondary_brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureS02Unconditional011e.sd5_regular_branch_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureS02Unconditional011e.s02_regular_branch_open_of_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SutureS02Unconditional011e.six_brackets_of_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureS02Unconditional011e.s02_conditional_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SutureS02Unconditional011e.s02_obligations_complete' depends on axioms: [propext]
+'RootToPhysicsManifest011j.remaining_offices_exact_composition' depends on axioms: [propext]
+'RootToPhysicsManifest011j.remaining_offices_count' does not depend on any axioms
+'RootToPhysicsManifest011j.reported_offices_exact' depends on axioms: [propext]
+'RootToPhysicsManifest011j.root_to_physics_statement_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootToPhysicsManifest011j.manifest_retains_remaining_offices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
