@@ -307,7 +307,21 @@ def render_start(m, r, cd):
     rows = "".join(f'<tr><td><a href="{e(s["url"])}">{e(s["name"])}</a></td><td>{e(s["role"])}</td><td><code>{s["sha256"]}</code></td></tr>' for s in m["lean_sources"])
     sup = "".join(f'<tr><td><a href="{e(s["url"])}">{e(s["path"])}</a></td><td><code>{s["sha256"]}</code></td></tr>' for s in m["support_files"])
     cl = "".join(f'<li><code>{e(c["id"])}</code> — {e(c["scope"])}</li>' for c in cd["claims"])
-    bd = "".join(f"<li>{e(x)}</li>" for x in cd["global_does_not_claim"])
+    expected_items = [
+        "existence of a SmoothCompletion (its seven premise roles stay hypotheses)",
+        "action density, imported Einstein-Hilbert/Maxwell terms, physical constants, calibration, or boundary completion",
+        "a matter selector, a physical quantum state space, or a Yang-Mills Hamiltonian, Hilbert space, or spectral theorem",
+        "any empirical instantiation, measured value, or held-out result",
+        "a global (non-local) extension of the regular branch"]
+    assert cd["global_does_not_claim"] == expected_items, "claims.json boundary list changed; update the START_HERE placement table"
+    placement = (
+        ("a SmoothCompletion", "smooth analysis; the <a href=\"/proofs/smooth-completion/\">field-closure record on T³</a>", "The seven premise roles are the stated hypotheses. The theorems quantify over every completion."),
+        ("action density, Einstein–Hilbert and Maxwell terms, physical constants, calibration, boundary completion", "classical field theory and its calibration", "Imported by name. The release relates the records to those terms and does not restate them."),
+        ("a matter selector, a physical quantum state space, a Yang–Mills Hamiltonian, Hilbert space and spectral theorem", "quantum field theory and gauge theory", "Declared placements. Each has a typed home and an open office in the manifest."),
+        ("an empirical instantiation, a measured value, a held-out result", "experiment and measurement", "Outside the proof's carrier."),
+        ("a global (non-local) extension of the regular branch", "global analysis", "The proof is on the open regular branch."),
+    )
+    bd = "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>" for a, b, c in placement)
     hd = "".join(f'<tr><td><a href="{e(v["url"])}">{e(k)}</a></td><td>{v["bytes"]}</td><td><code>{v["sha256"]}</code></td></tr>' for k, v in m["handle"].items())
     ci = r["ci"]
     return HEAD.format(title="Lean checker release v9", url=BASE + "START_HERE.html",
@@ -322,7 +336,7 @@ def render_start(m, r, cd):
       <li><a href="/theory-of-everything/">The paper this release sits beside</a> — The Theory of Everything v9: the claim, the register, the readers, the 14 Lean files its Appendix A.12 pins, and every hash, on one page.</li>
       <li><a href="HANDLE.md">HANDLE.md</a> — one file: identifiers, direct download addresses for the whole Lean chain, verify commands, the bridge to the paper's Lean pin, and the disposition of the external audit (<a href="EXTERNAL_AUDIT_2026-11-29.md">carried verbatim</a>).</li>
       <li><a href="manifest.json">manifest.json</a> — every URL, byte count and SHA-256 below, plus the commit, toolchain and Mathlib pin.</li>
-      <li><a href="claims.json">claims.json</a> and <a href="statements.html">statements.html</a> — {len(cd["claims"])} typed claims: theorem names, carriers, origin tags, hypotheses, scope, and what each does not claim.</li>
+      <li><a href="claims.json">claims.json</a> and <a href="statements.html">statements.html</a> — {len(cd["claims"])} typed claims: theorem names, carriers, origin tags, hypotheses, scope, the native content each one places elsewhere.</li>
       <li><a href="receipt.json">receipt.json</a> — commit, archive and bundle hashes, tracked-file ledger, CI run, per-theorem axiom report, build environment, clean-checkout verdict.</li>
       <li>The <a href="sources/">Lean sources</a> (plain text, listed below), then the archive or bundle for a full replay.</li></ol></section>
     <section><h2>Artifacts</h2><table><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody>
@@ -331,7 +345,10 @@ def render_start(m, r, cd):
       <tr><td><a href="ci-log.txt">ci-log.txt</a></td><td></td><td><code>{ci["log_sha256"]}</code></td></tr></tbody></table>
       <p>Archive check from a fresh extraction: <code>git init &amp;&amp; git add -Af &amp;&amp; python3 scripts/verify_archive.py</code>. Bundle check: <code>git clone &lt;bundle&gt; repo &amp;&amp; python3 repo/scripts/verify_archive.py</code>. Full replay: <code>python3 scripts/compile_lean_011.py</code> then <code>python3 scripts/verify_lean_011.py --log build/011-lean.log</code>.</p></section>
     <section><h2>Handle documents</h2><table><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody>{hd}</tbody></table></section>
-    <section><h2>What this release does not claim</h2><ul>{bd}</ul></section>
+    <section><h2>What the proof carries, and where the rest lives</h2>
+      <p>The release checks the form, fit and function of the relations among the records: each stated carrier closes from the root under its stated hypotheses. The items below are content of existing theories and of measurement. They are held by that work in its native domain and are placed here by name, not restated or replaced.</p>
+      <table><thead><tr><th>Native content</th><th>Held by</th><th>In this release</th></tr></thead><tbody>{bd}</tbody></table>
+      <p>Closure here is a reader's act, from any local frame: read the words (<a href="statements.html">statements.html</a>), inspect the proof (the sources, the per-theorem axiom reports, the bundle replay), and diff the result against the public record (the hashes, the CI log, the paper's register). Each step can be done without relying on this page.</p></section>
     <section><h2>Claims</h2><ul>{cl}</ul></section>
     <section><h2>Lean sources ({m["lean_source_count"]}; {m["closure_source_count"]} in the 011 closure)</h2>
       <table><thead><tr><th>Source</th><th>Role</th><th>SHA-256</th></tr></thead><tbody>{rows}</tbody></table></section>
@@ -349,7 +366,7 @@ def render_statements(cd, commit):
         parts.append(f'<section id="{e(c["id"])}"><h2><code>{e(c["id"])}</code> <small>{e(c["stage"])}</small></h2>'
                      f'<p><strong>Carrier.</strong> {e(c["carrier"])}</p><p><strong>Scope.</strong> {e(c["scope"])}</p>'
                      f'<p><strong>Origin tags.</strong> {e(origin)}</p><p><strong>Hypotheses.</strong></p><ul>{hyp}</ul>'
-                     f'<p><strong>Does not claim.</strong></p><ul>{dn}</ul><p><strong>Theorems.</strong></p><ul>{th}</ul></section>')
+                     f'<p><strong>Outside this carrier.</strong></p><ul>{dn}</ul><p><strong>Theorems.</strong></p><ul>{th}</ul></section>')
     return HEAD.format(title="Lean checker claims and statements", url=BASE + "statements.html",
         desc="Typed claims for the 011 Lean checker release: theorem statements, carriers, origin tags, hypotheses, scope, and boundaries.") + \
         f'<section class="r59-hero"><div><p class="eyebrow">commit <code>{commit[:12]}</code></p><h1>Claims and statements</h1>' \
