@@ -31,6 +31,17 @@ Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
 
 Boundary: The register's verdict is the paper's own and is stated for its jurisdiction only; five demands are declared placements and no native physical theory is derived from the root. The Lean release does not claim the physics target; independent kernel replay and a root-usage report remain open.
 
+<!-- topology:orient -->
+### Orient: the minimum, in plain terms
+
+URL: https://eulershiddenl.ink/orient/
+
+Summary: Four steps a reader can try in a minute each, then the two-by-two root and Euler's identity read as silence, difference and memory in one line, and the word everything read as the widest admissible audit.
+
+Formal basis: [Euler's identity as lossless closure](https://eulershiddenl.ink/about#the-url) · [Condition & Constraint](https://eulershiddenl.ink/papers/condition-and-constraint-001-v0.2.pdf)
+
+Boundary: The steps are motivation. What is checked begins at the root table: the identity's closure, the register, the readers and the Lean chain.
+
 <!-- topology:capstone -->
 ### The Theory of Everything, v10
 

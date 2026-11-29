@@ -18,7 +18,7 @@
 .r60 .cap-two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1.2rem,4vw,3rem); margin-top:1.2rem; }
 .r60 .cap-two h3 { font-size:1rem; margin:0 0 .5rem; }
 .r60 .cap-two ul { margin:0; padding-left:1.1rem; font-size:.88rem; line-height:1.7; color:var(--r59-muted); }
-.r60 .cap-door { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin:1.6rem 0 0; background:var(--r59-rule); border:1px solid var(--r59-rule); }
+.r60 .cap-door { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; margin:1.6rem 0 0; background:var(--r59-rule); border:1px solid var(--r59-rule); }
 .r60 .cap-door a { display:block; padding:1.4rem 1.3rem 1.5rem; background:var(--surface); text-decoration:none; color:var(--ink); }
 .r60 .cap-door a:hover { background:#fff; }
 .r60 .cap-door .mini-label { display:block; color:var(--red); text-transform:uppercase; font:750 .63rem/1.45 ui-monospace,Consolas,monospace; letter-spacing:.09em; }
@@ -27,6 +27,7 @@
 .r60 .cap-support { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.2rem 2rem; margin:1.2rem 0 0; font-size:.86rem; line-height:1.55; }
 .r60 .cap-support dt { font:750 .66rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--red); margin-top:.9rem; }
 .r60 .cap-support dd { margin:.15rem 0 0; color:var(--r59-muted); }
+@media (max-width:70rem) and (min-width:52.01rem) { .r60 .cap-door { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:52rem) {
   .r60 .cap-verdict, .r60 .cap-door, .r60 .cap-two, .r60 .cap-support { grid-template-columns:1fr; }
   .r60 .cap-chain li { grid-template-columns:2.4rem minmax(0,1fr); }
