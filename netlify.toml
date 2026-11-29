@@ -12,3 +12,23 @@
   to = "/models/view/clear-onyx-native-engine-v0.2.html"
   status = 301
   force = true
+
+# Retired root-level PDFs from an earlier, pre-formal publication. They are not part
+# of this record; 410 Gone tells crawlers and search indexes to drop them.
+[[redirects]]
+  from = "/Welcome.pdf"
+  to = "/404.html"
+  status = 410
+  force = true
+
+[[redirects]]
+  from = "/Summary.pdf"
+  to = "/404.html"
+  status = 410
+  force = true
+
+[[redirects]]
+  from = "/I_The_Cathedral.pdf"
+  to = "/404.html"
+  status = 410
+  force = true
