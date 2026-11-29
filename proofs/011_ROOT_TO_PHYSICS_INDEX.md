@@ -41,9 +41,9 @@ matching repository change.
 | 011d / S-02 | Regular Suture to conditional classical six-bracket composition | [`SutureClassical011d.lean`](./SutureClassical011d.lean) source present |
 | 011e / S-02 | S-02 input built from `SmoothCompletion` alone; SD.5 value supplied | [`SutureS02Unconditional011e.lean`](./SutureS02Unconditional011e.lean) source present |
 | 011f / S-03 | Root-aware gauge/matter trunk, exact Higgs carrier, and parameter-selector boundary | [`GaugeMatterTrunk011f.lean`](./GaugeMatterTrunk011f.lean) source present |
-| 011g / S-04 | Root-aware quantum-state office ledger and finite commutator/profile audit | [`QuantumStateBoundary011g.lean`](./QuantumStateBoundary011g.lean) source present |
-| 011h / S-05 | Observable exposure and declared-decision receipt contract | [`ObservableExposure011h.lean`](./ObservableExposure011h.lean) source present |
-| 011i / S-06 | Global coverage and branch-boundary ledger | [`GlobalCoverage011i.lean`](./GlobalCoverage011i.lean) source present |
+| 011g / S-04 | Finite commutator and denominator-profile boundary, with its construction-obligation ledger | [`QuantumStateBoundary011g.lean`](./QuantumStateBoundary011g.lean) source present |
+| 011h / S-05 | Observable exposure and frozen-declaration receipt contract | [`ObservableExposure011h.lean`](./ObservableExposure011h.lean) source present |
+| 011i / S-06 | Global coverage-status ledger | [`GlobalCoverage011i.lean`](./GlobalCoverage011i.lean) source present |
 | 011j | Root-to-physics composition manifest | [`RootToPhysicsManifest011j.lean`](./RootToPhysicsManifest011j.lean) source present |
 
 ## 011a scope
@@ -312,51 +312,79 @@ scheme, scale, coordinate, derivation reference, and comparison reference.
 
 ## 011g / S-04 scope
 
-[`QuantumStateBoundary011g.lean`](./QuantumStateBoundary011g.lean) carries
-the root-aware gauge/matter boundary into the exact 010q/010r finite audit.
-It checks spin-1 integer commutators beside a positive-gap and an
-accumulating-gapless rational-denominator profile. The carrier contains no
-Hamiltonian, Hilbert space, or four-dimensional Yang--Mills realization;
-those remain separate construction offices.
+[`QuantumStateBoundary011g.lean`](./QuantumStateBoundary011g.lean) is a finite
+commutator and denominator-profile boundary. Its theorem content is the spin-1
+\(3\times3\) non-abelian Gauss commutator identities of 010q and two
+natural-number denominator profiles of 010r, one with a positive rational
+lower bound and one without. It constructs no Hamiltonian, Hilbert space,
+physical inner product, constraint quotient, evolution, or Yang–Mills spectral
+theorem; the analytic realization in the 010r docstring is prose and is not
+formalized.
 
-The S-04 record enumerates seven construction offices: state carrier,
-physical constraint, positive inner product, unitary evolution, classical
-limit, ultraviolet completion, and finite helicity overlap. Each remains a
-named obligation for a later physical-state witness.
+The S-04 record enumerates seven construction offices as `S04Obligation`s:
+state carrier, physical constraint, positive inner product, unitary evolution,
+classical limit, ultraviolet completion, and finite helicity overlap. None is
+discharged.
 
 ## 011h / S-05 scope
 
 [`ObservableExposure011h.lean`](./ObservableExposure011h.lean) supplies
-the formal contract for a root-to-record prediction. A PASS requires declared
-apparatus, declared calibration, held-out observation, and an observation
-within the declared tolerance. A PASS therefore means receipt-complete and
-within that tolerance. A FAIL and a VOID remain distinct verdicts; VOID marks
-an incomplete external record.
+the formal contract for a root-to-record prediction. The prediction is computed
+from a `ForwardBinding` (forward model, root state, parameter, parameter-origin
+record), not supplied as a free number. A `Receipt` carries a
+`DeclarationRecord` and a `freezeId`; it is bound only if the declaration names
+the binding's model and parameter record and `freezeId` equals the digest of
+the declaration.
 
-The record keeps seven offices visible: forward model, parameter origins,
-uncertainty propagation, apparatus, calibration, held-out measurement, and
-the declared decision. A physical prediction fills this contract with its units,
-model, uncertainty calculation, and independently retained experimental
-receipt.
+PASS means receipt-complete and within the declared tolerance:
+bound, apparatus, calibration and held-out records present, parameter origins
+present, and the computed prediction within the tolerance frozen in the
+declaration. PASS does not assert that the underlying physics is correct.
+FAIL and VOID remain distinct verdicts; VOID marks an unbound or incomplete
+record. Under an injective digest (an explicit hypothesis), bound receipts with
+equal freeze identities have equal declarations, and editing a frozen
+declaration voids the receipt.
+
+The record keeps seven offices visible as `S05Obligation`s: forward model,
+parameter origins, uncertainty propagation, apparatus, calibration, held-out
+measurement, and the frozen decision. A physical prediction fills this contract
+with its units, model, uncertainty calculation, and independently retained
+experimental receipt.
 
 ## 011i / S-06 scope
 
-[`GlobalCoverage011i.lean`](./GlobalCoverage011i.lean) defines the global
-coverage ledger. The local real-coordinate regular-minor carrier is recorded
-as established: an open set containing \(\Pi_\star\). Global coframe gluing,
-nontrivial \(U(1)\) sectors,
-internal \(\mathbb Z_7\) sectors, mirror-twisted sectors, regular-branch
-boundaries, degenerate/singular strata, and cosmological carriers each retain
-their visible current status.
+[`GlobalCoverage011i.lean`](./GlobalCoverage011i.lean) is a coverage-status
+ledger, not a global theorem. It lists each of eight sectors exactly once. Only
+the local real-coordinate regular branch is `coveredAtCarrier`, at its declared
+carrier. Global coframe gluing, nontrivial \(U(1)\) sectors, internal
+\(\mathbb Z_7\) sectors, mirror-twisted sectors, regular-branch boundaries,
+degenerate/singular strata, and cosmological carriers are `open`; each open
+sector is an `S06Obligation`.
 
 ## 011j manifest
 
 [`RootToPhysicsManifest011j.lean`](./RootToPhysicsManifest011j.lean)
-composes S-01 through S-06 into one theorem-bearing dependency record. It
-carries the exact SD.5 branch theorem, gauge/matter trunk, spectral boundary,
-observable receipt contract, and global ledger together with the remaining
-offices: smooth completion, action density and coefficients, matter selector,
-physical-state construction, empirical instantiation, and global extension.
+is one theorem-bearing conjunction over the stages: the SD.5 value and open
+branch, the conditional S-02 composition (for every `SmoothCompletion`, the open
+branch and the six brackets; no completion is asserted to exist), the S-03
+trunk, the S-04 finite commutator/profile statement, the S-05 receipt contract,
+and the S-06 coverage-status ledger.
+
+The remaining-office ledger is defined as the concatenation of the stages' own
+obligation lists (`S02Obligation`, `S03Obligation`, `S04Obligation`,
+`S05Obligation`, `S06Obligation`), and `remaining_offices_exact_composition`
+recovers each list by projection. `reported_offices_exact` maps the ledger onto
+the six reporting names: smooth completion, action density and coefficients,
+matter selector, physical-state construction, empirical instantiation, and
+global extension.
+
+## Receipt authority
+
+A local replay is a reproduction, not the receipt. The authoritative compiler
+receipt is a clean CI replay of `.github/workflows/lean-root-to-physics-011.yml`
+on the committed tree; `build/011-lean.log` is evidence only for the tree and
+toolchain that produced it, and it carries no claim about an unstaged or
+dirty worktree.
 
 ## Next composition
 

@@ -82,14 +82,17 @@ integrated compiler manifest audits the root/011 import closure alongside the
 availability.
 
 The continuation now also composes a root-aware gauge/matter trunk, exact
-tree-level Higgs polynomial relations, the 19-coordinate massless-neutrino
-parameter ledger, a finite spin-1 commutator/rational-denominator-profile
-audit, an executable PASS/FAIL/VOID receipt contract, and a global-coverage
-ledger. The
-single 011j manifest preserves the remaining offices—smooth completion, action
-density and coefficients, matter selection, physical-state construction,
-empirical instantiation, and global extension—beside the exact certificates
-already carried.
+tree-level Higgs polynomial relations, the full 19-coordinate parameter
+ledger (massless-neutrino scope), a finite commutator and denominator-profile
+boundary (no Yang–Mills Hamiltonian, Hilbert space, or spectral theorem is
+constructed), an executable PASS/FAIL/VOID receipt contract in which a
+prediction is bound to its declared forward model and frozen declaration, and a
+global coverage-status ledger. The single 011j manifest composes these with the
+conditional S-02 theorem and defines the remaining-office ledger as the exact
+concatenation of the stage obligation lists—smooth completion, action density
+and coefficients, matter selection, physical-state construction, empirical
+instantiation, and global extension. The authoritative compiler receipt is a
+clean CI replay of the committed tree.
 
 ## Principal papers
 
