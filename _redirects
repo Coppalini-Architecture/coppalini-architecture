@@ -78,8 +78,8 @@
 /verify/legacy  /verify  301!
 /architecture/legacy  /architecture  301!
 /formalism/legacy  /formalism  301!
-/lineage  /#formal-lineage  301!
-/archive/r58-home.html  /#formal-lineage  301!
+/lineage  /archive/r59-home.html#formal-lineage  301!
+/archive/r58-home.html  /archive/r59-home.html#formal-lineage  301!
 /archive/r58-library.html  /library  301!
 /archive/r58-verify.html  /verify  301!
 /archive/r58-constructions.html  /architecture  301!

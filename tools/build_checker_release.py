@@ -319,6 +319,7 @@ def render_start(m, r, cd):
       <p class="r59-note"><strong>Commit</strong> <code>{m["commit"]}</code> (repository <a href="{e(m["repository"])}">Coppalini-Architecture/coppalini-architecture</a>, branch <code>main</code>). The clean CI replay of this exact commit is recorded in <a href="receipt.json">receipt.json</a>: {e(ci["verifier"])}.</p>
     </div></section>
     <section><h2>Read in this order</h2><ol>
+      <li><a href="/theory-of-everything/">The paper this release sits beside</a> — The Theory of Everything v9: the claim, the register, the readers, the 14 Lean files its Appendix A.12 pins, and every hash, on one page.</li>
       <li><a href="HANDLE.md">HANDLE.md</a> — one file: identifiers, direct download addresses for the whole Lean chain, verify commands, the bridge to the paper's Lean pin, and the disposition of the external audit (<a href="EXTERNAL_AUDIT_2026-11-29.md">carried verbatim</a>).</li>
       <li><a href="manifest.json">manifest.json</a> — every URL, byte count and SHA-256 below, plus the commit, toolchain and Mathlib pin.</li>
       <li><a href="claims.json">claims.json</a> and <a href="statements.html">statements.html</a> — {len(cd["claims"])} typed claims: theorem names, carriers, origin tags, hypotheses, scope, and what each does not claim.</li>

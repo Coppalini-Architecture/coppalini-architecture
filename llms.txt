@@ -16,15 +16,19 @@ Use this index to find the result page; use the full index and that page’s own
 ## Start here
 
 <!-- topology:home -->
-- [Gravity & Electromagnetism Field Map](https://eulershiddenl.ink/) — A result-first map from one rank-four coframe to Lorentzian metric, oriented solder flux, electromagnetic curvature, and the stated regular-branch Einstein–Maxwell reduction.
-<!-- topology:metric-minimum -->
-- [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/) — An exactly typed coframe-to-metric-and-flux map, its regular Einstein–Maxwell reduction, and a signed 2×2 coordinate reader inside the field carrier.
-<!-- topology:smooth-completion -->
-- [Einstein–Maxwell Field Closure on T³](https://eulershiddenl.ink/proofs/smooth-completion/) — A real C∞ Einstein–Maxwell field construction on compact boundaryless T³ with seven named roles, six secondary brackets, and a separate Lean boundary.
+- [The Theory of Everything and its Lean proof chain](https://eulershiddenl.ink/) — The capstone paper, its deterministic readers and its Lean 4 proof chain, with direct downloads and hashes, and the supporting structures around them.
+<!-- topology:capstone -->
+- [The Theory of Everything, v9](https://eulershiddenl.ink/theory-of-everything/) — The v9 paper with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
+<!-- topology:lean-checker -->
+- [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:verify -->
 - [Proofs & Verification](https://eulershiddenl.ink/verify) — Source and compiler receipts for Minimum Mechanics, source-indexed audit packages, and a reader for a public external formalization record.
 <!-- topology:library -->
 - [Research Library](https://eulershiddenl.ink/library) — A source-linked research library for foundational works, field interfaces, Metric Minimum, and the Proof Atlas.
+<!-- topology:metric-minimum -->
+- [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/) — An exactly typed coframe-to-metric-and-flux map, its regular Einstein–Maxwell reduction, and a signed 2×2 coordinate reader inside the field carrier.
+<!-- topology:smooth-completion -->
+- [Einstein–Maxwell Field Closure on T³](https://eulershiddenl.ink/proofs/smooth-completion/) — A real C∞ Einstein–Maxwell field construction on compact boundaryless T³ with seven named roles, six secondary brackets, and a separate Lean boundary.
 
 ## Scope, source, and reference
 
@@ -34,8 +38,6 @@ Use this index to find the result page; use the full index and that page’s own
 - [Notice](https://eulershiddenl.ink/notice/) — A civic and classical notice on conditions for readable shared life, including the return/lift relation used in The Displacement of the Origin.
 <!-- topology:proof-atlas -->
 - [Minimum Mechanics Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) — A source-indexed atlas of 45 Lean 4 modules over 010a–010u with stated theorem scopes, CI receipts, provenance, and formal boundaries.
-<!-- topology:lean-checker -->
-- [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:lean-checker-statements -->
 - [Lean Checker Claims and Statements](https://eulershiddenl.ink/proofs/checker/statements.html) — Twenty typed claims with Lean declarations, carriers, origin tags, hypotheses, scope, and explicit non-claims.
 <!-- topology:formalism -->

@@ -1,0 +1,34 @@
+/* R60 · Capstone surface: the paper and its proof chain as one whole. */
+.r60 .cap-verdict { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin:1.4rem 0 0; background:var(--r59-rule); border:1px solid var(--r59-rule); }
+.r60 .cap-verdict > div { padding:1.1rem 1.2rem 1.25rem; background:var(--surface); }
+.r60 .cap-verdict .cap-state { display:block; font:750 1.6rem/1.2 ui-serif,Georgia,Cambria,serif; letter-spacing:-.02em; margin:.25rem 0 .35rem; }
+.r60 .cap-verdict .cap-true { color:var(--blue); }
+.r60 .cap-verdict .cap-false { color:var(--red); }
+.r60 .cap-verdict small { color:var(--r59-muted); font-size:.8rem; line-height:1.6; display:block; }
+.r60 .cap-chain { list-style:none; counter-reset:cap; margin:1.4rem 0 0; padding:0; border:1px solid var(--r59-rule); background:var(--r59-rule); display:grid; gap:1px; }
+.r60 .cap-chain li { counter-increment:cap; display:grid; grid-template-columns:3.2rem minmax(0,1fr) minmax(10rem,.55fr); gap:1rem; padding:1.05rem 1.2rem; background:var(--surface); align-items:start; }
+.r60 .cap-chain li::before { content:counter(cap); font:750 1.35rem/1.2 ui-serif,Georgia,serif; color:var(--red); }
+.r60 .cap-chain h3 { margin:0 0 .3rem; font-size:1.05rem; }
+.r60 .cap-chain p { margin:0; font-size:.86rem; line-height:1.65; color:var(--r59-muted); }
+.r60 .cap-chain .cap-links { display:flex; flex-direction:column; gap:.3rem; font-size:.78rem; font-weight:700; }
+.r60 .cap-hash { font:.74rem/1.5 ui-monospace,SFMono-Regular,Consolas,monospace; overflow-wrap:anywhere; word-break:break-all; }
+.r60 pre.cap-code { margin:1rem 0 0; padding:1rem 1.15rem; background:#10181f; color:#e9e4d8; overflow-x:auto; font:.78rem/1.6 ui-monospace,SFMono-Regular,Consolas,monospace; border-left:3px solid var(--red); }
+.r60 .cap-table td, .r60 .cap-table th { padding:.55rem .7rem; vertical-align:top; font-size:.83rem; text-align:left; border-bottom:1px solid var(--r59-rule); }
+.r60 .cap-table th { font:750 .66rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--r59-muted); }
+.r60 .cap-two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1.2rem,4vw,3rem); margin-top:1.2rem; }
+.r60 .cap-two h3 { font-size:1rem; margin:0 0 .5rem; }
+.r60 .cap-two ul { margin:0; padding-left:1.1rem; font-size:.88rem; line-height:1.7; color:var(--r59-muted); }
+.r60 .cap-door { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin:1.6rem 0 0; background:var(--r59-rule); border:1px solid var(--r59-rule); }
+.r60 .cap-door a { display:block; padding:1.4rem 1.3rem 1.5rem; background:var(--surface); text-decoration:none; color:var(--ink); }
+.r60 .cap-door a:hover { background:#fff; }
+.r60 .cap-door .mini-label { display:block; color:var(--red); text-transform:uppercase; font:750 .63rem/1.45 ui-monospace,Consolas,monospace; letter-spacing:.09em; }
+.r60 .cap-door strong { display:block; font:750 1.25rem/1.25 ui-serif,Georgia,serif; margin:.45rem 0 .55rem; }
+.r60 .cap-door span.cap-door-text { display:block; font-size:.86rem; line-height:1.65; color:var(--r59-muted); }
+.r60 .cap-support { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.2rem 2rem; margin:1.2rem 0 0; font-size:.86rem; line-height:1.55; }
+.r60 .cap-support dt { font:750 .66rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--red); margin-top:.9rem; }
+.r60 .cap-support dd { margin:.15rem 0 0; color:var(--r59-muted); }
+@media (max-width:52rem) {
+  .r60 .cap-verdict, .r60 .cap-door, .r60 .cap-two, .r60 .cap-support { grid-template-columns:1fr; }
+  .r60 .cap-chain li { grid-template-columns:2.4rem minmax(0,1fr); }
+  .r60 .cap-chain .cap-links { grid-column:2; flex-direction:row; flex-wrap:wrap; gap:.3rem 1rem; }
+}

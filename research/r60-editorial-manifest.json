@@ -1,0 +1,35 @@
+{
+  "release": "R60",
+  "date": "2026-11-29",
+  "role": "editorial arrangement of the public site around the capstone paper and its Lean proof chain; no change to any Lean source, paper byte or verification package",
+  "site_parent_commit": "8d470d9",
+  "capstone": {
+    "route": "/theory-of-everything/",
+    "paper": "The Theory of Everything, v9 rev c, 28 November 2026",
+    "pdf_sha256": "50d498f41807d868949bc526995f4160f37f31cf6c4df770a558d7e8bbbfafc8",
+    "tar_sha256": "b3e5c07d687106e9981a6d0ae096ea8dccbe63137ada53c646e9ddfdbadd90d4",
+    "served_at": "/papers/theory-of-everything/v9/",
+    "verdict": "Closed and Complete hold over the stated jurisdiction; Derived is false (the paper's own statement)",
+    "lean_chain": "/proofs/checker/START_HERE.html",
+    "lean_commit": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+    "paper_lean_pin": "b9e939d514a63fb021592f79a316f70cbc70ed8a"
+  },
+  "primary_routes": [
+    "/",
+    "/theory-of-everything/",
+    "/proofs/checker/START_HERE.html",
+    "/verify",
+    "/library",
+    "/notice/",
+    "/about"
+  ],
+  "archival_snapshots": [
+    "/archive/r59-home.html",
+    "/archive/r59-library.html"
+  ],
+  "archival_policy": "R59 home and library are retained unchanged apart from a base correction and noindex; /lineage and the R58 home snapshot address redirect to the archived formal-lineage deck; no paper, source file, verification package or model asset was removed",
+  "removed_from_primary_navigation": ["Language", "Lab"],
+  "retained_routes": "Language Mechanics, Laboratory, Proof Atlas and every other route keep their addresses and appear in the home page's supporting structures and in the library",
+  "audit_script": "tools/verify_r59_publication.py",
+  "live_deployment": "requires separate observable confirmation; source commit alone does not prove production deployment"
+}

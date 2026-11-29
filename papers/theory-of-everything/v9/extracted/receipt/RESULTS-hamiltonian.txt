@@ -1,0 +1,18 @@
+Second reader: expansion of the reduced Hamiltonian and the quartic coefficient
+
+1. Reduced Hamiltonian at the Euler equilibrium
+PASS the gradient of the reduced Hamiltonian vanishes at E = (sqrt 2, 0, 0; 0, 0, 0)
+PASS quadratic part: H_2 = (p^2 + rho^2 + u^2 + v^2)/2 + u y - v x - (12/5) x^2 + (6/5) y^2 (exact)
+PASS cubic part: H_3 = (sqrt 2 rho/10)(-5 rho^2 - 10 u y + 10 v x + 36 x^2 - 18 y^2) (exact)
+
+2. Quartic Birkhoff coefficient by Lie transform in 50-digit arithmetic
+PASS eigenvalues of the linearization are +/- nu, +/- i, +/- i kappa with nu^2 = (1 + 2 sqrt 51)/5, kappa^2 = (2 sqrt 51 - 1)/5 (each matched one-to-one to 1e-40)
+PASS hyperbolic pair normalized: {xi, eta} = 1 with xi' = nu xi and eta' = -nu eta; the hyperbolic coordinates are Poisson-orthogonal to the center coordinates
+PASS no cubic monomial is resonant: the smallest |m . lambda| over the monomials of H_3 in eigen-coordinates is bounded away from zero
+INFO computed a_direct = -1.54762299756542332892763004058  a_cubic = -1.22547149066421321263814584118  a = -2.77309448822963654156577588176  closed form = -2.77309448822963654156577588176
+PASS a_direct = -1.547622997565423... (coefficient of xi^2 eta^2 in H_4), agreement with the printed value to 1e-15 and zero imaginary part to 1e-30
+PASS a_cubic = -1.225471490664213... (one half of the bracket {H_3, W_3}), agreement with the printed value to 1e-15 and zero imaginary part to 1e-30
+PASS a = a_direct + a_cubic equals -(82891803 + 215881566 sqrt 51)/585841760 evaluated in 50 digits, to 1e-30 (a numerical match of the closed form stated in the text, not a symbolic proof)
+INFO this reader reproduces a by an independent Lie transform in 50-digit arithmetic; the closed form stated in the text is matched numerically and not proved symbolically
+
+RESULT PASS

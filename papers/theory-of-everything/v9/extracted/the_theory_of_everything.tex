@@ -1,0 +1,729 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathrsfs,booktabs,array,tabularx,float}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.55em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\Closed}{\mathrm{Closed}}
+\newcommand{\Complete}{\mathrm{Complete}}
+\newcommand{\Derived}{\mathrm{Derived}}
+\newcommand{\Conv}{\mathrm{Conv}}
+\newcommand{\Rt}{\mathcal R}
+\newcommand{\Tr}{\mathcal T}
+\renewcommand{\arraystretch}{1.12}
+
+\title{\textbf{The Theory of Everything}}
+\author{Anthony V.\ Coppa\\Coppalini Architecture}
+\date{28 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent The root is
+\[
+Q=\begin{pmatrix}1&1\\1&0\end{pmatrix},\qquad
+\Omega=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+G=[Q,\Omega]=\begin{pmatrix}-2&1\\1&2\end{pmatrix},\qquad G^2=5I,
+\]
+an exact finite carrier with a Lorentzian form $G$, a mirror $H=G/\sqrt5$ that reverses the axial group
+$L_s=\exp\!\big(s(2Q-I)/\sqrt5\big)$, and $L_{2\log\Phi}=Q^{2}$. The phrase \emph{theory of everything} names a claim that is
+usually left untyped, so that it can be asserted without a certificate and denied without a named gap. This paper types it.
+A theory of everything over a jurisdiction $J$ is a root together with a register of entries, each holding a status on the
+adapter ladder, a stated jurisdiction, a preserved relation, a falsifier and a certificate. Three predicates are defined:
+$\Derived\Rightarrow\Complete\Rightarrow\Closed$, and both implications are strict. The ten clauses of $\Closed$ are
+independent, and every restriction of a closed register to a sub-jurisdiction is closed. Over the five requirements of a
+unified field theory, $\Closed$ holds and $\Complete$ holds: four of the nine demands are closed by certificate and five are
+declared placements, among them the quantum gravitational state space, placed with an exact compatibility layer, an exact Gaussian carrier and
+minimum two-polarization reader, and one finite helicity overlap as its burden, and the numerical values of the parameters and masses, placed as declared inputs of a calibrated record.
+$\Derived$ is false, and so is the conventional reading of the phrase. A claim of closure carries a certificate and a claim of
+non-closure names a clause and an entry. Every dependence stated is between records; none runs from the root to nature, and none makes the record idle.
+\end{abstract}
+
+\begin{center}\small
+\begin{tabularx}{0.96\textwidth}{@{}>{\bfseries}p{0.2\textwidth}X@{}}
+\toprule
+Concept & The classical phrase, with its two printed readings, typed as a list of demands and a certificate for each (\S1).\\
+Root & $Q,\Omega,G,H,S$ with proved relations (\S2).\\
+Definition & Register, ladder, clauses (E1)--(E5), predicates $\Closed$, $\Complete$, $\Derived$ (\S3).\\
+Direction & Which way the dependencies run: between records, from reading to record, never from a record to nature (\S1, Convention~\ref{conv:dir}, \S6).\\
+Theorems & Strict chain, independence of the clauses, restriction to jurisdictions, refusal grammar (\S4).\\
+Register & Nine demands over five requirements, twenty-two entries, and the verdict (\S5).\\
+Disclosure & What the title asserts, and what it does not (\S6).\\
+Receipt & A deterministic reader, 89 and 9 PASS lines, no failures (\S7).\\
+Derivations & Every internally constructed finite relation with a closed-exact certificate, derived or replayed; imported premises marked (\S\ref{app:der}, \S8).\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{The classical concept}
+The phrase has two printed readings. The first is the programme of one theory for all fundamental interactions and for the
+constants that the interactions carry, the \emph{final theory} of Weinberg~\cite{weinberg}. The second is narrower and
+explicitly reductionist: Laughlin and Pines~\cite{lp} call the equation of motion of electrons and nuclei the theory of
+everything for the everyday world, and note that it is not a theory of every thing. The readings differ in what is asked of
+the theory. They agree in form: a list of things asked, and a theory that is said to supply them.
+
+When the list is left unstated, the claim \emph{this is a theory of everything} has no certificate to fail, and the claim
+\emph{there is none} has no gap to name. Two failures follow. \emph{Closure without certificate} asserts that a demand is met
+and exhibits nothing. \emph{Non-closure without a named gap} asserts that a demand is unmet and names neither the demand nor
+what would meet it. The remedy is to type the list and to certify, or to name, each item on it. That is the whole of the
+construction below. It adds no physics to either reading and removes the room both failures need.
+
+\paragraph{The direction of the dependency.} The construction is a record, and a record has a direction of reading that has to be stated,
+because the clean closure of formal relations, compared with the messy relations of experience, invites the opposite one. Readers come
+before records. A reader that notices the mirror difference between today's sunrise and tomorrow's can mark it, and the mark is a
+\emph{return}: a later reading that coordinates the present with an earlier traversal, as entering a room after many years
+coordinates the present with the earlier passage through it. A page or a screen carries such marks as persistence of notice. A relation
+that has been trusted is compressed to shorthand and is not rederived at each use; formal systems are shorthand of this kind. The
+forces of nature and the conditions and constraints of experienced reality are not obtained from a structure written on a page; the page
+records a reading of them. Two misreadings share one error, the assumption that dependence runs from the page to the world. The first says that a
+formalism, if it closes, generates what it describes. The second says that a formalism that does not generate the world is only bookkeeping. A
+record is neither: it is a reading of the world, kept so that it can be returned to, and it keeps the standing of a reading. \emph{Derived} below is
+therefore a relation between records, in the sense of Convention~\ref{conv:dir}, and the closure of a register does not reverse it.
+
+\paragraph{Orientation and controls.} Three facts fix the direction, and each has a control in the reader. (i) The world precedes the mark and
+persists when the mark is erased; accordingly the verdict of the register is computed from the record alone, and every mutation of the record
+(M1--M14) changes the verdict and none is a statement about nature. (ii) A record that cannot fail says nothing about its subject; an entry with
+no falsifier, or with no stated jurisdiction, is refused (M4, M13). (iii) A record's own closure certifies nothing outside it; a derivation of the
+Einstein equation certified by the register's own closure verdict is refused, and the control shows that it would otherwise pass (M14).
+
+\section{The root}
+\begin{theorem}[Root]\label{thm:root}
+Let $Q,\Omega,G$ be as above, $H=G/\sqrt5$, and $S=(2Q-I)/\sqrt5$. Then
+\begin{enumerate}\setlength\itemsep{0pt}
+\item $Q^2=Q+I$, $\Omega^2=-I$, $G^2=5I$, $\det G=-5$; $G$ has trace $0$ and signature $(1,1)$, and $G\oplus I_2$ has signature $(3,1)$.
+\item $H^2=I$, $H^{T}GH=G$, $S=\Omega H$, $S^2=I$, $S^{T}G+GS=0$, $HSH=-S$.
+\item $L_s=e^{sS}=\cosh s\,I+\sinh s\,S$ satisfies $L_s^{T}GL_s=G$ and $HL_sH=L_{-s}$.
+\item With $\Phi=(1+\sqrt5)/2$: $\cosh\log\Phi=\sqrt5/2$, $\sinh\log\Phi=1/2$, $L_{\log\Phi}=(Q+2I)/\sqrt5$, and $L_{2\log\Phi}=Q^2$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Items 1 and 2 are matrix products over $\mathbb Q(\sqrt5)$. For item 3, $S^{T}G=-GS$ gives $e^{sS^{T}}G=Ge^{-sS}$, hence
+$L_s^{T}GL_s=G$; and $HSH=-S$ gives $HL_sH=L_{-s}$. For item 4, $\Phi-\Phi^{-1}=1$ and $\Phi+\Phi^{-1}=\sqrt5$ give the
+hyperbolic values, and $(Q+2I)^2/5=(Q^2+4Q+4I)/5=Q+I=Q^2$. \qedhere
+\end{proof}
+The relations are exact and are replayed in section A of the reader. Everything below uses this carrier as the root $\Rt$ and
+nothing else about it.
+
+\section{Definition}
+\begin{definition}[Requirement, jurisdiction]
+A \emph{requirement} is a name, a \emph{native theory} marked \emph{established} or \emph{candidate}, and a finite nonempty
+list of \emph{demands}. A \emph{jurisdiction} $J$ is a finite list of requirements; $D(J)$ is the set of its demands.
+\end{definition}
+
+\begin{definition}[Ladder, entry, register]
+The \emph{ladder} of statuses is
+\emph{defined office}, \emph{declared placement}, \emph{unbuilt}, \emph{conditional adapter}, \emph{closed-typed},
+\emph{closed-exact}. Write
+\begin{gather*}
+\mathsf C=\{\text{closed-typed},\text{closed-exact}\},\qquad
+\mathsf P=\{\text{declared placement}\},\\
+\mathsf O=\{\text{defined office},\text{unbuilt},\text{conditional adapter}\}.
+\end{gather*}
+An \emph{entry} has a name, a set of demands it addresses (possibly empty), a status, a jurisdiction, a preserved relation, a
+falsifier, a burden if its status is not in $\mathsf C$, certificates, and a flag recording whether it asserts that a native
+theory is derived from $\Rt$. A \emph{register} $\Tr=(J,\mathcal E,L)$ is a jurisdiction, a finite list of entries and a list $L$
+of entry names.
+\end{definition}
+\emph{Declared placement} means that a native theory is placed in the architecture with its interface named and that the root
+claims nothing there. \emph{Unbuilt} means the relation is typed and the realization burden is open; it is not false.
+\emph{Conditional adapter} means an adapter exists and rests on cited hypotheses that are not replayed. \emph{Closed-typed}
+means the relation is closed at its stated instances by a replayable check; \emph{closed-exact} means it is closed by proof or
+by exhaustive computation. After Appendix~\ref{app:der} no entry of the register has the status closed-typed; the status stays on the
+ladder because the audit admits it.
+
+\begin{definition}[The clauses]\label{def:clauses}
+A register $\Tr$ over $J$ is \emph{closed}, written $\Closed(\Tr)$, when all of the following hold.
+\begin{itemize}\setlength\itemsep{0pt}
+\item[(E1)] \emph{Root.} $\Rt$ is an exact finite carrier whose relations are proved.
+\item[(E2)] \emph{Totality.} (a) $J$ is nonempty and has demands; (b) every requirement names its native theory; (c) every
+demand is addressed by at least one entry, and every entry addresses only demands of $J$; (d) every status lies on the
+ladder and entry names are distinct.
+\item[(E3)] \emph{Certification.} (a) every entry with status in $\mathsf C$ carries certificates, each a replayable check or a
+named receipt admitted by the register, and each exists, is unique and passes, and none is a line of the audit itself; (b) every entry states a jurisdiction, a
+preserved relation and a falsifier.
+\item[(E4)] \emph{No unproved derivation.} An entry asserts that a native theory is derived from $\Rt$ only if it is
+closed-exact and carries a proved representation of that theory in the output of $\Rt$.
+\item[(E5)] \emph{Typed gaps.} (a) every entry with status not in $\mathsf C$ names its burden; (b) the set of such entries is
+finite and equals the list $L$.
+\end{itemize}
+\end{definition}
+
+\begin{definition}[The three predicates]\label{def:pred}
+$\Complete(\Tr)$ holds when $\Closed(\Tr)$ and every demand of $J$ is addressed by an entry with status in $\mathsf C\cup\mathsf P$
+and by no entry with status in $\mathsf O$.
+$\Derived(\Tr)$ holds when $\Complete(\Tr)$ and every demand is addressed by a closed-exact entry that asserts a derivation.
+Let $J_0$ be the five requirements of Table~\ref{tab:J0}. The \emph{conventional reading} is
+$\Conv(\Tr)\iff J\supseteq J_0\ \wedge\ \Derived(\Tr)$.
+\end{definition}
+
+\begin{definition}[Convention of direction]\label{conv:dir}
+Every arrow of dependence in this paper (\emph{derived from}, \emph{representation of}, \emph{native to}, \emph{placed in}) runs between records, from the
+record that is read to the record that results. No arrow runs from a record to a physical condition. Hence: (a) $\neg\Derived$ is a statement
+about the register and not about nature; (b) $\Closed$ and $\Complete$ are statements about typing and certification and assign no physical
+condition to the root; (c) the mirror $H$, with $HL_sH=L_{-s}$, is the finite record of a reversal relation, and is used here as a record;
+(d) a record is a reading of the world and keeps the standing of a reading: the native theories placed in the register keep their own
+empirical standing, and the register types the relations between records without removing their reference.
+\end{definition}
+
+\begin{table}[t]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}p{0.2\textwidth}p{0.2\textwidth}X@{}}
+\toprule
+\textbf{Requirement} & \textbf{Native theory} & \textbf{Demands}\\
+\midrule
+R1 Lorentzian spacetime sector & general relativity (established) & $d_{\rm lor}$ metric and causal cone; $d_{\rm ein}$ curvature and the Einstein equation with its source\\
+R2 local quantum field theory of matter and gauge fields & Standard Model (established) & $d_{\rm gauge}$ gauge symmetry and phase; $d_{\rm dyn}$ interacting dynamics, Higgs mechanism, renormalization scheme and scale\\
+R3 quantum gravitational state space & covariant loop quantum gravity (candidate) & $d_{\rm qg}$ physical Hilbert space, constraint quotient, continuum limit, propagating spin-two sector\\
+R4 parameter and mass spectrum & Standard Model parameter space (established) & $d_{\rm pcount}$ parameter count and tree-level relations; $d_{\rm pval}$ numerical values of the parameters and masses\\
+R5 statistical-mechanical limit & statistical mechanics (established) & $d_{\rm count}$ microstate and macrostate counting, entropy under coarse graining; $d_{\rm thermo}$ thermodynamic limit and balances\\
+\bottomrule
+\end{tabularx}
+\caption{The jurisdiction $J_0$: five requirements for a unified field theory, with demands taken from the standard formal
+conditions of each native theory. The demands are fixed here by this table.}\label{tab:J0}
+\end{table}
+
+\section{Theorems}
+\begin{theorem}[Strict chain]\label{thm:chain}
+$\Derived\Rightarrow\Complete\Rightarrow\Closed$, and neither converse holds.
+\end{theorem}
+\begin{proof}
+The implications are Definition~\ref{def:pred}. Three registers separate the predicates.
+\emph{W1}: the register of \S5 with its two placements for $d_{\rm qg}$ and $d_{\rm pval}$ withdrawn to \emph{unbuilt} is closed
+and not complete; its open demands are exactly those two.
+\emph{W2}: the register of \S5 over $J_0$, and over $J'=\{\mathrm{R1},\mathrm{R2},\mathrm{R5}\}$, is complete and not derived, because no
+entry asserts a derivation.
+\emph{W3}: take $J_F$ with one requirement, the Fibonacci recurrence, native and established, one demand $d_{\rm fib}$, and one
+closed-exact entry that asserts a derivation with the representation $n\mapsto Q^n$ of the root. Since
+$Q^n=\begin{pmatrix}F_{n+1}&F_n\\F_n&F_{n-1}\end{pmatrix}$ in integers, the entry carries a proved representation, the audit
+passes, and the register is derived, hence complete and closed. It is not conventional because $J_F\not\supseteq J_0$. \qedhere
+\end{proof}
+
+\begin{theorem}[Independence of the clauses]\label{thm:indep}
+Each of the ten clauses E1, E2a, E2b, E2c, E2d, E3a, E3b, E4, E5a, E5b is the only clause that fails in some register that
+differs from the register of \S5 in one place.
+\end{theorem}
+\begin{proof}
+Table~\ref{tab:indep}. Each mutation was audited by the reader and fails exactly the clause shown.
+\end{proof}
+\begin{table}[t]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+\textbf{Clause} & \textbf{One-place mutation of the register of \S5}\\
+\midrule
+E1 & a root relation with no line in the reader\\
+E2a & $J=\varnothing$\\
+E2b & the quantum gravity requirement with no native theory\\
+E2c & the entry for the parameter values deleted, leaving $d_{\rm pval}$ unaddressed\\
+E2d & an invalid status; or two entries with the same name\\
+E3a & quantum gravity and the parameter values promoted to closed-exact without a certificate; or with a certificate that matches no line; or the Einstein equation promoted with the register's own closure verdict cited as certificate and as representation (inverted reading; fails E3a and E4)\\
+E3b & a closed entry with no falsifier; or an entry with no jurisdiction\\
+E4 & a derivation asserted for the Einstein equation without a proved representation\\
+E5a & a closed count demoted to unbuilt with no burden\\
+E5b & a non-closed entry (the quantum gravity placement) omitted from the list $L$\\
+\bottomrule
+\end{tabularx}
+\caption{Fourteen mutations, ten clauses.}\label{tab:indep}
+\end{table}
+
+\begin{theorem}[Restriction]\label{thm:restr}
+Let $\Tr$ be closed over $J$ and let $S\subseteq J$ be nonempty. The restriction $\Tr|_S$, which keeps every entry and replaces
+its set of addressed demands by the intersection with $D(S)$, is closed. If $\Tr$ is complete then $\Tr|_S$ is complete. In
+particular, enlarging a jurisdiction can only lose completeness.
+\end{theorem}
+\begin{proof}
+E1, E2b, E2d, E3, E4 and E5 do not refer to $J$ beyond the entries, which are unchanged; E2a holds because $S$ is nonempty;
+E2c holds because $D(S)\subseteq D(J)$ and the addressed sets were intersected with $D(S)$. For $d\in D(S)$ the entries
+addressing $d$ are the same before and after, so completeness is inherited. \qedhere
+\end{proof}
+
+\begin{definition}[Refusal grammar]
+A claim that a register is closed, complete or derived is \emph{certified} when the audit of Definition~\ref{def:clauses}
+passes; the audit is a finite check once the certificates are given. A claim that a register is \emph{not} closed is
+\emph{typed} when it names a clause and an entry, or the root, that fails it; a claim that a demand is \emph{open} is typed when
+it names the entry whose status is in $\mathsf O$ and that entry's burden. \emph{Mysticism} is a claim of $\Closed$, $\Complete$ or
+$\Derived$ that fails E3a or E4. \emph{False non-closure} is a claim of non-closure or openness that is not typed. \emph{Inverted reading} is a claim that a physical condition holds because a record states it, or that the closure or derivation of a register fixes a condition of nature. \emph{Idle reading} is a claim that a record, because it does not generate its subject, has no reference to it. Both violate Convention~\ref{conv:dir}.
+\end{definition}
+By Theorem~\ref{thm:indep} the clause names are not redundant, so a typed refusal says something that no other clause says. By
+Theorem~\ref{thm:restr} a claim about a part of a jurisdiction is a claim about the restriction, and cannot be read as a claim
+about the whole. A statement \emph{this is a theory of everything} that gives no $J$ fails E2a.
+
+\section{The register over $J_0$}
+The root is the carrier of Theorem~\ref{thm:root}. The register has twenty-two entries: ten address demands of $J_0$ and twelve lie
+outside it as supporting entries. Table~\ref{tab:reg} lists the ten.
+\begin{table}[t]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}p{0.11\textwidth}p{0.2\textwidth}p{0.15\textwidth}X@{}}
+\toprule
+\textbf{Demand} & \textbf{Entry} & \textbf{Status} & \textbf{Certificate or burden}\\
+\midrule
+$d_{\rm lor}$ & tangent two-plane & closed-exact & $G$ has trace $0$, determinant $-5$; $G\oplus I_2$ has signature $(3,1)$; $z^{T}Gz=2N$ and $N(\Phi x)=-N(x)$ for $N(a+b\Phi)=a^2+ab-b^2$, as polynomial identities (A.1); every Lorentzian two-plane of a metric reduces to $H$ by Sylvester normalization~\cite{sylvester} (A.9)\\
+$d_{\rm ein}$ & Einstein equation~\cite{einstein} and source & declared placement & native; burden: an adapter from the tangent plane to a Lorentzian manifold\\
+$d_{\rm gauge}$ & phase; gauge-algebra counts & closed-exact & $HU_\theta H=U_{-\theta}$ for $U_\theta=\cos\theta\,I-\sin\theta\,\Omega$; counts $12,66,55,28$ with the bracket image of dimension $11$ computed in a rational basis; the seven perfect matchings of the $28$ edges of $K_8$ (A.3, A.4)\\
+$d_{\rm dyn}$ & interacting dynamics & declared placement & native; burden: an adapter from the finite gauge ledger to a renormalized local field theory\\
+$d_{\rm qg}$ & quantum gravity & declared placement & native to covariant LQG; interface: $F_{\rm comp}=0\wedge W_2[G_{\rm phys}]\neq0$, compatibility half and Gaussian carrier closed in their own entries; burden: one finite helicity overlap~\eqref{eq:t44}\\
+$d_{\rm pcount}$ & count; mass matrix & closed-exact; closed-exact & the count $19$; the tree-level neutral mass matrix $\tfrac{v^2}{4}uu^{T}$ has rank one, determinant $0$ and trace $\tfrac{v^2}{4}(g_2^2+g_Y^2)$ as polynomial identities (A.4)\\
+$d_{\rm pval}$ & parameter values & declared placement & declared inputs of the renormalized Standard Model through a calibrated record; no value claimed; burden: a record with scheme, scale, source and residual $\le\delta$, or a selection rule compared at the same scheme and scale\\
+$d_{\rm count}$ & finite coarse graining & closed-exact & identity~\eqref{eq:cg} below\\
+$d_{\rm thermo}$ & thermodynamic limit & declared placement & native; burden: an adapter from finite counting to the limit and its balances\\
+\bottomrule
+\end{tabularx}
+\caption{Entries addressing the demands of $J_0$. Every entry also states a jurisdiction, a preserved relation and a falsifier in the reader.}\label{tab:reg}
+\end{table}
+Outside $J_0$: the discrete variational map and its symplectic cotangent lift, closed-exact; the scalar supersymmetry of the
+$1|1$ carrier with grading $2|2$, closed-exact; the finite arithmetic of $137$, closed-exact; the finite compatibility lemma
+of the continuum-closure interface, closed-exact; the Hessian premise of the ultraviolet carrier, a declared placement; and the Gaussian carrier with the minimum TT reader, closed-exact relative to that premise (see the quantum gravity entry); the Euler orbit on the hyperbolic plane of its Newtonian linearization,
+closed-exact, and its nonlinear cross, a conditional adapter; and the spacetime supercharge, unbuilt; and three entries added with Appendix~\ref{app:carriage}: the single-carriage action with its invariants, the finite lattice readers ($548$ and the boundary identity), and the Hodge turn with the vacuum Maxwell witness, all closed-exact. Every internally constructed finite relation carrying a closed-exact certificate is derived or replayed in Appendix~\ref{app:der}; imported premises and conditional adapters are marked in \S8. The section states what is derived and what is certified by the reader.
+
+\subsection*{The finite coarse-graining entry}
+Let $X$ be finite, $\rho:X\to M$ a macrostate map, $W_\rho(\mu)=|\rho^{-1}(\mu)|$ and $S_B(\mu)=k_B\log W_\rho(\mu)$. If $\rho=\lambda\circ\eta$
+for a finer macrostate map $\eta:X\to R$, then every fibre $\eta^{-1}(r)$ lies in $\rho^{-1}(\lambda(r))$, $W_\rho(\mu)=\sum_{r\in\lambda^{-1}(\mu)}W_\eta(r)$,
+$W_\rho(\lambda(r))\ge W_\eta(r)$, and
+\begin{equation}\label{eq:cg}
+S_\eta(r)\;=\;S_B(\lambda(r))-k_B\log\frac{W_\rho(\lambda(r))}{W_\eta(r)}\;=\;k_B\log W_\eta(r).
+\end{equation}
+The reader checks containment, additivity and~\eqref{eq:cg} in multiplicative form with exact rationals, exhaustively over all
+$\eta$ from four points to three cells and all $\lambda$ from three cells to two macrostates (648 pairs), and in 300 seeded
+trials with up to forty points. A macrostate map chosen independently of $\eta$ fails containment in 215 of the 300 trials, so
+the test discriminates.
+
+\subsection*{The quantum gravity entry and the continuum-closure interface}
+The native theory of $d_{\rm qg}$ is covariant loop quantum gravity, marked \emph{candidate}: its kinematical Hilbert space is the
+Ashtekar--Lewandowski construction~\cite{ashtekar-lewandowski}, with its spin-network representation~\cite{baez}, and its continuum limit is described by its own literature as a central open
+problem~\cite{bruno}. These citations identify the named native construction only; they do not close $d_{\rm qg}$. The interface between that theory and the root's compatibility grammar is defined and derived in
+Appendix~\ref{app:comp}. It has three exact parts and one conditional part.
+\begin{enumerate}\setlength\itemsep{0pt}
+\item \emph{Lemma} (finite non-Abelian compatibility, \S\ref{app:comp}). On a finite two-complex with oriented edge data $G_e$,
+$G_{\bar e}=G_e^{-1}$, if the ordered product around every face is $I$, then on every simply connected subcomplex there are vertex
+frames $s_v$, unique up to common right multiplication, with $G_e=s_vs_u^{-1}$; the frames are the transports along a spanning tree.
+\item \emph{Separation.} The compatibility zero locus $F_{\rm comp}=0$ places no flatness condition on the physical transport
+$U_e$ around a dual face: the two quantities are functions of independent data.
+\item \emph{Criterion.} The joint criterion $F_{\rm comp}=0\ \wedge\ W_2[G_{\rm phys}]\neq0$, with
+$W_2[G]=\lim_{k^2\to0}k^2P_{TT}G\,P_{TT}$, excludes a purely topological endpoint: a continuum whose compatibility data close
+and whose spin-two residue vanishes is not accepted.
+\item \emph{Composition} on a physical refinement chain holds under five hypotheses on the native theory, of which the
+distributional physical-state hypotheses (iv) and the spin-two survival condition (v) are conditions on the refinement limit
+(\S\ref{app:comp}); they are premises and are not derived.
+\end{enumerate}
+The reader replays parts 1 and 2 on finite complexes over non-Abelian groups: exhaustively over $S_3$ on a two-triangle disk
+(all $6^5=7776$ edge assignments; the $216$ face-trivial ones are exactly the $216$ of the form $s_vs_u^{-1}$, each with $6$ frame
+tuples), in $300$ seeded trials over $S_4$ on the cone over a hexagon, and on an eight-triangle annulus over $S_4$ whose faces are
+all trivial and whose ring loop is not, so that simple connectivity in the lemma is necessary. A broken face is detected in all
+$300$ trials. Seven thousand five hundred sixty of the $7776$ physical assignments on the disk have a nontrivial face holonomy
+while the compatibility data stay flat. These lines certify the entry \texttt{e\_lqg\_compat}, closed-exact, outside $J_0$.
+
+The ultraviolet interface supplies the second exact layer (\S\ref{app:uv}), exact relative to one imported premise, typed as its own entry \texttt{e\_han\_hessian}, a declared placement outside $J_0$: the Hessian form and coefficient $C_2$ of~\cite{han}. The entry \texttt{e\_uv\_tt} is closed-exact as the implication from that premise to its finite consequences. At first propagating order in the cutoff, the transverse
+quadratic block of the fixed-point amplitude of~\cite{han} is $C_2\,d_1^{*}d_1\otimes I_3$ with $C_2=(d^2-1)/(12E)$, an imported
+coefficient; for the declared spectrum $E_k=k(k+2)$, $d_k=k+1$ this is $1/12$ at every nonzero spectral mode ($k\ge1$), so the connected covariance coefficient is
+$G_{t,1}=12(d_1^{*}d_1)^{-1}\otimes I_3$, twelve times the inverse discrete curvature stiffness. The minimum boundary reader is the
+spin-one link $|1,1\rangle$ with the two metric-shear insertions $Q_+=L_x^2-L_y^2$ and $Q_\times=L_xL_y+L_yL_x$: they give
+$Q_+|1,1\rangle=|1,-1\rangle$, $Q_\times|1,1\rangle=i|1,-1\rangle$, vanishing one-point reads, and the symmetrized connected
+covariance $\mathrm{diag}(1,1)$; for general $j$ the squared norm is $j(2j-1)$, nonzero exactly for $j\ge1$. A residue that is
+rotationally covariant about the propagation axis has the two-helicity form $Z_+^{-1}\Pi_{+2}+Z_-^{-1}\Pi_{-2}$ with
+$Z_\pm^{-1}=12\beta_\pm^2/\alpha_{\rm ref}$, and with the root mirror acting as $H\Omega H=-\Omega$ it is mirror invariant exactly when
+$Z_+^{-1}=Z_-^{-1}$. The reader replays the arithmetic of these statements: $C_2$ at $k_0=2,\dots,200$; the covariance on a gauge-fixed
+cone over a hexagon in exact rationals, with the ungauged coboundary singular as a negative control; the $j=1$ operators, covariance
+and the norms for $j=1,\tfrac32,\dots,10$; and the helicity structure on the plane with $C_{\rm TT}=\Omega$ at five integer pairs.
+These lines certify the entry \texttt{e\_uv\_tt}, closed-exact, outside $J_0$. The Hessian and the coefficient $C_2$ are the premise, imported
+from~\cite{han} and not rederived; the burden of \texttt{e\_han\_hessian} is their derivation from the amplitude, or a certified reading of them from~\cite{han}.
+
+The residue $W_{\rm TT}$ of the minimum reader is the $W_2$ of the criterion. Since $W_{\rm TT}$ is positive semidefinite with the
+two-helicity form, $W_2\neq0$ holds exactly when $\beta_+\neq0$ or $\beta_-\neq0$. The entry for $d_{\rm qg}$ is a declared placement.
+Its interface is the criterion; its compatibility half and its Gaussian carrier are certified; its burden is, for a fixed packet
+$\mathfrak P_{\rm TT}$ of boundary graph, sector vector, boundary state with a link of spin at least one, quotient map and
+refinement normalization,
+\begin{equation}\label{eq:t44}
+\beta_+(\mathfrak P_{\rm TT})\neq0\quad\text{or}\quad\beta_-(\mathfrak P_{\rm TT})\neq0,
+\end{equation}
+a single finite connected two-insertion evaluation of the boundary blocks. It is read under a regular-refinement symbol (IF-REF),
+rotational covariance (IF-ROT), and mirror invariance for a scalar residue (IF-PAR), defined in \S\ref{app:uv}, together with the
+quotient annihilation that makes the physical read unique. The falsifier is $\beta_\pm=0$ on every admissible fixed packet. The
+distributional hypotheses of~\cite{bruno} for the amplitude of~\cite{han} are a candidate-level premise of the native theory, and
+their composition with that amplitude is not established. No quantum gravitational state space is constructed here.
+
+\subsection*{The parameter entry}
+\begin{definition}[Record closure]\label{def:rec}
+A \emph{measurement record} for a quantity is a list of entries: the value, the scheme, the scale, the source and the residual
+$\varepsilon$ against the declared model. It \emph{closes at declared resolution $\delta$} when every entry is declared and
+$\varepsilon\le\delta$. A record's inputs, calibration and residual belong to the application that carries them.
+\end{definition}
+The native theory of $d_{\rm pval}$ is the renormalized Standard Model, whose parameters are inputs. The entry is accordingly a
+declared placement: values enter through records in the sense of Definition~\ref{def:rec}, and the root claims none. The root
+supplies the parameter count $19$ and the tree-level neutral mass matrix of rank one, both closed in their entries; no value of a
+coupling or a mass is computed, fitted or derived here. A record that carries a value, its scheme, its scale, its source and a
+residual no larger than $\delta$ would be certified by a reader line and would move the placement to closed-exact for that value.
+
+\subsection*{A worked adapter: the Euler orbit}
+The historical name refers to Euler's \emph{De motu rectilineo trium corporum se mutuo attrahentium}~\cite{euler3}; the stated model starts from Newton's \emph{Philosophi\ae{} Naturalis Principia Mathematica}~\cite{newton} and is derived below. Three unit masses sit on a line at $-1,0,1$ with $G_N=4/5$; in the frame rotating at $\omega=1$ they are at rest
+(Appendix~\ref{app:euler}). Linearizing Newton's equations there gives a $12\times12$ generator $A$ with characteristic polynomial
+$\lambda^2(\lambda^2+1)^3(\lambda^4-\tfrac25\lambda^2-\tfrac{203}{25})$. On the invariant four-dimensional subspace of shape
+perturbations $\delta_i=c_iq$, $c=(1,-2,1)$, it acts as
+\[
+A_h=\begin{pmatrix}0&0&1&0\\0&0&0&1\\ \tfrac{29}{5}&0&0&2\\0&-\tfrac75&-2&0\end{pmatrix},\qquad
+R_h=\mathrm{diag}(1,-1,-1,1),\qquad R_hA_hR_h=-A_h,
+\]
+with hyperbolic eigenvalues $\pm\nu$, $\nu^2=(1+2\sqrt{51})/5$. Let $u_+=(\Phi,1)$, $u_-=Hu_+=(-1,\Phi)$, so that $Q^2u_\pm=\Phi^{\pm2}u_\pm$, and
+let $C$ send $u_\pm$ to the eigenvectors $w_\pm$ of $A_h$. At $\sigma_*=2\log\Phi/\nu$,
+\[
+e^{A_h\sigma_*}C=CQ^2,\qquad R_hC=CH .
+\]
+The adapter is: domain, the hyperbolic plane of the linearization; map, $C^{-1}$; relation preserved, conjugacy of the sampled map to
+$Q^2$ and compatibility of the reversor with the mirror; falsifier, any failure of $A_hw_\pm=\pm\nu w_\pm$. The relations are checked
+exactly in $\mathbb Q(\sqrt{51})(\nu)$. Beyond the plane the adapter remains conditional: it invokes a Hadamard--Perron stable-manifold theorem~\cite{hadamard,perron}, a Koenigs-type analytic linearization on an assumed suitable induced branch~\cite{koenigs}, and reversibility in Devaney's sense~\cite{devaney}; their hypotheses for the declared reduced system are not verified or replayed here. The quartic Birkhoff coefficient
+$a=-(82891803+215881566\sqrt{51})/585841760\approx-2.7730944882$ of the reduced Hamiltonian declared in Appendix~\ref{app:euler}
+bounds linearization beyond the plane; the label and the Lie-transform computation record the normal-form traditions of Birkhoff and Deprit~\cite{birkhoff,deprit}, neither of which supplies a symbolic proof of this coefficient. The second reader matches the closed form
+to $10^{-30}$. The reduction from Newton's equations to the reduced Hamiltonian is declared and not derived here; both facts belong to the burden of the conditional entry.
+
+\subsection*{Open burdens and dependencies}
+The eight entries whose status is not closed are exactly the list $L$ of the reader. They are of three kinds: the burden of a declared
+placement, an imported or conditional premise, and an unbuilt entry. Table~\ref{tab:open} states each with what would close it and what
+would refute it.
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}p{0.2\textwidth}p{0.12\textwidth}X@{}}
+\toprule
+\textbf{Entry} & \textbf{Status} & \textbf{Open burden or dependency; falsifier}\\
+\midrule
+\texttt{e\_qg} ($d_{\rm qg}$) & declared placement & \emph{Burden.} For a fixed packet $\mathfrak P_{\rm TT}$ of boundary graph, sector vector, boundary state with a link of spin at least one, quotient map and refinement normalization, evaluate the finite overlap $\beta_+(\mathfrak P_{\rm TT})\neq0$ or $\beta_-(\mathfrak P_{\rm TT})\neq0$~\eqref{eq:t44}, read under IF-REF, IF-ROT, IF-PAR and the quotient annihilation of the physical read. \emph{Premises of the native theory:} hypotheses (ii)--(iv) and (v) of the composition (\S\ref{app:comp}), and the composition of the amplitude of~\cite{han} with the distributional hypotheses of~\cite{bruno}, which is not established. \emph{Falsifier:} $\beta_\pm=0$ on every admissible packet.\\
+\texttt{e\_han\_hessian} (outside $J_0$) & declared placement & \emph{Imported premise.} The Hessian form $-\mathfrak H_t=C_2\,d_1^{*}d_1\otimes I_3$ and $C_2=(d^2-1)/(12E)$ of~\cite{han}. \emph{Burden:} a derivation from the amplitude, or a certified reading from the cited paper. The entry \texttt{e\_uv\_tt} is closed-exact as the implication from this premise and is no stronger. \emph{Falsifier:} a Hessian of another form, or another coefficient.\\
+\texttt{e\_euler\_cross} (outside $J_0$) & conditional adapter & \emph{Conditional.} The nonlinear cross invokes the stable-manifold, Koenigs and reversibility inputs named above; their hypotheses are not replayed. \emph{Burden:} the reduction of Newton's equations to the declared $H_{\rm red}$ by Jacobi coordinates at angular momentum $2$, a replay of those inputs, and a symbolic proof of the quartic coefficient $a$, which the second reader matches to $10^{-30}$ numerically and does not prove. \emph{Falsifier:} $a=0$, or a failure of the linear intertwining.\\
+\texttt{e\_supercharge} (outside $J_0$) & unbuilt & \emph{Burden.} Odd generators $Q_\alpha$ acting on a field space, with translation generators $P_\mu$ and a multiplet, closing into a supertranslation algebra. The relation is typed and its realization is open; it is not false. \emph{Falsifier:} odd generators with $\{Q,Q\}$ not proportional to $P$.\\
+\texttt{e\_einstein} ($d_{\rm ein}$) & declared placement & An adapter from the tangent two-plane, whose local normal form is exact (A.9), to a Lorentzian manifold carrying the Einstein equation and its source. The citation~\cite{einstein} names the native equation; it is provenance and not a certificate. A typed junction of a carrier with a regularity class and an Einstein residual has the shape of this burden; it states the residual and does not generate the equation.\\
+\texttt{e\_qft\_dyn} ($d_{\rm dyn}$) & declared placement & An adapter from the finite gauge ledger to a renormalized local field theory with the Higgs mechanism, scheme and scale.\\
+\texttt{e\_sm\_params} ($d_{\rm pval}$) & declared placement & A calibrated record for each value (Definition~\ref{def:rec}), or a selection rule compared at the same scheme and scale. No value is claimed.\\
+\texttt{e\_thermo} ($d_{\rm therm}$) & declared placement & An adapter from finite counting to the thermodynamic limit and its balances.\\
+\bottomrule
+\end{tabularx}
+\caption{Open burdens and dependencies: six declared placements, one conditional adapter, one unbuilt entry.}\label{tab:open}
+\end{table}
+Two phrasings are excluded. The burden of \texttt{e\_qg} is the evaluation of one finite overlap on a fixed packet; it is not a connection of the finite gauge
+ledger to the native theory, which the interface already types. The quartic coefficient is matched numerically; it is not proved numerically, and its
+proof is a burden of \texttt{e\_euler\_cross}.
+
+\begin{theorem}[The register over $J_0$]\label{thm:instance}
+For the register of \S5 over $J_0$: $\Closed$ holds; $\Complete$ holds, with four demands closed ($d_{\rm lor}$, $d_{\rm gauge}$,
+$d_{\rm pcount}$, $d_{\rm count}$) and five declared placements ($d_{\rm ein}$, $d_{\rm dyn}$, $d_{\rm qg}$, $d_{\rm pval}$,
+$d_{\rm thermo}$); $\Derived$ is false and so is $\Conv$. The entries whose status is not closed are exactly eight, the Einstein
+equation, the interacting dynamics, quantum gravity, the parameter values, the thermodynamic limit, the Hessian premise of the
+ultraviolet carrier, the nonlinear cross of the Euler orbit and the spacetime supercharge, and they are listed. Of the $31$ nonempty sub-jurisdictions of $J_0$, the restricted register is
+closed and complete in all $31$ and derived in none. With the placements for $d_{\rm qg}$ and $d_{\rm pval}$ withdrawn to unbuilt, it is
+closed in all $31$ and complete in exactly the $7$ contained in $\{\mathrm{R1},\mathrm{R2},\mathrm{R5}\}$.
+\end{theorem}
+\begin{proof}
+The audit of Definition~\ref{def:clauses} passes on the twenty-two entries. Each of the nine demands is addressed by a closed entry
+(four demands) or a declared placement (five) and by no entry in $\mathsf O$. No entry asserts a derivation, so $\Derived$ fails at
+every demand. The restrictions are enumerated for the register and for its withdrawn variant; Theorem~\ref{thm:restr} gives closure of
+all of them, and the enumeration of the variant finds completeness exactly when neither R3 nor R4 is kept. \qedhere
+\end{proof}
+
+\section{Disclosure}
+The title asserts $\Closed$ and $\Complete$ over $J_0$ and nothing stronger. In plain statements:
+\begin{enumerate}\setlength\itemsep{0pt}
+\item \textbf{Closed.} Every requirement of $J_0$ names its native theory; every demand has an entry; every closed entry has a
+passing certificate; every entry that is not closed names its burden and falsifier and is listed.
+\item \textbf{Complete.} Every demand has a typed home and none rests on an unbuilt entry. Four demands are closed by certificate.
+Five are declared placements, which is a statement that the demand belongs to a named native theory with a named interface and that
+the root claims nothing there. Complete does not say that a placed demand is met.
+\item \textbf{Quantum gravity.} The compatibility layer and the Gaussian carrier with the minimum two-polarization reader are
+closed-exact on their finite statements, the carrier relative to the imported Hessian premise of~\cite{han}. What remains is one finite overlap, $\beta_\pm\neq0$ on a fixed packet, read under the
+conditions the source marks, in a native theory whose ultraviolet amplitude is a candidate. No quantum gravitational state space
+is constructed here.
+\item \textbf{Parameters.} The count and the tree-level mass-matrix structure are closed. The numerical values are declared inputs of
+a calibrated record. No value is computed, fitted or derived here.
+\item \textbf{Open burdens.} Eight entries are not closed and are tabulated with their burdens, premises and falsifiers in Table~\ref{tab:open}: the overlap of the quantum gravity entry, the Hessian premise of the ultraviolet carrier, the conditional Euler cross, the unbuilt supercharge, and four further placements.
+\item \textbf{Lean carriers.} The finite carriers of Appendix~\ref{app:lean} are written in Lean at a pinned source and are external to this reader. They place no entry on the ladder and change none of the eight non-closed entries; the register uses no named receipt.
+\item \textbf{Not derived.} No native theory is obtained from the root. The Einstein equation with its source, the
+interacting field dynamics with the Higgs mechanism and renormalization, the thermodynamic limit, the quantum gravitational state space
+and the parameter values are declared placements, not results.
+\item \textbf{Not the conventional reading.} $\Conv$ requires $J\supseteq J_0$ and $\Derived$; the second conjunct fails.
+\item \textbf{Complete physical theory.} Read as a property of the register, a complete physical theory over $J_0$ is a register that is $\Complete$ over $J_0$, and this one is. It is not a derivation of experienced physics. The four-dimensional manifold, the Einstein equation with its source and constants, the interacting dynamics, the thermodynamic limit, the parameter values and the quantum gravitational state space are the native content of the five placed demands, and no entry derives them. The exact finite forms added in Appendix~\ref{app:carriage} (the single-carriage action, the lattice readers, the Hodge turn, the vacuum Maxwell witness and the plane adapter) are closed and carry no claim about which physical condition they are read against.
+\item \textbf{Direction.} The register is a record of readings. No arrow of the paper runs from the root to a physical condition: the forces and constraints of experienced reality are not claimed to be generated by the root, and $\Closed$, $\Complete$ and a future $\Derived$ are relations among records. The register is not idle for that reason: a record keeps the standing of the reading it records. The controls are M4, M13 and M14 of Table~\ref{tab:indep}.
+\item \textbf{Narrower claims keep their jurisdiction.} By Theorem~\ref{thm:restr} a statement about a restriction is not a statement
+about the whole.
+\end{enumerate}
+What would change each statement is its falsifier or its burden in the register: the overlap~\eqref{eq:t44} evaluated at a fixed packet closes the spin-two half of the quantum gravity interface at that packet; a calibrated record for a value moves that value from placement to closed-typed; a proved representation
+of a native theory in the output of the root changes the statement \emph{Not derived} at that demand and at no other. The paper makes no claim about whether a
+derived register over $J\supseteq J_0$ exists for any root. It asserts that for this root and this register $\Derived$ fails at exactly
+the entries listed. A reader who says that the theory is unclosed owes a clause and an entry; a reader who says that it is closed
+beyond this owes a certificate.
+
+\section{Receipt}
+The deterministic reader \texttt{check.py} is Python standard library only, with exact arithmetic in $\mathbb Q(\sqrt5)$, in
+$\mathbb Q(\sqrt{51})$ extended by $\nu$, in polynomials over $\mathbb Q$ and in rationals, and with seeded trials. It returns 89 PASS lines
+and no FAIL, and exits nonzero on any FAIL, byte-identical under two hash seeds. Sections: A the root; B the closed entries (variational map, gauge phase, scalar
+supersymmetry, counts, the bracket image from a rational basis, $K_8$ ledger, finite arithmetic, the neutral mass matrix and the
+tangent plane as polynomial identities); C the Euler adapter from Newton's equations; D the decimal values; E the coarse-graining
+identity; E2 the finite compatibility lemma, its negative control and the separation from flatness; E3 the Gaussian carrier, the
+minimum $j=1$ TT reader and the helicity structure, with a negative control; G the single-carriage action with its null coordinates and kept amplitude, the half-turn, the least loops and the turn against the metric, the $548$ reader with the CRT address and the units modulo $137$, the discrete boundary identity, the Hodge turn, the Maxwell witness and the plane adapter; F the register, the audit, the fourteen mutations, the
+three witnesses and the enumeration of restrictions. The second reader \texttt{check\_hamiltonian.py} (sympy, mpmath) returns 9
+PASS lines and no FAIL, and likewise exits nonzero on any FAIL: the expansion of the declared reduced Hamiltonian at the equilibrium, its eigenvalues, and the quartic
+coefficient $a$.
+
+\section{Bound}
+The matrix, counting, combinatorial, polynomial-identity and finite-set statements are exact over the stated fields and windows. The
+exhaustive and seeded statements are exact on their finite windows: the compatibility lemma is proved in general in
+Appendix~\ref{app:comp} and replayed on the stated complexes. The Hessian and the coefficient $C_2$ of~\cite{han} are imported and typed as the placement \texttt{e\_han\_hessian}; the ultraviolet entry is exact relative to them; the ultraviolet amplitude is a candidate. The exponential identity $e^{\nu\sigma_*}=\Phi^2$ is analytic ($\nu\sigma_*=2\log\Phi$ by the definition of $\sigma_*$); the reader's decimal evaluation of it is numerical. The quartic coefficient is matched to $10^{-30}$ and not proved, the reduction to the
+reduced Hamiltonian is declared and not derived, and the stable-manifold, Koenigs, reversibility and nonresonance conditions named in the Euler entry are not replayed. Hypotheses (iv) and (v) of the composition and the overlap~\eqref{eq:t44} are not replayed. The audit tests that a
+certificate exists, is unique and passes; that a cited line is the right line for the claim is a reader judgment and is not audited.
+The placements on the ladder and the choice of demands are typed assignments. The lattice data $N=168$, $g=276$ and the state counts $216$, $96$, $24$ are declared inputs for the finite identity; this edition does not supply a provenance record for that tuple, and only the displayed algebra conditional on it is certified. The Maxwell witness is one exact solution of the vacuum equations on a stated manifold and is not a dynamics. Closure of the register is a statement about typing
+and certification, not about physical truth, and no dependence stated here runs from a record to a physical condition, and formal coherence does not establish physical completeness. Replay by a second
+reader confirms the computation and is not an independent derivation of the definitions. No native theory is derived from the root.
+Earlier editions of the same constructions exist in the author's corpus; no statement here depends on them.
+
+\appendix
+\section{Derivations}\label{app:der}
+Every internally constructed finite relation carrying a closed-exact certificate is derived here from the root or replayed by the reader of \S7 on its finite window; imported premises and conditional adapters are marked in \S8. Nothing below is cited except where a bibliography entry is named. Throughout, $\Phi=(1+\sqrt5)/2$, $\bar\Phi=1-\Phi$,
+$\Phi+\bar\Phi=1$, $\Phi\bar\Phi=-1$, $\Phi^2=\Phi+1$.
+
+\subsection{The tangent plane}\label{app:plane}
+\begin{proposition}
+For $x=a+b\Phi$ let $N(x)=a^2+ab-b^2$. Then $N(x)=(a+b\Phi)(a+b\bar\Phi)$, $N(\Phi x)=-N(x)$, $N(\Phi^2x)=N(x)$, and for $z=(b,a)^T$,
+$z^TGz=2N(x)$. The form $G$ has signature $(1,1)$ and $G\oplus I_2$ has signature $(3,1)$.
+\end{proposition}
+\begin{proof}
+$(a+b\Phi)(a+b\bar\Phi)=a^2+ab(\Phi+\bar\Phi)+b^2\Phi\bar\Phi=a^2+ab-b^2$. Since $\Phi(a+b\Phi)=b+(a+b)\Phi$,
+$N(\Phi x)=b^2+b(a+b)-(a+b)^2=-a^2-ab+b^2=-N(x)$, and applying this twice gives $N(\Phi^2x)=N(x)$. With
+$G=\begin{pmatrix}-2&1\\1&2\end{pmatrix}$, $z^TGz=-2b^2+2ab+2a^2=2N(x)$. $G$ has trace $0$ and determinant $-5$, so its eigenvalues are
+$\pm\sqrt5$: one positive, one negative. Adding the Euclidean $I_2$ gives signature $(3,1)$. \qedhere
+\end{proof}
+These are identities of polynomials in $a,b$ over $\mathbb Q$; the reader checks them as such.
+
+\subsection{The variational map and its lift}
+Let $B=Q^2=\begin{pmatrix}2&1\\1&1\end{pmatrix}$, so $\det B=1$ and $B^TGB=G$ by Theorem~\ref{thm:root}.4. The one-step map $x\mapsto Bx$ preserves
+$q_G(x)=x^TGx$. Its cotangent lift acts on $(x,p)$ by $M=\mathrm{diag}(B,B^{-T})$, with $B^{-T}=\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$. For
+$J=\begin{pmatrix}0&I\\-I&0\end{pmatrix}$,
+\[
+M^TJM=\begin{pmatrix}0&B^TB^{-T}\\-B^{-1}B&0\end{pmatrix}=J,
+\]
+so $M$ is symplectic. The reader multiplies the integer matrices.
+
+\subsection{Gauge phase and scalar supersymmetry}
+Let $i=-\Omega$, so $i^2=-I$. Since $G\Omega=\begin{pmatrix}-1&-2\\-2&1\end{pmatrix}=-\Omega G$ and $H=G/\sqrt5$, $H\Omega H=-\Omega H^2=-\Omega$; thus $HiH=-i$. For
+$U_\theta=\cos\theta\,I+\sin\theta\,i=\cos\theta\,I-\sin\theta\,\Omega$ this gives $HU_\theta H=\cos\theta\,I-\sin\theta\,i=U_{-\theta}$, and $U_\pi=-I$.
+
+Let $S_{\rm raw}=2Q-I=\begin{pmatrix}1&2\\2&-1\end{pmatrix}$. Then $S_{\rm raw}^2=5I$, $S_{\rm raw}\Omega=G$ and $\Omega S_{\rm raw}=-G$, so $S_{\rm raw}i=-G$, $iS_{\rm raw}=G$ and $\{S_{\rm raw},i\}=0$. With
+$A_\pm=S_{\rm raw}\pm\sqrt5\,i$,
+\[
+A_\pm^2=S_{\rm raw}^2+5i^2\pm\sqrt5\{S_{\rm raw},i\}=5I-5I=0,\qquad \{A_+,A_-\}=2S_{\rm raw}^2-10i^2=20I,
+\]
+and $A_-=A_+^T$. The mirror acts by $HIH=I$, $HGH=G$ (even) and $HS_{\rm raw}H=-S_{\rm raw}$, $HiH=-i$ (odd); the four matrices
+$I,G,S_{\rm raw},i$ have coordinate determinant $20\neq0$ in $M_2(\mathbb R)$, so they span it, with dimensions $2|2$.
+
+\subsection{Counts, the $K_8$ ledger and the mass matrix}
+\emph{Gauge algebra.} The rational presentation is $\mathfrak{sl}_3\oplus\mathfrak{sl}_2\oplus\mathfrak u_1$, the complexification of $\mathfrak{su}_3\oplus\mathfrak{su}_2\oplus\mathfrak u_1$; dimensions and ranks are unchanged by complexification, and no statement below uses compactness. Realize $\mathfrak{sl}_3$ by the six matrix units $E_{ij}$ ($i\neq j$) and $E_{11}-E_{22}$, $E_{22}-E_{33}$ in the first block, $\mathfrak{sl}_2$ by $E_{45},E_{54},E_{44}-E_{55}$ in the second, and $\mathfrak u_1$ by $Y=\mathrm{diag}(-2,-2,-2,3,3)$. These twelve matrices are independent, $\dim\mathfrak g=8+3+1=12$, and
+$\dim\Lambda^2\mathfrak g=\binom{12}{2}=66$. The bracket map $\Lambda^2\mathfrak g\to\mathfrak g$ has image of dimension $11$: $[E_{ii}-E_{jj},E_{ij}]=2E_{ij}$ and
+$[E_{ij},E_{ji}]=E_{ii}-E_{jj}$ place every basis element of $\mathfrak{sl}_3$ and of $\mathfrak{sl}_2$ in the image, so the image of each block is the block itself, of
+dimensions $8$ and $3$; the blocks commute; and $Y$ commutes with all twelve generators. The image is $8+3=11$, the kernel has dimension $66-11=55$, and $\dim\Lambda^2\mathfrak{sl}_3=\binom82=28$.
+
+\emph{The $K_8$ ledger.} Label the vertices of $K_8$ by $\infty$ and $\mathbb Z_7$. For $r\in\mathbb Z_7$ let
+$M_r=\{\infty,r\}\cup\{\{r+j,r-j\}:j=1,2,3\}$. Each $M_r$ has four disjoint edges covering the eight vertices. An edge $\{a,b\}$ of $\mathbb Z_7$ lies in
+exactly the $M_r$ with $2r=a+b$, that is $r=4(a+b)\bmod 7$, and an edge $\{\infty,a\}$ lies in $M_a$ only; so the seven matchings are pairwise edge-disjoint, and $7\cdot4=28$ edges cover all $28$ edges of $K_8$.
+
+\emph{The count $19$.} The Standard Model parameter count is $3+2+9+4+1=19$: three gauge couplings, two Higgs parameters, nine fermion masses, four mixing parameters, one
+vacuum angle. It is a declared count of the native theory; the root supplies the arithmetic.
+
+\emph{The neutral mass matrix.} In the basis $(W^3,B)$ the tree-level mass matrix has the declared form
+$M=\tfrac{v^2}{4}\begin{pmatrix}g_2^2&-g_2g_Y\\-g_2g_Y&g_Y^2\end{pmatrix}=\tfrac{v^2}{4}uu^T$ with $u=(g_2,-g_Y)^T$. Then $\det M=\tfrac{v^4}{16}(g_2^2g_Y^2-g_2^2g_Y^2)=0$,
+$\operatorname{tr}M=\tfrac{v^2}{4}(g_2^2+g_Y^2)$, and $Mu=\tfrac{v^2}{4}(u^Tu)u$, so the eigenvalues are $0$ and $\tfrac{v^2}{4}(g_2^2+g_Y^2)$, as identities of polynomials in $g_2,g_Y,v$.
+
+\subsection{The arithmetic of $137$}
+The Lucas numbers~\cite{lucas} $2,1,3,4,7,11$ give $L_5=11$ and $11^2+4^2=137$; the Fibonacci number~\cite{fibonacci} $F_9=34$ gives $1+4F_9=137$. Modulo $137$: $4^2=16$,
+$4^4=256\equiv-18$, $4^8\equiv324\equiv50$, $4^{16}\equiv2500\equiv34$, $4^{17}\equiv136\equiv-1$. So the order of $4$ divides $34$ and does not divide $17$, and it is not $1$ or $2$;
+hence it is $34$. Since $137$ is prime, $|\mathbb F_{137}^{\times}|=136=4\cdot34$ and the quotient by $\langle4\rangle$ has order $4$.
+
+\subsection{The Euler orbit from Newton's equations}\label{app:euler}
+\emph{Equilibrium.} Three unit masses sit at $(-1,0),(0,0),(1,0)$ with $G_N=4/5$. In the frame rotating at $\omega$ about the centre, the acceleration of a body at $r$ with
+velocity $\dot r$ is $\ddot r=2\omega(\dot y,-\dot x)+\omega^2r+g(r)$, where $g$ is the gravitational acceleration. At the collinear configuration the outer body at $-1$ has
+$g=G_N(1+\tfrac14)=\tfrac{5G_N}{4}$ toward the centre, the middle body has $g=0$ by symmetry, and the equilibrium condition $g(r_i)=-\omega^2r_i$ holds exactly when
+$\omega^2=\tfrac{5G_N}{4}=1$. This fixes $\omega=1$.
+
+\emph{Linearization.} For a pair at separation vector $d$ the force on one body from the other is $G_Nd/|d|^3$, whose Jacobian in $d$ is
+$G_N(|d|^2I-3dd^T)/|d|^5$, equal to $\tfrac{G_N}{D^3}\mathrm{diag}(-2,1)$ for a collinear pair at distance $D$. Writing $\delta=(\delta_1,\delta_2,\delta_3)$ with
+$\delta_i\in\mathbb R^2$ and $B_D=\tfrac{G_N}{D^3}\mathrm{diag}(-2,1)$, the perturbations obey
+\[
+\ddot\delta=2\mathcal J\dot\delta+\delta+K\delta,\qquad K_{ij}=B_{|x_i-x_j|}\ (i\neq j),\quad K_{ii}=-\sum_{j\neq i}K_{ij},\quad \mathcal J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}\text{ on each body},
+\]
+and the first-order generator is the $12\times12$ matrix $A=\begin{pmatrix}0&I\\I+K&2\mathcal J\end{pmatrix}$ on $(\delta,\dot\delta)$. Its characteristic polynomial is
+$\lambda^2(\lambda^2+1)^3(\lambda^4-\tfrac25\lambda^2-\tfrac{203}{25})$ (exact computation in the reader).
+
+\emph{Shape reduction.} Take $\delta_i=c_iq$ with $c=(1,-2,1)$ and $q\in\mathbb R^2$. The sum of the positions vanishes, so the subspace has fixed centre of mass. Since
+$c_3=c_1$, $(K\delta)_1=B_1(c_2-c_1)q+B_2(c_3-c_1)q=-3B_1q=\mathrm{diag}(\tfrac{24}5,-\tfrac{12}5)q$, with $B_1=\tfrac45\mathrm{diag}(-2,1)$; the middle body gives $-2$ times the same.
+Hence the subspace is invariant, and $q$ obeys $\ddot q=2\mathcal J\dot q+\mathrm{diag}(\tfrac{29}5,-\tfrac75)q$: the generator is the $A_h$ of \S5, and $AE=EA_h$ for the embedding $E$.
+Its characteristic polynomial is $\lambda^4-\tfrac25\lambda^2-\tfrac{203}{25}$, whose roots satisfy $25x^2-10x-203=0$ for $x=\lambda^2$, that is $x=(1\pm2\sqrt{51})/5$: one positive
+root, $\nu^2=(1+2\sqrt{51})/5$, and one negative.
+
+\emph{Eigenvectors.} Put $w_+=(1,y_1,\nu,\nu y_1)$. The two rows of $A_hw_+=\nu w_+$ with the second block read $(\tfrac{29}5-\nu^2)+2\nu y_1=0$ and $-2\nu-(\tfrac75+\nu^2)y_1=0$. The first gives
+$y_1=(\nu^2-\tfrac{29}5)/(2\nu)=(\sqrt{51}-14)/(5\nu)=\nu(4-\sqrt{51})/7$ (multiply numerator and denominator by $\nu(2\sqrt{51}-1)$ and use $(1+2\sqrt{51})(2\sqrt{51}-1)=203$); the second holds because the
+determinant $\nu^4-\tfrac25\nu^2-\tfrac{203}{25}$ of the $2\times2$ system vanishes. So $A_hw_+=\nu w_+$ with $y_1\neq0$, and $w_-=R_hw_+=(1,-y_1,-\nu,\nu y_1)$ satisfies $A_hw_-=-\nu w_-$ because
+$R_hA_hR_h=-A_h$ (the product is checked entrywise). The vectors are independent.
+
+\emph{The mirror.} $H$ is an orthogonal reflection ($H^TH=I$, $\det H=-1$) fixing $e_H=(1,\Phi^3)/\sqrt{10+4\sqrt5}$, because $1+\Phi^6=10+4\sqrt5$ and $\Phi^3=2+\sqrt5$. A reflection
+conjugates the rotation $R(-\alpha)$ to $R(\alpha)$. Orient the plane so that at $t=0$ the bodies lie at $x_ie_H$ with $x_i\in\{-1,0,1\}$; then $r_i(t)=R(t)x_ie_H$ and
+$Hr_i(-t)=HR(-t)x_ie_H=R(t)H x_ie_H=r_i(t)$ along the rotating orbit. The reader checks three exact rational rotations.
+
+\begin{proposition}[Intertwining]\label{prop:inter}
+With $u_+=(\Phi,1)^T$, $u_-=Hu_+=(-1,\Phi)^T$ and $C:u_\pm\mapsto w_\pm$, at $\sigma_*=2\log\Phi/\nu$: $e^{A_h\sigma_*}C=CQ^2$ and $R_hC=CH$.
+\end{proposition}
+\begin{proof}
+$Gu_+=(1-2\Phi,\Phi+2)=\sqrt5(-1,\Phi)$ because $2\Phi-1=\sqrt5$ and $\Phi+2=\sqrt5\Phi$; so $Hu_+=u_-$, and $Hu_-=u_+$ since $H^2=I$. Next
+$Q^2u_+=(2\Phi+1,\Phi+1)=\Phi^2u_+$ and $Q^2u_-=(\Phi-2,\Phi-1)=\Phi^{-2}u_-$, using $\Phi^3=2\Phi+1$ and $\Phi^{-2}=2-\Phi$. Since $A_hw_\pm=\pm\nu w_\pm$ and $e^{\pm\nu\sigma_*}=\Phi^{\pm2}$,
+$e^{A_h\sigma_*}w_\pm=\Phi^{\pm2}w_\pm=CQ^2u_\pm$. For the reversor, $R_hw_+=w_-$ and $R_hw_-=w_+$, matching $Hu_+=u_-$, $Hu_-=u_+$. \qedhere
+\end{proof}
+The map $C$ is an isomorphism onto $W=\operatorname{span}\{w_+,w_-\}$, so the sampled map $e^{A_h\sigma_*}|_W$ is conjugate to $Q^2$ and the reversor to $H$. The sampling interval is declared from the
+growth rate. The nonlinear cross is conditional (\S5). The reduced Hamiltonian of the conditional entry is declared as
+\[
+H_{\rm red}=\tfrac12(p^2+u^2+v^2)+\frac{(2-xv+yu)^2}{2r^2}-\frac45\Big(\frac1{\sqrt2\,r}+\frac{\sqrt2}{\sqrt{(r-\sqrt3x)^2+3y^2}}+\frac{\sqrt2}{\sqrt{(r+\sqrt3x)^2+3y^2}}\Big),
+\]
+with equilibrium $(r,x,y,p,u,v)=(\sqrt2,0,0,0,0,0)$; the second reader expands it there and recomputes $a$. That $H_{\rm red}$ is the declared Jacobi-and-rotation reduction of Newton's equations at angular momentum $2$ is historically related to Jacobi's \emph{Sur l'\'elimination des n\oe uds dans le probl\`eme des trois corps}~\cite{jacobi}; the citation records provenance and does not derive this reduction.
+
+\subsection{Compatibility lemma, separation and criterion}\label{app:comp}
+A \emph{compatibility complex} is a finite two-complex $K$ with a group $\mathsf G$ and edge data $G_e\in\mathsf G$ on oriented edges, $G_{\bar e}=G_e^{-1}$. A face is \emph{trivial} when the ordered product of $G_e$ around its
+boundary, from any base point, is $I$ (the products from different base points are conjugate, so triviality does not depend on the base point). $F_{\rm comp}=0$ denotes the compatibility zero locus: the face products
+are $I$ (the cocycle condition), together with the vanishing of the transported-bivector and induced-geometry residuals of the native theory; only the cocycle part is used below.
+
+\begin{proposition}[Finite compatibility lemma]\label{prop:lemma1}
+Let every face of $K$ be trivial and let $K_0\subseteq K$ be a connected, simply connected subcomplex. Then there are $s_v\in\mathsf G$ with $G_e=s_vs_u^{-1}$ for every oriented edge $e:u\to v$ of $K_0$, unique up to a common right
+multiplication $s_v\mapsto s_vt$. Every closed edge loop $\ell=(e_1,\dots,e_n)$ in $K_0$ has $G_{e_n}\cdots G_{e_1}=I$, in particular the boundary of every face.
+\end{proposition}
+\begin{proof}
+Fix a spanning tree $T$ of $K_0$ and a root $v_0$; set $s_{v_0}=I$ and $s_v=G_{e_k}\cdots G_{e_1}$ along the tree path from $v_0$ to $v$. Then $G_e=s_vs_u^{-1}$ for every tree edge by construction.
+For an edge $e:u\to v$ outside $T$, the loop formed by the tree path to $u$, $e$, and the tree path back from $v$ defines an element of $\pi_1(K_0,v_0)$. The group $\pi_1(K_0,v_0)$ is generated
+by the edge loops modulo the face boundary words and their conjugates; since it is trivial, this loop is a product of conjugates of face boundary words and their inverses. The map from edge words to $\mathsf G$,
+$e\mapsto G_e$, sends each face word to $I$, hence each conjugate of it to $I$, hence the loop to $I$, which is $G_es_u=s_v$. For uniqueness, if $s$ and $s'$ both factor $G$ then $t_v=s_v^{-1}s'_v$ satisfies
+$t_v=t_u$ along every edge of the connected $K_0$, so it is constant. The loop statement is the telescoping product $G_{e_n}\cdots G_{e_1}=s_{v_n}s_{v_0}^{-1}=I$ for a closed loop with $v_n=v_0$. \qedhere
+\end{proof}
+Simple connectivity is necessary: on an annulus with trivial faces and a nontrivial ring loop no such frames exist, as the reader shows over $S_4$.
+
+\begin{proposition}[Separation]
+Let $U_e$ be a second assignment on the same oriented edges, $H_f^{\rm phys}=\prod_{e\subset\partial f}U_e$. Then $F_{\rm comp}=0\not\Rightarrow H_f^{\rm phys}=I$.
+\end{proposition}
+\begin{proof}
+$F_{\rm comp}$ is a function of $G=(G_e)$ and $H_f^{\rm phys}$ a function of $U=(U_e)$, with no shared variable, so the zero locus of the first places no condition on the second. On the two-triangle disk over $S_3$,
+$216$ of the $6^5$ assignments of $G$ are face-trivial, and for each of them the $U_e$ range over all $6^5$ assignments, of which $7560$ have a nontrivial face product. \qedhere
+\end{proof}
+
+\emph{The residue and the criterion.} For a two-point function $\mathcal G(k)$ and the transverse-traceless projector $P_{TT}(k)$ let $W_2[\mathcal G]=\lim_{k^2\to0}k^2P_{TT}\mathcal G\,P_{TT}$. The criterion is the conjunction
+$F_{\rm comp}=0\ \wedge\ W_2[\mathcal G_{\rm phys}]\neq0$. Its two conjuncts are functions of different objects (the compatibility data and the physical two-point function), so the conjunction places no flatness condition on $U_e$ by the separation.
+A purely topological endpoint has $W_2=0$ and is excluded.
+
+\emph{Composition.} Consider a directed family of compatibility complexes $K_n$ with the data $G^{(n)}$ and the following hypotheses on the native theory: (i) $G^{(n)}$ satisfies the compatibility zero locus at each scale; (ii) the gravitational sector is
+selected by the simplicity construction of the native theory; (iii) refinement preserves the compatibility transport and the observable readout; (iv) the refinement limit satisfies the distributional physical-state hypotheses; (v) the physical
+two-point function has $W_2\neq0$. Under (i) alone, Proposition~\ref{prop:lemma1} gives vertex frames and the closed-loop identities on every simply connected subcomplex of every $K_n$ at once, and the separation gives that no condition
+$H_f^{\rm phys}=I$ is implied. The remaining hypotheses are premises on the native theory that make the criterion well defined along the chain; (ii)--(iv) are not derived here, and (iv) and (v) are the conditions on the refinement
+limit that the register leaves as the burden of the quantum gravity entry.
+
+\subsection{Gaussian carrier, minimum TT reader and helicity}\label{app:uv}
+\emph{The carrier.} Let $d_1$ be the discrete coboundary from edges to faces of a compatibility complex. The fixed-point amplitude of~\cite{han} has, at first propagating order in the cutoff, a transverse Gaussian block with Hessian
+$-\mathfrak H_t=C_2\,d_1^{*}d_1\otimes I_3$, where the Hessian form and the coefficient $C_2=(d^2-1)/(12E)$ are the imported premise (the entry \texttt{e\_han\_hessian}); everything below is the implication from that premise, for a representation of dimension $d$ and spectral value $E$. For the declared spectrum $E_k=k(k+2)$, $d_k=k+1$, one has $E_k=d_k^2-1$, so
+$C_2=1/12$ at every nonzero spectral mode $k\ge1$ (the mode $k=0$ has $E_0=0$ and is excluded); the reader samples $k=2,\dots,200$. The covariance of a Gaussian with this Hessian is its inverse where the inverse exists: $G_{t,1}=C_2^{-1}(d_1^{*}d_1)^{-1}\otimes I_3=12(d_1^{*}d_1)^{-1}\otimes I_3$. The inverse exists exactly when $d_1$ is injective.
+On the cone over a hexagon ($12$ edges, $6$ faces) $d_1$ has rank at most $6<12$, so $d_1^{*}d_1$ is singular; after fixing the gauge on a spanning tree (the rim path $1\,2\,3\,4\,5\,6$ and one spoke, six edges) the six remaining unknown edges map to the six faces by a square matrix of nonzero determinant, so $d_1^{*}d_1$ is invertible and the covariance is $12$ times a rational matrix. The reader computes both ranks and the determinant.
+
+\emph{The minimum reader.} Let $L_x,L_y,L_z$ be the spin-$j$ angular momentum operators, $L_\pm=L_x\pm iL_y$, and
+$Q_+=L_x^2-L_y^2=\tfrac12(L_+^2+L_-^2)$, $Q_\times=L_xL_y+L_yL_x=\tfrac1{2i}(L_+^2-L_-^2)$. On the highest weight state, $L_+^2|j,j\rangle=0$ and
+$L_-^2|j,j\rangle=\sqrt{2j}\sqrt{2(2j-1)}\,|j,j-2\rangle=2\sqrt{j(2j-1)}\,|j,j-2\rangle$, so
+\[
+Q_+|j,j\rangle=\sqrt{j(2j-1)}\,|j,j-2\rangle,\qquad Q_\times|j,j\rangle=i\sqrt{j(2j-1)}\,|j,j-2\rangle .
+\]
+The squared norm of each is $j(2j-1)$, nonzero exactly when $j\ge1$ (for $j=0,\tfrac12$ the state $|j,j-2\rangle$ does not exist or the coefficient vanishes). One-point reads $\langle j,j|Q|j,j\rangle$ vanish because $|j,j-2\rangle\perp|j,j\rangle$. For $j=1$ the two
+vectors are $|1,-1\rangle$ and $i|1,-1\rangle$; the symmetrized connected covariance, the real part of the Gram matrix $\langle Q_a\psi|Q_b\psi\rangle$ of the two vectors, is $\mathrm{diag}(1,1)$, because the cross term $\langle1,-1|i\,1,-1\rangle=i$ is purely imaginary. So the
+spin-one link is the minimum boundary reader with two independent polarization reads.
+
+\emph{Helicity structure.} On the transverse plane take the complex structure $C_{\rm TT}=\Omega$, $C_{\rm TT}^2=-I$, with projectors $\Pi_{\pm2}=\tfrac12(I\mp iC_{\rm TT})$ onto its $\pm i$ eigenspaces. A residue $W$ that commutes with the rotation $C_{\rm TT}$ about the
+propagation axis is diagonal in this eigenbasis, because the two eigenvalues $\pm i$ are distinct; so $W=Z_+^{-1}\Pi_{+2}+Z_-^{-1}\Pi_{-2}$. The mirror satisfies $H\Omega H=-\Omega$, hence $H\Pi_{\pm2}H=\Pi_{\mp2}$, and $HWH=W$ if and only if $Z_+^{-1}=Z_-^{-1}$.
+Write the two coefficients as $Z_\pm^{-1}=12\beta_\pm^2/\alpha_{\rm ref}$, where $12$ is the covariance coefficient of the carrier, $\alpha_{\rm ref}>0$ is the normalization of the reference deformation, and $\beta_\pm$ are the two real finite
+overlaps of the boundary blocks with the polarization-$\pm$ read; then $W\neq0$ holds exactly when $\beta_+\neq0$ or $\beta_-\neq0$. The conditions under which a residue is read are: (IF-REF) the readout factors through the refinement maps, so
+$\beta_\pm$ does not depend on the refinement representative; (IF-ROT) the residue commutes with $C_{\rm TT}$; (IF-PAR) for a scalar residue, $HWH=W$. These are conditions of the read and not results.
+
+
+\subsection{The plane adapter}\label{app:adapter}
+\begin{proposition}\label{prop:syl}
+Let $g$ be a real symmetric $2\times2$ matrix with $\det g<0$. Then there is a real invertible $\iota$ with $\iota^{T}g\,\iota=H$, and for every $\ell>0$ the matrix $\ell\iota$ gives $\ell^2H$. When $g$ is rational there is a rational $L$ with $L^{T}gL=\mathrm{diag}(d_1,d_2)$ and $d_1d_2=\det g\,(\det L)^2<0$.
+\end{proposition}
+\begin{proof}
+If $g_{11}\neq0$ take $L=\begin{pmatrix}1&-g_{12}/g_{11}\\0&1\end{pmatrix}$, so that $L^{T}gL=\mathrm{diag}(g_{11},\det g/g_{11})$. If $g_{11}=0$ and $g_{22}\neq0$ exchange the two basis vectors first. If both vanish, $g=g_{12}\begin{pmatrix}0&1\\1&0\end{pmatrix}$ and $L=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ gives $\mathrm{diag}(2g_{12},-2g_{12})$. The determinant is multiplied by $(\det L)^2$, so $d_1d_2<0$. Scaling the basis vectors by $|d_i|^{-1/2}$ and exchanging them if needed gives a real $M$ with $M^{T}gM=\mathrm{diag}(1,-1)$. The matrix $H=G/\sqrt5$ is symmetric with $H^2=I$ and $\operatorname{tr}H=0$, so $H=R^{T}\mathrm{diag}(1,-1)R$ with $R$ orthogonal. Then $\iota=MR$ gives $\iota^{T}g\iota=R^{T}\mathrm{diag}(1,-1)R=H$. \qedhere
+\end{proof}
+The real congruence is the two-dimensional instance of Sylvester's law of inertia, introduced in his \emph{A Demonstration of the Theorem That Every Homogeneous Quadratic Polynomial Is Reducible by Real Orthogonal Substitutions to the Form of a Sum of Positive and Negative Squares}~\cite{sylvester}; the proof above applies it directly. The reader runs the rational step on all integer Gram matrices with entries in $[-4,4]$ and $\det<0$, and on $g=\begin{pmatrix}-2&1\\1&2\end{pmatrix}$ with $L_0=\begin{pmatrix}1&1/2\\0&1\end{pmatrix}$, which gives $\mathrm{diag}(-2,5/2)$. The proposition is a statement about a plane: the root is the local normal form of a Lorentzian two-plane, and nothing is said about a manifold that carries it.
+
+\subsection{Single carriage and the lattice readers}\label{app:carriage}
+\emph{Action.} The name Euler--Lagrange records Euler's \emph{Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes} and Lagrange's \emph{M\'ecanique analytique}~\cite{eulerlagrange,lagrange}; the displayed equation follows directly from the stated $L$. On the hyperbolic plane of the root take $L=\tfrac12 z'^{T}Hz'+\tfrac12z^{T}Hz$. Since $H$ is invertible, the Euler--Lagrange equation $\tfrac{d}{ds}(Hz')=Hz$ is $z''=z$, not $z''=0$. The axial orbit $z(s)=e^{sS}z_0=\cosh s\,z_0+\sinh s\,Sz_0$ solves it with $z'=Sz$, because $S^2=I$; also $L_s^{T}HL_s=H$ and $HL_sH=L_{-s}$. The general solution is $z=e^{s}a+e^{-s}b$ with $a,b$ arbitrary, and
+\[
+E=\tfrac12z'^{T}Hz'-\tfrac12z^{T}Hz=-2a^{T}Hb,\qquad J=z'^{T}HSz=2a^{T}HSb
+\]
+are constant, the second because $HS=H\Omega H$ is antisymmetric. Since $S^{T}H+HS=0$, the flow $L_s=e^{sS}$ is an $H$-isometry and $J=(\partial L/\partial z')^{T}Sz$ is the charge of that symmetry in the sense of Noether~\cite{noether}; the citation is historical provenance and the certificate is the direct computation above. The equation $z''=z$ is the oscillator equation of $L$, whose flow $z'=Sz$ is generated by the Killing field $S$ of $H$; it is not the geodesic equation of the constant form $H$, whose geodesics satisfy $z''=0$, and $J=E=-z^{T}Hz$ holds on the carriage $z'=Sz$ only. On the orbit ($a=P_+z_0$, $b=P_-z_0$, $Sb=-b$) one has $E=-z^{T}Hz=-z_0^{T}Hz_0$. Off the orbit $-z^{T}Hz$ varies: for $z=e^{s}(1,0)^{T}$, $E=J=0$ while $-z^{T}Hz=2e^{2s}/\sqrt5$. So $E$ is the invariant and $-z^{T}Hz$ is not. With $P_\pm=\tfrac12(I\pm S)$ complementary idempotents, $HP_+H=P_-$: time conjugation $\Theta=H(\cdot)H$ exchanges the expanding and contracting branches of $\Lambda=P_+$, and is trivial on the central $\Lambda=-I$. The quarter-turn $C_1=-\Omega$ has $C_1^2=-I$, $C_1H=-HC_1$ and $C_1^{T}HC_1=-H$: it reverses the sign of the form and lies outside the isometry group of $H$. It has order $4$, and $A_4$ has no element of order $4$ (its element orders are $1,2,3$).
+
+\emph{Null coordinates and the kept amplitude.} Let $v_+=(\Phi,1)^{T}$ and $v_-=(-\Phi^{-1},1)^{T}$, the $G$-null eigenvectors of $S$ with $Sv_\pm=\pm v_\pm$, and write $z=a\,v_++b\,v_-$. Then $z^{T}Gz=10ab$ and $z^{T}Hz=2\sqrt5\,ab$, and
+\[
+L=\sqrt5\,(a'b'+ab),\qquad a''=a,\ b''=b,\qquad J=\sqrt5\,(ab'-a'b),\qquad E=\sqrt5\,(a'b'-ab),
+\]
+the symmetry $L_s$ being $(a,b)\mapsto(e^{s}a,e^{-s}b)$. On the carriage $a'=a$, $b'=-b$ one has $L=0$ and $J=E=-2\sqrt5\,ab$; the value of $L$ vanishes along that orbit and not as a functional, and the Euler--Lagrange law is that of $L$. So the product $ab=z^{T}Gz/10=:m^2$ is the Noether charge up to a constant, and it is kept. The ratio $a/b$ is multiplied by $e^{2s}$, so $r=\tfrac12\log(a/b)$ advances by $s$, while $g=\tanh r$ and $\beta=\operatorname{sech}r$ satisfy $g^2+\beta^2=1$; since $(a+b)^2-4ab=(a-b)^2$, at fixed $m$ the sum $a+b$ is least at $a=b$, the neutral return $r=0$; for example $(4,1)$ returns to $(2,2)$ with $g$ from $3/5$ to $0$, $\beta$ from $4/5$ to $1$ and $m=2$ throughout. Beauty, declared as enduring structure, reads this exactly: the difference $r$ moves and the structure $m$ endures. Beauty is not an entry of the register and places nothing on the ladder.
+
+\emph{Lattice readers.} The phase $2\pi(q/4+s/137)=(2\pi/548)(137q+4s)$, and $(q,s)\mapsto137q+4s\bmod548$ is a bijection $\mathbb Z_4\times\mathbb Z_{137}\to\mathbb Z_{548}$ (the Chinese remainder theorem~\cite{gauss}, as $\gcd(4,137)=1$); the quarter-turn has index $137$ and order $4$, the micro-step index $4$ and order $137$. The row address $u=137q+s$ is also a bijection onto $0,\dots,547$ and is a different one: the two agree exactly on the four pairs with $s=0$. For the discrete boundary action put $\mathrm{lock}=N-1$ and $\mathrm{contact}=g-N+1$. Then $\mathrm{lock}+\mathrm{contact}=g$ and
+\[
+4N-2g=2(N+1)-2\,\mathrm{contact}
+\]
+by expansion, checked over $1\le N<120$, $1\le g<240$. At the declared inputs $N=168$, $g=276$: lock $167$, contact $109$, exposed $120=96+24$, and $216+96+24=336$. The numerical tuple is declared input for this finite identity; this edition does not supply a provenance record for it.
+
+\subsection{Hodge turn and the vacuum Maxwell witness}
+Let $M=\mathbb R_t\times S^1_\theta\times\mathbb R_x\times\mathbb R_y$, and let $\eta$ be the global angular one-form on $S^1_\theta$ with $d\eta=0$ and $\oint_{S^1}\eta=2\pi$; locally $\eta=d\theta$. Give $M$ the metric $g_L=-c^2dt^2+r^2\eta^2+dx^2+dy^2$ and orientation $dt\wedge\eta\wedge dx\wedge dy>0$. Hodge's \emph{The Theory and Applications of Harmonic Integrals}~\cite{hodge} supplies the historical name for the star. On the six two-forms the Hodge star is the signed matrix with entries $\sqrt{|\det g_L|}\,g^{ii}g^{jj}\,\mathrm{sgn}(ijkl)$ from a pair $ij$ to its complement $kl$; its square is $-I$ (the sign $(-1)^{k(n-k)}$ for $k=2$, $n=4$ times $-1$ for Lorentzian signature), verified at $(c,r)=(1,1)$, $(2,3)$, $(\tfrac12,\tfrac57)$. For the involutive isometry $h(t,\theta,x,y)=(t,-\theta,x,y)$, which has $h^*\eta=-\eta$ and reverses orientation, the pullback satisfies $h^*{\star}h^*=-{\star}$.
+
+Maxwell's \emph{A Dynamical Theory of the Electromagnetic Field}~\cite{maxwell} supplies the historical name for the vacuum equations. For the witness take $A=a\,\eta+f(u)\,dy$ with $u=t-x/c$, and define the $\mathfrak{so}(2)$ connection $\mathcal A=A\Omega$ with parallel-transport convention $D=d+\mathcal A$. Then $F=dA=f'(u)\,du\wedge dy$, ${\star}F=-rf'\,dt\wedge\eta-(r/c)f'\,\eta\wedge dx$, $dF=0$ and $d{\star}F=0$, as polynomial identities in $f,f',f'',f^{(3)}$ over $\mathbb Q$ at $(c,r)=(1,1)$, $(2,3)$, $(\tfrac12,\tfrac57)$, $(3,\tfrac14)$. The curvature $F$ does not contain $a$. The holonomy around the circle is $\operatorname{Hol}_{S^1}(\mathcal A)=\exp(-2\pi a\,\Omega)=\cos(2\pi a)I-\sin(2\pi a)\Omega$, the gauge phase of \S5 at angle $2\pi a$; it depends on $a$ modulo $1$ and not on $f$. Curvature and holonomy are separate readings of one connection. The cited historical works are provenance, not certificates: the displayed witness is checked locally. It is one exact solution of the vacuum equations; it is not a field dynamics, and the entry \texttt{e\_qft\_dyn} is unchanged.
+
+\emph{Typed, not replayed.} The remaining content of the two forms keeps its stated status. The reconstruction of $\Lambda^2(\mathbb R^8)=\bigoplus_\ell W_\ell$ through the adapter, the completed compatibility transport and its refinement squares, the rigging-map quotient, and the conditional continuum-return theorem with retained curvature are not replayed here, and the ultraviolet adapter remains conditional on \texttt{e\_han\_hessian}.
+
+\subsection{Lean carriers, pinned and external}\label{app:lean}
+The finite local algebra of the Minimum Mechanics series 010a--010u is written in Lean~4~\cite{lean4} with core libraries only, and is kept at commit \texttt{b9e939d514a63fb021592f79a316f70cbc70ed8a} of \texttt{Coppalini-Architecture/coppalini-architecture}~\cite{leanrepo}. The repository's workflow compiles the transitive import chain of \texttt{UniversalClosure010u} under Lean 4.33.0 and prints the axioms of twenty named theorems; that receipt is source-reported, and this reader neither replays it nor reproduces an axiom listing. The fourteen cited files are listed in \texttt{lean/PIN.txt} with their SHA-256 values, which agree with the repository ledger at the pin; the sources contain no \texttt{sorry}, \texttt{axiom}, \texttt{native\_decide} or \texttt{\#eval} outside comments. The register is unchanged: its closed entries are certified by lines of \texttt{check.py}, and a Lean theorem is a neighbor of an entry, not a certificate of it.
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}p{0.17\textwidth}XX@{}}
+\toprule
+\textbf{Source} & \textbf{Lean proves, finite} & \textbf{Neighbor and boundary}\\
+\midrule
+010u & For an arbitrary declared jurisdiction: an admitted continuation carries its typing, owning constraint, survival and zero drop, addition and inflation; an \texttt{Enough} reader returns a unique value and a collision refuses unsourced reconstruction; a finite Boolean witness inhabits the statement. & The typed-entry and unique-certificate grammar of the audit (E2--E3) has this shape. The Lean statement is not a proof that the Python audit is sound, and it is not a physical theory.\\
+010c, 010p & Pointwise normal--normal algebra of ADM gravity~\cite{adm} in an orthonormal coframe with jets, and its covariant local reader. & $d_{\rm ein}$. The variation of the Einstein--Hilbert action~\cite{hilbert,einstein}, its boundary term and integration by parts on a smooth manifold are not encoded; the placement stays.\\
+010h--010j & Palatini~\cite{palatini} connection carrier and the flat and curved Einstein--Hilbert derivative algebra. & $d_{\rm ein}$. Algebra on jets; no manifold, no field equation.\\
+010o & Six-bracket functional ledger, conditional on a supplied \texttt{SmoothCompletion} with seven named fields. & $d_{\rm ein}$, $d_{\rm dyn}$. The $C^\infty$ Einstein--Maxwell--ADM realization is a named open in the source and remains the burden of \texttt{e\_einstein}.\\
+010a, 010b, 010s & Dirac chart~\cite{dirac}, Maxwell bridge and field attachment, finite and local. & $d_{\rm gauge}$ and \texttt{e\_hodge\_maxwell}, whose certificate remains in \texttt{check.py}. No field dynamics; \texttt{e\_qft\_dyn} is unchanged.\\
+010q, 010r & A rational spectral-gap predicate, with a constant profile gapped and an accumulating profile not; the refusal is logical independence. & \texttt{e\_qft\_dyn}. The operator model of 010r is documented in the source and is not proved in Lean.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{thebibliography}{99}\small
+\bibitem{han} M.~Han, Ultraviolet fixed point in covariant loop quantum gravity, \emph{Phys.\ Rev.\ D} \textbf{114}, 044040 (2026), doi:10.1103/d8s7-jqfl, arXiv:2602.18665.
+\bibitem{bruno} M.~Bruno, E.~Colafranceschi, F.~M.~Mele and C.~Rovelli, Structure of the continuum limit of spin foams, \emph{Phys.\ Rev.\ D} \textbf{114}, 066005 (2026), doi:10.1103/7493-9nb7, arXiv:2603.16999.
+\bibitem{weinberg} S.~Weinberg, \emph{Dreams of a Final Theory}, Pantheon, 1992.
+\bibitem{lp} R.~B.~Laughlin and D.~Pines, The Theory of Everything, \emph{Proc.\ Natl.\ Acad.\ Sci.\ USA} \textbf{97} (2000) 28--31, doi:10.1073/pnas.97.1.28.
+\bibitem{sylvester} J.~J.~Sylvester, ``A Demonstration of the Theorem That Every Homogeneous Quadratic Polynomial Is Reducible by Real Orthogonal Substitutions to the Form of a Sum of Positive and Negative Squares,'' \emph{Philosophical Magazine}, ser.~4, \textbf{4} (1852), 138--142.
+\bibitem{ashtekar-lewandowski} A.~Ashtekar and J.~Lewandowski, ``Projective techniques and functional integration for gauge theories,'' \emph{J.\ Math.\ Phys.} \textbf{36} (1995), 2170--2191, doi:10.1063/1.531037.
+\bibitem{baez} J.~C.~Baez, ``Spin network states in gauge theory,'' \emph{Adv.\ Math.} \textbf{117} (1996), 253--272, doi:10.1006/aima.1996.0012.
+\bibitem{newton} I.~Newton, \emph{Philosophi\ae{} Naturalis Principia Mathematica}, Jussu Societatis Regiae ac Typis Josephi Streater, London, 1687.
+\bibitem{euler3} L.~Euler, ``De motu rectilineo trium corporum se mutuo attrahentium,'' \emph{Novi Commentarii Academiae Scientiarum Imperialis Petropolitanae} \textbf{11} (1767), 144--151 (Enestr\"om E327).
+\bibitem{hadamard} J.~Hadamard, ``Sur l'it\'eration et les solutions asymptotiques des \'equations diff\'erentielles,'' \emph{Bull.\ Soc.\ Math.\ France} \textbf{29} (1901), 224--228.
+\bibitem{perron} O.~Perron, ``\"Uber Stabilit\"at und asymptotisches Verhalten der Integrale von Differentialgleichungssystemen,'' \emph{Math.\ Z.} \textbf{29} (1929), 129--160, doi:10.1007/BF01180524.
+\bibitem{koenigs} G.~Koenigs, ``Recherches sur les int\'egrales de certaines \'equations fonctionnelles,'' \emph{Ann.\ Sci.\ \'Ecole Norm.\ Sup.}, 3e s\'erie, \textbf{1} (1884), 3--41, doi:10.24033/asens.247.
+\bibitem{devaney} R.~L.~Devaney, ``Reversible diffeomorphisms and flows,'' \emph{Trans.\ Amer.\ Math.\ Soc.} \textbf{218} (1976), 89--113, doi:10.1090/S0002-9947-1976-0402815-3.
+\bibitem{birkhoff} G.~D.~Birkhoff, \emph{Dynamical Systems}, American Mathematical Society Colloquium Publications, vol.~9, 1927, doi:10.1090/coll/009.
+\bibitem{deprit} A.~Deprit, ``Canonical transformations depending on a small parameter,'' \emph{Celestial Mech.} \textbf{1} (1969), 12--30, doi:10.1007/BF01230629.
+\bibitem{jacobi} C.~G.~J.~Jacobi, ``Sur l'\'elimination des n\oe uds dans le probl\`eme des trois corps,'' \emph{J.\ Reine Angew.\ Math.} \textbf{26} (1843), 115--131, doi:10.1515/crll.1843.26.115.
+\bibitem{eulerlagrange} L.~Euler, \emph{Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes}, Lausanne and Geneva, 1744.
+\bibitem{lagrange} J.-L.~Lagrange, \emph{M\'ecanique analytique}, Veuve Desaint, Paris, 1788.
+\bibitem{hodge} W.~V.~D.~Hodge, \emph{The Theory and Applications of Harmonic Integrals}, Cambridge University Press, 1941.
+\bibitem{maxwell} J.~C.~Maxwell, ``A Dynamical Theory of the Electromagnetic Field,'' \emph{Philosophical Transactions of the Royal Society of London} \textbf{155} (1865), 459--512, doi:10.1098/rstl.1865.0008.
+\bibitem{noether} E.~Noether, ``Invariante Variationsprobleme,'' \emph{Nachr.\ Ges.\ Wiss.\ G\"ottingen, Math.-phys.\ Kl.} (1918), 235--257.
+\bibitem{einstein} A.~Einstein, ``Die Grundlage der allgemeinen Relativit\"atstheorie,'' \emph{Ann.\ Phys.} (4) \textbf{49} (1916), 769--822.
+\bibitem{lucas} \'E.~Lucas, ``Th\'eorie des fonctions num\'eriques simplement p\'eriodiques,'' \emph{Amer.\ J.\ Math.} \textbf{1} (1878), 184--240, 289--321.
+\bibitem{fibonacci} Leonardo Pisano (Fibonacci), \emph{Liber abaci}, 1202.
+\bibitem{gauss} C.~F.~Gauss, \emph{Disquisitiones arithmeticae}, Fleischer, Leipzig, 1801.
+\bibitem{lean4} L.~de Moura and S.~Ullrich, ``The Lean 4 theorem prover and programming language,'' in \emph{Automated Deduction -- CADE 28}, LNCS \textbf{12699}, Springer, 2021, 625--635, doi:10.1007/978-3-030-79876-5\_37.
+\bibitem{leanrepo} Coppalini Architecture, \emph{Minimum Mechanics 010a--010u, Lean sources}, \texttt{github.com/Coppalini-Architecture/coppalini-architecture}, commit \texttt{b9e939d514a63fb021592f79a316f70cbc70ed8a}, proofs directory; inventory at \texttt{eulershiddenl.ink/proofs/minimum-mechanics/}.
+\bibitem{adm} R.~Arnowitt, S.~Deser and C.~W.~Misner, ``The dynamics of general relativity,'' in L.~Witten (ed.), \emph{Gravitation: An Introduction to Current Research}, Wiley, New York, 1962, 227--265.
+\bibitem{hilbert} D.~Hilbert, ``Die Grundlagen der Physik (Erste Mitteilung),'' \emph{Nachr.\ Ges.\ Wiss.\ G\"ottingen, Math.-phys.\ Kl.} (1915), 395--407.
+\bibitem{palatini} A.~Palatini, ``Deduzione invariantiva delle equazioni gravitazionali dal principio di Hamilton,'' \emph{Rend.\ Circ.\ Mat.\ Palermo} \textbf{43} (1919), 203--212.
+\bibitem{dirac} P.~A.~M.~Dirac, \emph{Lectures on Quantum Mechanics}, Belfer Graduate School of Science, Yeshiva University, New York, 1964.
+\end{thebibliography}
+\end{document}

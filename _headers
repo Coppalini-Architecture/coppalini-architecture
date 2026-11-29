@@ -75,3 +75,18 @@
   Content-Type: application/gzip
   Content-Encoding: identity
   Cache-Control: public, max-age=31536000, immutable
+
+# Theory of Everything v9: the paper's extracted source, readers and transcripts
+# are served as plain text so each can be read or hashed without unpacking the tar.
+/papers/theory-of-everything/v9/extracted/*
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff
+/papers/theory-of-everything/v9/extracted/receipt/*
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff
+/papers/theory-of-everything/v9/extracted/lean/*
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff
+/papers/theory-of-everything/v9/SHA256SUMS
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff

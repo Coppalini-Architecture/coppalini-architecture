@@ -16,19 +16,67 @@ Each entry below is a discovery annotation. The linked pages and their cited rec
 ## Start here
 
 <!-- topology:home -->
-### Gravity & Electromagnetism Field Map
+### The Theory of Everything and its Lean proof chain
 
 URL: https://eulershiddenl.ink/
 
-Summary: The public field result is presented first: Π → (g, F_sol) → F_em, with its regular branch, finite checks, source paths, certified regular G,C-to-Suture segment, and separately scoped whole-root/observable tail kept distinct.
+Summary: The home page leads with the Theory of Everything v9 (Closed and Complete hold over the stated jurisdiction; Derived is false), points to the Lean proof chain and the verification route, and keeps orientation, proof records, library, readers and archive visible around it.
 
-Formal basis: [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/) · [Smooth Completion](https://eulershiddenl.ink/proofs/smooth-completion/) · [Proof Atlas field mechanics](https://eulershiddenl.ink/proofs/minimum-mechanics/#field-mechanics)
+Formal basis: [The Theory of Everything v9](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
 Source record: [Current closure status](https://eulershiddenl.ink/research/closure-status-v0.1.json)
 
 Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
 
-Boundary: The finite Int / prime-word address layer has a Rat scalar floor; the regular G,C-to-Suture segment is certified. Whole-root action/flow and observable transport remain separately scoped. The archival TT carrier and local reader are reported closed, while its fixed-packet finite-helicity overlap remains unevaluated.
+Boundary: The register's verdict is the paper's own and is stated for its jurisdiction only; five demands are declared placements and no native physical theory is derived from the root. The Lean release does not claim the physics target; independent kernel replay and a root-usage report remain open.
+
+<!-- topology:capstone -->
+### The Theory of Everything, v9
+
+URL: https://eulershiddenl.ink/theory-of-everything/
+
+Summary: The page states Closed and Complete as holding and Derived as false over the stated jurisdiction, lists the register counts, gives five-command verification of the paper and its readers, bridges to the Lean checker release, and lists the placed and open items.
+
+Formal basis: [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) · [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/)
+
+Source record: [Paper PDF](https://eulershiddenl.ink/papers/theory-of-everything/v9/the_theory_of_everything_v9.pdf) · [Handle and audit dispositions](https://eulershiddenl.ink/proofs/checker/HANDLE.md)
+
+Check / record: [Paper hash manifest](https://eulershiddenl.ink/papers/theory-of-everything/v9/SHA256SUMS) · [Proofs & Verification](https://eulershiddenl.ink/verify)
+
+Boundary: Complete does not say a placed demand is met; Derived is false. The Lean carriers place no entry on the register's ladder, and the 011 chain is not cited by the paper. Independent kernel replay and a root-usage report remain open.
+
+<!-- topology:lean-checker -->
+### Lean Checker Release v9
+
+URL: https://eulershiddenl.ink/proofs/checker/START_HERE.html
+
+Summary: The entry page lists every artifact and source URL with its SHA-256, so a checker can read statements and verify receipt consistency without GitHub traversal or a Lean installation.
+
+Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [Proofs & Verification](https://eulershiddenl.ink/verify)
+
+Boundary: The release certifies the finite and conditional statements named in its claims ledger at the stated carriers; it constructs no SmoothCompletion, physical state space, matter selector, empirical result, or global extension.
+
+<!-- topology:verify -->
+### Proofs & Verification
+
+URL: https://eulershiddenl.ink/verify
+
+Summary: Verification routes readers to Lean source, compiler receipts, finite check materials, and an explicitly scoped external-record reader.
+
+Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [External Formalization Reader](https://eulershiddenl.ink/external-formalization/)
+
+Boundary: Reported checks and runnable finite verifiers establish only their named carrier and scope; the current closure record separates certified regular segments from the retained whole-root and observable tail.
+
+<!-- topology:library -->
+### Research Library
+
+URL: https://eulershiddenl.ink/library
+
+Summary: The library is the public reading index for selected sources and published work, retaining the historical catalog while linking active source paths.
+
+Formal basis: [Publication Records](https://eulershiddenl.ink/publication-records) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
+
+Boundary: Library inclusion is a reading and source index, not a replacement for a work’s own result, version, or verification record.
 
 <!-- topology:metric-minimum -->
 ### Metric Minimum
@@ -57,28 +105,6 @@ Source record: [C∞ field record](https://eulershiddenl.ink/research/smooth-com
 Check / record: [C∞ field-record checker](https://eulershiddenl.ink/verification/smooth-completion-cinf-v0.1/check_smooth_completion_cinf_record.py)
 
 Boundary: The Lean theorem remains conditional on the named SmoothCompletion roles. The finite prime/address layer and certified regular G,C-to-Suture segment are separate from the retained whole-root/observable tail.
-
-<!-- topology:verify -->
-### Proofs & Verification
-
-URL: https://eulershiddenl.ink/verify
-
-Summary: Verification routes readers to Lean source, compiler receipts, finite check materials, and an explicitly scoped external-record reader.
-
-Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [External Formalization Reader](https://eulershiddenl.ink/external-formalization/)
-
-Boundary: Reported checks and runnable finite verifiers establish only their named carrier and scope; the current closure record separates certified regular segments from the retained whole-root and observable tail.
-
-<!-- topology:library -->
-### Research Library
-
-URL: https://eulershiddenl.ink/library
-
-Summary: The library is the public reading index for selected sources and published work, retaining the historical catalog while linking active source paths.
-
-Formal basis: [Publication Records](https://eulershiddenl.ink/publication-records) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
-
-Boundary: Library inclusion is a reading and source index, not a replacement for a work’s own result, version, or verification record.
 
 ## Scope, source, and reference
 
@@ -114,17 +140,6 @@ Summary: The Proof Atlas identifies Lean source modules, reported compiler evide
 Formal basis: [Proofs & Verification](https://eulershiddenl.ink/verify) · [Field Closure on T³](https://eulershiddenl.ink/proofs/smooth-completion/)
 
 Boundary: The atlas preserves source-reported status: 010o remains conditional, while the finite prime/address scalar floor and certified regular G,C-to-Suture segment are separately pinned from the retained whole-root/observable tail.
-
-<!-- topology:lean-checker -->
-### Lean Checker Release v9
-
-URL: https://eulershiddenl.ink/proofs/checker/START_HERE.html
-
-Summary: The entry page lists every artifact and source URL with its SHA-256, so a checker can read statements and verify receipt consistency without GitHub traversal or a Lean installation.
-
-Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [Proofs & Verification](https://eulershiddenl.ink/verify)
-
-Boundary: The release certifies the finite and conditional statements named in its claims ledger at the stated carriers; it constructs no SmoothCompletion, physical state space, matter selector, empirical result, or global extension.
 
 <!-- topology:lean-checker-statements -->
 ### Lean Checker Claims and Statements

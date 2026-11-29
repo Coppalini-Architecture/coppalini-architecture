@@ -17,14 +17,15 @@ import zipfile
 
 ROOT = Path(".")
 STAGE_SENTINEL = ".coppalini-public-stage"
-CURRENT = ("index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
+CURRENT = ("index.html","theory-of-everything/index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
            "architecture.html","architecture/index.html","formalism.html",
            "language-mechanics.html","external-formalization/index.html",
            "archive/index.html","proofs/minimum-mechanics/index.html",
            "proofs/smooth-completion/index.html","formal-correspondence/index.html","moonlight/index.html",
            "moonlight/manual/index.html","moonlight/dome/index.html","moonlight/receipts/index.html",
            "papers/symmetric-minimum/index.html","development/index.html")
-HISTORY = ("archive/r58-home.html","archive/r58-library.html",
+HISTORY = ("archive/r59-home.html","archive/r59-library.html",
+           "archive/r58-home.html","archive/r58-library.html",
            "archive/r58-verify.html","archive/r58-constructions.html",
            "archive/r58-basis.html")
 REQUIRED_PAPERS = (
@@ -58,25 +59,42 @@ CIVIC_NOTICE_MARKERS = (
  "1 + 1 = 2",
  "Keep 4. Turn 2. Fold 1. Return 0.",
 )
-# Homepage contract: lead with the source field map, then preserve each proof
-# record and named boundary at its own carrier and conditions.
+# Homepage contract: lead with the capstone paper and its Lean proof chain, state
+# the register verdict at the paper's own weight, and keep the supporting
+# structures and the archive visible around it.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
- "Coppalini Architecture | Gravity &amp; Electromagnetism Field Map",
- "Gravity and electromagnetism from one geometric field.",
- "Π → (g,F<sub>sol</sub>) → F<sub>em</sub>",
- "On the Maxwell regular branch",
- "rank D𝒮<sub>Π</sub>=16",
- "b(g,F)&lt;|χ|",
- "Local Einstein–Maxwell reduction",
- "140 finite identities and 33 negative controls",
- "real <code>C∞</code> Einstein–Maxwell field construction on compact boundaryless <code>𝕋³</code>",
- "Given a <code>SmoothCompletion</code> with those seven named roles, Lean proves the six canonical brackets.",
- "finite <code>Int</code> / prime-word address layer",
- "regular <code>G,C</code>-to-Suture metric/flux and Euler-reduction segment is certified",
- "fixed-packet finite-helicity overlap remains unevaluated",
- 'href="/research/closure-status-v0.1.md">Read the current closure status.</a>',
- "Proof in order of force",
-    "Read the result first; then follow its named source, carrier, condition, and check.",
+ "Coppalini Architecture | The Theory of Everything and its Lean proof chain",
+ "The Theory of Everything, and the proof beside it.",
+ "Closed and Complete hold. Derived is false.",
+ "No native physical theory is obtained from the root",
+ "Read the claim, then follow it to the register, the readers and the Lean chain",
+ 'href="/papers/theory-of-everything/v9/the_theory_of_everything_v9.pdf"',
+ 'href="/proofs/checker/START_HERE.html"',
+ 'href="/theory-of-everything/#verify"',
+ 'href="/theory-of-everything/"',
+ 'href="/archive/"',
+ 'href="/notice/"',
+ 'href="/library"',
+ "<strong>72</strong><span>Lean sources</span>",
+ "<strong>20</strong><span>typed claims</span>",
+ "<strong>89 + 9</strong><span>reader checks, no failures</span>",
+ 'href="/research/closure-status-v0.1.md">Read the current closure status</a>',
+ "it is not an entry of the register above",
+)
+CAPSTONE_DIR = "papers/theory-of-everything/v9"
+CAPSTONE_PDF_SHA256 = "50d498f41807d868949bc526995f4160f37f31cf6c4df770a558d7e8bbbfafc8"
+CAPSTONE_TAR_SHA256 = "b3e5c07d687106e9981a6d0ae096ea8dccbe63137ada53c646e9ddfdbadd90d4"
+CAPSTONE_PAGE_MARKERS = (
+ "Closed and Complete over J₀. Derived is false.",
+ "<strong>22</strong><span>register entries</span>",
+ "<strong>8</strong><span>non-closed entries, each with burden and falsifier</span>",
+ "no public reuse license is asserted",
+ "b9e939d514a63fb021592f79a316f70cbc70ed8a",
+ "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+ "Independent kernel replay",
+ 'href="/proofs/checker/HANDLE.md"',
+ 'href="/proofs/checker/EXTERNAL_AUDIT_2026-11-29.md"',
+ 'href="/proofs/checker/START_HERE.html"',
 )
 SMOOTH_COMPLETION_RECORD = "research/smooth-completion-cinf-t3-v0.1.json"
 SMOOTH_COMPLETION_PREMISES = (
@@ -211,6 +229,81 @@ def symmetric_minimum_release(errors):
                     errors.append("Symmetric Minimum bundle artifact mismatch: " + name)
     except zipfile.BadZipFile:
         errors.append("Symmetric Minimum source bundle is not a readable ZIP")
+
+def capstone_release(errors):
+    """Paper files, their unpacked copies, the A.12 pin table and the capstone page."""
+    import tarfile
+    base = ROOT / CAPSTONE_DIR
+    pdf, tar, sums = base / "the_theory_of_everything_v9.pdf", base / "the_theory_of_everything_v9.tar", base / "SHA256SUMS"
+    for artifact, expected in ((pdf, CAPSTONE_PDF_SHA256), (tar, CAPSTONE_TAR_SHA256)):
+        if not artifact.is_file():
+            errors.append("capstone artifact missing: " + artifact.name)
+        elif sha256(artifact) != expected:
+            errors.append("capstone artifact hash mismatch: " + artifact.name)
+    if not sums.is_file():
+        errors.append("capstone SHA256SUMS missing")
+        return
+    listed = dict((n.strip(), d) for d, n in (l.split(maxsplit=1) for l in sums.read_text(encoding="utf-8").splitlines() if l.strip()))
+    if listed != {pdf.name: CAPSTONE_PDF_SHA256, tar.name: CAPSTONE_TAR_SHA256}:
+        errors.append("capstone SHA256SUMS does not list exactly the PDF and tar at their pinned hashes")
+    if not tar.is_file() or not pdf.is_file():
+        return
+    inner_pdf = None
+    with tarfile.open(tar) as archive:
+        members = {m.name: archive.extractfile(m).read() for m in archive.getmembers() if m.isfile()}
+    for name, data in members.items():
+        relative = name.split("/", 1)[1] if "/" in name else name
+        if relative == "the_theory_of_everything.pdf":
+            inner_pdf = data
+            continue
+        served = base / "extracted" / ("INNER_SHA256SUMS" if relative == "SHA256SUMS" else relative)
+        if not served.is_file():
+            errors.append("capstone extracted file missing: " + relative)
+        elif served.read_bytes() != data:
+            errors.append("capstone extracted file differs from the tar: " + relative)
+    if inner_pdf is None or inner_pdf != pdf.read_bytes():
+        errors.append("capstone PDF is not byte-identical to the PDF inside the tar")
+    inner_sums = base / "extracted/INNER_SHA256SUMS"
+    if inner_sums.is_file():
+        for line in inner_sums.read_text(encoding="utf-8").splitlines():
+            digest, name = line.split(maxsplit=1)
+            name = name.strip()
+            target = pdf if name.endswith(".pdf") else base / "extracted" / name
+            if not target.is_file() or sha256(target) != digest:
+                errors.append("capstone inner manifest mismatch: " + name)
+    pin = base / "extracted/lean/PIN.txt"
+    pinned = []
+    if pin.is_file():
+        for line in pin.read_text(encoding="utf-8").splitlines():
+            m = re.fullmatch(r"([0-9a-f]{64})  proofs/(\S+\.lean)", line)
+            if m:
+                pinned.append((m.group(2), m.group(1)))
+    if len(pinned) != 14:
+        errors.append("capstone Lean pin does not list 14 files")
+    page = (ROOT / "theory-of-everything/index.html").read_text(encoding="utf-8")
+    for name, digest in pinned:
+        served = ROOT / "proofs/checker/sources" / name
+        if not served.is_file() or sha256(served) != digest:
+            errors.append("capstone Lean pin file differs in the checker release: " + name)
+        if digest not in page or "/proofs/checker/sources/" + name not in page:
+            errors.append("capstone page missing pin row: " + name)
+    for marker in CAPSTONE_PAGE_MARKERS:
+        if marker not in page:
+            errors.append("capstone page missing marker: " + marker)
+    for digest in (CAPSTONE_PDF_SHA256, CAPSTONE_TAR_SHA256):
+        if digest not in page:
+            errors.append("capstone page missing paper hash " + digest)
+    for overclaim in ("Derived holds", "is Derived.", "proves the theory", "open license", "CC BY", "MIT License"):
+        if overclaim in page:
+            errors.append("capstone page carries an overclaim or license marker: " + overclaim)
+    home = (ROOT / "index.html").read_text(encoding="utf-8")
+    for needle in ("Derived is false",):
+        if needle not in home or needle not in page:
+            errors.append("verdict wording missing from home or capstone page: " + needle)
+    headers = (ROOT / "_headers").read_text(encoding="utf-8")
+    for route in ("/papers/theory-of-everything/v9/extracted/*", "/papers/theory-of-everything/v9/SHA256SUMS"):
+        if route + "\n  Content-Type: text/plain" not in headers:
+            errors.append("capstone plain-text header missing: " + route)
 
 def smooth_completion_receipt(errors):
     path = ROOT / SMOOTH_COMPLETION_RECORD
@@ -590,6 +683,7 @@ def verify():
         if stale in landing:
             errors.append("landing page retains superseded process-first marker: "+stale)
     symmetric_minimum_release(errors)
+    capstone_release(errors)
     smooth_completion_receipt(errors)
     closure_status_receipt(errors)
     current_status_copy(errors)
@@ -623,17 +717,6 @@ def verify():
     if "<iframe" in home: errors.append("homepage should not auto-start a heavy field engine")
     if "Mathematics and physics papers by Anthony Vito Coppa" in home:
         errors.append("homepage retains withdrawn author-credit copy")
-    for marker in (
-        'href="/papers/symmetric-minimum/">Field result and source edition.</a>',
-        'href="/proofs/smooth-completion/">Classical Einstein–Maxwell record.</a>',
-        'href="/proofs/minimum-mechanics/#field-mechanics">Canonical theorem and premises.</a>',
-        'href="/verify#scope">Finite checks and verification record.</a>',
-        'href="/formal-correspondence/">External correspondence ledger.</a>',
-        'href="/papers/suture-field/05a_suture_field_dynamics.pdf">Read the regular-branch dynamics</a>',
-        'href="/papers/symmetric-minimum/#open-ledger">Read the remaining source ledger</a>',
-    ):
-        if marker not in home:
-            errors.append("homepage missing result/proof entrance: " + marker)
     if 'class="notice-feature"' in home:
         errors.append("homepage retains Notice feature")
     if "Field Investigations</title>" in home:
@@ -710,9 +793,10 @@ def verify():
     for page in CURRENT:
         if page.startswith("archive/"): continue
         if page=="proofs/minimum-mechanics/index.html": continue
-        if "proofs/minimum-mechanics" not in (ROOT/page).read_text():
-            errors.append(page+": missing proof atlas route")
-    for page in ("archive/r58-home.html","archive/r58-library.html","archive/r58-verify.html",
+        body=(ROOT/page).read_text()
+        if "proofs/minimum-mechanics" not in body and "proofs/checker/" not in body:
+            errors.append(page+": missing proof route (atlas or Lean checker)")
+    for page in ("archive/r59-home.html","archive/r59-library.html","archive/r58-home.html","archive/r58-library.html","archive/r58-verify.html",
                  "archive/r58-constructions.html","archive/r58-basis.html"):
         if "<base href=\"/\">" not in (ROOT/page).read_text():
             errors.append(page+": missing archival base correction")

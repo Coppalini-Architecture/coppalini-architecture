@@ -21,11 +21,21 @@
   ],
   "records": [
     {
+      "id": "capstone-theory-of-everything",
+      "area": "locked",
+      "route": "/theory-of-everything/",
+      "source_records": [
+        "/papers/theory-of-everything/v9/the_theory_of_everything_v9.pdf",
+        "/papers/theory-of-everything/v9/SHA256SUMS",
+        "/proofs/checker/HANDLE.md",
+        "/proofs/checker/START_HERE.html"
+      ]
+    },
+    {
       "id": "field-result",
       "area": "locked",
-      "route": "/",
+      "route": "/papers/symmetric-minimum/",
       "source_records": [
-        "/papers/symmetric-minimum/",
         "/proofs/smooth-completion/",
         "/proofs/minimum-mechanics/#field-mechanics",
         "/verify#scope"
@@ -68,6 +78,14 @@
       "route": "/archive/",
       "source_records": [
         "/archive/index.html"
+      ]
+    },
+    {
+      "id": "r59-archived-surfaces",
+      "area": "archive",
+      "route": "/archive/r59-home.html",
+      "source_records": [
+        "/archive/r59-library.html"
       ]
     }
   ]
