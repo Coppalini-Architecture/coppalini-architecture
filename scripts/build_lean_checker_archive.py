@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import tarfile
@@ -55,6 +56,7 @@ def write_statements(stage: Path) -> None:
     )
     result = subprocess.run(
         ["lake", "env", "lean", "--root=.", str(source)], cwd=ROOT,
+        env={**os.environ, "LEAN_PATH": "build:proofs"},
         capture_output=True, text=True, check=False,
     )
     if result.returncode:
