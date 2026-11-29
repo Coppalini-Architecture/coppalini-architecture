@@ -5,6 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 This is a result-first, source-indexed public reader. It distinguishes exact finite identities, field constructions, conditional formal theorems, local checks, and stated open adapters rather than collapsing them into one claim.
 Each entry below is a discovery annotation. The linked pages and their cited records remain the authority for mathematical statements, pins, DOIs, statuses, and scope.
+Summary at stated weight: the capstone register is Closed and Complete over its five requirements, and Derived is false. General relativity, gauge theory and quantum theory are not obtained from the root; they stay placed in their native theories. A stranger can check a deterministic reader (89 PASS, no FAIL; 14 mutations that each change the verdict), 72 Lean 4.33.0 sources proving 20 typed claims from stated hypotheses with only the three standard Lean axioms in the reports, a replay by Lean’s own kernel in clean CI, and a SHA-256 hash for every file. Open and listed with their burdens: eight register entries and 31 root-to-physics offices. The author is independent and the work has not been peer reviewed; none of the checks depends on the author.
 
 ## Scope
 

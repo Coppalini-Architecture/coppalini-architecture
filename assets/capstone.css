@@ -81,3 +81,13 @@
 .r60 .home-lab-cta-note { display:block; margin:.7rem 0 0; color:#b8c4c0; font:.72rem/1.5 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.02em; }
 @media (max-width:48rem) { .r60 .home-lab-cta { display:flex; justify-content:space-between; width:100%; box-sizing:border-box; box-shadow:none; } .r60 .home-lab-cta:hover { box-shadow:none; } }
 @media (prefers-reduced-motion:reduce) { .r60 .home-lab-landing iframe, .r60 .home-lab-cta, .r60 .home-lab-cta-arrow { transition:none; } .r60 .home-lab-cta:hover { transform:none; } }
+
+/* Homepage: "Why it is worth the hour" */
+.r60 .home-why .home-why-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; margin:1.4rem 0 0; background:var(--r59-rule,#d8d0c0); border:1px solid var(--r59-rule,#d8d0c0); }
+.r60 .home-why .home-why-grid article { display:flex; flex-direction:column; gap:.55rem; padding:1.15rem 1.1rem 1.2rem; background:var(--paper,#f7f3eb); }
+.r60 .home-why .home-why-grid h3 { margin:0; font-size:1.08rem; line-height:1.3; }
+.r60 .home-why .home-why-grid p { margin:0; font-size:.88rem; line-height:1.62; }
+.r60 .home-why .home-why-grid a { margin-top:auto; padding-top:.4rem; font-weight:700; font-size:.82rem; text-underline-offset:.2em; }
+.r60 .home-why .home-why-note { max-width:46rem; margin:1.4rem 0 0; font-size:1rem; line-height:1.65; }
+@media (max-width:70rem) { .r60 .home-why .home-why-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:39rem) { .r60 .home-why .home-why-grid { grid-template-columns:1fr; } }
