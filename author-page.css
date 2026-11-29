@@ -54,3 +54,7 @@
   .about-hero { grid-template-columns: 1fr; }
   .about-portrait-frame { max-width: 12rem; }
 }
+
+.about-name code { overflow-wrap: anywhere; }
+.about-name .about-name-file { font-size: .95em; }
+.about-name p { margin: 0 0 .95rem; }
