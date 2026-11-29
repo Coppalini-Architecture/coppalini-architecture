@@ -1,0 +1,69 @@
+{
+  "schema": "coppalini/lean-claims-ledger/v0.1",
+  "purpose": "Claim-level scope ledger for the pinned 010/011 Lean checker.",
+  "claims": [
+    {
+      "id": "root-finite-carrier",
+      "theorem": "RootFieldLift011a.finiteSeed_carries_root",
+      "origin_tags": ["rootDerived"],
+      "premises": ["declared 2x2 root carrier"],
+      "derived_outputs": ["finite field carrier carries the declared root"],
+      "coverage": "finite carrier",
+      "does_not_claim": "a smooth field lift, action selection, or empirical instantiation"
+    },
+    {
+      "id": "s02-local-regular-branch",
+      "theorem": "SutureS02Unconditional011e.s02_regular_branch_open_of_completion",
+      "origin_tags": ["rootDerived", "imported", "conditional"],
+      "premises": ["SmoothCompletion", "finite LDU transport certificate"],
+      "derived_outputs": ["an open regular branch containing Pi_star"],
+      "coverage": "local regular branch",
+      "does_not_claim": "the seven SmoothCompletion premises, a whole-root action, global spacetime coverage, or calibration"
+    },
+    {
+      "id": "s03-gauge-matter-trunk",
+      "theorem": "GaugeMatterTrunk011f.standard_model_trunk_exact",
+      "origin_tags": ["declared", "imported"],
+      "premises": ["declared SU(3) x SU(2) x U(1) package and parameter offices"],
+      "derived_outputs": ["finite dimension arithmetic and a typed trunk ledger"],
+      "coverage": "gauge/matter bookkeeping with massless-neutrino parameter scope" ,
+      "does_not_claim": "unique root selection of the Standard Model, generations, masses, couplings, or neutrino masses"
+    },
+    {
+      "id": "s04-spectral-boundary",
+      "theorem": "QuantumStateBoundary011g.gauss_algebra_does_not_select_gap",
+      "origin_tags": ["rootDerived", "declared"],
+      "premises": ["the finite spin-1 commutator carrier and two denominator profiles"],
+      "derived_outputs": ["the displayed finite commutator datum does not select a rational spectral-gap profile"],
+      "coverage": "finite algebraic spectral-profile audit",
+      "does_not_claim": "a Yang-Mills Hamiltonian, Hilbert space, four-dimensional quantum field theory, or a mass-gap result"
+    },
+    {
+      "id": "s05-observable-receipt",
+      "theorem": "ObservableExposure011h.pass_has_complete_external_record",
+      "origin_tags": ["declared", "empiricalInstantiation"],
+      "premises": ["a declared decision record, self-attested receipt fields, and in-tolerance relation"],
+      "derived_outputs": ["a PASS record is receipt-complete and within declared tolerance"],
+      "coverage": "formal decision-record grammar",
+      "does_not_claim": "that a measurement occurred, that tolerance was frozen before data, model binding, parameter independence, or empirical confirmation"
+    },
+    {
+      "id": "s06-global-ledger",
+      "theorem": "GlobalCoverage011i.global_coverage_ledger_exact",
+      "origin_tags": ["declared", "open"],
+      "premises": ["the explicit global-sector ledger"],
+      "derived_outputs": ["the ledger records one local regular branch and remaining global offices"],
+      "coverage": "typed global-coverage status ledger",
+      "does_not_claim": "global bundle construction, cosmological solution, singularity classification, or global physical coverage"
+    },
+    {
+      "id": "root-to-physics-manifest",
+      "theorem": "RootToPhysicsManifest011j.root_to_physics_statement_exact",
+      "origin_tags": ["rootDerived", "imported", "conditional", "declared", "open"],
+      "premises": ["the named S-01 through S-06 stage records"],
+      "derived_outputs": ["a composed statement that preserves remaining offices"],
+      "coverage": "dependency and provenance manifest",
+      "does_not_claim": "that every office is root-derived or that root-to-observable physical derivation is complete"
+    }
+  ]
+}

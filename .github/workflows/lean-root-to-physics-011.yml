@@ -61,16 +61,30 @@ jobs:
         shell: bash
         run: |
           printf 'import proofs.SutureActualMinor011c\n#print axioms RootFieldLift011a.finiteSeed_carries_root\n#print axioms RootFieldLift011a.finiteSeed_regular\n#print axioms RootFieldLift011a.compose_preserves_origins\n#print axioms RootFieldLift011a.imported_is_not_root_only\n#print axioms RootFieldLift011a.coefficientLedger_covers_declared_offices\n#print axioms SutureSignature011b.root_eta_matches_SF7\n#print axioms SutureSignature011b.pi0_has_left_inverse\n#print axioms SutureSignature011b.finite_flux_alternating\n#print axioms SutureSignature011b.finite_scaled_derivative_certificate\n#print axioms SutureSignature011b.finiteSignatureBinding_is_not_root_only\n#print axioms SmoothSuture011c.euclideanManifold_witness\n#print axioms SmoothSuture011c.rootCoframe_has_left_inverse\n#print axioms SmoothSuture011c.smoothSplitCoframe_witness\n#print axioms SmoothSuture011c.localMetric_coordinates\n#print axioms SmoothSuture011c.localFlux_coordinates\n#print axioms SmoothSuture011c.finiteInducedSignature_witness\n#print axioms SmoothSuture011c.localMetricAttachment_witness\n#print axioms SmoothSuture011c.localFluxAttachment_witness\n#print axioms SutureCovariance011c.rho_tau_pow_seven\n#print axioms SutureCovariance011c.rho_tau_preserves_eta\n#print axioms SutureCovariance011c.rho_tau_preserves_chat\n#print axioms SutureCovariance011c.mirror_preserves_eta\n#print axioms SutureCovariance011c.mirror_reverses_chat\n#print axioms SutureCovariance011c.mirror_conjugates_rho_tau\n#print axioms SutureCovariance011c.cyclicFourierCovariance_witness\n#print axioms SutureCovariance011c.mirrorFourierCovariance_witness\n#print axioms SutureRegular011c.regularMinor_determinant\n#print axioms SutureRegular011c.regularMinor_nonzero\n#print axioms SutureOpenBranch011c.certifiedMinor_real\n#print axioms SutureOpenBranch011c.piStar_regular\n#print axioms SutureOpenBranch011c.regularBranch_isOpen\n#print axioms SutureOpenBranch011c.smooth_regular_branch\n#print axioms SutureActualMinor011c.entry_continuous\n#print axioms SutureActualMinor011c.actualMinor_continuous\n#print axioms SutureActualMinor011c.actualMinor_open_regular_branch\n' > /tmp/011-axioms.lean
-          LEAN_PATH=build:proofs lake env lean --root=. /tmp/011-axioms.lean
+          LEAN_PATH=build:proofs lake env lean --root=. /tmp/011-axioms.lean > build/011-axioms-s01-s02.log
           sha256sum proofs/RootFieldLift011a.lean proofs/SutureSignature011b.lean proofs/SmoothSuture011c.lean proofs/SutureCovariance011c.lean proofs/SutureRegular011c.lean proofs/SutureOpenBranch011c.lean proofs/SutureActualMinor011c.lean proofs/011_ROOT_TO_PHYSICS_INDEX.md lakefile.lean lake-manifest.json lean-toolchain scripts/compile_lean_011.py scripts/verify_lean_011.py .github/workflows/lean-root-to-physics-011.yml
           git rev-parse HEAD
       - name: Report SD.5 transport and S-02 composition axioms
         shell: bash
         run: |
           printf 'import proofs.SutureS02Unconditional011e\n#print axioms SutureLDUWitness011c.lowerQ_mul_upperQ\n#print axioms SutureLDUWitness011c.lowerR_mul_upperR\n#print axioms SutureLDUWitness011c.lowerR_det\n#print axioms SutureLDUWitness011c.upperR_det\n#print axioms SutureLDUWitness011c.actualMinor_piStar_value\n#print axioms SutureLDUEntries011c.entries_identified\n#print axioms SutureLDUEntries011c.actualMinor_piStar_eq_368640\n#print axioms SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.sd5_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.s02_regular_branch_open_of_completion\n' > /tmp/011-sd5-axioms.lean
-          LEAN_PATH=build:proofs lake env lean --root=. /tmp/011-sd5-axioms.lean
+          LEAN_PATH=build:proofs lake env lean --root=. /tmp/011-sd5-axioms.lean > build/011-axioms-sd5.log
       - name: Report S-03 through S-06 and manifest axioms
         shell: bash
         run: |
           printf 'import proofs.RootToPhysicsManifest011j\n#print axioms GaugeMatterTrunk011f.standard_model_trunk_exact\n#print axioms GaugeMatterTrunk011f.root_and_trunk_provenance\n#print axioms GaugeMatterTrunk011f.trunk_is_not_root_only\n#print axioms QuantumStateBoundary011g.spectral_independence_exact\n#print axioms QuantumStateBoundary011g.gauss_algebra_does_not_select_gap\n#print axioms ObservableExposure011h.pass_has_complete_external_record\n#print axioms ObservableExposure011h.void_marks_incomplete_external_record\n#print axioms ObservableExposure011h.observable_exposure_exact\n#print axioms GlobalCoverage011i.global_coverage_ledger_exact\n#print axioms RootToPhysicsManifest011j.root_to_physics_statement_exact\n#print axioms RootToPhysicsManifest011j.manifest_retains_remaining_offices\n' > /tmp/011-root-to-physics-axioms.lean
-          LEAN_PATH=build:proofs lake env lean --root=. /tmp/011-root-to-physics-axioms.lean
+          LEAN_PATH=build:proofs lake env lean --root=. /tmp/011-root-to-physics-axioms.lean > build/011-axioms-s03-s06.log
+      - name: Generate machine axiom report and checker archive
+        shell: bash
+        run: |
+          LEAN_PATH=build:proofs lake env lean --root=. scripts/LeanAxiomReport011.lean
+          python3 scripts/build_lean_checker_archive.py \
+            --commit "$GITHUB_SHA" \
+            --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            --output build/checker-release
+      - name: Retain self-contained checker archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: coppalini-lean-checker-${{ github.sha }}
+          path: build/checker-release/
+          if-no-files-found: error
