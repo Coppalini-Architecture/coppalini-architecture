@@ -4,6 +4,8 @@
 **Selected edition:** v10, rev a (supersedes v9, rev c)
 **Path:** [`papers/theory-of-everything/v10/`](../papers/theory-of-everything/v10/)
 **v9 record:** <https://doi.org/10.5281/zenodo.24637232>
+**v10 Zenodo record:** <https://doi.org/10.5281/zenodo.24658632> (a new version of the v9 record; nine files, md5 shown by Zenodo matches the staged files)
+**All versions:** <https://doi.org/10.5281/zenodo.24637231>
 
 ## Artifacts
 

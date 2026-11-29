@@ -1,6 +1,6 @@
 # Coppalini Architecture
 
-**Capstone: [The Theory of Everything, v10](papers/theory-of-everything/v10/) (supersedes v9, <https://doi.org/10.5281/zenodo.24637232>) with its [Lean proof chain](https://eulershiddenl.ink/proofs/checker/START_HERE.html)** — paper, readers, Lean downloads and every hash on one page: <https://eulershiddenl.ink/theory-of-everything/>. Closed and Complete hold over the stated jurisdiction; Derived is false. Handle: [HANDLE.md](RELEASES/2026-11-29-theory-of-everything-v9-lean-presence/HANDLE.md).
+**Capstone: [The Theory of Everything, v10](papers/theory-of-everything/v10/) (Zenodo [10.5281/zenodo.24658632](https://doi.org/10.5281/zenodo.24658632); all versions [10.5281/zenodo.24637231](https://doi.org/10.5281/zenodo.24637231); supersedes v9, <https://doi.org/10.5281/zenodo.24637232>) with its [Lean proof chain](https://eulershiddenl.ink/proofs/checker/START_HERE.html)** — paper, readers, Lean downloads and every hash on one page: <https://eulershiddenl.ink/theory-of-everything/>. Closed and Complete hold over the stated jurisdiction; Derived is false. Handle: [HANDLE.md](RELEASES/2026-11-29-theory-of-everything-v9-lean-presence/HANDLE.md).
 
 **Earlier entrance: the [conversation proof normal form (through R²)](proofs/PROJECTIVE_MEMORY_RETURN_NORMAL_FORM.md)** — original light/time triple, unique projective mirror, memory/occurrence return, central lift, Zeno, and typed reader interfaces. [Exact Recognition Node](RECOGNITION_NODE.md) · [Lean verifier](proofs/ProjectiveReturn.lean).
 
