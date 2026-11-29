@@ -12,6 +12,7 @@ from pathlib import Path
 
 BASE = "https://eulershiddenl.ink/proofs/checker/"
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
+HANDLE_DOCS = ("HANDLE.md", "EXTERNAL_AUDIT_2026-11-29.md")
 SUPPORT = [
     "lakefile.lean", "lake-manifest.json", "lean-toolchain", "SHA256SUMS", "ALIASES.json",
     "scripts/compile_lean_011.py", "scripts/compile_lean_010u.py",
@@ -82,6 +83,8 @@ def main():
     ap.add_argument("--ci-run", required=True)
     ap.add_argument("--claims", default="tools/checker_claims_v9.json")
     ap.add_argument("--out", default="proofs/checker")
+    ap.add_argument("--handle-dir", default="tools/checker_handle_v9",
+                    help="directory holding HANDLE.md and the verbatim external audit, served beside the release")
     ap.add_argument("--ledger-only", action="store_true",
                     help="rewrite CHECKER_SHA256SUMS after tools/render_site_topology.py has rewritten page navigation")
     a = ap.parse_args()
@@ -175,6 +178,14 @@ def main():
     src_entries = [{"name": n, "url": BASE + "sources/" + n, "sha256": sha(b), "bytes": len(b), "role": role(n)} for n, b in sorted(lean.items())]
     sup_entries = [{"path": s, "url": BASE + "support/" + (s.replace("/", "__") if s != "SHA256SUMS" else "repo-SHA256SUMS.txt"),
                     "sha256": sha(files[s]), "bytes": len(files[s])} for s in SUPPORT]
+    hdir = Path(a.handle_dir)
+    handle_entries = {}
+    for hn in HANDLE_DOCS:
+        if not (hdir / hn).is_file():
+            fail(f"handle document missing: {hdir / hn}")
+        hb = (hdir / hn).read_bytes()
+        (out / hn).write_bytes(hb)
+        handle_entries[hn] = {"url": BASE + hn, "sha256": sha(hb), "bytes": len(hb)}
     lock = json.loads(files["lake-manifest.json"])
     mathlib = next(p for p in lock["packages"] if p["name"] == "mathlib")
     manifest = {
@@ -191,6 +202,7 @@ def main():
         "toolchain": files["lean-toolchain"].decode().strip(),
         "mathlib": {"rev": mathlib["rev"], "url": mathlib["url"]},
         "documents": {n: BASE + n for n in ("claims.json", "receipt.json", "statements.html", "ci-log.txt", "ci-run.json")},
+        "handle": handle_entries,
         "lean_sources": src_entries,
         "lean_source_count": len(src_entries),
         "closure_source_count": len(closure),
@@ -296,6 +308,7 @@ def render_start(m, r, cd):
     sup = "".join(f'<tr><td><a href="{e(s["url"])}">{e(s["path"])}</a></td><td><code>{s["sha256"]}</code></td></tr>' for s in m["support_files"])
     cl = "".join(f'<li><code>{e(c["id"])}</code> — {e(c["scope"])}</li>' for c in cd["claims"])
     bd = "".join(f"<li>{e(x)}</li>" for x in cd["global_does_not_claim"])
+    hd = "".join(f'<tr><td><a href="{e(v["url"])}">{e(k)}</a></td><td>{v["bytes"]}</td><td><code>{v["sha256"]}</code></td></tr>' for k, v in m["handle"].items())
     ci = r["ci"]
     return HEAD.format(title="Lean checker release v9", url=BASE + "START_HERE.html",
         desc="Direct entry to the 011 root-to-physics Lean checker release: bundle, archive, source URLs and hashes, claims ledger, and receipt for one commit.") + f"""
@@ -306,6 +319,7 @@ def render_start(m, r, cd):
       <p class="r59-note"><strong>Commit</strong> <code>{m["commit"]}</code> (repository <a href="{e(m["repository"])}">Coppalini-Architecture/coppalini-architecture</a>, branch <code>main</code>). The clean CI replay of this exact commit is recorded in <a href="receipt.json">receipt.json</a>: {e(ci["verifier"])}.</p>
     </div></section>
     <section><h2>Read in this order</h2><ol>
+      <li><a href="HANDLE.md">HANDLE.md</a> — one file: identifiers, direct download addresses for the whole Lean chain, verify commands, the bridge to the paper's Lean pin, and the disposition of the external audit (<a href="EXTERNAL_AUDIT_2026-11-29.md">carried verbatim</a>).</li>
       <li><a href="manifest.json">manifest.json</a> — every URL, byte count and SHA-256 below, plus the commit, toolchain and Mathlib pin.</li>
       <li><a href="claims.json">claims.json</a> and <a href="statements.html">statements.html</a> — {len(cd["claims"])} typed claims: theorem names, carriers, origin tags, hypotheses, scope, and what each does not claim.</li>
       <li><a href="receipt.json">receipt.json</a> — commit, archive and bundle hashes, tracked-file ledger, CI run, per-theorem axiom report, build environment, clean-checkout verdict.</li>
@@ -315,6 +329,7 @@ def render_start(m, r, cd):
       <tr><td><a href="{e(m["archive"]["url"])}">git archive tar.gz</a> (every tracked byte at the commit; commit id in the pax header)</td><td>{m["archive"]["bytes"]}</td><td><code>{m["archive"]["sha256"]}</code></td></tr>
       <tr><td><a href="ci-log.txt">ci-log.txt</a></td><td></td><td><code>{ci["log_sha256"]}</code></td></tr></tbody></table>
       <p>Archive check from a fresh extraction: <code>git init &amp;&amp; git add -Af &amp;&amp; python3 scripts/verify_archive.py</code>. Bundle check: <code>git clone &lt;bundle&gt; repo &amp;&amp; python3 repo/scripts/verify_archive.py</code>. Full replay: <code>python3 scripts/compile_lean_011.py</code> then <code>python3 scripts/verify_lean_011.py --log build/011-lean.log</code>.</p></section>
+    <section><h2>Handle documents</h2><table><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody>{hd}</tbody></table></section>
     <section><h2>What this release does not claim</h2><ul>{bd}</ul></section>
     <section><h2>Claims</h2><ul>{cl}</ul></section>
     <section><h2>Lean sources ({m["lean_source_count"]}; {m["closure_source_count"]} in the 011 closure)</h2>

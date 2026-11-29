@@ -34,6 +34,18 @@
     "ci-log.txt": "https://eulershiddenl.ink/proofs/checker/ci-log.txt",
     "ci-run.json": "https://eulershiddenl.ink/proofs/checker/ci-run.json"
   },
+  "handle": {
+    "HANDLE.md": {
+      "url": "https://eulershiddenl.ink/proofs/checker/HANDLE.md",
+      "sha256": "911dfb3a2b028e0a77c3717d474d13f9a3f836ee58c86b4a60555a0cfb1fad7b",
+      "bytes": 27064
+    },
+    "EXTERNAL_AUDIT_2026-11-29.md": {
+      "url": "https://eulershiddenl.ink/proofs/checker/EXTERNAL_AUDIT_2026-11-29.md",
+      "sha256": "8d67951e74176422fe23071dce4a9b14943f911e583a7da28e2c64a18ed8f0c7",
+      "bytes": 8428
+    }
+  },
   "lean_sources": [
     {
       "name": "ADMFunctional010d.lean",

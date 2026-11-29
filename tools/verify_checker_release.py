@@ -111,6 +111,22 @@ def main():
                 mod, short = t.split(".", 1)
                 need(re.search(r"Certified\s*\[" + r"\s*,\s*".join("\\." + o for o in cl["certified_origins"]) + r"\]", srcs[mod + ".lean"]) is not None
                      or cl["id"] == "s01-root-finite-seed", f"{cl['id']}: origin list not found on {t}")
+    # handle: served beside the release, hash-pinned in the manifest, and self-consistent with it
+    hd = m.get("handle", {})
+    need(sorted(hd) == ["EXTERNAL_AUDIT_2026-11-29.md", "HANDLE.md"], "manifest handle entries differ from the two handle documents")
+    for hn, he in hd.items():
+        hb = (d / hn).read_bytes()
+        need(sha(hb) == he["sha256"] and len(hb) == he["bytes"], f"handle document hash/size mismatch: {hn}")
+        need(he["url"] in start, f"START_HERE omits handle document {hn}")
+    if "HANDLE.md" in hd:
+        htext = (d / "HANDLE.md").read_text()
+        for tok in (commit, m["bundle"]["sha256"], m["archive"]["sha256"], r["ci"]["log_sha256"], hd["EXTERNAL_AUDIT_2026-11-29.md"]["sha256"]):
+            need(tok in htext, f"HANDLE.md lacks {tok[:12]}")
+        for s in m["lean_sources"]:
+            need(s["sha256"] in htext and s["name"] in htext, f"HANDLE.md omits source {s['name']}")
+        need(sha(htext.encode()) not in htext, "HANDLE.md states its own hash")
+        atext = (d / "EXTERNAL_AUDIT_2026-11-29.md").read_text()
+        need("sha256 `" in atext, "audit file lacks the received-text hash")
     # forbidden stale vocabulary
     for f in ("START_HERE.html", "statements.html", "claims.json"):
         text = (d / f).read_text()
