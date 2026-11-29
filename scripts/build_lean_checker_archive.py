@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE_PREFIX = "coppalini-lean-checker"
 SOURCE_PATHS = (
-    "README.md", "CATALOG.md", "CITATION.md", "LICENSE", "SHA256SUMS",
+    "README.md", "CATALOG.md", "CITATION.md", "SHA256SUMS",
     "lean-toolchain", "lakefile.lean", "lake-manifest.json", "proofs", "checker",
     "scripts/compile_lean_010u.py", "scripts/compile_lean_011.py",
     "scripts/verify_archive.py", "scripts/verify_lean_011.py",
