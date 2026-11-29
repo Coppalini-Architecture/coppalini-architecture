@@ -1,0 +1,27 @@
+Lean pin for Appendix A.12 (manifest only; no Lean run is part of this package)
+repository: https://github.com/Coppalini-Architecture/coppalini-architecture
+commit: b9e939d514a63fb021592f79a316f70cbc70ed8a
+toolchain named by the repository workflow: Lean 4.33.0, core libraries only
+SHA-256 of the cited files at the pin (each equals the entry of the repository SHA256SUMS at the pin):
+47aeccb2ac51e3a79b13c9777f34c1bf000d8833c19c1f597c15a1862e3e4ed7  proofs/UniversalClosure010u.lean
+e64876b68f11b718002318b391e7a430e9ffb9fae54037475efcdf14430f5ea3  proofs/ADMGravity010c.lean
+a692f5ef46d5015ab7f7e2574675f436b076e2cccf52c48774b2c1e888e30e75  proofs/ADMGradient010p.lean
+abb84e969eef63fb68f06c4cdceb719cacc140dbbaca28dd97bb0634931f5398  proofs/ConnectionPalatini010h.lean
+b02cda9fc203242dbdd3c37fa209bf859ea06697908ecbbd67c9336fc5746d08  proofs/FlatEH010h.lean
+725bd9431b3503cbb138e4b2f6e25ccb78c0bf6e61e166f88e68c5020cf15d11  proofs/CurvedEH010i.lean
+f375ba13170c17970cfbd2746a65ab0d385eb5a3e07cda03178874fc63142519  proofs/CurvedEHVariation010j.lean
+c1dbd89a1cd68d3241146a6ff720fdf98052819a9a227b80cf445022abc26e13  proofs/FunctionalClosure010o.lean
+12d7e2f88ed68e9d959077bb849b23a10024f32776493c48694fc29d8c59b635  proofs/SmoothTransport010o.lean
+36507e0cca26a7f699128f5866def6632ce3b3fdb776489186a11d08733bb8bd  proofs/SutureDirac010a.lean
+32dabac0f2c1e8756619b32fb90a66c58e1aa6e36445422edfe0c3e3982e9c8a  proofs/Maxwell010b.lean
+6e9fc1160730a479043d01be40321970e5b760387f562c0031846c5fbd36ffd2  proofs/FieldAttachment010s.lean
+3b404faf2e086c462b09e681855d5c17f3e8865e4a0b7b337348410135d9e25a  proofs/YMDiracGapAudit010q.lean
+4be5e5128e7557606b544b60ee4c605044cf81a41f0948683c9d5751a59269fa  proofs/YMGapRefusal010r.lean
+static scan: no sorry, axiom, native_decide, #eval, run_cmd, unsafe, implemented_by or extern outside comments in proofs/*010*.lean, YMDiracGapAudit010q, YMGapRefusal010r
+not done: no local Lean replay; the CI receipt (run 43910079607) is source-reported and its log is not retained by the inventory page
+
+Addendum (v10, 29 November 2026; the hashes above are unchanged)
+checker release commit: 7737212b27eb4d1d36d2bd6644a7541a3ebe0883 (same repository)
+identity: all 14 files above have the same SHA-256 at that commit (compared against the served copies at https://eulershiddenl.ink/proofs/checker/sources/)
+CI: run 46281928019, clean checkout, Lean 4.33.0; log sha256 7ea132ed31da8304459fa670d7026c47cefb4df14c0d971526e956e6990c1fdf; the elaboration step for the 010 files succeeded
+still not done by this archive: no Lean run; no independent kernel replay (lean4checker); no per-theorem axiom listing for the 010 files in that log

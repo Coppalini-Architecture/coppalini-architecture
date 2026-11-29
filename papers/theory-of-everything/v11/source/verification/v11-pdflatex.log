@@ -1,0 +1,555 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.11.29)  29 NOV 2026 19:04
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**/workspace/scratch/6390720cdc6d/coppalini-architecture/papers/theory-of-every
+thing/v11/source/the_theory_of_everything.tex
+
+(/workspace/scratch/6390720cdc6d/coppalini-architecture/papers/theory-of-everyt
+hing/v11/source/the_theory_of_everything.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo
+File: size11.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count196
+\c@section=\count197
+\c@subsection=\count198
+\c@subsubsection=\count199
+\c@paragraph=\count266
+\c@subparagraph=\count267
+\c@figure=\count268
+\c@table=\count269
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen141
+)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count270
+\Gm@cntv=\count271
+\c@Gm@tempcnt=\count272
+\Gm@bindingoffset=\dimen142
+\Gm@wd@mp=\dimen143
+\Gm@odd@mp=\dimen144
+\Gm@even@mp=\dimen145
+\Gm@layoutwidth=\dimen146
+\Gm@layoutheight=\dimen147
+\Gm@layouthoffset=\dimen148
+\Gm@layoutvoffset=\dimen149
+\Gm@dimlist=\toks18
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2024/11/05 v2.17t AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks19
+\ex@=\dimen150
+))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen151
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count273
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count274
+\leftroot@=\count275
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count276
+\DOTSCASE@=\count277
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box52
+\strutbox@=\box53
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen152
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count278
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count279
+\dotsspace@=\muskip17
+\c@parentequation=\count280
+\dspbrk@lvl=\count281
+\tag@help=\toks20
+\row@=\count282
+\column@=\count283
+\maxfields@=\count284
+\andhelp@=\toks21
+\eqnshift@=\dimen153
+\alignsep@=\dimen154
+\tagshift@=\dimen155
+\tagwidth@=\dimen156
+\totwidth@=\dimen157
+\lineht@=\dimen158
+\@envbody=\toks22
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks23
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks24
+\thm@bodyfont=\toks25
+\thm@headfont=\toks26
+\thm@notefont=\toks27
+\thm@headpunct=\toks28
+\thm@preskip=\skip54
+\thm@postskip=\skip55
+\thm@headsep=\skip56
+\dth@everypar=\toks29
+)
+(/usr/share/texlive/texmf-dist/tex/latex/jknapltx/mathrsfs.sty
+Package: mathrsfs 1996/01/01 Math RSFS package v1.0 (jk)
+\symrsfs=\mathgroup6
+)
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen159
+\lightrulewidth=\dimen160
+\cmidrulewidth=\dimen161
+\belowrulesep=\dimen162
+\belowbottomsep=\dimen163
+\aboverulesep=\dimen164
+\abovetopsep=\dimen165
+\cmidrulesep=\dimen166
+\cmidrulekern=\dimen167
+\defaultaddspace=\dimen168
+\@cmidla=\count285
+\@cmidlb=\count286
+\@aboverulesep=\dimen169
+\@belowrulesep=\dimen170
+\@thisruleclass=\count287
+\@lastruleclass=\count288
+\@thisrulewidth=\dimen171
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
+Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
+\col@sep=\dimen172
+\ar@mcellbox=\box54
+\extrarowheight=\dimen173
+\NC@list=\toks30
+\extratabsurround=\skip57
+\backup@length=\skip58
+\ar@cellbox=\box55
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen174
+\TX@old@table=\dimen175
+\TX@old@col=\dimen176
+\TX@target=\dimen177
+\TX@delta=\dimen178
+\TX@cols=\count289
+\TX@ftn=\toks31
+)
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count290
+\float@exts=\toks32
+\float@box=\box56
+\@float@everytoks=\toks33
+\@floatcapt=\box57
+)
+(/usr/share/texlive/texmf-dist/tex/latex/seqsplit/seqsplit.sty
+Package: seqsplit 2006/08/07 v0.1 Splitting long sequences (DNA, RNA, proteins,
+ etc.) 
+)
+\c@theorem=\count291
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count292
+\l__pdf_internal_box=\box58
+)
+(/workspace/scratch/6390720cdc6d/tmp/pdfs/v11/the_theory_of_everything_v11_cand
+idate.aux)
+\openout1 = `the_theory_of_everything_v11_candidate.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(72.26999pt, 469.75502pt, 72.26999pt)
+* v-part:(T,H,B)=(72.26999pt, 650.43001pt, 72.26999pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=469.75502pt
+* \textheight=650.43001pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=0.0pt
+* \topmargin=-37.0pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=59.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+LaTeX Font Info:    Trying to load font information for U+msa on input line 30.
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 30.
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 30
+.
+
+(/usr/share/texlive/texmf-dist/tex/latex/jknapltx/ursfs.fd
+File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
+)
+
+[1
+
+{/workspace/scratch/6390720cdc6d/tmp/pdfs/v11/pdftex.map}]
+
+[2]
+
+[3]
+Underfull \hbox (badness 10000) in paragraph at lines 196--196
+[]|\OT1/cmr/m/n/10 R2 lo-cal quan-tum
+ []
+
+
+Underfull \hbox (badness 1577) in paragraph at lines 196--196
+\OT1/cmr/m/n/10 tum grav-i-ty (can-di-
+ []
+
+
+Underfull \hbox (badness 7907) in paragraph at lines 196--196
+[]|\OT1/cmr/m/n/10 R4 pa-ram-e-ter and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 196--196
+[]|\OT1/cmr/m/n/10 R5 statistical-
+ []
+
+
+Underfull \hbox (badness 1442) in paragraph at lines 196--196
+[]|\OT1/cmr/m/n/10 statistical me-chan-ic-s
+ []
+
+
+
+[4]
+
+[5]
+Underfull \hbox (badness 3460) in paragraph at lines 286--286
+[]|\OT1/cmr/m/n/10 declared place-
+ []
+
+
+Underfull \hbox (badness 3460) in paragraph at lines 286--286
+[]|\OT1/cmr/m/n/10 declared place-
+ []
+
+
+Underfull \hbox (badness 3460) in paragraph at lines 286--286
+[]|\OT1/cmr/m/n/10 declared place-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 286--286
+[]|\OT1/cmr/m/n/10 closed-exact;
+ []
+
+
+Underfull \hbox (badness 3460) in paragraph at lines 286--286
+[]|\OT1/cmr/m/n/10 declared place-
+ []
+
+
+Underfull \hbox (badness 1270) in paragraph at lines 286--286
+[]|\OT1/cmr/m/n/10 declared in-put-s of the renor-mal-ized S-tan-dard
+ []
+
+
+Underfull \hbox (badness 1152) in paragraph at lines 286--286
+\OT1/cmr/m/n/10 Mod-el through a cal-i-brat-ed record; no val-ue
+ []
+
+
+Underfull \hbox (badness 3460) in paragraph at lines 286--286
+[]|\OT1/cmr/m/n/10 declared place-
+ []
+
+
+
+[6]
+
+[7]
+Overfull \hbox (1.71072pt too wide) in paragraph at lines 317--320
+[]\OT1/cmr/m/it/10.95 Criterion. \OT1/cmr/m/n/10.95 The join-t cri-te-ri-on $\O
+ML/cmm/m/it/10.95 F[] \OT1/cmr/m/n/10.95 = 0  \OMS/cmsy/m/n/10.95 ^  \OML/cmm/m
+/it/10.95 W[]\OT1/cmr/m/n/10.95 [\OML/cmm/m/it/10.95 G[]\OT1/cmr/m/n/10.95 ] \O
+MS/cmsy/m/n/10.95 6\OT1/cmr/m/n/10.95 = 0$, with $\OML/cmm/m/it/10.95 W[]\OT1/c
+mr/m/n/10.95 [\OML/cmm/m/it/10.95 G\OT1/cmr/m/n/10.95 ] = [][] \OML/cmm/m/it/10
+.95 k[]P[]G P[]$\OT1/cmr/m/n/10.95 ,
+ []
+
+
+
+[8]
+LaTeX Font Info:    Trying to load font information for U+euf on input line 349
+.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/ueuf.fd
+File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
+)
+
+[9]
+Underfull \hbox (badness 10000) in paragraph at lines 417--417
+[]|\OT1/cmr/m/n/10 declared
+ []
+
+
+Underfull \hbox (badness 1038) in paragraph at lines 417--417
+[]|\OT1/cmtt/m/n/10 e[]han[]hessian \OT1/cmr/m/n/10 (out-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 417--417
+[]|\OT1/cmr/m/n/10 declared
+ []
+
+
+Underfull \hbox (badness 1038) in paragraph at lines 417--417
+[]|\OT1/cmtt/m/n/10 e[]euler[]cross \OT1/cmr/m/n/10 (out-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 417--417
+[]|\OT1/cmr/m/n/10 conditional
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 417--417
+[]|\OT1/cmr/m/n/10 declared
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 417--417
+[]|\OT1/cmr/m/n/10 declared
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 417--417
+[]|\OT1/cmr/m/n/10 declared
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 417--417
+[]|\OT1/cmr/m/n/10 declared
+ []
+
+
+
+[10]
+
+[11]
+
+[12]
+
+[13]
+
+[14]
+
+[15]
+
+[16]
+
+[17]
+
+[18]
+
+[19]
+
+[20]
+
+[21]
+Underfull \hbox (badness 1939) in paragraph at lines 708--708
+[]|\OT1/cmr/m/n/10 The typed-entry and unique-certificate
+ []
+
+
+Underfull \hbox (badness 1259) in paragraph at lines 708--708
+\OT1/cmr/m/n/10 ADM re-al-iza-tion is a named open in
+ []
+
+
+
+[22]
+Overfull \hbox (2.55476pt too wide) in paragraph at lines 724--725
+\OT1/cmr/m/n/10.95 The root, the reg-is-ter, the twenty-two en-tries, \OT1/cmtt
+/m/n/10.95 check.py \OT1/cmr/m/n/10.95 (89 PASS lines) and \OT1/cmtt/m/n/10.95 
+check[]hamiltonian.py
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 753--753
+[]|\OT1/cmtt/m/n/10 eulershiddenl.ink/theory-of-everything/ \OT1/cmr/m/n/10 and
+
+ []
+
+
+
+[23]
+
+[24]
+
+[25]
+Underfull \hbox (badness 4072) in paragraph at lines 810--811
+[]\OT1/cmr/m/n/10 J. C. Baez, ``Spin net-work s-tates in gauge the-o-ry,'' \OT1
+/cmr/m/it/10 Ad-v. Math. \OT1/cmr/bx/n/10 117 \OT1/cmr/m/n/10 (1996), 253--272,
+
+ []
+
+
+
+[26]
+Underfull \hbox (badness 10000) in paragraph at lines 830--831
+[]\OT1/cmr/m/n/10 Coppalini Ar-chi-tec-ture, \OT1/cmr/m/it/10 Min-i-mum Me-chan
+-ic-s 010a--010u, Lean sources\OT1/cmr/m/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 830--831
+\OT1/cmtt/m/n/10 github.com/Coppalini-Architecture/coppalini-architecture\OT1/c
+mr/m/n/10 , com-mit \OT1/cmtt/m/n/10 b 9 e 9
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 830--831
+\OT1/cmtt/m/n/10 3 9 d 5 1 4 a 6 3 f b 0 2 1 5 9 2 f 7 9 a 3 1 6 f 7 0 c b c 7 
+0 e d 8 a\OT1/cmr/m/n/10 , proof-s di-rec-to-ry; in-ven-to-ry at
+ []
+
+
+
+[27]
+(/workspace/scratch/6390720cdc6d/tmp/pdfs/v11/the_theory_of_everything_v11_cand
+idate.aux)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 2932 strings out of 475192
+ 43723 string characters out of 5766868
+ 448526 words of memory out of 5000000
+ 25886 multiletter control sequences out of 15000+600000
+ 578098 words of font info for 112 fonts, out of 8000000 for 9000
+ 14 hyphenation exceptions out of 8191
+ 57i,14n,65p,1512b,360s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ </tmp/texfonts/pk/ljfour/jknappen/ec/tcbx1000.600pk> </tmp/texfonts/pk/ljfou
+r/jknappen/ec/tcti1095.600pk> </tmp/texfonts/pk/ljfour/jknappen/ec/tcrm1095.600
+pk> </tmp/texfonts/pk/ljfour/jknappen/ec/tcrm1000.600pk></usr/share/texlive/tex
+mf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/font
+s/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
+ic/amsfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8
+.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></
+usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/sha
+re/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmss10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
+ic/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8
+.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb><
+/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/s
+hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt8.pfb></usr/share/te
+xlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on /workspace/scratch/6390720cdc6d/tmp/pdfs/v11/the_theory_of_ev
+erything_v11_candidate.pdf (27 pages, 428921 bytes).
+PDF statistics:
+ 233 PDF objects out of 1000 (max. 8388607)
+ 149 compressed objects within 2 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 1 words of extra memory for PDF output out of 10000 (max. 10000000)
+

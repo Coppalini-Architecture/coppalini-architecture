@@ -1,0 +1,210 @@
+{
+  "schema": "theory-of-everything-v11-candidate-revision/v1",
+  "prepared_utc": "2026-11-29T19:06:15.563867+00:00",
+  "status": "candidate_pending_publication",
+  "edition": "v11 (rev a), candidate",
+  "concept_doi": "10.5281/zenodo.24637231",
+  "previous_published_edition": {
+    "edition": "v10 (rev a)",
+    "doi": "10.5281/zenodo.24658632"
+  },
+  "candidate_version_doi": null,
+  "publication_claim": false,
+  "base_v10": {
+    "source": {
+      "sha256": "287bdb9be4dae8c3822ced426dc1e15a2e75d79e4bf9c1e91c4aa04842758fb7",
+      "bytes": 90938
+    },
+    "pdf": {
+      "sha256": "60c40fba61371a781c778849fc58901805cc8148dfcf80520a3e55d2ebe99033",
+      "bytes": 423048
+    },
+    "source_archive": {
+      "sha256": "df4480adaaf644fb95dba5560fdfd36f8f87da40a8ba2860e17cb83c4f41ff1e",
+      "bytes": 675840
+    }
+  },
+  "candidate_source": {
+    "path": "source/the_theory_of_everything.tex",
+    "sha256": "9a72f3c2bf7de88c0012bdda4cadc1d5e5dbe459112012f5594bf3b0cb951940",
+    "bytes": 97043
+  },
+  "candidate_pdf": {
+    "path": "the_theory_of_everything_v11_candidate.pdf",
+    "archive_path": "toe/the_theory_of_everything.pdf",
+    "pages": 27,
+    "sha256": "062b0e5df76d6ffee202f11dfc2352b2bd326da1a5bad07dd30fd8b62bf56117",
+    "bytes": 428921
+  },
+  "editorial_scope": [
+    "Identify J0 as the author-declared selection in the abstract and Table 1 caption; requirements and demands are retained.",
+    "Explain the selected Euler sampling interval and eigenline identification beside the existing exact adapter and conditional nonlinear burdens.",
+    "Append the clean fresh-kernel replay, compiled root-usage report and rootDerived provenance mapping to Appendix B, retaining original release identities and claim boundaries.",
+    "Label the candidate, preserve edition history and add the v10 and follow-up bibliography references."
+  ],
+  "preservation": {
+    "source_comparison": "source/verification/source-preservation.json",
+    "definitions": 7,
+    "theorems": 5,
+    "propositions": 5,
+    "proofs": 10,
+    "displayed_mathematics_byte_identical": true,
+    "register_table_byte_identical": true,
+    "open_items_table_byte_identical": true,
+    "independence_table_byte_identical": true,
+    "native_offices_statuses_verdict_strength_retained": true,
+    "no_additional_mathematical_claim_or_RH_material": true,
+    "unchanged_shipped_files": {
+      "LICENSE-STATUS.md": {
+        "sha256": "88cf7ec940ced1b5c79ca905d7c09663641ea9fdd5f0aa4ef0dc37450ee735a1",
+        "bytes": 454
+      },
+      "lean/PIN.txt": {
+        "sha256": "490a9d8f2b54c1720a85c31439cfbad4103afaabe4ebfc14c8c3d2954b7fb11d",
+        "bytes": 2661
+      },
+      "receipt/check.py": {
+        "sha256": "a17fbce29a88bd31c9b50e256b9ba2bc1fdf9089e939c1154b4c8a7877887b01",
+        "bytes": 100382
+      },
+      "receipt/check_hamiltonian.py": {
+        "sha256": "7159604f59210faec3a95605cc78d316e6af8019f9996071bf8750448524bc56",
+        "bytes": 6971
+      },
+      "receipt/RESULTS.txt": {
+        "sha256": "7a1d3c4000a02cd0c00ca61443ff5ccc74253745047d7dff48f8e687c661f6aa",
+        "bytes": 27326
+      },
+      "receipt/RESULTS-hamiltonian.txt": {
+        "sha256": "c56906f62492e2d2066904d64913df370eefd5b464e5fbc73023ace185295583",
+        "bytes": 1800
+      }
+    },
+    "independent_source_reviews": 2
+  },
+  "reader_replay": {
+    "receipt": "source/verification/reader-replay-receipt.json",
+    "receipt_identity": {
+      "sha256": "7d7e4d7d5d0d4bd565f703f13c9c587649aed52c59a72b5922791b2fe18f2180",
+      "bytes": 6842
+    },
+    "standard_reader": {
+      "pass": 89,
+      "fail": 0,
+      "exit_code": 0,
+      "transcript_byte_identical_to_v10": true
+    },
+    "hamiltonian_reader": {
+      "pass": 9,
+      "fail": 0,
+      "exit_code": 0,
+      "transcript_byte_identical_to_v10": true
+    },
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "lean_followup": {
+    "commit": "1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd",
+    "ci_run_id": 46295340324,
+    "attempt": 1,
+    "ci_url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46295340324",
+    "replay_log_sha256": "f090f40651f87452f63ba8d7fb7aec113752d0e2b26fc6866dd468b3fc546691",
+    "root_usage_json_sha256": "5a8b9afa500f73cb3ad3b768fe5247e7e682d9212ff7a531b816c8b3d70774c0",
+    "scope": "Separate fresh replay with the pinned Lean kernel; compiled syntactic dependency report; provenance-name mapping. Register certificates retain their Python-reader scope."
+  },
+  "build": {
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "latex": "LaTeX2e 2024-11-01 patch level 2",
+    "source_workflow": "Existing LaTeX article class, margins, fonts and mathematical packages retained.",
+    "ordinary_reproduction": [
+      "pdflatex the_theory_of_everything.tex",
+      "pdflatex the_theory_of_everything.tex"
+    ],
+    "local_environment_repair": "The installed TeX trees lacked their lookup indices and prebuilt formats. A scratch-local pdfLaTeX format and METAFONT base were generated from installed sources, and a local pdftex.map concatenated installed AMS and RSFS maps. TEXMF was set without database-only markers. No source math or font family was changed.",
+    "format_commands": [
+      "TEXMF='{/usr/share/texlive/texmf-dist,/usr/share/texmf}' pdftex -ini -etex -jobname=pdflatex -progname=pdflatex pdflatex.ini",
+      "TEXMF='{/usr/share/texlive/texmf-dist,/usr/share/texmf}' mf-nowin -ini -jobname=mf -progname=mf mf.ini"
+    ],
+    "local_build_command": "TEXMF='{/usr/share/texlive/texmf-dist,/usr/share/texmf}' MFBASES=/workspace/scratch/6390720cdc6d/tmp/pdfs/v11/tex-format: TEXMFVAR=/workspace/scratch/6390720cdc6d/tmp/pdfs/v11/texmf-var TZ=UTC pdflatex -fmt=/workspace/scratch/6390720cdc6d/tmp/pdfs/v11/tex-format/pdflatex.fmt -interaction=nonstopmode -halt-on-error -jobname=the_theory_of_everything_v11_candidate -output-directory=/workspace/scratch/6390720cdc6d/tmp/pdfs/v11 /workspace/scratch/6390720cdc6d/coppalini-architecture/papers/theory-of-everything/v11/source/the_theory_of_everything.tex",
+    "final_source_successful_passes": 2,
+    "final_exit_code": 0,
+    "log": "source/verification/v11-pdflatex.log",
+    "log_identity": {
+      "sha256": "302adf23d3353a7c492af48605abd1269be6352ae1812d49bd7da5d1e0ed4f57",
+      "bytes": 16787
+    },
+    "undefined_references": 0,
+    "missing_glyphs_reported": 0,
+    "remaining_overfull_hbox_pt": [
+      1.71072,
+      2.55476
+    ],
+    "warning_disposition": "Both are inherited prose lines, visually inspected without clipping. The new receipt table is left-aligned and the newly added paragraph has no overfull box."
+  },
+  "visual_review": {
+    "renderer": "Poppler pdftoppm",
+    "all_pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "detailed_pages_reviewed": [
+      1,
+      5,
+      10,
+      23,
+      24,
+      25,
+      27
+    ],
+    "final_edited_pages_rechecked": [
+      23,
+      24,
+      25
+    ],
+    "status": "PASS",
+    "findings": "No clipping, overlap, missing symbols or unresolved-reference markers. New text and receipt hashes are legible. Existing article layout retained."
+  },
+  "concurrency_check": {
+    "check_date_utc": "2026-11-29",
+    "observation_method": "Separate explicit git ls-remote origin refs/heads/main before final packaging; current local object tree inspected with git ls-tree.",
+    "remote": "origin",
+    "branch": "main",
+    "observed_head": "1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd",
+    "concurrent_v11_paths_at_observed_head": [],
+    "v10_paths_modified_by_candidate_work": false,
+    "root_SHA256SUMS_modified_by_candidate_work": false
+  },
+  "packaging": {
+    "source_archive": "the_theory_of_everything_v11_candidate.tar",
+    "archive_root": "toe/",
+    "receipt_path_resolution": "Receipt paths are relative to the loose candidate directory. Inside toe/, remove the source/ prefix; the candidate PDF is named the_theory_of_everything.pdf.",
+    "archive_pdf_identical_to_loose_pdf": true,
+    "integrity": "Outer SHA256SUMS covers every loose candidate file except itself. Archive toe/SHA256SUMS covers every archive file except itself."
+  }
+}

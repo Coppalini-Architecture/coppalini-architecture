@@ -1,0 +1,88 @@
+{
+  "schema": "v11-source-preservation/v1",
+  "checked_utc": "2026-11-29T19:06:15.563867+00:00",
+  "v10_source": {
+    "sha256": "287bdb9be4dae8c3822ced426dc1e15a2e75d79e4bf9c1e91c4aa04842758fb7",
+    "bytes": 90938
+  },
+  "v11_source": {
+    "sha256": "9a72f3c2bf7de88c0012bdda4cadc1d5e5dbe459112012f5594bf3b0cb951940",
+    "bytes": 97043
+  },
+  "environments": {
+    "definition": {
+      "v10_count": 7,
+      "v11_count": 7,
+      "identical_in_order": true
+    },
+    "theorem": {
+      "v10_count": 5,
+      "v11_count": 5,
+      "identical_in_order": true
+    },
+    "proof": {
+      "v10_count": 10,
+      "v11_count": 10,
+      "identical_in_order": true
+    },
+    "proposition": {
+      "v10_count": 5,
+      "v11_count": 5,
+      "identical_in_order": true
+    },
+    "corollary": {
+      "v10_count": 0,
+      "v11_count": 0,
+      "identical_in_order": true
+    },
+    "equation": {
+      "v10_count": 2,
+      "v11_count": 2,
+      "identical_in_order": true
+    },
+    "gather": {
+      "v10_count": 0,
+      "v11_count": 0,
+      "identical_in_order": true
+    },
+    "gather*": {
+      "v10_count": 1,
+      "v11_count": 1,
+      "identical_in_order": true
+    },
+    "align": {
+      "v10_count": 0,
+      "v11_count": 0,
+      "identical_in_order": true
+    },
+    "align*": {
+      "v10_count": 0,
+      "v11_count": 0,
+      "identical_in_order": true
+    },
+    "display_math": {
+      "v10_count": 11,
+      "v11_count": 11,
+      "identical_in_order": true
+    }
+  },
+  "tables": {
+    "tab:reg": {
+      "byte_identical_utf8": true,
+      "sha256": "a86d91b9da78bf2af1e670adf69e135ffbc8650125c663545f38493b872e4ca1"
+    },
+    "tab:open": {
+      "byte_identical_utf8": true,
+      "sha256": "96aaf0247bc7265d4e13a20d9a743013209a6f68d7c3b5bed9520a4539bc4551"
+    },
+    "tab:indep": {
+      "byte_identical_utf8": true,
+      "sha256": "bfceb9fff55c709870cc69dd28a7d74bf93b9fcd68628176601142178845d4e3"
+    },
+    "tab:J0": {
+      "tabular_content_byte_identical_utf8": true,
+      "caption_explicitly_author_declared": true
+    }
+  },
+  "scope": "Exact source-text comparisons of these environments and tables. Editorial text additions are separately listed in CHANGELOG.md."
+}

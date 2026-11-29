@@ -1,0 +1,93 @@
+{
+  "schema": "CoppaliniArchitecture.CheckerAuditSitePublication/v1",
+  "recorded_utc": "2026-11-29T19:14:32.657373+00:00",
+  "status": "published_and_download_verified",
+  "canonical_site": "https://eulershiddenl.ink",
+  "capstone_url": "https://eulershiddenl.ink/theory-of-everything/#audit-followup",
+  "handle_url": "https://eulershiddenl.ink/proofs/checker/HANDLE.md",
+  "proof_source_commit": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+  "verification_tooling_commit": "1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd",
+  "audit_site_publication": {
+    "merge_commit": "591b5862694453af5844cbe0dd093709d2d60424",
+    "pull_request": "https://github.com/Coppalini-Architecture/coppalini-architecture/pull/5",
+    "ci_run_id": 46298135287,
+    "ci_conclusion": "success",
+    "production_deploy_id": "6b0c759ec0995a029cc22d30",
+    "published_at": "2026-11-29T18:57:48.839Z"
+  },
+  "html_delivery_fix": {
+    "commit": "0ae631ac9bdbd5b6623e348559d569f534e9dc97",
+    "changed_path": "netlify.toml",
+    "setting": "build.processing.html.pretty_urls = false",
+    "purpose": "Preserve checksum-listed HTML bytes during public delivery.",
+    "prior_observation": {
+      "path": "proofs/checker/START_HERE.html",
+      "expected_sha256": "fa3718e6f05033f73b75ca4f20922f1bcd9a7e75696fad09fe9b7ad3bf02bac9",
+      "observed_sha256": "32540c221b55ace41001e3c5c9d29daa8ded41f6976352ec398561929fc6d0cb",
+      "observed_bytes": 32421,
+      "difference": "Netlify Pretty URLs rewrote HTML anchor URLs and associated attribute serialization.",
+      "retained_body": "delivery/START_HERE-before-html-fix.html"
+    },
+    "deployment": {
+      "id": "6b0c78e214021bf580e43fcb",
+      "site_id": "503e6049-5c48-42c9-ac3b-7e072089b0aa",
+      "state": "ready",
+      "branch": "site-r57",
+      "context": "production",
+      "commit_ref": "0ae631ac9bdbd5b6623e348559d569f534e9dc97",
+      "created_at": "2026-11-29T19:11:30.260Z",
+      "published_at": "2026-11-29T19:11:44.488Z",
+      "ssl_url": "https://eulershiddenl.ink",
+      "deploy_ssl_url": "https://site-r57--legendary-daifuku-2ff888.netlify.app",
+      "error_message": null
+    },
+    "site_ci": {
+      "id": 46299489104,
+      "name": "R59 proof-led site integrity",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "0ae631ac9bdbd5b6623e348559d569f534e9dc97",
+      "run_attempt": 1,
+      "html_url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46299489104",
+      "created_at": "2026-11-29T19:11:30Z",
+      "updated_at": "2026-11-29T19:11:48Z"
+    },
+    "after_observation": "delivery/html-delivery-fix-observation.json",
+    "html_files_verified": [
+      "START_HERE.html",
+      "statements.html"
+    ],
+    "html_file_count": 2,
+    "extensionless_and_explicit_routes": "PASS; detailed chains retained in the observation"
+  },
+  "raw_evidence_delivery": {
+    "observation": "delivery/raw-evidence-delivery-observation.json",
+    "file_count": 33,
+    "verdict": "PASS",
+    "scope": "Current HANDLE, manifest, CHECKER_SHA256SUMS, consolidated follow-up receipt and all 29 receipt-pinned documents; each fresh GET compared with its source bytes."
+  },
+  "followup_receipt": {
+    "url": "https://eulershiddenl.ink/proofs/checker/followup/receipt.json",
+    "sha256": "0959cbfe0e739190dc63d369d3cea27d2365a3bf33772cf13c88fa0b60f841c1"
+  },
+  "retained_evidence_files": {
+    "delivery/html-delivery-fix-observation.json": {
+      "sha256": "d66a621ed5b782fc9335a4ebc2e8f39a5f5c89f090ee66b99d1672b24ba4ef8f",
+      "bytes": 25773
+    },
+    "delivery/raw-evidence-delivery-observation.json": {
+      "sha256": "5ed6b2df9ab4be66d3712977aaf38bf52925e8b879e8465e8df69d43b88f6de6",
+      "bytes": 20991
+    },
+    "delivery/START_HERE-before-html-fix.html": {
+      "sha256": "32540c221b55ace41001e3c5c9d29daa8ded41f6976352ec398561929fc6d0cb",
+      "bytes": 32421
+    }
+  },
+  "scope_notes": [
+    "All 72 original Lean proof-source files retain their bytes.",
+    "The fresh kernel replay and root-usage report retain the scope and limits stated in the published verification receipts.",
+    "Concurrent site edits were preserved. This receipt concerns the audit evidence and witnessed HTML delivery change.",
+    "Wayback captures and an outside human reading remain OPEN; the Software Heritage capture is recorded separately."
+  ]
+}

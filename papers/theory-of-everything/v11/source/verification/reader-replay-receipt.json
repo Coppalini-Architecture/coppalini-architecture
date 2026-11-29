@@ -1,0 +1,136 @@
+{
+  "schema": "v11-unmodified-reader-replay/v1",
+  "source_edition": "v10 (rev a)",
+  "source_archive": "/workspace/scratch/6390720cdc6d/hash-verification/zenodo/the_theory_of_everything_v10.tar",
+  "source_archive_sha256": "df4480adaaf644fb95dba5560fdfd36f8f87da40a8ba2860e17cb83c4f41ff1e",
+  "source_directory": "/workspace/scratch/6390720cdc6d/v11-reader-checks/toe",
+  "started_utc": "2026-11-29T18:51:30.579576+00:00",
+  "environment": {
+    "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "sympy_version": "1.14.0",
+    "mpmath_version": "1.3.0",
+    "PYTHONHASHSEED": "0",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "source_files": {
+    "receipt/check.py": {
+      "sha256": "a17fbce29a88bd31c9b50e256b9ba2bc1fdf9089e939c1154b4c8a7877887b01",
+      "bytes": 100382,
+      "site_copy_sha256": "a17fbce29a88bd31c9b50e256b9ba2bc1fdf9089e939c1154b4c8a7877887b01",
+      "site_copy_identical": true
+    },
+    "receipt/check_hamiltonian.py": {
+      "sha256": "7159604f59210faec3a95605cc78d316e6af8019f9996071bf8750448524bc56",
+      "bytes": 6971,
+      "site_copy_sha256": "7159604f59210faec3a95605cc78d316e6af8019f9996071bf8750448524bc56",
+      "site_copy_identical": true
+    },
+    "receipt/RESULTS.txt": {
+      "sha256": "7a1d3c4000a02cd0c00ca61443ff5ccc74253745047d7dff48f8e687c661f6aa",
+      "bytes": 27326,
+      "site_copy_sha256": "7a1d3c4000a02cd0c00ca61443ff5ccc74253745047d7dff48f8e687c661f6aa",
+      "site_copy_identical": true
+    },
+    "receipt/RESULTS-hamiltonian.txt": {
+      "sha256": "c56906f62492e2d2066904d64913df370eefd5b464e5fbc73023ace185295583",
+      "bytes": 1800,
+      "site_copy_sha256": "c56906f62492e2d2066904d64913df370eefd5b464e5fbc73023ace185295583",
+      "site_copy_identical": true
+    }
+  },
+  "archive_integrity": {
+    "command": [
+      "sha256sum",
+      "-c",
+      "SHA256SUMS"
+    ],
+    "exit_code": 0,
+    "stdout": "LICENSE-STATUS.md: OK\nREADME.md: OK\nlean/PIN.txt: OK\nreceipt/RESULTS-hamiltonian.txt: OK\nreceipt/RESULTS.txt: OK\nreceipt/check.py: OK\nreceipt/check_hamiltonian.py: OK\nthe_theory_of_everything.pdf: OK\nthe_theory_of_everything.tex: OK\n",
+    "stderr": ""
+  },
+  "runs": [
+    {
+      "reader": "standard-reader",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "receipt/check.py"
+      ],
+      "cwd": "/workspace/scratch/6390720cdc6d/v11-reader-checks/toe",
+      "started_utc": "2026-11-29T18:51:30.595756+00:00",
+      "finished_utc": "2026-11-29T18:51:30.938355+00:00",
+      "exit_code": 0,
+      "pass_lines": 89,
+      "fail_lines": 0,
+      "result_lines": [
+        "RESULT PASS"
+      ],
+      "stdout_file": "/workspace/scratch/6390720cdc6d/v11-reader-checks/standard-reader.stdout.txt",
+      "stdout_bytes": 27326,
+      "stdout_sha256": "7a1d3c4000a02cd0c00ca61443ff5ccc74253745047d7dff48f8e687c661f6aa",
+      "stderr_file": "/workspace/scratch/6390720cdc6d/v11-reader-checks/standard-reader.stderr.txt",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "shipped_transcript": "receipt/RESULTS.txt",
+      "shipped_transcript_sha256": "7a1d3c4000a02cd0c00ca61443ff5ccc74253745047d7dff48f8e687c661f6aa",
+      "transcript_byte_identical": true,
+      "expected_pass_lines": 89,
+      "status": "PASS"
+    },
+    {
+      "reader": "hamiltonian-reader",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "receipt/check_hamiltonian.py"
+      ],
+      "cwd": "/workspace/scratch/6390720cdc6d/v11-reader-checks/toe",
+      "started_utc": "2026-11-29T18:51:30.596153+00:00",
+      "finished_utc": "2026-11-29T18:51:32.714486+00:00",
+      "exit_code": 0,
+      "pass_lines": 9,
+      "fail_lines": 0,
+      "result_lines": [
+        "RESULT PASS"
+      ],
+      "stdout_file": "/workspace/scratch/6390720cdc6d/v11-reader-checks/hamiltonian-reader.stdout.txt",
+      "stdout_bytes": 1800,
+      "stdout_sha256": "c56906f62492e2d2066904d64913df370eefd5b464e5fbc73023ace185295583",
+      "stderr_file": "/workspace/scratch/6390720cdc6d/v11-reader-checks/hamiltonian-reader.stderr.txt",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "shipped_transcript": "receipt/RESULTS-hamiltonian.txt",
+      "shipped_transcript_sha256": "c56906f62492e2d2066904d64913df370eefd5b464e5fbc73023ace185295583",
+      "transcript_byte_identical": true,
+      "expected_pass_lines": 9,
+      "status": "PASS"
+    }
+  ],
+  "finished_utc": "2026-11-29T18:51:32.717875+00:00",
+  "source_tree_unchanged": true,
+  "source_file_hashes_before": {
+    "LICENSE-STATUS.md": "88cf7ec940ced1b5c79ca905d7c09663641ea9fdd5f0aa4ef0dc37450ee735a1",
+    "README.md": "b7ad0d92cd8cf4df3d20257651a0578d010fdaee6d8e07bba9b06a38d167be69",
+    "SHA256SUMS": "625aa3ee60fe63928e7ab84a499fa9970652383a2112ffda7fb8234620f568e6",
+    "lean/PIN.txt": "490a9d8f2b54c1720a85c31439cfbad4103afaabe4ebfc14c8c3d2954b7fb11d",
+    "receipt/RESULTS-hamiltonian.txt": "c56906f62492e2d2066904d64913df370eefd5b464e5fbc73023ace185295583",
+    "receipt/RESULTS.txt": "7a1d3c4000a02cd0c00ca61443ff5ccc74253745047d7dff48f8e687c661f6aa",
+    "receipt/check.py": "a17fbce29a88bd31c9b50e256b9ba2bc1fdf9089e939c1154b4c8a7877887b01",
+    "receipt/check_hamiltonian.py": "7159604f59210faec3a95605cc78d316e6af8019f9996071bf8750448524bc56",
+    "the_theory_of_everything.pdf": "60c40fba61371a781c778849fc58901805cc8148dfcf80520a3e55d2ebe99033",
+    "the_theory_of_everything.tex": "287bdb9be4dae8c3822ced426dc1e15a2e75d79e4bf9c1e91c4aa04842758fb7"
+  },
+  "source_file_hashes_after": {
+    "LICENSE-STATUS.md": "88cf7ec940ced1b5c79ca905d7c09663641ea9fdd5f0aa4ef0dc37450ee735a1",
+    "README.md": "b7ad0d92cd8cf4df3d20257651a0578d010fdaee6d8e07bba9b06a38d167be69",
+    "SHA256SUMS": "625aa3ee60fe63928e7ab84a499fa9970652383a2112ffda7fb8234620f568e6",
+    "lean/PIN.txt": "490a9d8f2b54c1720a85c31439cfbad4103afaabe4ebfc14c8c3d2954b7fb11d",
+    "receipt/RESULTS-hamiltonian.txt": "c56906f62492e2d2066904d64913df370eefd5b464e5fbc73023ace185295583",
+    "receipt/RESULTS.txt": "7a1d3c4000a02cd0c00ca61443ff5ccc74253745047d7dff48f8e687c661f6aa",
+    "receipt/check.py": "a17fbce29a88bd31c9b50e256b9ba2bc1fdf9089e939c1154b4c8a7877887b01",
+    "receipt/check_hamiltonian.py": "7159604f59210faec3a95605cc78d316e6af8019f9996071bf8750448524bc56",
+    "the_theory_of_everything.pdf": "60c40fba61371a781c778849fc58901805cc8148dfcf80520a3e55d2ebe99033",
+    "the_theory_of_everything.tex": "287bdb9be4dae8c3822ced426dc1e15a2e75d79e4bf9c1e91c4aa04842758fb7"
+  },
+  "status": "PASS"
+}
