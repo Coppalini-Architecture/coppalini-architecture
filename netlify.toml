@@ -32,3 +32,11 @@
   to = "/404.html"
   status = 410
   force = true
+
+# Replaced by the one-page edition at /papers/boltzmann-silence-eulers-key-2026-08-29.pdf;
+# a URL never serves two different byte sequences, so the earlier two-page file is retired.
+[[redirects]]
+  from = "/papers/boltzmann-silence-eulers-key-minimum-return-kernel-2026-08-29.pdf"
+  to = "/404.html"
+  status = 410
+  force = true
