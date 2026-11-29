@@ -149,7 +149,7 @@ theorem compose_preserves_origins
 theorem imported_is_not_root_only
     {P : Prop} (source : SourceRef) (witness : P) :
     ¬ RootOnly (Certified.origins (Certified.imported source witness)) := by
-  decide
+  simp [RootOnly, Certified.origins]
 
 inductive ClaimState (P : Prop) where
   | discharged {xs : List OriginTag} : Certified xs P → ClaimState P

@@ -5,12 +5,14 @@ on:
     paths:
       - 'proofs/**'
       - 'scripts/compile_lean_011.py'
+      - 'scripts/verify_lean_011.py'
       - '.github/workflows/lean-root-to-physics-011.yml'
       - 'SHA256SUMS'
   pull_request:
     paths:
       - 'proofs/**'
       - 'scripts/compile_lean_011.py'
+      - 'scripts/verify_lean_011.py'
       - '.github/workflows/lean-root-to-physics-011.yml'
       - 'SHA256SUMS'
   workflow_dispatch:
@@ -37,10 +39,12 @@ jobs:
         run: |
           lean --version
           python3 scripts/compile_lean_011.py
-      - name: Report S-01 axioms and provenance
+      - name: Verify 011 source, axiom, and hash receipts
+        run: python3 scripts/verify_lean_011.py --log build/011-lean.log
+      - name: Report S-01a/S-01b axioms and provenance
         shell: bash
         run: |
-          printf 'import proofs.RootFieldLift011a\n#print axioms RootFieldLift011a.finiteSeed_carries_root\n#print axioms RootFieldLift011a.finiteSeed_regular\n#print axioms RootFieldLift011a.compose_preserves_origins\n#print axioms RootFieldLift011a.imported_is_not_root_only\n#print axioms RootFieldLift011a.coefficientLedger_covers_declared_offices\n' > /tmp/011-axioms.lean
+          printf 'import proofs.SutureSignature011b\n#print axioms RootFieldLift011a.finiteSeed_carries_root\n#print axioms RootFieldLift011a.finiteSeed_regular\n#print axioms RootFieldLift011a.compose_preserves_origins\n#print axioms RootFieldLift011a.imported_is_not_root_only\n#print axioms RootFieldLift011a.coefficientLedger_covers_declared_offices\n#print axioms SutureSignature011b.root_eta_matches_SF7\n#print axioms SutureSignature011b.pi0_has_left_inverse\n#print axioms SutureSignature011b.finite_flux_alternating\n#print axioms SutureSignature011b.finite_scaled_derivative_certificate\n#print axioms SutureSignature011b.finiteSignatureBinding_is_not_root_only\n' > /tmp/011-axioms.lean
           LEAN_PATH=build:proofs lean --root=. /tmp/011-axioms.lean
-          sha256sum proofs/RootFieldLift011a.lean proofs/011_ROOT_TO_PHYSICS_INDEX.md scripts/compile_lean_011.py .github/workflows/lean-root-to-physics-011.yml
+          sha256sum proofs/RootFieldLift011a.lean proofs/SutureSignature011b.lean proofs/011_ROOT_TO_PHYSICS_INDEX.md scripts/compile_lean_011.py scripts/verify_lean_011.py .github/workflows/lean-root-to-physics-011.yml
           git rev-parse HEAD

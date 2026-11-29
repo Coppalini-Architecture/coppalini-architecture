@@ -60,11 +60,14 @@ carrier for automated and local readers.
 ## Lean composition continuation · 011
 
 [`011 root-to-physics composition index`](proofs/011_ROOT_TO_PHYSICS_INDEX.md)
-extends the replay line without revising the pinned 010a–010u sources. Its
-first source, `011a / S-01`, formalizes the finite root-field seed and a
-proof-carrying coefficient/provenance ledger. The integrated compiler manifest
-orders root sources, 010a–010u, and then available 011 composition stages; a
-Lean compiler receipt remains distinct from source availability.
+extends the replay line without revising the pinned 010a–010u sources.
+`011a / S-01a` formalizes the finite root-field seed and a proof-carrying
+coefficient/provenance ledger. `011b / S-01b` binds that seed exactly to the
+finite Suture signature, including its metric and solder-flux contractions,
+split-coframe witness, Lorentzian congruence witness, and scaled derivative
+certificate at \(\Pi_0\). The integrated compiler manifest audits the root/011 import
+closure alongside the 010a–010u chain; a Lean compiler receipt remains distinct
+from source availability.
 
 ## Principal papers
 

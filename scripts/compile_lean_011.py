@@ -14,7 +14,7 @@ import sys
 
 
 BASE = Path("proofs")
-TARGET = "RootFieldLift011a"
+TARGET = "SutureSignature011b"
 LEGACY_COMPILER = Path("scripts/compile_lean_010u.py")
 DEPENDENCY = re.compile(r"^\s*import\s+proofs\.([A-Za-z0-9_]+)\s*$", re.M)
 
