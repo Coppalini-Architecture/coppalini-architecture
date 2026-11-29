@@ -90,6 +90,10 @@ inductive ClosureObligation where
   | boundaryTerms
   | smoothCompletion
   | coefficientSelection
+  | matterSelection
+  | physicalStateConstruction
+  | empiricalInstantiation
+  | globalExtension
   deriving DecidableEq, Repr
 
 /-!

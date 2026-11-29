@@ -65,9 +65,31 @@ extends the replay line without revising the pinned 010a–010u sources.
 coefficient/provenance ledger. `011b / S-01b` binds that seed exactly to the
 finite Suture signature, including its metric and solder-flux contractions,
 split-coframe witness, Lorentzian congruence witness, and scaled derivative
-certificate at \(\Pi_0\). The integrated compiler manifest audits the root/011 import
-closure alongside the 010a–010u chain; a Lean compiler receipt remains distinct
-from source availability.
+certificate at \(\Pi_0\). `011c / S-01c` adds a Mathlib-checked local smooth
+carrier \(\mathbb R^4\times\mathbb R^8\) with the constant root coframe and
+its pointwise split, plus an exact finite Fourier-generator/mirror covariance
+certificate: \(\rho(\tau)^7=I\), preservation of \(\widehat\eta\) and
+\(\widehat C\), mirror preservation/reversal, and
+\(H\rho(\tau)H=\rho(\tau)^{-1}\). The declared real SD.4 minor is constructed
+directly, continuous, and now identified entrywise at \(\Pi_\star\) with the
+kernel-checked rational LU certificate: its determinant is exactly \(368640\),
+so Lean proves the corresponding open nonzero-minor branch. The S-02 record
+then supplies that SD.5 field to the existing six-bracket composition under its
+seven visible `SmoothCompletion` premises. Field density, calibration, boundary
+completion, action terms, and global coverage retain their named offices. The
+integrated compiler manifest audits the root/011 import closure alongside the
+010a–010u chain; a Lean compiler receipt remains distinct from source
+availability.
+
+The continuation now also composes a root-aware gauge/matter trunk, exact
+tree-level Higgs polynomial relations, the 19-coordinate massless-neutrino
+parameter ledger, a finite spin-1 commutator/rational-denominator-profile
+audit, an executable PASS/FAIL/VOID receipt contract, and a global-coverage
+ledger. The
+single 011j manifest preserves the remaining offices—smooth completion, action
+density and coefficients, matter selection, physical-state construction,
+empirical instantiation, and global extension—beside the exact certificates
+already carried.
 
 ## Principal papers
 
