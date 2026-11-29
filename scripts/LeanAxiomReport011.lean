@@ -31,9 +31,9 @@ private def quote (s : String) : String :=
   "\"" ++ (s.replace "\\" "\\\\").replace "\"" "\\\"" ++ "\""
 
 elab "#write_axiom_report " path:str : command => do
-  let rows â targets.mapM fun target => do
-    let axioms â Lean.collectAxioms target
-    let entries := (axioms.toList.map (fun name => name.toString)).mergeSort (Â· < Â·)
+  let rows ← targets.mapM fun target => do
+    let axioms ← Lean.collectAxioms target
+    let entries := (axioms.toList.map (fun name => name.toString)).mergeSort (· < ·)
     pure <| "  {\"theorem\":" ++ quote target.toString ++
       ",\"axioms\":[" ++ String.intercalate "," (entries.map quote) ++ "]}"
   let body := "{\n\"schema\":\"coppalini/lean-collect-axioms/v0.1\",\n\"entries\":[\n" ++
