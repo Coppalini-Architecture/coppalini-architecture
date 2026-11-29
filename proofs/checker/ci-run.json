@@ -1,0 +1,121 @@
+{
+  "conclusion": "success",
+  "createdAt": "2026-11-29T16:04:25Z",
+  "databaseId": 46281928019,
+  "event": "push",
+  "headBranch": "s01-011j-corrections",
+  "headSha": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+  "jobs": [
+    {
+      "completedAt": "2026-11-29T16:10:02Z",
+      "conclusion": "success",
+      "databaseId": 141405830992,
+      "name": "lean",
+      "startedAt": "2026-11-29T16:04:28Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-29T16:04:31Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-29T16:04:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:04:35Z",
+          "conclusion": "success",
+          "name": "Check out repository",
+          "number": 2,
+          "startedAt": "2026-11-29T16:04:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:04:36Z",
+          "conclusion": "success",
+          "name": "Install pinned Lean 4.33.0",
+          "number": 3,
+          "startedAt": "2026-11-29T16:04:35Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:04:36Z",
+          "conclusion": "success",
+          "name": "Verify archive before elaboration",
+          "number": 4,
+          "startedAt": "2026-11-29T16:04:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:05:59Z",
+          "conclusion": "success",
+          "name": "Restore pinned Mathlib smooth-manifold dependencies",
+          "number": 5,
+          "startedAt": "2026-11-29T16:04:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:09:54Z",
+          "conclusion": "success",
+          "name": "Elaborate root, 010a--010u, and 011 composition sources",
+          "number": 6,
+          "startedAt": "2026-11-29T16:05:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:09:54Z",
+          "conclusion": "success",
+          "name": "Verify 011 source, axiom, and hash receipts",
+          "number": 7,
+          "startedAt": "2026-11-29T16:09:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:09:56Z",
+          "conclusion": "success",
+          "name": "Report S-01/S-02 axioms and provenance",
+          "number": 8,
+          "startedAt": "2026-11-29T16:09:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:09:57Z",
+          "conclusion": "success",
+          "name": "Report SD.5 transport and S-02 composition axioms",
+          "number": 9,
+          "startedAt": "2026-11-29T16:09:56Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:09:59Z",
+          "conclusion": "success",
+          "name": "Report S-03 through S-06 and manifest axioms",
+          "number": 10,
+          "startedAt": "2026-11-29T16:09:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:10:00Z",
+          "conclusion": "success",
+          "name": "Post Check out repository",
+          "number": 20,
+          "startedAt": "2026-11-29T16:09:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-29T16:10:00Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 21,
+          "startedAt": "2026-11-29T16:10:00Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46281928019/job/141405830992"
+    }
+  ],
+  "status": "completed",
+  "updatedAt": "2026-11-29T16:10:02Z",
+  "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46281928019",
+  "workflowName": "Lean root-to-physics 011"
+}

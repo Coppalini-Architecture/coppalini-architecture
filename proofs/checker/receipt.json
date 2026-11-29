@@ -1,0 +1,414 @@
+{
+  "schema": "CoppaliniArchitecture.Checker-Receipt/v9",
+  "commit": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+  "bundle_sha256": "21e00200fa5f2dd58a8a8ca782180aa04762855d22d4e82eecaaa12f15b05725",
+  "archive_sha256": "cc2620c4636d18e876ee69a5ef18488c4f357a0cc996a821a9843bad3bd445b9",
+  "tracked_file_ledger": {
+    "file": "support/repo-SHA256SUMS.txt",
+    "sha256": "05eb011e24d4bdd7673066fbd03cd94d2f4cb2a142ac2308de0252fb3474c09a",
+    "entries": 426,
+    "tracked_files_in_archive": 427,
+    "note": "ledger covers every tracked file except itself"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "ci": {
+    "workflow": "Lean root-to-physics 011",
+    "run_url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46281928019",
+    "run_id": 46281928019,
+    "head_sha": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+    "event": "push",
+    "conclusion": "success",
+    "started": "2026-11-29T16:04:28Z",
+    "completed": "2026-11-29T16:10:02Z",
+    "steps": [
+      {
+        "n": 1,
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "n": 2,
+        "name": "Check out repository",
+        "conclusion": "success"
+      },
+      {
+        "n": 3,
+        "name": "Install pinned Lean 4.33.0",
+        "conclusion": "success"
+      },
+      {
+        "n": 4,
+        "name": "Verify archive before elaboration",
+        "conclusion": "success"
+      },
+      {
+        "n": 5,
+        "name": "Restore pinned Mathlib smooth-manifold dependencies",
+        "conclusion": "success"
+      },
+      {
+        "n": 6,
+        "name": "Elaborate root, 010a--010u, and 011 composition sources",
+        "conclusion": "success"
+      },
+      {
+        "n": 7,
+        "name": "Verify 011 source, axiom, and hash receipts",
+        "conclusion": "success"
+      },
+      {
+        "n": 8,
+        "name": "Report S-01/S-02 axioms and provenance",
+        "conclusion": "success"
+      },
+      {
+        "n": 9,
+        "name": "Report SD.5 transport and S-02 composition axioms",
+        "conclusion": "success"
+      },
+      {
+        "n": 10,
+        "name": "Report S-03 through S-06 and manifest axioms",
+        "conclusion": "success"
+      },
+      {
+        "n": 20,
+        "name": "Post Check out repository",
+        "conclusion": "success"
+      },
+      {
+        "n": 21,
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ],
+    "log": "ci-log.txt",
+    "log_sha256": "7ea132ed31da8304459fa670d7026c47cefb4df14c0d971526e956e6990c1fdf",
+    "archive_verifier": "PASS: 426 tracked files match SHA256SUMS (before elaboration)",
+    "compile": "010a--010u + 011a--011j compilation PASSED. Log: build/011-lean.log",
+    "verifier": "011 PASS: 23 closure sources scanned; 106 theorem audits checked; 26 pinned hashes verified"
+  },
+  "build_environment": {
+    "runner_image": {
+      "provisioner_version": "20261111.635",
+      "image_name": "ubuntu-26.04",
+      "image_version": "20261122.9.1",
+      "image_release": "https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9"
+    },
+    "provisioned_by": "GitHub Actions hosted runner",
+    "lean_install": "elan, toolchain leanprover/lean4:v4.33.0 (pinned by lean-toolchain)",
+    "dependencies": "lake update + Mathlib cache; lake-manifest.json restored to tracked bytes before the hash receipt",
+    "attestation": "environment is as printed in ci-log.txt; no separate signed image attestation is claimed"
+  },
+  "clean_checkout_verdict": {
+    "verdict": "PASS",
+    "basis": "actions/checkout at the commit; git rev-parse HEAD printed in the log equals the commit; archive verifier passed before elaboration"
+  },
+  "axiom_report": {
+    "allowed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "reported_theorems": 72,
+    "note": "the verifier step additionally checked every #print axioms line in build/011-lean.log against the allowlist; that build log is not retained in this release",
+    "per_theorem": {
+      "GaugeMatterTrunk011f.parameter_register_scope_exact": [],
+      "GaugeMatterTrunk011f.repeated_selector_never_complete": [
+        "propext",
+        "Quot.sound"
+      ],
+      "GaugeMatterTrunk011f.root_and_trunk_provenance": [
+        "propext"
+      ],
+      "GaugeMatterTrunk011f.s03_obligations_complete": [
+        "propext"
+      ],
+      "GaugeMatterTrunk011f.selector_complete_length": [
+        "propext"
+      ],
+      "GaugeMatterTrunk011f.selector_complete_selects_every_coordinate": [
+        "propext",
+        "Quot.sound"
+      ],
+      "GaugeMatterTrunk011f.standard_model_trunk_exact": [
+        "propext"
+      ],
+      "GaugeMatterTrunk011f.trunk_is_not_root_only": [
+        "propext"
+      ],
+      "GlobalCoverage011i.coverage_ledger_lists_each_sector_once": [],
+      "GlobalCoverage011i.global_coverage_ledger_exact": [
+        "propext",
+        "Quot.sound"
+      ],
+      "GlobalCoverage011i.s06_obligations_exact": [],
+      "ObservableExposure011h.edited_declaration_voids_receipt": [
+        "propext"
+      ],
+      "ObservableExposure011h.freeze_identity_determines_declaration": [],
+      "ObservableExposure011h.observable_exposure_exact": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ObservableExposure011h.pass_means_bound_complete_within_tolerance": [
+        "propext"
+      ],
+      "ObservableExposure011h.s05_obligations_complete": [
+        "propext"
+      ],
+      "ObservableExposure011h.void_marks_unbound_or_incomplete": [
+        "propext"
+      ],
+      "QuantumStateBoundary011g.commutator_profile_boundary_exact": [
+        "propext",
+        "Quot.sound"
+      ],
+      "QuantumStateBoundary011g.commutator_profile_exact": [
+        "propext",
+        "Quot.sound"
+      ],
+      "QuantumStateBoundary011g.s04_obligations_complete": [
+        "propext"
+      ],
+      "RootFieldLift011a.coefficientLedger_covers_declared_offices": [],
+      "RootFieldLift011a.compose_preserves_origins": [
+        "propext"
+      ],
+      "RootFieldLift011a.finiteSeed_carries_root": [],
+      "RootFieldLift011a.finiteSeed_regular": [
+        "propext"
+      ],
+      "RootFieldLift011a.imported_is_not_root_only": [
+        "propext"
+      ],
+      "RootToPhysicsManifest011j.manifest_retains_remaining_offices": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "RootToPhysicsManifest011j.remaining_offices_exact_composition": [
+        "propext"
+      ],
+      "RootToPhysicsManifest011j.reported_offices_exact": [
+        "propext"
+      ],
+      "RootToPhysicsManifest011j.root_to_physics_statement_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SmoothSuture011c.euclideanManifold_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SmoothSuture011c.finiteInducedSignature_witness": [
+        "propext"
+      ],
+      "SmoothSuture011c.localFluxAttachment_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SmoothSuture011c.localFlux_coordinates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SmoothSuture011c.localMetricAttachment_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SmoothSuture011c.localMetric_coordinates": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SmoothSuture011c.rootCoframe_has_left_inverse": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SmoothSuture011c.smoothSplitCoframe_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureActualMinor011c.actualMinor_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureActualMinor011c.actualMinor_open_regular_branch": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureActualMinor011c.entry_continuous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureCovariance011c.cyclicFourierCovariance_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureCovariance011c.mirrorFourierCovariance_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureCovariance011c.mirror_conjugates_rho_tau": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureCovariance011c.mirror_preserves_eta": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureCovariance011c.mirror_reverses_chat": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureCovariance011c.rho_tau_pow_seven": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureCovariance011c.rho_tau_preserves_chat": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureCovariance011c.rho_tau_preserves_eta": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureLDUEntries011c.actualMinor_piStar_eq_368640": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureLDUEntries011c.entries_identified": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureLDUWitness011c.actualMinor_piStar_value": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureLDUWitness011c.lowerQ_mul_upperQ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureLDUWitness011c.lowerR_det": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureLDUWitness011c.lowerR_mul_upperR": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureLDUWitness011c.upperR_det": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureOpenBranch011c.certifiedMinor_real": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureOpenBranch011c.piStar_regular": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureOpenBranch011c.regularBranch_isOpen": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureOpenBranch011c.smooth_regular_branch": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureRegular011c.regularMinor_determinant": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureRegular011c.regularMinor_nonzero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureS02Unconditional011e.s02_conditional_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureS02Unconditional011e.s02_obligations_complete": [
+        "propext"
+      ],
+      "SutureS02Unconditional011e.s02_regular_branch_open_of_completion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureS02Unconditional011e.sd5_regular_branch_unconditional": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureS02Unconditional011e.six_brackets_of_completion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "SutureSignature011b.finiteSignatureBinding_is_not_root_only": [
+        "propext"
+      ],
+      "SutureSignature011b.finite_flux_alternating": [
+        "propext"
+      ],
+      "SutureSignature011b.finite_scaled_derivative_certificate": [
+        "propext"
+      ],
+      "SutureSignature011b.pi0_has_left_inverse": [
+        "propext"
+      ],
+      "SutureSignature011b.root_eta_matches_SF7": []
+    }
+  },
+  "claims": {
+    "count": 20,
+    "file": "claims.json"
+  },
+  "boundary": [
+    "existence of a SmoothCompletion (its seven premise roles stay hypotheses)",
+    "action density, imported Einstein-Hilbert/Maxwell terms, physical constants, calibration, or boundary completion",
+    "a matter selector, a physical quantum state space, or a Yang-Mills Hamiltonian, Hilbert space, or spectral theorem",
+    "any empirical instantiation, measured value, or held-out result",
+    "a global (non-local) extension of the regular branch"
+  ]
+}

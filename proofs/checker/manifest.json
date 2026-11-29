@@ -1,0 +1,619 @@
+{
+  "schema": "CoppaliniArchitecture.Checker-Manifest/v9",
+  "entry": "https://eulershiddenl.ink/proofs/checker/START_HERE.html",
+  "commit": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+  "repository": "https://github.com/Coppalini-Architecture/coppalini-architecture",
+  "bundle": {
+    "url": "https://eulershiddenl.ink/proofs/checker/Coppalini_Lean_Checker_v9_7737212b27eb4d1d36d2bd6644a7541a3ebe0883.bundle",
+    "sha256": "21e00200fa5f2dd58a8a8ca782180aa04762855d22d4e82eecaaa12f15b05725",
+    "bytes": 15419618,
+    "heads": {
+      "HEAD": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+      "refs/heads/main": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883"
+    },
+    "built_with": "git bundle create <bundle> HEAD main"
+  },
+  "archive": {
+    "url": "https://eulershiddenl.ink/proofs/checker/Coppalini_Lean_Checker_v9_7737212b27eb4d1d36d2bd6644a7541a3ebe0883.tar.gz",
+    "sha256": "cc2620c4636d18e876ee69a5ef18488c4f357a0cc996a821a9843bad3bd445b9",
+    "bytes": 16200132,
+    "commit_id_header": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+    "prefix": "coppalini-architecture-7737212b27eb4d1d36d2bd6644a7541a3ebe0883/",
+    "built_with": "git archive --format=tar --prefix=<prefix> <commit> | gzip -n -9",
+    "tracked_files": 427
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib": {
+    "rev": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "url": "https://github.com/leanprover-community/mathlib4.git"
+  },
+  "documents": {
+    "claims.json": "https://eulershiddenl.ink/proofs/checker/claims.json",
+    "receipt.json": "https://eulershiddenl.ink/proofs/checker/receipt.json",
+    "statements.html": "https://eulershiddenl.ink/proofs/checker/statements.html",
+    "ci-log.txt": "https://eulershiddenl.ink/proofs/checker/ci-log.txt",
+    "ci-run.json": "https://eulershiddenl.ink/proofs/checker/ci-run.json"
+  },
+  "lean_sources": [
+    {
+      "name": "ADMFunctional010d.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/ADMFunctional010d.lean",
+      "sha256": "193f96f3cae8403393c73f13334d6a99ce6aa2e9c2876a9083de505184106fd7",
+      "bytes": 11670,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "ADMGradient010p.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/ADMGradient010p.lean",
+      "sha256": "a692f5ef46d5015ab7f7e2574675f436b076e2cccf52c48774b2c1e888e30e75",
+      "bytes": 5999,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "ADMGravity010c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/ADMGravity010c.lean",
+      "sha256": "e64876b68f11b718002318b391e7a430e9ffb9fae54037475efcdf14430f5ea3",
+      "bytes": 7063,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "CHSH.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean",
+      "sha256": "bea123b7643911b1aaffd75f753819b2ad42d28465212c13d2614f67640ff72e",
+      "bytes": 3737,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "CanonicalPoisson010f.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/CanonicalPoisson010f.lean",
+      "sha256": "231a54e4519335e98949e764d3e842e44499e2cc8ec2d19cfea2adc024301a60",
+      "bytes": 7873,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "CanonicalTwoSite010m.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/CanonicalTwoSite010m.lean",
+      "sha256": "939b920992b6b535c6a2d1209935f638d388caa3c66aa94137e087e95c6af043",
+      "bytes": 10253,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "ConnectionPalatini010h.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/ConnectionPalatini010h.lean",
+      "sha256": "abb84e969eef63fb68f06c4cdceb719cacc140dbbaca28dd97bb0634931f5398",
+      "bytes": 4868,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "ContractedPalatini010j.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/ContractedPalatini010j.lean",
+      "sha256": "06b6c2dec37050d36112314d651a5b2499e96e04ee03b13d64cfbf7def80ed4c",
+      "bytes": 5929,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "CotangentLift010o.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/CotangentLift010o.lean",
+      "sha256": "95e97d36b87e0efdecf069db6c39ce08336546aa9da7c6c3dac8690b0290c6f9",
+      "bytes": 6179,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "CovariantStokes010k.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/CovariantStokes010k.lean",
+      "sha256": "02457baf9a057746e796ffb52a1dc6856f42e3d7cb914d0cd00840171402f2b1",
+      "bytes": 5559,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "CurvedEH010i.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/CurvedEH010i.lean",
+      "sha256": "725bd9431b3503cbb138e4b2f6e25ccb78c0bf6e61e166f88e68c5020cf15d11",
+      "bytes": 7741,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "CurvedEHVariation010j.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/CurvedEHVariation010j.lean",
+      "sha256": "f375ba13170c17970cfbd2746a65ab0d385eb5a3e07cda03178874fc63142519",
+      "bytes": 4677,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "DeWittCovariant010p.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/DeWittCovariant010p.lean",
+      "sha256": "e0df9969bdf0803964fcab76a69434dcf61100097e4ef330231b7bcc7aa1825c",
+      "bytes": 6162,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "DoubleStokes010l.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/DoubleStokes010l.lean",
+      "sha256": "9e9dc73171e7e6fc9072c5cd50dff01172c5b24db174924d9b68293a4e4ab5a6",
+      "bytes": 6037,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FieldAttachment010s.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FieldAttachment010s.lean",
+      "sha256": "6e9fc1160730a479043d01be40321970e5b760387f562c0031846c5fbd36ffd2",
+      "bytes": 5578,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FlatEH010h.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FlatEH010h.lean",
+      "sha256": "b02cda9fc203242dbdd3c37fa209bf859ea06697908ecbbd67c9336fc5746d08",
+      "bytes": 4678,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FlatEHFunctional010h.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FlatEHFunctional010h.lean",
+      "sha256": "6ecf0ccbdf6a8293798efb8cffcc0934d1f3d61ff24be93e780e7a1b2fbff00b",
+      "bytes": 4318,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FourierCanonical010n.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FourierCanonical010n.lean",
+      "sha256": "d73f45651b142b0e9003747584fb53c17b6e68f53af96769763da0a62ae87098",
+      "bytes": 8873,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FourierConstraints010l.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FourierConstraints010l.lean",
+      "sha256": "328fd03d776dcd1da735a9ede1872e19de84e52fb908972464cebaebae5c0c57",
+      "bytes": 4769,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FourierDiffeo010l.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FourierDiffeo010l.lean",
+      "sha256": "dc8c3611ca75c40a381f17762bd35a219c88ba6e5894a5d685420beb7f57aef4",
+      "bytes": 6548,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FourierGradient010n.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FourierGradient010n.lean",
+      "sha256": "9733b574e102fbbe6cbf9e4e204c08ce578a514d2199a8b3ae8cb4336d139b0e",
+      "bytes": 3599,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FourierHamiltonian010n.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FourierHamiltonian010n.lean",
+      "sha256": "c60c9433de8bff0ac9b65182140dc0fd5166f03e06b169f3872b1d1df6414c92",
+      "bytes": 11414,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FourierNormalBracket010n.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FourierNormalBracket010n.lean",
+      "sha256": "b883e899384c2096177daa88d159f546bedc157eada4f5dfb723047291e17b63",
+      "bytes": 9372,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FourierPairing010g.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FourierPairing010g.lean",
+      "sha256": "c242c40ec52e03e8a42137b4081e5ff9a41542c7da684a735a9fc798ef758059",
+      "bytes": 6311,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FourierTorus010e.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FourierTorus010e.lean",
+      "sha256": "4b498e2091c12fb47f84784f94248dad2198bc6947cfb38328857e0c4963e2bc",
+      "bytes": 4876,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "FunctionalClosure010o.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/FunctionalClosure010o.lean",
+      "sha256": "c1dbd89a1cd68d3241146a6ff720fdf98052819a9a227b80cf445022abc26e13",
+      "bytes": 10184,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "GaugeEnergy010o.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/GaugeEnergy010o.lean",
+      "sha256": "3cdae9ebbf99347ffa9081fb88733a80afa55c0423c497129199dfec63f9e711",
+      "bytes": 4202,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "GaugeMatterTrunk011f.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/GaugeMatterTrunk011f.lean",
+      "sha256": "f274a6163d6695ae72828eb8fce01cca452e39a68df432628864dcdf1a9a6e58",
+      "bytes": 11610,
+      "role": "011-closure"
+    },
+    {
+      "name": "GlobalCoverage011i.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/GlobalCoverage011i.lean",
+      "sha256": "cde03df861bdc36366cb1505dd47c6177e16b1e195d9431cad5b0f5f03a859c5",
+      "bytes": 5224,
+      "role": "011-closure"
+    },
+    {
+      "name": "HiggsMass.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/HiggsMass.lean",
+      "sha256": "168eea9a2c00b24946a819acc05ad87187971471b80bfe756392a80654d0247e",
+      "bytes": 5904,
+      "role": "011-closure"
+    },
+    {
+      "name": "ImprovedMaxwell010o.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/ImprovedMaxwell010o.lean",
+      "sha256": "67fc2401ae0bd04e40385e38c87dc759c9090097a59094aff4809090b114c687",
+      "bytes": 3457,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "JetStokes010e.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/JetStokes010e.lean",
+      "sha256": "14ef71bffd92b4e2abf44601a389fb0bcae6841a724e32b6a61cc6ca51b857bb",
+      "bytes": 9371,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "LaurentPoisson010g.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/LaurentPoisson010g.lean",
+      "sha256": "02a28107ff158de46e7fd38fda3e1e39ddb15176860218f7f8c51b2ca37a801e",
+      "bytes": 5979,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "LeviCivitaCurrent010k.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/LeviCivitaCurrent010k.lean",
+      "sha256": "bedabb92d9f738fee27da5acd2e053a0b1496af9a205769d4cc61ebf8b558c01",
+      "bytes": 4132,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "LinearTransport010f.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/LinearTransport010f.lean",
+      "sha256": "1b04c29c8023e7f6a1c9dc3718e273d203f1c6cca08fdc3593066377e7f31b36",
+      "bytes": 4933,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "MagneticValueAtPi0.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/MagneticValueAtPi0.lean",
+      "sha256": "7dfd4d163acb0a6b8089b393e9fe2f676d2d158c93be83ca5b8a7f05b495d1e6",
+      "bytes": 3885,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "Maxwell010b.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/Maxwell010b.lean",
+      "sha256": "32dabac0f2c1e8756619b32fb90a66c58e1aa6e36445422edfe0c3e3982e9c8a",
+      "bytes": 7885,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "MetricDeterminant010i.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/MetricDeterminant010i.lean",
+      "sha256": "a5736ce3655276db9a36731c92d67a133bf99a9a6b5daf4c1c51cc63675677e2",
+      "bytes": 6967,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "MetricInverse010i.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/MetricInverse010i.lean",
+      "sha256": "3e05175a6f73a9c10cfaf55c7b800919cf19af020a58face7261626dce928543",
+      "bytes": 4644,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "MetricShift010p.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/MetricShift010p.lean",
+      "sha256": "51b30c66816935a23cf7500892b11252c0230c5208e481a36e86ef0f9cf09f25",
+      "bytes": 5922,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "MetricVolume010k.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/MetricVolume010k.lean",
+      "sha256": "5e01b99cabd6d799e13b800f349481b381696d24b723e0f86d7310cc50eac4cc",
+      "bytes": 5524,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "MultiplierElimination.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/MultiplierElimination.lean",
+      "sha256": "dcdc6cf3720db36f75b0a4756f19e79a5e98244ba2b381da01f5111cdabb5baa",
+      "bytes": 9436,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "ObservableExposure011h.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/ObservableExposure011h.lean",
+      "sha256": "cedb17868f06775dc990effd2bf3465773aa82b1df5ffeb350540af58006cc32",
+      "bytes": 10018,
+      "role": "011-closure"
+    },
+    {
+      "name": "PalatiniBoundary010i.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/PalatiniBoundary010i.lean",
+      "sha256": "74eaf612949f27f353f530aa9f32ca873acbe5d0e0ab081ecc848c6e7c6714ed",
+      "bytes": 6277,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "PrimeRationalSymplectic010t.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/PrimeRationalSymplectic010t.lean",
+      "sha256": "8a922b874f02a70d2e24f17a3e754f1e3d9e6278e46435da6b95101ac81a4982",
+      "bytes": 4635,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "ProjectiveReturn.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/ProjectiveReturn.lean",
+      "sha256": "c26e6948eb26e0f3081ab37b35732f029c33a37acc4eb02090cfcf6203f320b2",
+      "bytes": 4584,
+      "role": "011-closure"
+    },
+    {
+      "name": "QuadraticTransport010m.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/QuadraticTransport010m.lean",
+      "sha256": "e23fb177f3a24c1d4efc320c4fbfee8ebb4d5c0f0dea1d6f55057da5106fe093",
+      "bytes": 5462,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "QuantumStateBoundary011g.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/QuantumStateBoundary011g.lean",
+      "sha256": "3941f8bae64d20231bede50c8a03a50b27d1f950aa0824d3a69569e2013aaa5f",
+      "bytes": 4403,
+      "role": "011-closure"
+    },
+    {
+      "name": "RootCarrier.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/RootCarrier.lean",
+      "sha256": "9a73b710327f166734179b25867ddfbb796b8b5c1595c6c6f60a9d3eda1723bb",
+      "bytes": 7214,
+      "role": "011-closure"
+    },
+    {
+      "name": "RootFieldLift011a.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/RootFieldLift011a.lean",
+      "sha256": "74f272efe5507678e3463672d2c5fd71a15002f63c0f3b4cfa5dc8ff9e15947c",
+      "bytes": 12459,
+      "role": "011-closure"
+    },
+    {
+      "name": "RootProjectiveAdapters.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/RootProjectiveAdapters.lean",
+      "sha256": "46975cb01e96ddad4c716749c5d5f127ee664a76add6155ead0fbe80eb6890b4",
+      "bytes": 5944,
+      "role": "011-closure"
+    },
+    {
+      "name": "RootProjectiveAdapters_v2.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/RootProjectiveAdapters_v2.lean",
+      "sha256": "4ed76fa8c5292e82db70f4c916b27406f234c7fdee53456d6eb6c533dc8bdfb3",
+      "bytes": 6417,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "RootToPhysicsManifest011j.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/RootToPhysicsManifest011j.lean",
+      "sha256": "8dfad7019d94343af5aba2cee26d02483092ae022ded18cc7cbcc849337cda22",
+      "bytes": 5255,
+      "role": "011-closure"
+    },
+    {
+      "name": "SinglePoisson010o.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SinglePoisson010o.lean",
+      "sha256": "bcabecaf0830477ce453bf36a6c9cc414dc6334b2f19850261125135fea78f14",
+      "bytes": 7666,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "SmoothSuture011c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SmoothSuture011c.lean",
+      "sha256": "33b8aa442da975bcff85425dbea8dea09e86219cbf5ba407f45283ad9475df99",
+      "bytes": 9830,
+      "role": "011-closure"
+    },
+    {
+      "name": "SmoothTransport010o.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SmoothTransport010o.lean",
+      "sha256": "12d7e2f88ed68e9d959077bb849b23a10024f32776493c48694fc29d8c59b635",
+      "bytes": 6746,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "StabilizerDim.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/StabilizerDim.lean",
+      "sha256": "acd44a43dbcc88a93ab29602f74256f90876309ab55c675cd57109e9564fd8e7",
+      "bytes": 16175,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "SutureActualMinor011c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureActualMinor011c.lean",
+      "sha256": "f0541ba474e80dd3164c635f0aace47aaa46533e59631a5ccac7cb69d4fdbdeb",
+      "bytes": 5507,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureClassical011d.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureClassical011d.lean",
+      "sha256": "7dc92e7c5fa1ec8eb41265048166f2f3cb0fb422f5a8a98bc8cfeb4a002d368b",
+      "bytes": 2701,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureCovariance011c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureCovariance011c.lean",
+      "sha256": "1bdee7a80d6c094d5c4e5243b62fd6608949c7629871c83deb6e6aabf1d3a88a",
+      "bytes": 12172,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureDirac010a.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureDirac010a.lean",
+      "sha256": "36507e0cca26a7f699128f5866def6632ce3b3fdb776489186a11d08733bb8bd",
+      "bytes": 9077,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "SutureLDU011c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureLDU011c.lean",
+      "sha256": "71d6b5d2eeb3ec0a5d7373f73dbaf53366da3339f98f596bb09ad06d64134cfd",
+      "bytes": 1681,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureLDUCertificate011c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureLDUCertificate011c.lean",
+      "sha256": "88ac0b9813a49f031cb54f17eb2a976d33974515c415d6982813ce595e633231",
+      "bytes": 8459,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureLDUEntries011c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureLDUEntries011c.lean",
+      "sha256": "1f0604d78c638b1651c5c9349f2c0b11c9b33d25f2b5947207e3597880756c34",
+      "bytes": 2237,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureLDUWitness011c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureLDUWitness011c.lean",
+      "sha256": "1415a43bf55327d037a0eac9e0268060403cb3b0ac368622f7b8adf73fb86580",
+      "bytes": 5063,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureOpenBranch011c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureOpenBranch011c.lean",
+      "sha256": "cf87f7ebb9b3e426475ab16db539deeee6db1774dd90a1e01db6b1cc57ecc7b8",
+      "bytes": 3031,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureRegular011c.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureRegular011c.lean",
+      "sha256": "6d7b48da0d88b98410286a954312dcf3427fe4ec1cdaf1d23a9b0fcb39871f52",
+      "bytes": 3601,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureS02Unconditional011e.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureS02Unconditional011e.lean",
+      "sha256": "4764d6ea1937019ea5263ff5d831c791f06677b0632e12f215fc31a51b51f53d",
+      "bytes": 4325,
+      "role": "011-closure"
+    },
+    {
+      "name": "SutureSignature011b.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/SutureSignature011b.lean",
+      "sha256": "e6ec4e37a1c96bb4c510b8905b04183ce4b6ec7d36ebfcae07e973ecee8fa7ae",
+      "bytes": 11950,
+      "role": "011-closure"
+    },
+    {
+      "name": "UniversalClosure010u.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/UniversalClosure010u.lean",
+      "sha256": "47aeccb2ac51e3a79b13c9777f34c1bf000d8833c19c1f597c15a1862e3e4ed7",
+      "bytes": 11167,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "YMDiracGapAudit010q.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/YMDiracGapAudit010q.lean",
+      "sha256": "3b404faf2e086c462b09e681855d5c17f3e8865e4a0b7b337348410135d9e25a",
+      "bytes": 4832,
+      "role": "other-proof-source"
+    },
+    {
+      "name": "YMGapRefusal010r.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/sources/YMGapRefusal010r.lean",
+      "sha256": "4be5e5128e7557606b544b60ee4c605044cf81a41f0948683c9d5751a59269fa",
+      "bytes": 3977,
+      "role": "011-closure"
+    }
+  ],
+  "lean_source_count": 72,
+  "closure_source_count": 23,
+  "support_files": [
+    {
+      "path": "lakefile.lean",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/lakefile.lean",
+      "sha256": "8dbff0069c42ed59000498401a782febdb352bd6be63605c2c20550770099618",
+      "bytes": 496
+    },
+    {
+      "path": "lake-manifest.json",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/lake-manifest.json",
+      "sha256": "4bdcc69c8d10478d66dbebf9b5d29d8475f6fec44461e2c181ac19e497386764",
+      "bytes": 3524
+    },
+    {
+      "path": "lean-toolchain",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "bytes": 25
+    },
+    {
+      "path": "SHA256SUMS",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/repo-SHA256SUMS.txt",
+      "sha256": "05eb011e24d4bdd7673066fbd03cd94d2f4cb2a142ac2308de0252fb3474c09a",
+      "bytes": 53334
+    },
+    {
+      "path": "ALIASES.json",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/ALIASES.json",
+      "sha256": "d8b8b3116540c7cc0f21472299b6230238bbbc2cc45de26f2a9a12e86dc634f6",
+      "bytes": 409
+    },
+    {
+      "path": "scripts/compile_lean_011.py",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/scripts__compile_lean_011.py",
+      "sha256": "4c22b1cf614fb64f0b15444a3b2a19dba6d9a62e2e3fa58fec86a59dd0222e31",
+      "bytes": 4565
+    },
+    {
+      "path": "scripts/compile_lean_010u.py",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/scripts__compile_lean_010u.py",
+      "sha256": "c95e7887e32222a8d4edf298311d20f0a2fcfe8788ad0a84e57b850ee1b389ed",
+      "bytes": 2458
+    },
+    {
+      "path": "scripts/verify_lean_011.py",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/scripts__verify_lean_011.py",
+      "sha256": "b44164399f2001ea635e1c29f0c01c414ca5c095ac61a8d170aef8c5fde5c9ca",
+      "bytes": 2670
+    },
+    {
+      "path": "scripts/verify_lean_010s.py",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/scripts__verify_lean_010s.py",
+      "sha256": "a075fa583529d0ee091ea002fff8bdaec6d3fc952a3bfad340a293bb0da10217",
+      "bytes": 4515
+    },
+    {
+      "path": "scripts/verify_archive.py",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/scripts__verify_archive.py",
+      "sha256": "7e37dcaa1dd78f3b20f0bd6174b57f8d694505d67d6b12509e735951514725bf",
+      "bytes": 3466
+    },
+    {
+      "path": ".github/workflows/lean-root-to-physics-011.yml",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/.github__workflows__lean-root-to-physics-011.yml",
+      "sha256": "06fa4f86cf69fe7b1f545dd33b497915b3d4749abc0769fd818a98a44c91140f",
+      "bytes": 7823
+    },
+    {
+      "path": "proofs/011_ROOT_TO_PHYSICS_INDEX.md",
+      "url": "https://eulershiddenl.ink/proofs/checker/support/proofs__011_ROOT_TO_PHYSICS_INDEX.md",
+      "sha256": "5618e47ca1b1a5ded601e61ab3bfe285ba3203068cfc00b7c555583ac00dbe46",
+      "bytes": 18219
+    }
+  ]
+}

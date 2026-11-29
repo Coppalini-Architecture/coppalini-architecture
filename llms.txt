@@ -34,6 +34,10 @@ Use this index to find the result page; use the full index and that page’s own
 - [Notice](https://eulershiddenl.ink/notice/) — A civic and classical notice on conditions for readable shared life, including the return/lift relation used in The Displacement of the Origin.
 <!-- topology:proof-atlas -->
 - [Minimum Mechanics Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) — A source-indexed atlas of 45 Lean 4 modules over 010a–010u with stated theorem scopes, CI receipts, provenance, and formal boundaries.
+<!-- topology:lean-checker -->
+- [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
+<!-- topology:lean-checker-statements -->
+- [Lean Checker Claims and Statements](https://eulershiddenl.ink/proofs/checker/statements.html) — Twenty typed claims with Lean declarations, carriers, origin tags, hypotheses, scope, and explicit non-claims.
 <!-- topology:formalism -->
 - [Basis & Scope](https://eulershiddenl.ink/formalism) — The stated formal basis for jurisdiction, reference, typed difference, Gate, Survival, readable evidence, and future horizon F.
 <!-- topology:language-mechanics -->

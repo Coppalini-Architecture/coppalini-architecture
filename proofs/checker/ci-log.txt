@@ -1,0 +1,519 @@
+lean	Set up job	﻿2026-11-29T16:04:29.2595560Z Current runner version: '2.338.2'
+lean	Set up job	2026-11-29T16:04:29.2613655Z ##[group]Runner Image Provisioner
+lean	Set up job	2026-11-29T16:04:29.2614340Z Hosted Compute Agent
+lean	Set up job	2026-11-29T16:04:29.2614804Z Version: 20261111.635
+lean	Set up job	2026-11-29T16:04:29.2615250Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+lean	Set up job	2026-11-29T16:04:29.2615803Z Build Date: 2026-11-11T01:49:01Z
+lean	Set up job	2026-11-29T16:04:29.2616369Z Worker ID: {cef58f26-0e94-4521-b353-c829a702d766}
+lean	Set up job	2026-11-29T16:04:29.2616869Z Region: us-west-2
+lean	Set up job	2026-11-29T16:04:29.2617264Z Cloud: AWS
+lean	Set up job	2026-11-29T16:04:29.2617645Z ##[endgroup]
+lean	Set up job	2026-11-29T16:04:29.2618607Z ##[group]Operating System
+lean	Set up job	2026-11-29T16:04:29.2619298Z Ubuntu
+lean	Set up job	2026-11-29T16:04:29.2619664Z 26.04.1
+lean	Set up job	2026-11-29T16:04:29.2620023Z LTS
+lean	Set up job	2026-11-29T16:04:29.2620399Z ##[endgroup]
+lean	Set up job	2026-11-29T16:04:29.2620800Z ##[group]Runner Image
+lean	Set up job	2026-11-29T16:04:29.2621228Z Image: ubuntu-26.04
+lean	Set up job	2026-11-29T16:04:29.2621619Z Version: 20261122.9.1
+lean	Set up job	2026-11-29T16:04:29.2622331Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+lean	Set up job	2026-11-29T16:04:29.2623773Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+lean	Set up job	2026-11-29T16:04:29.2624480Z ##[endgroup]
+lean	Set up job	2026-11-29T16:04:29.2625270Z ##[group]GITHUB_TOKEN Permissions
+lean	Set up job	2026-11-29T16:04:29.2626998Z Contents: read
+lean	Set up job	2026-11-29T16:04:29.2627407Z Metadata: read
+lean	Set up job	2026-11-29T16:04:29.2627797Z ##[endgroup]
+lean	Set up job	2026-11-29T16:04:29.2629348Z Secret source: Actions
+lean	Set up job	2026-11-29T16:04:29.2629955Z Cache mode: write
+lean	Set up job	2026-11-29T16:04:29.2630539Z Prepare workflow directory
+lean	Set up job	2026-11-29T16:04:29.2855369Z Prepare all required actions
+lean	Set up job	2026-11-29T16:04:29.2891082Z Getting action download info
+lean	Set up job	2026-11-29T16:04:29.6214242Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+lean	Set up job	2026-11-29T16:04:31.0500835Z Complete job name: lean
+lean	Check out repository	﻿2026-11-29T16:04:31.1265502Z ##[group]Run actions/checkout@v4
+lean	Check out repository	2026-11-29T16:04:31.1266662Z with:
+lean	Check out repository	2026-11-29T16:04:31.1267615Z   repository: Coppalini-Architecture/coppalini-architecture
+lean	Check out repository	2026-11-29T16:04:31.1275648Z   token: ***
+lean	Check out repository	2026-11-29T16:04:31.1276439Z   ssh-strict: true
+lean	Check out repository	2026-11-29T16:04:31.1277192Z   ssh-user: git
+lean	Check out repository	2026-11-29T16:04:31.1278042Z   persist-credentials: true
+lean	Check out repository	2026-11-29T16:04:31.1278938Z   clean: true
+lean	Check out repository	2026-11-29T16:04:31.1279729Z   sparse-checkout-cone-mode: true
+lean	Check out repository	2026-11-29T16:04:31.1280645Z   fetch-depth: 1
+lean	Check out repository	2026-11-29T16:04:31.1281383Z   fetch-tags: false
+lean	Check out repository	2026-11-29T16:04:31.1282187Z   show-progress: true
+lean	Check out repository	2026-11-29T16:04:31.1282984Z   lfs: false
+lean	Check out repository	2026-11-29T16:04:31.1283858Z   submodules: false
+lean	Check out repository	2026-11-29T16:04:31.1284721Z   set-safe-directory: true
+lean	Check out repository	2026-11-29T16:04:31.1285611Z   allow-unsafe-pr-checkout: false
+lean	Check out repository	2026-11-29T16:04:31.1286801Z ##[endgroup]
+lean	Check out repository	2026-11-29T16:04:33.3781068Z Syncing repository: Coppalini-Architecture/coppalini-architecture
+lean	Check out repository	2026-11-29T16:04:33.3783755Z ##[group]Getting Git version info
+lean	Check out repository	2026-11-29T16:04:33.3784705Z Working directory is '/home/runner/work/coppalini-architecture/coppalini-architecture'
+lean	Check out repository	2026-11-29T16:04:33.3785858Z [command]/usr/bin/git version
+lean	Check out repository	2026-11-29T16:04:33.3786310Z git version 2.56.1
+lean	Check out repository	2026-11-29T16:04:33.3787752Z ##[endgroup]
+lean	Check out repository	2026-11-29T16:04:33.3794969Z Temporarily overriding HOME='/home/runner/work/_temp/cf9330b7-efef-4d9e-81f8-e8519e6eb0c2' before making global git config changes
+lean	Check out repository	2026-11-29T16:04:33.3796166Z Adding repository directory to the temporary git global config as a safe directory
+lean	Check out repository	2026-11-29T16:04:33.3799193Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/coppalini-architecture/coppalini-architecture
+lean	Check out repository	2026-11-29T16:04:33.4280128Z Deleting the contents of '/home/runner/work/coppalini-architecture/coppalini-architecture'
+lean	Check out repository	2026-11-29T16:04:33.4287710Z ##[group]Initializing the repository
+lean	Check out repository	2026-11-29T16:04:33.4288864Z [command]/usr/bin/git init /home/runner/work/coppalini-architecture/coppalini-architecture
+lean	Check out repository	2026-11-29T16:04:33.4782118Z hint: Using 'master' as the name for the initial branch. This default branch name
+lean	Check out repository	2026-11-29T16:04:33.4783029Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+lean	Check out repository	2026-11-29T16:04:33.4784319Z hint: to use in all of your new repositories, which will suppress this warning,
+lean	Check out repository	2026-11-29T16:04:33.4784802Z hint: call:
+lean	Check out repository	2026-11-29T16:04:33.4785079Z hint:
+lean	Check out repository	2026-11-29T16:04:33.4785434Z hint: 	git config --global init.defaultBranch <name>
+lean	Check out repository	2026-11-29T16:04:33.4785742Z hint:
+lean	Check out repository	2026-11-29T16:04:33.4786085Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+lean	Check out repository	2026-11-29T16:04:33.4786569Z hint: 'development'. The just-created branch can be renamed via this command:
+lean	Check out repository	2026-11-29T16:04:33.4786977Z hint:
+lean	Check out repository	2026-11-29T16:04:33.4787274Z hint: 	git branch -m <name>
+lean	Check out repository	2026-11-29T16:04:33.4787523Z hint:
+lean	Check out repository	2026-11-29T16:04:33.4787905Z hint: Disable this message with "git config set advice.defaultBranchName false"
+lean	Check out repository	2026-11-29T16:04:33.4813651Z Initialized empty Git repository in /home/runner/work/coppalini-architecture/coppalini-architecture/.git/
+lean	Check out repository	2026-11-29T16:04:33.4822592Z [command]/usr/bin/git remote add origin https://github.com/Coppalini-Architecture/coppalini-architecture
+lean	Check out repository	2026-11-29T16:04:33.4888691Z ##[endgroup]
+lean	Check out repository	2026-11-29T16:04:33.4889251Z ##[group]Disabling automatic garbage collection
+lean	Check out repository	2026-11-29T16:04:33.4890702Z [command]/usr/bin/git config --local gc.auto 0
+lean	Check out repository	2026-11-29T16:04:33.4913634Z ##[endgroup]
+lean	Check out repository	2026-11-29T16:04:33.4914208Z ##[group]Setting up auth
+lean	Check out repository	2026-11-29T16:04:33.4918999Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lean	Check out repository	2026-11-29T16:04:33.4940841Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lean	Check out repository	2026-11-29T16:04:33.8635306Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lean	Check out repository	2026-11-29T16:04:33.8659584Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lean	Check out repository	2026-11-29T16:04:33.8843795Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lean	Check out repository	2026-11-29T16:04:33.8867737Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lean	Check out repository	2026-11-29T16:04:33.9037553Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+lean	Check out repository	2026-11-29T16:04:33.9062534Z ##[endgroup]
+lean	Check out repository	2026-11-29T16:04:33.9063203Z ##[group]Fetching the repository
+lean	Check out repository	2026-11-29T16:04:33.9069626Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +7737212b27eb4d1d36d2bd6644a7541a3ebe0883:refs/remotes/origin/s01-011j-corrections
+lean	Check out repository	2026-11-29T16:04:35.0776615Z From https://github.com/Coppalini-Architecture/coppalini-architecture
+lean	Check out repository	2026-11-29T16:04:35.0777600Z  * [new ref]         7737212b27eb4d1d36d2bd6644a7541a3ebe0883 -> origin/s01-011j-corrections
+lean	Check out repository	2026-11-29T16:04:35.0780387Z ##[endgroup]
+lean	Check out repository	2026-11-29T16:04:35.0781034Z ##[group]Determining the checkout info
+lean	Check out repository	2026-11-29T16:04:35.0782697Z ##[endgroup]
+lean	Check out repository	2026-11-29T16:04:35.0788167Z [command]/usr/bin/git sparse-checkout disable
+lean	Check out repository	2026-11-29T16:04:35.0864886Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+lean	Check out repository	2026-11-29T16:04:35.0866189Z ##[group]Checking out the ref
+lean	Check out repository	2026-11-29T16:04:35.0866789Z [command]/usr/bin/git checkout --progress --force -B s01-011j-corrections refs/remotes/origin/s01-011j-corrections
+lean	Check out repository	2026-11-29T16:04:35.1668158Z Switched to a new branch 's01-011j-corrections'
+lean	Check out repository	2026-11-29T16:04:35.1679169Z branch 's01-011j-corrections' set up to track 'origin/s01-011j-corrections'.
+lean	Check out repository	2026-11-29T16:04:35.1702211Z ##[endgroup]
+lean	Check out repository	2026-11-29T16:04:35.1735237Z [command]/usr/bin/git log -1 --format=%H
+lean	Check out repository	2026-11-29T16:04:35.1753603Z 7737212b27eb4d1d36d2bd6644a7541a3ebe0883
+lean	Install pinned Lean 4.33.0	﻿2026-11-29T16:04:35.1940012Z ##[group]Run curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+lean	Install pinned Lean 4.33.0	2026-11-29T16:04:35.1940833Z [36;1mcurl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh[0m
+lean	Install pinned Lean 4.33.0	2026-11-29T16:04:35.1941509Z [36;1msh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.33.0[0m
+lean	Install pinned Lean 4.33.0	2026-11-29T16:04:35.1941906Z [36;1mecho "$HOME/.elan/bin" >> "$GITHUB_PATH"[0m
+lean	Install pinned Lean 4.33.0	2026-11-29T16:04:35.6772889Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+lean	Install pinned Lean 4.33.0	2026-11-29T16:04:35.6773587Z ##[endgroup]
+lean	Install pinned Lean 4.33.0	2026-11-29T16:04:35.7300499Z info: downloading installer
+lean	Install pinned Lean 4.33.0	2026-11-29T16:04:36.1095850Z info: default toolchain set to 'leanprover/lean4:v4.33.0'
+lean	Verify archive before elaboration	﻿2026-11-29T16:04:36.1179702Z ##[group]Run python3 scripts/verify_archive.py
+lean	Verify archive before elaboration	2026-11-29T16:04:36.1180088Z [36;1mpython3 scripts/verify_archive.py[0m
+lean	Verify archive before elaboration	2026-11-29T16:04:36.1212853Z shell: /usr/bin/bash -e {0}
+lean	Verify archive before elaboration	2026-11-29T16:04:36.1213281Z ##[endgroup]
+lean	Verify archive before elaboration	2026-11-29T16:04:36.1683270Z PASS: 426 tracked files match SHA256SUMS
+lean	Verify archive before elaboration	2026-11-29T16:04:36.1684196Z PASS: 2 declared aliases match canonical files
+lean	Restore pinned Mathlib smooth-manifold dependencies	﻿2026-11-29T16:04:36.1752238Z ##[group]Run lake update
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.1752575Z [36;1mlake update[0m
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.1752899Z [36;1mlake exe cache get Mathlib.Geometry.Manifold.Instances.Real[0m
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.1753536Z [36;1m# `lake update` materializes the pinned dependency worktrees, but may[0m
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.1753967Z [36;1m# rewrite the manifest with equivalent resolved metadata.  The[0m
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.1754371Z [36;1m# certificate is defined against the tracked manifest bytes, so put[0m
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.1754802Z [36;1m# those bytes back before the source/hash receipt is checked.[0m
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.1755168Z [36;1mgit checkout -- lake-manifest.json[0m
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.1782802Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.1783122Z ##[endgroup]
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:36.8156641Z info: downloading https://releases.lean-lang.org/lean4/v4.33.0/lean-4.33.0-linux.tar.zst
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:43.6479061Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.33.0
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:04:48.7252903Z info: mathlib: cloning https://github.com/leanprover-community/mathlib4.git
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:13.1805521Z info: mathlib: checking out revision 'db584cd6d46c92f209a44c0f1c829460d327499d'
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:13.9349110Z info: toolchain not updated; already up-to-date
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:14.4557624Z info: plausible: cloning https://github.com/leanprover-community/plausible
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:14.8706487Z info: plausible: checking out revision 'b7eb3304aeae834b12dda98993a37f6a41f6f0bb'
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:14.8805852Z info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:15.2572798Z info: LeanSearchClient: checking out revision '5f4d51b81cbd3f6b32b156bfad9056621a040404'
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:15.2671536Z info: importGraph: cloning https://github.com/leanprover-community/import-graph
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:15.6702156Z info: importGraph: checking out revision '16f02aa7642864af59f1ff0e384a015994db9118'
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:15.6840428Z info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:16.2027904Z info: proofwidgets: checking out revision '4be2e3d5087eeb272cf5a8853b8f9dd025ef5957'
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:16.6747281Z info: aesop: cloning https://github.com/leanprover-community/aesop
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:17.2135583Z info: aesop: checking out revision '3448c0bcc5ce01b2d1546e483ec3620e32df3d0e'
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:17.2272955Z info: Qq: cloning https://github.com/leanprover-community/quote4
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:17.9922629Z info: Qq: checking out revision '92c15be17b7caf78c2ad767ec40f89052d908d81'
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:18.0022748Z info: batteries: cloning https://github.com/leanprover-community/batteries
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:20.2332034Z info: batteries: checking out revision '4488d40d070b9700d4d5a6aa342f0d40c31b2a2d'
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:20.2582550Z info: Cli: cloning https://github.com/leanprover/lean4-cli
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:20.6401169Z info: Cli: checking out revision '6130a47896ce867c6a4a55373441e59e565bad0f'
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:20.6509510Z info: mathlib: running post-update hooks
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:20.9536736Z ✔ [2/26] Built Cache.Cli (229ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:21.0538011Z ✔ [5/26] Built Cache.Lean (296ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:21.0562844Z ✔ [6/26] Built Cache.Cli:c.o (121ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:21.1539680Z ✔ [7/26] Built Cache.Lean:c.o (138ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:21.3541867Z ✔ [8/26] Built Cache.Infra (364ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:21.4543278Z ✔ [9/26] Built Cache.Infra:c.o (162ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:21.6545293Z ✔ [10/26] Built Batteries.Tactic.OpenPrivate (709ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:22.5546781Z ✔ [11/26] Built Batteries.Tactic.OpenPrivate:c.o (887ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:22.6555176Z ✔ [12/26] Built Cache.IO (1.0s)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:23.2556353Z ✔ [13/26] Built Cache.Hashing (580ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:23.6568335Z ✔ [14/26] Built Cache.Hashing:c.o (392ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:23.8562579Z ✔ [15/26] Built Cache.IO:c.o (1.2s)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:24.7574294Z ✔ [16/26] Built Cache.Requests (1.5s)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:25.1578222Z ✔ [17/26] Built Cache.Marker (399ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:25.2579430Z ✔ [18/26] Built Cache.Marker:c.o (102ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:25.6584030Z ✔ [19/26] Built Cache.Query (490ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:25.8586570Z ✔ [20/26] Built Cache.Query:c.o (268ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:26.1623508Z ✔ [21/26] Built Cache.Warning (532ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:26.3618422Z ✔ [22/26] Built Cache.Warning:c.o (186ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:26.8624670Z ✔ [23/26] Built Cache.Requests:c.o (2.1s)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:27.0626851Z ✔ [24/26] Built Cache.Main (862ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:27.6623123Z ✔ [25/26] Built Cache.Main:c.o (650ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:28.2629454Z ✔ [26/26] Built cache:exe (593ms)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:29.6547978Z Current branch: HEAD
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:29.6548843Z Using cache from origin: (some leanprover-community/mathlib4)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:29.6549749Z Attempting to download 8690 file(s) from leanprover-community/mathlib4 cache at https://lakecache.blob.core.windows.net/mathlib4-master
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:30.3016422Z 
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:30.4054074Z Downloaded: 1 file(s) [attempted 1/8690 = 0%, 46 KB/s], Decompressed: 0
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:30.5062257Z Downloaded: 16 file(s) [attempted 16/8690 = 0%, 40 KB/s], Decompressed: 11
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:30.6104896Z Downloaded: 61 file(s) [attempted 61/8690 = 0%, 75 KB/s], Decompressed: 48
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:30.7063557Z Downloaded: 112 file(s) [attempted 112/8690 = 1%, 161 KB/s], Decompressed: 61
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:30.8104607Z Downloaded: 164 file(s) [attempted 164/8690 = 1%, 1026 KB/s], Decompressed: 85
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:30.9082214Z Downloaded: 226 file(s) [attempted 226/8690 = 2%, 562 KB/s], Decompressed: 121
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.0100989Z Downloaded: 286 file(s) [attempted 286/8690 = 3%, 210 KB/s], Decompressed: 169
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.1105535Z Downloaded: 351 file(s) [attempted 351/8690 = 4%, 645 KB/s], Decompressed: 169
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.2136374Z Downloaded: 417 file(s) [attempted 417/8690 = 4%, 838 KB/s], Decompressed: 246
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.3204772Z Downloaded: 484 file(s) [attempted 484/8690 = 5%, 2399 KB/s], Decompressed: 246
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.4221835Z Downloaded: 551 file(s) [attempted 551/8690 = 6%, 150 KB/s], Decompressed: 246
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.5234616Z Downloaded: 624 file(s) [attempted 624/8690 = 7%, 153 KB/s], Decompressed: 246
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.6224881Z Downloaded: 695 file(s) [attempted 695/8690 = 7%, 116 KB/s], Decompressed: 246
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.7224639Z Downloaded: 769 file(s) [attempted 769/8690 = 8%, 439 KB/s], Decompressed: 408
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.8290864Z Downloaded: 837 file(s) [attempted 837/8690 = 9%, 1316 KB/s], Decompressed: 408
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:31.9256259Z Downloaded: 910 file(s) [attempted 910/8690 = 10%, 130 KB/s], Decompressed: 408
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.0305744Z Downloaded: 984 file(s) [attempted 984/8690 = 11%, 111 KB/s], Decompressed: 408
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.1342791Z Downloaded: 1061 file(s) [attempted 1061/8690 = 12%, 469 KB/s], Decompressed: 408
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.2334921Z Downloaded: 1130 file(s) [attempted 1130/8690 = 13%, 285 KB/s], Decompressed: 408
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.3704640Z Downloaded: 1203 file(s) [attempted 1203/8690 = 13%, 398 KB/s], Decompressed: 408
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.4761369Z Downloaded: 1279 file(s) [attempted 1279/8690 = 14%, 74 KB/s], Decompressed: 408
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.5760745Z Downloaded: 1374 file(s) [attempted 1374/8690 = 15%, 1052 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.6893765Z Downloaded: 1436 file(s) [attempted 1436/8690 = 16%, 1075 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.7905040Z Downloaded: 1512 file(s) [attempted 1512/8690 = 17%, 217 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.8922421Z Downloaded: 1590 file(s) [attempted 1590/8690 = 18%, 948 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:32.9902143Z Downloaded: 1665 file(s) [attempted 1665/8690 = 19%, 84 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:33.0936708Z Downloaded: 1732 file(s) [attempted 1732/8690 = 19%, 615 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:33.1946719Z Downloaded: 1805 file(s) [attempted 1805/8690 = 20%, 340 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:33.2955383Z Downloaded: 1882 file(s) [attempted 1882/8690 = 21%, 461 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:33.3935029Z Downloaded: 1945 file(s) [attempted 1945/8690 = 22%, 466 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:33.4950520Z Downloaded: 2018 file(s) [attempted 2018/8690 = 23%, 4602 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:33.6231165Z Downloaded: 2087 file(s) [attempted 2087/8690 = 24%, 466 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:33.7252038Z Downloaded: 2158 file(s) [attempted 2158/8690 = 24%, 2022 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:33.8374088Z Downloaded: 2238 file(s) [attempted 2238/8690 = 25%, 1660 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:33.9358192Z Downloaded: 2302 file(s) [attempted 2302/8690 = 26%, 619 KB/s], Decompressed: 706
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:34.0378634Z Downloaded: 2375 file(s) [attempted 2375/8690 = 27%, 857 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:34.1428127Z Downloaded: 2446 file(s) [attempted 2446/8690 = 28%, 366 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:34.2460683Z Downloaded: 2519 file(s) [attempted 2519/8690 = 28%, 135 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:34.3478554Z Downloaded: 2595 file(s) [attempted 2595/8690 = 29%, 598 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:34.4510268Z Downloaded: 2670 file(s) [attempted 2670/8690 = 30%, 1117 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:34.5555032Z Downloaded: 2741 file(s) [attempted 2741/8690 = 31%, 251 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:34.6554548Z Downloaded: 2821 file(s) [attempted 2821/8690 = 32%, 978 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:34.7749365Z Downloaded: 2890 file(s) [attempted 2890/8690 = 33%, 169 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:34.8961576Z Downloaded: 2952 file(s) [attempted 2952/8690 = 33%, 3972 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.0064266Z Downloaded: 3019 file(s) [attempted 3019/8690 = 34%, 1576 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.1067915Z Downloaded: 3116 file(s) [attempted 3116/8690 = 35%, 94 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.2074761Z Downloaded: 3178 file(s) [attempted 3178/8690 = 36%, 381 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.3197613Z Downloaded: 3260 file(s) [attempted 3260/8690 = 37%, 2214 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.4209235Z Downloaded: 3331 file(s) [attempted 3331/8690 = 38%, 150 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.5236562Z Downloaded: 3405 file(s) [attempted 3405/8690 = 39%, 1176 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.6236932Z Downloaded: 3487 file(s) [attempted 3487/8690 = 40%, 545 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.7244629Z Downloaded: 3556 file(s) [attempted 3556/8690 = 40%, 873 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.8285500Z Downloaded: 3638 file(s) [attempted 3638/8690 = 41%, 206 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:35.9516527Z Downloaded: 3671 file(s) [attempted 3671/8690 = 42%, 72 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:36.0551019Z Downloaded: 3771 file(s) [attempted 3771/8690 = 43%, 916 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:36.1574711Z Downloaded: 3860 file(s) [attempted 3860/8690 = 44%, 128 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:36.2575828Z Downloaded: 3924 file(s) [attempted 3924/8690 = 45%, 271 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:36.3612699Z Downloaded: 3997 file(s) [attempted 3997/8690 = 45%, 1056 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:36.4634979Z Downloaded: 4081 file(s) [attempted 4081/8690 = 46%, 398 KB/s], Decompressed: 1334
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:36.5610309Z Downloaded: 4142 file(s) [attempted 4142/8690 = 47%, 1957 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:36.6767709Z Downloaded: 4219 file(s) [attempted 4219/8690 = 48%, 350 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:36.8134530Z Downloaded: 4263 file(s) [attempted 4263/8690 = 49%, 104 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:36.9107466Z Downloaded: 4365 file(s) [attempted 4365/8690 = 50%, 168 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.0125925Z Downloaded: 4456 file(s) [attempted 4456/8690 = 51%, 538 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.1130437Z Downloaded: 4514 file(s) [attempted 4514/8690 = 51%, 154 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.2244971Z Downloaded: 4581 file(s) [attempted 4581/8690 = 52%, 147 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.3250130Z Downloaded: 4641 file(s) [attempted 4641/8690 = 53%, 540 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.4268199Z Downloaded: 4723 file(s) [attempted 4723/8690 = 54%, 71 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.5299790Z Downloaded: 4800 file(s) [attempted 4800/8690 = 55%, 1359 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.6396321Z Downloaded: 4865 file(s) [attempted 4865/8690 = 55%, 730 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.7386657Z Downloaded: 4922 file(s) [attempted 4922/8690 = 56%, 693 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.8394939Z Downloaded: 5014 file(s) [attempted 5014/8690 = 57%, 225 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:37.9424799Z Downloaded: 5082 file(s) [attempted 5082/8690 = 58%, 610 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:38.0424635Z Downloaded: 5149 file(s) [attempted 5149/8690 = 59%, 275 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:38.1730078Z Downloaded: 5229 file(s) [attempted 5229/8690 = 60%, 261 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:38.2742939Z Downloaded: 5282 file(s) [attempted 5282/8690 = 60%, 664 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:38.3734933Z Downloaded: 5333 file(s) [attempted 5333/8690 = 61%, 2315 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:38.4974631Z Downloaded: 5380 file(s) [attempted 5380/8690 = 61%, 261 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:38.5984780Z Downloaded: 5461 file(s) [attempted 5461/8690 = 62%, 54 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:38.7015913Z Downloaded: 5532 file(s) [attempted 5532/8690 = 63%, 863 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:38.8012343Z Downloaded: 5599 file(s) [attempted 5599/8690 = 64%, 154 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:38.9034852Z Downloaded: 5666 file(s) [attempted 5666/8690 = 65%, 427 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.0046958Z Downloaded: 5719 file(s) [attempted 5719/8690 = 65%, 565 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.1050574Z Downloaded: 5788 file(s) [attempted 5788/8690 = 66%, 286 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.2166845Z Downloaded: 5854 file(s) [attempted 5854/8690 = 67%, 252 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.3216754Z Downloaded: 5927 file(s) [attempted 5927/8690 = 68%, 1408 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.4376290Z Downloaded: 6014 file(s) [attempted 6014/8690 = 69%, 510 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.5456883Z Downloaded: 6089 file(s) [attempted 6089/8690 = 70%, 1464 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.6760056Z Downloaded: 6150 file(s) [attempted 6150/8690 = 70%, 318 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.7761813Z Downloaded: 6245 file(s) [attempted 6245/8690 = 71%, 333 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.8801253Z Downloaded: 6336 file(s) [attempted 6336/8690 = 72%, 1619 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:39.9914786Z Downloaded: 6387 file(s) [attempted 6387/8690 = 73%, 1265 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:40.0933202Z Downloaded: 6475 file(s) [attempted 6475/8690 = 74%, 730 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:40.1955838Z Downloaded: 6553 file(s) [attempted 6553/8690 = 75%, 670 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:40.2995787Z Downloaded: 6622 file(s) [attempted 6622/8690 = 76%, 2203 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:40.4011588Z Downloaded: 6677 file(s) [attempted 6677/8690 = 76%, 169 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:40.5009488Z Downloaded: 6773 file(s) [attempted 6773/8690 = 77%, 779 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:40.6030829Z Downloaded: 6830 file(s) [attempted 6830/8690 = 78%, 65 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:40.7026947Z Downloaded: 6908 file(s) [attempted 6908/8690 = 79%, 40 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:40.8047109Z Downloaded: 6988 file(s) [attempted 6988/8690 = 80%, 307 KB/s], Decompressed: 2338
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:40.9431456Z Downloaded: 7054 file(s) [attempted 7054/8690 = 81%, 241 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:41.0715071Z Downloaded: 7114 file(s) [attempted 7114/8690 = 81%, 171 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:41.1760596Z Downloaded: 7165 file(s) [attempted 7165/8690 = 82%, 216 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:41.2757238Z Downloaded: 7263 file(s) [attempted 7263/8690 = 83%, 3220 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:41.3764316Z Downloaded: 7330 file(s) [attempted 7330/8690 = 84%, 252 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:41.4910343Z Downloaded: 7401 file(s) [attempted 7401/8690 = 85%, 47 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:41.5921207Z Downloaded: 7458 file(s) [attempted 7458/8690 = 85%, 574 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:41.6917386Z Downloaded: 7554 file(s) [attempted 7554/8690 = 86%, 936 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:41.7945046Z Downloaded: 7615 file(s) [attempted 7615/8690 = 87%, 1232 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:41.9014274Z Downloaded: 7693 file(s) [attempted 7693/8690 = 88%, 499 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.0024683Z Downloaded: 7749 file(s) [attempted 7749/8690 = 89%, 606 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.1065986Z Downloaded: 7833 file(s) [attempted 7833/8690 = 90%, 3768 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.2111528Z Downloaded: 7906 file(s) [attempted 7906/8690 = 90%, 1796 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.3152062Z Downloaded: 7977 file(s) [attempted 7977/8690 = 91%, 1006 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.4579496Z Downloaded: 8066 file(s) [attempted 8066/8690 = 92%, 508 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.5722104Z Downloaded: 8068 file(s) [attempted 8068/8690 = 92%, 232 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.6725246Z Downloaded: 8119 file(s) [attempted 8119/8690 = 93%, 3604 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.7941255Z Downloaded: 8172 file(s) [attempted 8172/8690 = 94%, 149 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.8951773Z Downloaded: 8242 file(s) [attempted 8242/8690 = 94%, 6033 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:42.9945846Z Downloaded: 8311 file(s) [attempted 8311/8690 = 95%, 92 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:43.1063580Z Downloaded: 8392 file(s) [attempted 8392/8690 = 96%, 1520 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:43.2241953Z Downloaded: 8454 file(s) [attempted 8454/8690 = 97%, 689 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:43.3245011Z Downloaded: 8516 file(s) [attempted 8516/8690 = 97%, 627 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:43.4259393Z Downloaded: 8606 file(s) [attempted 8606/8690 = 99%, 579 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:43.5189507Z Downloaded: 8676 file(s) [attempted 8676/8690 = 99%, 412 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:43.5192854Z Downloaded: 8690 file(s) [attempted 8690/8690 = 100%, 412 KB/s], Decompressed: 4117
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:57.1659402Z Decompressed 8690 file(s)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:57.1659843Z Already decompressed 8690 file(s)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:59.5124481Z Current branch: HEAD
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:59.5125262Z Using cache from origin: (some leanprover-community/mathlib4)
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:59.5132227Z No files to download
+lean	Restore pinned Mathlib smooth-manifold dependencies	2026-11-29T16:05:59.5132565Z Already decompressed 2470 file(s)
+lean	Elaborate root, 010a--010u, and 011 composition sources	﻿2026-11-29T16:05:59.6755817Z ##[group]Run lean --version
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:05:59.6756214Z [36;1mlean --version[0m
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:05:59.6756617Z [36;1mpython3 scripts/compile_lean_011.py[0m
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:05:59.6786960Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:05:59.6787321Z ##[endgroup]
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:05:59.7151226Z Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:05:59.7392882Z 011 composition import closure (11): RootCarrier, ProjectiveReturn, RootProjectiveAdapters, RootFieldLift011a, SutureSignature011b, HiggsMass, GaugeMatterTrunk011f, YMGapRefusal010r, QuantumStateBoundary011g, ObservableExposure011h, GlobalCoverage011i
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:05:59.7589131Z 010u import closure: 45
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:00.1772884Z LEAN PASS proofs.SutureDirac010a
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:00.5113015Z LEAN PASS proofs.Maxwell010b
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:01.0189741Z LEAN PASS proofs.ADMGravity010c
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:01.3277998Z LEAN PASS proofs.ADMFunctional010d
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:01.8601503Z LEAN PASS proofs.JetStokes010e
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:02.1517787Z LEAN PASS proofs.FourierTorus010e
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:02.9200587Z LEAN PASS proofs.LaurentPoisson010g
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:03.4466471Z LEAN PASS proofs.ConnectionPalatini010h
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:03.7616338Z LEAN PASS proofs.FourierPairing010g
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:04.6655664Z LEAN PASS proofs.FlatEH010h
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:04.8590689Z LEAN PASS proofs.FlatEHFunctional010h
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:05.1611546Z LEAN PASS proofs.MetricInverse010i
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:06.7899240Z LEAN PASS proofs.MetricDeterminant010i
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:07.3479768Z LEAN PASS proofs.CurvedEH010i
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:06:07.7938444Z LEAN PASS proofs.PalatiniBoundary010i
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:41.6846209Z LEAN PASS proofs.ContractedPalatini010j
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:41.8999302Z LEAN PASS proofs.CurvedEHVariation010j
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:42.1657952Z LEAN PASS proofs.MetricVolume010k
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:42.4762198Z LEAN PASS proofs.CovariantStokes010k
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:43.0319444Z LEAN PASS proofs.DoubleStokes010l
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:43.2789437Z LEAN PASS proofs.SmoothTransport010o
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:43.5122141Z LEAN PASS proofs.CotangentLift010o
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:43.9485794Z LEAN PASS proofs.ImprovedMaxwell010o
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:44.2090832Z LEAN PASS proofs.SinglePoisson010o
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:44.5016101Z LEAN PASS proofs.FunctionalClosure010o
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:44.7692611Z LEAN PASS proofs.DeWittCovariant010p
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:45.9116060Z LEAN PASS proofs.MetricShift010p
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:46.1712065Z LEAN PASS proofs.ADMGradient010p
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:46.3652070Z LEAN PASS proofs.GaugeEnergy010o
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:46.5622689Z LEAN PASS proofs.FieldAttachment010s
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:46.7938741Z LEAN PASS proofs.PrimeRationalSymplectic010t
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:47.0663812Z LEAN PASS YMDiracGapAudit010q
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:47.2458315Z LEAN PASS YMGapRefusal010r
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:47.5767938Z LEAN PASS proofs.FourierCanonical010n
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:48.0458276Z LEAN PASS proofs.FourierHamiltonian010n
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:48.6957224Z LEAN PASS proofs.FourierNormalBracket010n
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:48.9698291Z LEAN PASS proofs.FourierGradient010n
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:49.8084503Z LEAN PASS proofs.CanonicalTwoSite010m
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:50.3777597Z LEAN PASS proofs.QuadraticTransport010m
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:52.8978040Z LEAN PASS proofs.LeviCivitaCurrent010k
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:55.4242679Z LEAN PASS proofs.FourierDiffeo010l
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:55.6552343Z LEAN PASS proofs.FourierConstraints010l
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:56.0108481Z LEAN PASS proofs.CanonicalPoisson010f
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:56.4437601Z LEAN PASS proofs.LinearTransport010f
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:56.7000253Z LEAN PASS proofs.UniversalClosure010u
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:56.7000698Z 010u verified transitive source compilation
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:58.8814287Z Lean RootCarrier PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:59.1748846Z Lean ProjectiveReturn PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:07:59.5881162Z Lean RootProjectiveAdapters PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:00.8303648Z Lean RootFieldLift011a PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:01.3206266Z Lean SutureSignature011b PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:01.6232474Z Lean HiggsMass PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:02.0385971Z Lean GaugeMatterTrunk011f PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:02.2130805Z Lean YMGapRefusal010r PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:02.4583615Z Lean QuantumStateBoundary011g PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:02.8530904Z Lean ObservableExposure011h PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:03.1426557Z Lean GlobalCoverage011i PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:06.3708918Z Lean SmoothSuture011c PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:09.8360242Z Lean SutureCovariance011c PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:16.4819078Z Lean SutureRegular011c PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:18.4481998Z Lean SutureOpenBranch011c PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:20.5624513Z Lean SutureActualMinor011c PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:22.5546783Z Lean SutureLDU011c PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:29.7519701Z Lean SutureLDUCertificate011c PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:08:36.3175390Z Lean SutureLDUWitness011c PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:09:48.1098445Z Lean SutureLDUEntries011c PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:09:50.0420246Z Lean SutureClassical011d PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:09:52.0173708Z Lean SutureS02Unconditional011e PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:09:54.1133490Z Lean RootToPhysicsManifest011j PASS
+lean	Elaborate root, 010a--010u, and 011 composition sources	2026-11-29T16:09:54.1134615Z 010a--010u + 011a--011j compilation PASSED. Log: build/011-lean.log
+lean	Verify 011 source, axiom, and hash receipts	﻿2026-11-29T16:09:54.1225309Z ##[group]Run python3 scripts/verify_lean_011.py --log build/011-lean.log
+lean	Verify 011 source, axiom, and hash receipts	2026-11-29T16:09:54.1225809Z [36;1mpython3 scripts/verify_lean_011.py --log build/011-lean.log[0m
+lean	Verify 011 source, axiom, and hash receipts	2026-11-29T16:09:54.1333126Z shell: /usr/bin/bash -e {0}
+lean	Verify 011 source, axiom, and hash receipts	2026-11-29T16:09:54.1333736Z ##[endgroup]
+lean	Verify 011 source, axiom, and hash receipts	2026-11-29T16:09:54.2308230Z 011 PASS: 23 closure sources scanned; 106 theorem audits checked; 26 pinned hashes verified
+lean	Report S-01/S-02 axioms and provenance	﻿2026-11-29T16:09:54.2421875Z ##[group]Run printf 'import proofs.SutureActualMinor011c\n#print axioms RootFieldLift011a.finiteSeed_carries_root\n#print axioms RootFieldLift011a.finiteSeed_regular\n#print axioms RootFieldLift011a.compose_preserves_origins\n#print axioms RootFieldLift011a.imported_is_not_root_only\n#print axioms RootFieldLift011a.coefficientLedger_covers_declared_offices\n#print axioms SutureSignature011b.root_eta_matches_SF7\n#print axioms SutureSignature011b.pi0_has_left_inverse\n#print axioms SutureSignature011b.finite_flux_alternating\n#print axioms SutureSignature011b.finite_scaled_derivative_certificate\n#print axioms SutureSignature011b.finiteSignatureBinding_is_not_root_only\n#print axioms SmoothSuture011c.euclideanManifold_witness\n#print axioms SmoothSuture011c.rootCoframe_has_left_inverse\n#print axioms SmoothSuture011c.smoothSplitCoframe_witness\n#print axioms SmoothSuture011c.localMetric_coordinates\n#print axioms SmoothSuture011c.localFlux_coordinates\n#print axioms SmoothSuture011c.finiteInducedSignature_witness\n#print axioms SmoothSuture011c.localMetricAttachment_witness\n#print axioms SmoothSuture011c.localFluxAttachment_witness\n#print axioms SutureCovariance011c.rho_tau_pow_seven\n#print axioms SutureCovariance011c.rho_tau_preserves_eta\n#print axioms SutureCovariance011c.rho_tau_preserves_chat\n#print axioms SutureCovariance011c.mirror_preserves_eta\n#print axioms SutureCovariance011c.mirror_reverses_chat\n#print axioms SutureCovariance011c.mirror_conjugates_rho_tau\n#print axioms SutureCovariance011c.cyclicFourierCovariance_witness\n#print axioms SutureCovariance011c.mirrorFourierCovariance_witness\n#print axioms SutureRegular011c.regularMinor_determinant\n#print axioms SutureRegular011c.regularMinor_nonzero\n#print axioms SutureOpenBranch011c.certifiedMinor_real\n#print axioms SutureOpenBranch011c.piStar_regular\n#print axioms SutureOpenBranch011c.regularBranch_isOpen\n#print axioms SutureOpenBranch011c.smooth_regular_branch\n#print axioms SutureActualMinor011c.entry_continuous\n#print axioms SutureActualMinor011c.actualMinor_continuous\n#print axioms SutureActualMinor011c.actualMinor_open_regular_branch\n' > /tmp/011-axioms.lean
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:54.2439672Z [36;1mprintf 'import proofs.SutureActualMinor011c\n#print axioms RootFieldLift011a.finiteSeed_carries_root\n#print axioms RootFieldLift011a.finiteSeed_regular\n#print axioms RootFieldLift011a.compose_preserves_origins\n#print axioms RootFieldLift011a.imported_is_not_root_only\n#print axioms RootFieldLift011a.coefficientLedger_covers_declared_offices\n#print axioms SutureSignature011b.root_eta_matches_SF7\n#print axioms SutureSignature011b.pi0_has_left_inverse\n#print axioms SutureSignature011b.finite_flux_alternating\n#print axioms SutureSignature011b.finite_scaled_derivative_certificate\n#print axioms SutureSignature011b.finiteSignatureBinding_is_not_root_only\n#print axioms SmoothSuture011c.euclideanManifold_witness\n#print axioms SmoothSuture011c.rootCoframe_has_left_inverse\n#print axioms SmoothSuture011c.smoothSplitCoframe_witness\n#print axioms SmoothSuture011c.localMetric_coordinates\n#print axioms SmoothSuture011c.localFlux_coordinates\n#print axioms SmoothSuture011c.finiteInducedSignature_witness\n#print axioms SmoothSuture011c.localMetricAttachment_witness\n#print axioms SmoothSuture011c.localFluxAttachment_witness\n#print axioms SutureCovariance011c.rho_tau_pow_seven\n#print axioms SutureCovariance011c.rho_tau_preserves_eta\n#print axioms SutureCovariance011c.rho_tau_preserves_chat\n#print axioms SutureCovariance011c.mirror_preserves_eta\n#print axioms SutureCovariance011c.mirror_reverses_chat\n#print axioms SutureCovariance011c.mirror_conjugates_rho_tau\n#print axioms SutureCovariance011c.cyclicFourierCovariance_witness\n#print axioms SutureCovariance011c.mirrorFourierCovariance_witness\n#print axioms SutureRegular011c.regularMinor_determinant\n#print axioms SutureRegular011c.regularMinor_nonzero\n#print axioms SutureOpenBranch011c.certifiedMinor_real\n#print axioms SutureOpenBranch011c.piStar_regular\n#print axioms SutureOpenBranch011c.regularBranch_isOpen\n#print axioms SutureOpenBranch011c.smooth_regular_branch\n#print axioms SutureActualMinor011c.entry_continuous\n#print axioms SutureActualMinor011c.actualMinor_continuous\n#print axioms SutureActualMinor011c.actualMinor_open_regular_branch\n' > /tmp/011-axioms.lean[0m
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:54.2449521Z [36;1mLEAN_PATH=build:proofs lake env lean --root=. /tmp/011-axioms.lean[0m
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:54.2451577Z [36;1msha256sum proofs/RootFieldLift011a.lean proofs/SutureSignature011b.lean proofs/SmoothSuture011c.lean proofs/SutureCovariance011c.lean proofs/SutureRegular011c.lean proofs/SutureOpenBranch011c.lean proofs/SutureActualMinor011c.lean proofs/011_ROOT_TO_PHYSICS_INDEX.md lakefile.lean lake-manifest.json lean-toolchain scripts/compile_lean_011.py scripts/verify_lean_011.py .github/workflows/lean-root-to-physics-011.yml[0m
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:54.2453780Z [36;1mgit rev-parse HEAD[0m
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:54.2497710Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:54.2498337Z ##[endgroup]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0268441Z 'RootFieldLift011a.finiteSeed_carries_root' does not depend on any axioms
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0269120Z 'RootFieldLift011a.finiteSeed_regular' depends on axioms: [propext]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0269733Z 'RootFieldLift011a.compose_preserves_origins' depends on axioms: [propext]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0270334Z 'RootFieldLift011a.imported_is_not_root_only' depends on axioms: [propext]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0270846Z 'RootFieldLift011a.coefficientLedger_covers_declared_offices' does not depend on any axioms
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0271443Z 'SutureSignature011b.root_eta_matches_SF7' does not depend on any axioms
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0272001Z 'SutureSignature011b.pi0_has_left_inverse' depends on axioms: [propext]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0272538Z 'SutureSignature011b.finite_flux_alternating' depends on axioms: [propext]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0273096Z 'SutureSignature011b.finite_scaled_derivative_certificate' depends on axioms: [propext]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0273867Z 'SutureSignature011b.finiteSignatureBinding_is_not_root_only' depends on axioms: [propext]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0274602Z 'SmoothSuture011c.euclideanManifold_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0275307Z 'SmoothSuture011c.rootCoframe_has_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0275931Z 'SmoothSuture011c.smoothSplitCoframe_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0276526Z 'SmoothSuture011c.localMetric_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0277389Z 'SmoothSuture011c.localFlux_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0277921Z 'SmoothSuture011c.finiteInducedSignature_witness' depends on axioms: [propext]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0278444Z 'SmoothSuture011c.localMetricAttachment_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0279031Z 'SmoothSuture011c.localFluxAttachment_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0279608Z 'SutureCovariance011c.rho_tau_pow_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0280157Z 'SutureCovariance011c.rho_tau_preserves_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0280752Z 'SutureCovariance011c.rho_tau_preserves_chat' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0281340Z 'SutureCovariance011c.mirror_preserves_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0281893Z 'SutureCovariance011c.mirror_reverses_chat' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0282444Z 'SutureCovariance011c.mirror_conjugates_rho_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0283024Z 'SutureCovariance011c.cyclicFourierCovariance_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0283915Z 'SutureCovariance011c.mirrorFourierCovariance_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0284530Z 'SutureRegular011c.regularMinor_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0285127Z 'SutureRegular011c.regularMinor_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0285677Z 'SutureOpenBranch011c.certifiedMinor_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0286213Z 'SutureOpenBranch011c.piStar_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0286755Z 'SutureOpenBranch011c.regularBranch_isOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0287296Z 'SutureOpenBranch011c.smooth_regular_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0288141Z 'SutureActualMinor011c.entry_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0288695Z 'SutureActualMinor011c.actualMinor_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.0289267Z 'SutureActualMinor011c.actualMinor_open_regular_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1113001Z 74f272efe5507678e3463672d2c5fd71a15002f63c0f3b4cfa5dc8ff9e15947c  proofs/RootFieldLift011a.lean
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1113769Z e6ec4e37a1c96bb4c510b8905b04183ce4b6ec7d36ebfcae07e973ecee8fa7ae  proofs/SutureSignature011b.lean
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1114304Z 33b8aa442da975bcff85425dbea8dea09e86219cbf5ba407f45283ad9475df99  proofs/SmoothSuture011c.lean
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1115023Z 1bdee7a80d6c094d5c4e5243b62fd6608949c7629871c83deb6e6aabf1d3a88a  proofs/SutureCovariance011c.lean
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1115792Z 6d7b48da0d88b98410286a954312dcf3427fe4ec1cdaf1d23a9b0fcb39871f52  proofs/SutureRegular011c.lean
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1116571Z cf87f7ebb9b3e426475ab16db539deeee6db1774dd90a1e01db6b1cc57ecc7b8  proofs/SutureOpenBranch011c.lean
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1117287Z f0541ba474e80dd3164c635f0aace47aaa46533e59631a5ccac7cb69d4fdbdeb  proofs/SutureActualMinor011c.lean
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1117863Z 5618e47ca1b1a5ded601e61ab3bfe285ba3203068cfc00b7c555583ac00dbe46  proofs/011_ROOT_TO_PHYSICS_INDEX.md
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1118388Z 8dbff0069c42ed59000498401a782febdb352bd6be63605c2c20550770099618  lakefile.lean
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1118881Z 4bdcc69c8d10478d66dbebf9b5d29d8475f6fec44461e2c181ac19e497386764  lake-manifest.json
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1119407Z 302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b  lean-toolchain
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1120195Z 4c22b1cf614fb64f0b15444a3b2a19dba6d9a62e2e3fa58fec86a59dd0222e31  scripts/compile_lean_011.py
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1120713Z b44164399f2001ea635e1c29f0c01c414ca5c095ac61a8d170aef8c5fde5c9ca  scripts/verify_lean_011.py
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1121303Z 06fa4f86cf69fe7b1f545dd33b497915b3d4749abc0769fd818a98a44c91140f  .github/workflows/lean-root-to-physics-011.yml
+lean	Report S-01/S-02 axioms and provenance	2026-11-29T16:09:56.1128460Z 7737212b27eb4d1d36d2bd6644a7541a3ebe0883
+lean	Report SD.5 transport and S-02 composition axioms	﻿2026-11-29T16:09:56.1161519Z ##[group]Run printf 'import proofs.SutureS02Unconditional011e\n#print axioms SutureLDUWitness011c.lowerQ_mul_upperQ\n#print axioms SutureLDUWitness011c.lowerR_mul_upperR\n#print axioms SutureLDUWitness011c.lowerR_det\n#print axioms SutureLDUWitness011c.upperR_det\n#print axioms SutureLDUWitness011c.actualMinor_piStar_value\n#print axioms SutureLDUEntries011c.entries_identified\n#print axioms SutureLDUEntries011c.actualMinor_piStar_eq_368640\n#print axioms SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.sd5_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.s02_regular_branch_open_of_completion\n#print axioms SutureS02Unconditional011e.six_brackets_of_completion\n#print axioms SutureS02Unconditional011e.s02_conditional_exact\n#print axioms SutureS02Unconditional011e.s02_obligations_complete\n' > /tmp/011-sd5-axioms.lean
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:56.1166499Z [36;1mprintf 'import proofs.SutureS02Unconditional011e\n#print axioms SutureLDUWitness011c.lowerQ_mul_upperQ\n#print axioms SutureLDUWitness011c.lowerR_mul_upperR\n#print axioms SutureLDUWitness011c.lowerR_det\n#print axioms SutureLDUWitness011c.upperR_det\n#print axioms SutureLDUWitness011c.actualMinor_piStar_value\n#print axioms SutureLDUEntries011c.entries_identified\n#print axioms SutureLDUEntries011c.actualMinor_piStar_eq_368640\n#print axioms SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.sd5_regular_branch_unconditional\n#print axioms SutureS02Unconditional011e.s02_regular_branch_open_of_completion\n#print axioms SutureS02Unconditional011e.six_brackets_of_completion\n#print axioms SutureS02Unconditional011e.s02_conditional_exact\n#print axioms SutureS02Unconditional011e.s02_obligations_complete\n' > /tmp/011-sd5-axioms.lean[0m
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:56.1169110Z [36;1mLEAN_PATH=build:proofs lake env lean --root=. /tmp/011-sd5-axioms.lean[0m
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:56.1199544Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:56.1199951Z ##[endgroup]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8891506Z 'SutureLDUWitness011c.lowerQ_mul_upperQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8892442Z 'SutureLDUWitness011c.lowerR_mul_upperR' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8893519Z 'SutureLDUWitness011c.lowerR_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8894114Z 'SutureLDUWitness011c.upperR_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8894712Z 'SutureLDUWitness011c.actualMinor_piStar_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8895350Z 'SutureLDUEntries011c.entries_identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8895962Z 'SutureLDUEntries011c.actualMinor_piStar_eq_368640' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8896542Z 'SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional' depends on axioms: [propext,
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8896991Z  Classical.choice,
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8897222Z  Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8897655Z 'SutureS02Unconditional011e.sd5_regular_branch_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8898253Z 'SutureS02Unconditional011e.s02_regular_branch_open_of_completion' depends on axioms: [propext,
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8898686Z  Classical.choice,
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8898939Z  Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8899708Z 'SutureS02Unconditional011e.six_brackets_of_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8900373Z 'SutureS02Unconditional011e.s02_conditional_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report SD.5 transport and S-02 composition axioms	2026-11-29T16:09:57.8900952Z 'SutureS02Unconditional011e.s02_obligations_complete' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	﻿2026-11-29T16:09:57.9729671Z ##[group]Run printf 'import proofs.RootToPhysicsManifest011j\n#print axioms GaugeMatterTrunk011f.standard_model_trunk_exact\n#print axioms GaugeMatterTrunk011f.root_and_trunk_provenance\n#print axioms GaugeMatterTrunk011f.trunk_is_not_root_only\n#print axioms GaugeMatterTrunk011f.parameter_register_scope_exact\n#print axioms GaugeMatterTrunk011f.selector_complete_length\n#print axioms GaugeMatterTrunk011f.selector_complete_selects_every_coordinate\n#print axioms GaugeMatterTrunk011f.repeated_selector_never_complete\n#print axioms GaugeMatterTrunk011f.s03_obligations_complete\n#print axioms QuantumStateBoundary011g.commutator_profile_exact\n#print axioms QuantumStateBoundary011g.commutator_profile_boundary_exact\n#print axioms QuantumStateBoundary011g.s04_obligations_complete\n#print axioms ObservableExposure011h.pass_means_bound_complete_within_tolerance\n#print axioms ObservableExposure011h.void_marks_unbound_or_incomplete\n#print axioms ObservableExposure011h.freeze_identity_determines_declaration\n#print axioms ObservableExposure011h.edited_declaration_voids_receipt\n#print axioms ObservableExposure011h.observable_exposure_exact\n#print axioms ObservableExposure011h.s05_obligations_complete\n#print axioms GlobalCoverage011i.coverage_ledger_lists_each_sector_once\n#print axioms GlobalCoverage011i.global_coverage_ledger_exact\n#print axioms GlobalCoverage011i.s06_obligations_exact\n#print axioms RootToPhysicsManifest011j.remaining_offices_exact_composition\n#print axioms RootToPhysicsManifest011j.reported_offices_exact\n#print axioms RootToPhysicsManifest011j.root_to_physics_statement_exact\n#print axioms RootToPhysicsManifest011j.manifest_retains_remaining_offices\n' > /tmp/011-root-to-physics-axioms.lean
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:57.9739287Z [36;1mprintf 'import proofs.RootToPhysicsManifest011j\n#print axioms GaugeMatterTrunk011f.standard_model_trunk_exact\n#print axioms GaugeMatterTrunk011f.root_and_trunk_provenance\n#print axioms GaugeMatterTrunk011f.trunk_is_not_root_only\n#print axioms GaugeMatterTrunk011f.parameter_register_scope_exact\n#print axioms GaugeMatterTrunk011f.selector_complete_length\n#print axioms GaugeMatterTrunk011f.selector_complete_selects_every_coordinate\n#print axioms GaugeMatterTrunk011f.repeated_selector_never_complete\n#print axioms GaugeMatterTrunk011f.s03_obligations_complete\n#print axioms QuantumStateBoundary011g.commutator_profile_exact\n#print axioms QuantumStateBoundary011g.commutator_profile_boundary_exact\n#print axioms QuantumStateBoundary011g.s04_obligations_complete\n#print axioms ObservableExposure011h.pass_means_bound_complete_within_tolerance\n#print axioms ObservableExposure011h.void_marks_unbound_or_incomplete\n#print axioms ObservableExposure011h.freeze_identity_determines_declaration\n#print axioms ObservableExposure011h.edited_declaration_voids_receipt\n#print axioms ObservableExposure011h.observable_exposure_exact\n#print axioms ObservableExposure011h.s05_obligations_complete\n#print axioms GlobalCoverage011i.coverage_ledger_lists_each_sector_once\n#print axioms GlobalCoverage011i.global_coverage_ledger_exact\n#print axioms GlobalCoverage011i.s06_obligations_exact\n#print axioms RootToPhysicsManifest011j.remaining_offices_exact_composition\n#print axioms RootToPhysicsManifest011j.reported_offices_exact\n#print axioms RootToPhysicsManifest011j.root_to_physics_statement_exact\n#print axioms RootToPhysicsManifest011j.manifest_retains_remaining_offices\n' > /tmp/011-root-to-physics-axioms.lean[0m
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:57.9744133Z [36;1mLEAN_PATH=build:proofs lake env lean --root=. /tmp/011-root-to-physics-axioms.lean[0m
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:57.9775793Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:57.9776326Z ##[endgroup]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7761739Z 'GaugeMatterTrunk011f.standard_model_trunk_exact' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7762569Z 'GaugeMatterTrunk011f.root_and_trunk_provenance' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7763164Z 'GaugeMatterTrunk011f.trunk_is_not_root_only' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7764526Z 'GaugeMatterTrunk011f.parameter_register_scope_exact' does not depend on any axioms
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7764991Z 'GaugeMatterTrunk011f.selector_complete_length' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7765508Z 'GaugeMatterTrunk011f.selector_complete_selects_every_coordinate' depends on axioms: [propext, Quot.sound]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7766099Z 'GaugeMatterTrunk011f.repeated_selector_never_complete' depends on axioms: [propext, Quot.sound]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7766557Z 'GaugeMatterTrunk011f.s03_obligations_complete' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7767086Z 'QuantumStateBoundary011g.commutator_profile_exact' depends on axioms: [propext, Quot.sound]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7767623Z 'QuantumStateBoundary011g.commutator_profile_boundary_exact' depends on axioms: [propext, Quot.sound]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7768127Z 'QuantumStateBoundary011g.s04_obligations_complete' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7768622Z 'ObservableExposure011h.pass_means_bound_complete_within_tolerance' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7769128Z 'ObservableExposure011h.void_marks_unbound_or_incomplete' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7769682Z 'ObservableExposure011h.freeze_identity_determines_declaration' does not depend on any axioms
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7770177Z 'ObservableExposure011h.edited_declaration_voids_receipt' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7770669Z 'ObservableExposure011h.observable_exposure_exact' depends on axioms: [propext, Quot.sound]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7771150Z 'ObservableExposure011h.s05_obligations_complete' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7771613Z 'GlobalCoverage011i.coverage_ledger_lists_each_sector_once' does not depend on any axioms
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7772133Z 'GlobalCoverage011i.global_coverage_ledger_exact' depends on axioms: [propext, Quot.sound]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7772584Z 'GlobalCoverage011i.s06_obligations_exact' does not depend on any axioms
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7773172Z 'RootToPhysicsManifest011j.remaining_offices_exact_composition' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7773830Z 'RootToPhysicsManifest011j.reported_offices_exact' depends on axioms: [propext]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7774371Z 'RootToPhysicsManifest011j.root_to_physics_statement_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7774973Z 'RootToPhysicsManifest011j.manifest_retains_remaining_offices' depends on axioms: [propext,
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7775390Z  Classical.choice,
+lean	Report S-03 through S-06 and manifest axioms	2026-11-29T16:09:59.7775598Z  Quot.sound]
+lean	Post Check out repository	﻿2026-11-29T16:09:59.8689590Z Post job cleanup.
+lean	Post Check out repository	2026-11-29T16:09:59.9355425Z [command]/usr/bin/git version
+lean	Post Check out repository	2026-11-29T16:09:59.9386310Z git version 2.56.1
+lean	Post Check out repository	2026-11-29T16:09:59.9410679Z Temporarily overriding HOME='/home/runner/work/_temp/d6ccc13a-3d28-4fd2-bf21-29f631b3c4c8' before making global git config changes
+lean	Post Check out repository	2026-11-29T16:09:59.9411684Z Adding repository directory to the temporary git global config as a safe directory
+lean	Post Check out repository	2026-11-29T16:09:59.9416288Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/coppalini-architecture/coppalini-architecture
+lean	Post Check out repository	2026-11-29T16:09:59.9445662Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lean	Post Check out repository	2026-11-29T16:09:59.9469910Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lean	Post Check out repository	2026-11-29T16:09:59.9696928Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lean	Post Check out repository	2026-11-29T16:09:59.9716524Z http.https://github.com/.extraheader
+lean	Post Check out repository	2026-11-29T16:09:59.9731626Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+lean	Post Check out repository	2026-11-29T16:09:59.9749069Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lean	Post Check out repository	2026-11-29T16:09:59.9944807Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lean	Post Check out repository	2026-11-29T16:09:59.9966962Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lean	Complete job	﻿2026-11-29T16:10:00.0287630Z Cleaning up orphan processes
+lean	Complete job	2026-11-29T16:10:00.0579154Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

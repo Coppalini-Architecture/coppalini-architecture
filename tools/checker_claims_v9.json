@@ -1,0 +1,412 @@
+{
+  "schema": "CoppaliniArchitecture.Checker-Claims-Input/v9",
+  "global_does_not_claim": [
+    "existence of a SmoothCompletion (its seven premise roles stay hypotheses)",
+    "action density, imported Einstein-Hilbert/Maxwell terms, physical constants, calibration, or boundary completion",
+    "a matter selector, a physical quantum state space, or a Yang-Mills Hamiltonian, Hilbert space, or spectral theorem",
+    "any empirical instantiation, measured value, or held-out result",
+    "a global (non-local) extension of the regular branch"
+  ],
+  "claims": [
+    {
+      "id": "s01-root-finite-seed",
+      "stage": "S-01 / 011a",
+      "theorems": [
+        "RootFieldLift011a.finiteSeed_carries_root",
+        "RootFieldLift011a.finiteSeed_regular"
+      ],
+      "carrier": "finite root field seed (eta-hat, C-hat, Pi_0) from RootCarrier.lean",
+      "certified_origins": [
+        "rootDerived"
+      ],
+      "certificate_terms": [
+        "RootFieldLift011a.finiteCarrierCertificate",
+        "RootFieldLift011a.finiteRegularCertificate"
+      ],
+      "hypotheses": [],
+      "scope": "The finite seed carries the root and is regular at the displayed witness.",
+      "does_not_claim": [
+        "a smooth manifold, bundle, coframe, action density, or physical coefficient"
+      ]
+    },
+    {
+      "id": "s01-provenance-kernel",
+      "stage": "S-01 / 011a",
+      "theorems": [
+        "RootFieldLift011a.compose_preserves_origins",
+        "RootFieldLift011a.imported_is_not_root_only"
+      ],
+      "carrier": "origin tags (rootDerived, consistencyFixed, imported, empiricallyCalibrated) on Certified terms",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [],
+      "scope": "Composition preserves origin lists; an imported premise cannot be relabelled root-only.",
+      "does_not_claim": [
+        "that any particular premise is correct",
+        "that origin tags certify physical meaning"
+      ]
+    },
+    {
+      "id": "s01-signature-binding",
+      "stage": "S-01 / 011b",
+      "theorems": [
+        "SutureSignature011b.root_eta_matches_SF7",
+        "SutureSignature011b.pi0_has_left_inverse",
+        "SutureSignature011b.finite_flux_alternating",
+        "SutureSignature011b.finite_scaled_derivative_certificate",
+        "SutureSignature011b.finiteSignatureBinding_is_not_root_only"
+      ],
+      "carrier": "finite matrices: g = Pi_0^T eta-hat Pi_0 and F_sol = Pi_0^T C-hat Pi_0 against the Suture Field SF.7 signature",
+      "certified_origins": [
+        "consistencyFixed",
+        "rootDerived"
+      ],
+      "certificate_terms": [
+        "SutureSignature011b.finiteSignatureBinding"
+      ],
+      "hypotheses": [],
+      "scope": "Exact finite algebra binding the root certificate to the recorded Suture signature.",
+      "does_not_claim": [
+        "the calibrated electromagnetic field F_em = chi F_sol",
+        "a smooth four-manifold or action"
+      ]
+    },
+    {
+      "id": "s01-smooth-local-witness",
+      "stage": "S-01 / 011c",
+      "theorems": [
+        "SmoothSuture011c.euclideanManifold_witness",
+        "SmoothSuture011c.rootCoframe_has_left_inverse",
+        "SmoothSuture011c.smoothSplitCoframe_witness",
+        "SmoothSuture011c.localMetricAttachment_witness",
+        "SmoothSuture011c.localFluxAttachment_witness"
+      ],
+      "carrier": "M = R^4, E = M x R^8, Pi(x) = Pi_0 (constant coframe) with Mathlib ContMDiff",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [],
+      "scope": "A concrete C-infinity local carrier for the finite signature.",
+      "does_not_claim": [
+        "the SD.5 regular branch at Pi_star",
+        "field density, calibration, or boundary completion"
+      ]
+    },
+    {
+      "id": "s01-finite-covariance",
+      "stage": "S-01 / 011c.1",
+      "theorems": [
+        "SutureCovariance011c.rho_tau_pow_seven",
+        "SutureCovariance011c.rho_tau_preserves_eta",
+        "SutureCovariance011c.rho_tau_preserves_chat",
+        "SutureCovariance011c.mirror_preserves_eta",
+        "SutureCovariance011c.mirror_reverses_chat",
+        "SutureCovariance011c.mirror_conjugates_rho_tau",
+        "SutureCovariance011c.cyclicFourierCovariance_witness",
+        "SutureCovariance011c.mirrorFourierCovariance_witness"
+      ],
+      "carrier": "real Fourier carrier with eight-address blocks",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [],
+      "scope": "Finite cyclic and mirror covariance of the signature (SF.6 to SF.10).",
+      "does_not_claim": [
+        "covariance of any smooth field density or action"
+      ]
+    },
+    {
+      "id": "s01-sd5-minor-certificate",
+      "stage": "S-01 / 011c.2",
+      "theorems": [
+        "SutureRegular011c.regularMinor_determinant",
+        "SutureRegular011c.regularMinor_nonzero",
+        "SutureOpenBranch011c.certifiedMinor_real"
+      ],
+      "carrier": "selected 16 x 16 integer minor, fraction-free elimination in the Lean kernel",
+      "certified_origins": [
+        "consistencyFixed"
+      ],
+      "certificate_terms": [
+        "SutureRegular011c.regularSutureCertificate"
+      ],
+      "hypotheses": [],
+      "scope": "The selected integer minor is nonzero.",
+      "does_not_claim": [
+        "that the integer minor equals the real SD.4 minor (see s01-sd4-actual-minor-value)"
+      ]
+    },
+    {
+      "id": "s01-open-branch-composition",
+      "stage": "S-01 / 011c.3",
+      "theorems": [
+        "SutureOpenBranch011c.piStar_regular",
+        "SutureOpenBranch011c.regularBranch_isOpen",
+        "SutureOpenBranch011c.smooth_regular_branch"
+      ],
+      "carrier": "continuous real minor on coframe coordinates; nonzero-minor branch",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [
+        "a continuous real minor that agrees with the certified nonzero value at Pi_star"
+      ],
+      "scope": "Such a minor has an open nonzero branch containing Pi_star.",
+      "does_not_claim": [
+        "that the hypothesis holds for SD.4 (see the next two claims)"
+      ]
+    },
+    {
+      "id": "s01-sd4-actual-minor-continuity",
+      "stage": "S-01 / 011c.4",
+      "theorems": [
+        "SutureActualMinor011c.entry_continuous",
+        "SutureActualMinor011c.actualMinor_continuous",
+        "SutureActualMinor011c.actualMinor_open_regular_branch"
+      ],
+      "carrier": "selected full-target minor of SD.4 on the real 8 x 4 coframe-coordinate carrier",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [
+        "value agreement at Pi_star (discharged by s01-sd4-actual-minor-value)"
+      ],
+      "scope": "The actual SD.4 minor is continuous; with value agreement its regular branch is open.",
+      "does_not_claim": [
+        "value agreement by itself (it is a separate premise here)"
+      ]
+    },
+    {
+      "id": "s01-ldu-rational-factorization",
+      "stage": "S-01 / 011c.5",
+      "theorems": [
+        "SutureLDUWitness011c.lowerQ_mul_upperQ",
+        "SutureLDUWitness011c.lowerR_mul_upperR",
+        "SutureLDUWitness011c.lowerR_det",
+        "SutureLDUWitness011c.upperR_det"
+      ],
+      "carrier": "rational lower and upper triangular 16 x 16 factors with kernel-checked product and triangular determinants",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [],
+      "scope": "Exact rational A = L U for the selected minor; det = product of the diagonals = 368640.",
+      "does_not_claim": [
+        "identification of A with the real SD.4 minor (next claim)"
+      ]
+    },
+    {
+      "id": "s01-sd4-actual-minor-value",
+      "stage": "S-01 / 011c.6",
+      "theorems": [
+        "SutureLDUWitness011c.actualMinor_piStar_value",
+        "SutureLDUEntries011c.entries_identified",
+        "SutureLDUEntries011c.actualMinor_piStar_eq_368640"
+      ],
+      "carrier": "entrywise identification of the Mathlib real matrix M_SD.4(Pi_star) with the cast of the rational A",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [
+        "SutureLDUWitness011c.actualMinor_piStar_value takes the premise EntriesIdentified; entries_identified discharges it, so actualMinor_piStar_eq_368640 is unconditional"
+      ],
+      "scope": "The real actual SD.4 minor at Pi_star equals 368640.",
+      "does_not_claim": [
+        "anything beyond the declared real-coordinate carrier"
+      ]
+    },
+    {
+      "id": "s01-sd5-open-regular-branch",
+      "stage": "S-01 / 011c.7",
+      "theorems": [
+        "SutureLDUEntries011c.actualMinor_open_regular_branch_unconditional",
+        "SutureS02Unconditional011e.sd5_regular_branch_unconditional"
+      ],
+      "carrier": "open nonzero-minor branch of the actual SD.4 minor in the declared real-coordinate carrier",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [],
+      "scope": "The branch is open and contains Pi_star, with no remaining point-value premise.",
+      "does_not_claim": [
+        "a global branch, its boundary, or singular strata (see s06-coverage-status-ledger)"
+      ]
+    },
+    {
+      "id": "s02-conditional-six-brackets",
+      "stage": "S-02 / 011e",
+      "theorems": [
+        "SutureS02Unconditional011e.s02_conditional_exact",
+        "SutureS02Unconditional011e.six_brackets_of_completion",
+        "SutureS02Unconditional011e.s02_regular_branch_open_of_completion"
+      ],
+      "carrier": "every SmoothCompletion FG FE V F comm (universally quantified)",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [
+        "a SmoothCompletion supplying its seven premise roles"
+      ],
+      "scope": "For every completion: open regular branch containing Pi_star, and the six secondary brackets.",
+      "does_not_claim": [
+        "that a SmoothCompletion exists",
+        "imported action terms, density, calibration, or boundary completion"
+      ]
+    },
+    {
+      "id": "s02-obligation-type",
+      "stage": "S-02 / 011e",
+      "theorems": [
+        "SutureS02Unconditional011e.s02_obligations_complete"
+      ],
+      "carrier": "S02Obligation: smoothCompletionPremises, importedActionTerms, fieldDensity, calibration, boundaryCompletion",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [],
+      "scope": "Every S-02 obligation constructor is listed in the stage ledger.",
+      "does_not_claim": [
+        "that any listed obligation is discharged"
+      ]
+    },
+    {
+      "id": "s03-standard-model-trunk",
+      "stage": "S-03 / 011f",
+      "theorems": [
+        "GaugeMatterTrunk011f.standard_model_trunk_exact",
+        "GaugeMatterTrunk011f.root_and_trunk_provenance",
+        "GaugeMatterTrunk011f.trunk_is_not_root_only"
+      ],
+      "carrier": "dimension ledger 12, 66, 11, 55, 28; polynomial Higgs identities from HiggsMass.lean; 19-coordinate register",
+      "certified_origins": [
+        "consistencyFixed",
+        "rootDerived"
+      ],
+      "certificate_terms": [
+        "GaugeMatterTrunk011f.rootAndTrunkCertificate"
+      ],
+      "hypotheses": [
+        "the gauge/representation package is source-owned (consistencyFixed), not derived"
+      ],
+      "scope": "Exact finite counts and tree-level polynomial relations beside the root certificate, with the origin list preserved.",
+      "does_not_claim": [
+        "derivation of the gauge algebra, representations, or hypercharge centrality from the root",
+        "parameter values"
+      ]
+    },
+    {
+      "id": "s03-selector-completeness",
+      "stage": "S-03 / 011f",
+      "theorems": [
+        "GaugeMatterTrunk011f.parameter_register_scope_exact",
+        "GaugeMatterTrunk011f.selector_complete_length",
+        "GaugeMatterTrunk011f.selector_complete_selects_every_coordinate",
+        "GaugeMatterTrunk011f.repeated_selector_never_complete",
+        "GaugeMatterTrunk011f.s03_obligations_complete"
+      ],
+      "carrier": "ParameterSelector keys (office, index) as a permutation of the 19-coordinate massless-neutrino register",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [],
+      "scope": "A complete selector list selects each coordinate exactly once; list length alone is not completeness. Register scope: massless-neutrino Standard Model.",
+      "does_not_claim": [
+        "any selector or parameter value",
+        "neutrino masses, lepton mixing, or phases (outside the 19)"
+      ]
+    },
+    {
+      "id": "s04-commutator-profile",
+      "stage": "S-04 / 011g",
+      "theorems": [
+        "QuantumStateBoundary011g.commutator_profile_exact"
+      ],
+      "carrier": "spin-1 3 x 3 non-abelian Gauss commutators (010q) and two natural-number denominator profiles (010r)",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [],
+      "scope": "Fixed commutator identities; one profile has a positive rational lower bound, the other has none.",
+      "does_not_claim": [
+        "a Hamiltonian",
+        "a Hilbert space",
+        "a physical inner product, constraint quotient, or evolution",
+        "a spectral theorem or mass-gap result for four-dimensional Yang-Mills"
+      ]
+    },
+    {
+      "id": "s04-boundary-with-trunk",
+      "stage": "S-04 / 011g",
+      "theorems": [
+        "QuantumStateBoundary011g.commutator_profile_boundary_exact",
+        "QuantumStateBoundary011g.s04_obligations_complete"
+      ],
+      "carrier": "S-03 root-and-trunk statement together with the finite commutator/profile statement; S04Obligation ledger (seven offices)",
+      "certified_origins": [
+        "consistencyFixed",
+        "rootDerived"
+      ],
+      "certificate_terms": [
+        "GaugeMatterTrunk011f.rootAndTrunkCertificate"
+      ],
+      "hypotheses": [
+        "origin list applies to the trunk conjunct only; the commutator/profile conjunct carries no Certified wrapper"
+      ],
+      "scope": "Conjunction of two exact statements plus the named construction offices.",
+      "does_not_claim": [
+        "that any of the seven construction offices is discharged"
+      ]
+    },
+    {
+      "id": "s05-receipt-contract",
+      "stage": "S-05 / 011h",
+      "theorems": [
+        "ObservableExposure011h.pass_means_bound_complete_within_tolerance",
+        "ObservableExposure011h.void_marks_unbound_or_incomplete",
+        "ObservableExposure011h.freeze_identity_determines_declaration",
+        "ObservableExposure011h.edited_declaration_voids_receipt",
+        "ObservableExposure011h.observable_exposure_exact",
+        "ObservableExposure011h.s05_obligations_complete"
+      ],
+      "carrier": "integer receipt carrier: ForwardBinding, DeclarationRecord, freezeId, observed value, digest function",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [
+        "freeze immutability theorems assume an injective digest (collision resistance is external)"
+      ],
+      "scope": "PASS means bound to the declared model and parameter-origin record, receipt-complete, and within the declared tolerance.",
+      "does_not_claim": [
+        "that the underlying physics is correct",
+        "any actual measurement, apparatus model, or held-out result"
+      ]
+    },
+    {
+      "id": "s06-coverage-status-ledger",
+      "stage": "S-06 / 011i",
+      "theorems": [
+        "GlobalCoverage011i.coverage_ledger_lists_each_sector_once",
+        "GlobalCoverage011i.global_coverage_ledger_exact",
+        "GlobalCoverage011i.s06_obligations_exact"
+      ],
+      "carrier": "eight global sectors with statuses coveredAtCarrier / explicitlyExcluded / open",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [],
+      "scope": "Each sector is listed once; only the local regular coordinate branch is covered at its declared carrier; seven sectors are open obligations.",
+      "does_not_claim": [
+        "any global theorem",
+        "gluing, bundle, Z7, mirror, boundary, singular-stratum, or cosmological results"
+      ]
+    },
+    {
+      "id": "s07-manifest-composition",
+      "stage": "011j",
+      "theorems": [
+        "RootToPhysicsManifest011j.root_to_physics_statement_exact",
+        "RootToPhysicsManifest011j.remaining_offices_exact_composition",
+        "RootToPhysicsManifest011j.reported_offices_exact",
+        "RootToPhysicsManifest011j.manifest_retains_remaining_offices"
+      ],
+      "carrier": "one conjunction over S-01 to S-06 and a remaining-office ledger defined as the concatenation of the stage obligation lists",
+      "certified_origins": null,
+      "certificate_terms": [],
+      "hypotheses": [
+        "inherits the hypotheses of each component claim, including the SmoothCompletion quantifier in S-02"
+      ],
+      "scope": "The stage statements hold together; the remaining offices are exactly the stages' own obligations (31 entries, six reporting names).",
+      "does_not_claim": [
+        "a physical unification theorem",
+        "that any remaining office is discharged"
+      ]
+    }
+  ]
+}

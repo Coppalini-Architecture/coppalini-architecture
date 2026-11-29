@@ -49,6 +49,10 @@ on:
       - 'llms*.txt'
       - 'sitemap.xml'
       - 'tools/verify_r59_publication.py'
+      - 'tools/verify_checker_release.py'
+      - 'tools/build_checker_release.py'
+      - 'tools/checker_claims_v9.json'
+      - 'proofs/checker/**'
       - 'tools/build_public_stage.py'
       - 'tools/verify_site_area_register.py'
       - 'tools/render_site_topology.py'
@@ -102,6 +106,10 @@ on:
       - 'sitemap.xml'
       - 'llms*.txt'
       - 'tools/verify_r59_publication.py'
+      - 'tools/verify_checker_release.py'
+      - 'tools/build_checker_release.py'
+      - 'tools/checker_claims_v9.json'
+      - 'proofs/checker/**'
       - 'tools/build_public_stage.py'
       - 'tools/verify_site_area_register.py'
       - 'tools/render_site_topology.py'
@@ -129,6 +137,7 @@ jobs:
           python3 -I verification/root28/check_root28.py --self-test
           python3 -I verification/zenodo-publication-registry/check_zenodo_publication_registry.py
           python3 tools/verify_r59_publication.py
+          python3 -I tools/verify_checker_release.py --deep
           python3 -I tools/verify_moonlight_receipts.py
           python3 -I tools/build_public_stage.py --output public
           test ! -e public/verification/external-anchor-receipt

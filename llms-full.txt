@@ -115,6 +115,28 @@ Formal basis: [Proofs & Verification](https://eulershiddenl.ink/verify) · [Fiel
 
 Boundary: The atlas preserves source-reported status: 010o remains conditional, while the finite prime/address scalar floor and certified regular G,C-to-Suture segment are separately pinned from the retained whole-root/observable tail.
 
+<!-- topology:lean-checker -->
+### Lean Checker Release v9
+
+URL: https://eulershiddenl.ink/proofs/checker/START_HERE.html
+
+Summary: The entry page lists every artifact and source URL with its SHA-256, so a checker can read statements and verify receipt consistency without GitHub traversal or a Lean installation.
+
+Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [Proofs & Verification](https://eulershiddenl.ink/verify)
+
+Boundary: The release certifies the finite and conditional statements named in its claims ledger at the stated carriers; it constructs no SmoothCompletion, physical state space, matter selector, empirical result, or global extension.
+
+<!-- topology:lean-checker-statements -->
+### Lean Checker Claims and Statements
+
+URL: https://eulershiddenl.ink/proofs/checker/statements.html
+
+Summary: Each claim lists its theorem names with quoted Lean declarations, the per-theorem axiom report from the clean CI replay, and the boundary of what it does not establish.
+
+Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [Proofs & Verification](https://eulershiddenl.ink/verify)
+
+Boundary: Origin tags appear only where a Certified term carries them; other theorems are kernel-checked statements about their stated carriers.
+
 <!-- topology:formalism -->
 ### Basis & Scope
 

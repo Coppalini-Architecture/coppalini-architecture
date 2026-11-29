@@ -54,3 +54,21 @@
   X-Robots-Tag: noindex, follow
 /library-archive.html
   X-Robots-Tag: noindex, follow
+
+# Lean checker release: sources and support files are served as plain text so a
+# reader without a clone or toolchain can open each address directly.
+/proofs/checker/sources/*
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff
+/proofs/checker/support/*
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff
+/proofs/checker/ci-log.txt
+  Content-Type: text/plain; charset=utf-8
+/proofs/checker/*.bundle
+  Content-Type: application/octet-stream
+  Cache-Control: public, max-age=31536000, immutable
+/proofs/checker/*.tar.gz
+  Content-Type: application/gzip
+  Content-Encoding: identity
+  Cache-Control: public, max-age=31536000, immutable
