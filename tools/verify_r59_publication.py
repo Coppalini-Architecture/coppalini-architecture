@@ -90,6 +90,8 @@ CAPSTONE_V9_DIR = "papers/theory-of-everything/v9"
 CAPSTONE_V9_PDF_SHA256 = "50d498f41807d868949bc526995f4160f37f31cf6c4df770a558d7e8bbbfafc8"
 CAPSTONE_V9_TAR_SHA256 = "b3e5c07d687106e9981a6d0ae096ea8dccbe63137ada53c646e9ddfdbadd90d4"
 CAPSTONE_V9_DOI = "10.5281/zenodo.24637232"
+CAPSTONE_V10_DOI = "10.5281/zenodo.24658632"
+CAPSTONE_ALL_VERSIONS_DOI = "10.5281/zenodo.24637231"
 CAPSTONE_PAGE_MARKERS = (
  "Closed and Complete over J₀. Derived is false.",
  "<strong>22</strong><span>register entries</span>",
@@ -316,6 +318,9 @@ def capstone_release(errors):
     headers = (ROOT / "_headers").read_text(encoding="utf-8")
     if "doi:" + CAPSTONE_V9_DOI not in page or "https://doi.org/" + CAPSTONE_V9_DOI not in page:
         errors.append("capstone page does not carry the v9 DOI")
+    for doi in (CAPSTONE_V10_DOI, CAPSTONE_ALL_VERSIONS_DOI):
+        if "https://doi.org/" + doi not in page:
+            errors.append("capstone page does not carry the Zenodo DOI " + doi)
     for route in ("/papers/theory-of-everything/v9/extracted/*", "/papers/theory-of-everything/v9/SHA256SUMS", "/papers/theory-of-everything/v10/extracted/*", "/papers/theory-of-everything/v10/SHA256SUMS"):
         if route + "\n  Content-Type: text/plain" not in headers:
             errors.append("capstone plain-text header missing: " + route)
