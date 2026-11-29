@@ -760,7 +760,12 @@ def verify():
     home=(ROOT/"index.html").read_text()
     if "Computational Gauge Invariance — Coppalini Architecture</title>" in home:
         errors.append("old home title retained")
-    if "<iframe" in home: errors.append("homepage should not auto-start a heavy field engine")
+    if "<iframe" in home: errors.append("homepage should not auto-start a heavy field engine: the lab landing is injected by assets/home-lab-landing.js when it nears the viewport")
+    for marker in ('id="lab-landing"', 'data-lab-src="/models/view/clear-onyx-gauge-laboratory-v0.5.7?embed=1"', 'class="home-lab-cta" href="/models/view/clear-onyx-gauge-laboratory-v0.5.7"', 'src="/assets/home-lab-landing.js"'):
+        if marker not in home: errors.append("homepage missing lab landing marker: " + marker)
+    landing_js = (ROOT/"assets/home-lab-landing.js").read_text(encoding="utf-8")
+    for marker in ("IntersectionObserver", "prefers-reduced-motion"):
+        if marker not in landing_js: errors.append("home-lab-landing.js missing: " + marker)
     if "Mathematics and physics papers by Anthony Vito Coppa" in home:
         errors.append("homepage retains withdrawn author-credit copy")
     if 'class="notice-feature"' in home:

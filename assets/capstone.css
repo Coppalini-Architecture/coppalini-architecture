@@ -65,3 +65,19 @@
   .r60 .home-latest-build-links { min-width:0; }
   .r60 #tools .cap-table td:nth-child(2) { white-space:normal; }
 }
+
+/* Homepage: lab animation above the Gauge & Matter Laboratory, and the primary entry button */
+.r60 .home-lab-landing { position:relative; width:100%; margin:0; min-height:clamp(24rem,46vw,40rem); background:#04090d; border-bottom:1px solid #39444a; overflow:hidden; }
+.r60 .home-lab-landing iframe { position:absolute; inset:0; display:block; width:100%; height:100%; border:0; background:#04090d; opacity:0; transition:opacity .6s ease; }
+.r60 .home-lab-landing.is-running iframe { opacity:1; }
+.r60 .home-lab-landing-fallback { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); color:#b8c4c0; font:700 .78rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.04em; text-underline-offset:.25em; transition:opacity .4s ease; }
+.r60 .home-lab-landing.is-running .home-lab-landing-fallback { opacity:0; pointer-events:none; }
+.r60 .home-lab-landing.is-still .home-lab-landing-fallback { color:#f1f5f0; }
+.r60 .home-lab-cta { display:inline-flex; align-items:center; gap:.9rem; margin:1.5rem 0 0; padding:1.05rem 1.7rem; min-height:3.4rem; background:#d49a46; color:#111a21; border:2px solid #d49a46; text-decoration:none; font:800 1.02rem/1.2 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.02em; box-shadow:4px 5px 0 rgba(0,0,0,.35); transition:background .15s ease,color .15s ease,transform .15s ease,box-shadow .15s ease; }
+.r60 .home-lab-cta:hover { background:transparent; color:#f1f5f0; transform:translate(-1px,-1px); box-shadow:5px 6px 0 rgba(0,0,0,.35); }
+.r60 .home-lab-cta:focus-visible { outline:3px solid #f1f5f0; outline-offset:3px; }
+.r60 .home-lab-cta-arrow { font-size:1.25rem; line-height:1; transition:transform .15s ease; }
+.r60 .home-lab-cta:hover .home-lab-cta-arrow { transform:translateX(.3rem); }
+.r60 .home-lab-cta-note { display:block; margin:.7rem 0 0; color:#b8c4c0; font:.72rem/1.5 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.02em; }
+@media (max-width:48rem) { .r60 .home-lab-cta { display:flex; justify-content:space-between; width:100%; box-sizing:border-box; box-shadow:none; } .r60 .home-lab-cta:hover { box-shadow:none; } }
+@media (prefers-reduced-motion:reduce) { .r60 .home-lab-landing iframe, .r60 .home-lab-cta, .r60 .home-lab-cta-arrow { transition:none; } .r60 .home-lab-cta:hover { transform:none; } }
