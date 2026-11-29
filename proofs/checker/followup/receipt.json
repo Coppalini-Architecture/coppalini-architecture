@@ -1,0 +1,131 @@
+{
+  "schema": "CoppaliniArchitecture.CheckerAuditFollowup/v1",
+  "checker_source_commit": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+  "verification_commit": "1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd",
+  "ci_run": {
+    "id": 46295340324,
+    "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46295340324",
+    "head_sha": "1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1
+  },
+  "documents": {
+    "010u-lean.log": {
+      "sha256": "26630c7d397ee7d6d61321f737cc2d2b99245cb5412cbc2be1270776a5b0d611",
+      "bytes": 69037
+    },
+    "011-lean.log": {
+      "sha256": "0aa3f91057e58e9440a4956f86a1645a0b0e0186b5b386553bcf273d3f44b6b8",
+      "bytes": 12587
+    },
+    "011-leanchecker-receipt.json": {
+      "sha256": "b115912a27ab78c9a472c200c1701dfa8eac550fbfbafb39d9176c19e1377e8c",
+      "bytes": 18452
+    },
+    "011-leanchecker.log": {
+      "sha256": "f090f40651f87452f63ba8d7fb7aec113752d0e2b26fc6866dd468b3fc546691",
+      "bytes": 157
+    },
+    "011-leanchecker.sha256": {
+      "sha256": "347fcebdcde00b7b5b49114dd57e6d6b0b9d887cb3426cda2c4a3d88848ec4ad",
+      "bytes": 181
+    },
+    "011-root-usage-graph.json.gz": {
+      "sha256": "2b01405b1b626048f06ca7bdc026af13742631b2bcfe388359ca7c21a8821e2b",
+      "bytes": 1814801
+    },
+    "011-root-usage-input.json": {
+      "sha256": "21c8a44fb38b8b960b4e6e8d82b6675893167b84180b49e9b959abd48fbba315",
+      "bytes": 7036
+    },
+    "011-root-usage-receipt.json": {
+      "sha256": "fee5483829266650c749c9f1bd21748d8b0bdc152ee276fcf179caaabf2ba8d4",
+      "bytes": 9380
+    },
+    "011-root-usage.json": {
+      "sha256": "5a8b9afa500f73cb3ad3b768fe5247e7e682d9212ff7a531b816c8b3d70774c0",
+      "bytes": 439975
+    },
+    "011-root-usage.log": {
+      "sha256": "aa9e1fec5a9ba148c4f10b4ab3ed5845448552b9d5affd9a02420dbd46495910",
+      "bytes": 70
+    },
+    "011-root-usage.md": {
+      "sha256": "e11fac13b800c8d975da2c021e9823a97c91eaecbead30d7d963e047af785592",
+      "bytes": 47051
+    },
+    "HANDLE_7737212.md": {
+      "sha256": "911dfb3a2b028e0a77c3717d474d13f9a3f836ee58c86b4a60555a0cfb1fad7b",
+      "bytes": 27064
+    },
+    "PUBLIC_DOWNLOADS.md": {
+      "sha256": "0b4ec8803bdd3d40406d7e9037f384254086e0a67770334c9d19f499efe1c6c6",
+      "bytes": 2630
+    },
+    "README.md": {
+      "sha256": "75e8937e23a2c1359d731a25c9d4e71d5cecebb1342713a97411cd1c551422ce",
+      "bytes": 3529
+    },
+    "ROOT_DERIVED_MAPPING.md": {
+      "sha256": "9f739d990936aa7f3ede1683b7c95e0aa84601aa7d536b24ea450311dc7009eb",
+      "bytes": 5344
+    },
+    "ZENODO_SHA256SUMS": {
+      "sha256": "6ecf04fb24deda2b0eb99306ae0692951888f21460513cc09deb9c57cc0732fa",
+      "bytes": 839
+    },
+    "archive-save-attempts.json": {
+      "sha256": "6d4dbe4b0b94b2d5af4f2848778bcdbdf406f03950732916a36027be647a3fb5",
+      "bytes": 24155
+    },
+    "ci-artifacts.json": {
+      "sha256": "3dd258b3db01897de8f77fd7a79ae1fcc2b1cedbdda21c463b2c920aa4f17e11",
+      "bytes": 782
+    },
+    "ci-job.log": {
+      "sha256": "f7d5a0e9323c0ff48c1e2174bf7947f29770cce59630a14ba2b9123eebbde531",
+      "bytes": 52401
+    },
+    "ci-run.json": {
+      "sha256": "e87e7e634dcb83f0f6145b23322366a548d2761baa118b60d3b5b92090b32613",
+      "bytes": 16015
+    },
+    "download-hash-receipt.json": {
+      "sha256": "395c70f22013881ffe493acd4b43e3ed723c9ee1ed459175cb332d1464579556",
+      "bytes": 16574
+    },
+    "root_usage_targets_011.json": {
+      "sha256": "1f62e87a66142c1aec63332b09770b183c709f3273dd8008346a88357e899e20",
+      "bytes": 33227
+    },
+    "sha256sum-check.log": {
+      "sha256": "36abf798119f3dfea0e7b5c8e6c6bf9edaf2b5a332f7cee914b9dc999fbc358c",
+      "bytes": 1491
+    },
+    "software-heritage-save-response.body": {
+      "sha256": "85d3d343372f03028de5e74773dc5cad12dd6d883df35e261eff5999be0255b7",
+      "bytes": 490
+    },
+    "software-heritage-snapshot.body": {
+      "sha256": "7e7748ecdaff5765649296b77c5fe342af4b56987c7c24c45b1c8dbc6a78889c",
+      "bytes": 10282
+    },
+    "software-heritage-status-1.body": {
+      "sha256": "946af7d95089b050f4fdf0285612919c2c860c14823d81f361b864d41d01dd03",
+      "bytes": 594
+    },
+    "software-heritage-status-2.body": {
+      "sha256": "f1f95bd0d4be919f45998bcb25765640fdface13839bcea92190abebe271fa53",
+      "bytes": 752
+    },
+    "source-content-type-receipt.json": {
+      "sha256": "226bd35c9e2b1bb70935ab33c361ddc42c07ebae11f8847018582b5b77f356b6",
+      "bytes": 429
+    },
+    "wayback-save-response.body": {
+      "sha256": "508c5bf4d8d77aceca3896dbd5f0ab1a470169fbf828774a9b397c8db6b195f3",
+      "bytes": 60
+    }
+  }
+}

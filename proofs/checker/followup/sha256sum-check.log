@@ -1,0 +1,33 @@
+$ cd /workspace/scratch/6390720cdc6d/hash-verification/zenodo && sha256sum -c ZENODO_SHA256SUMS
+Coppalini_Lean_Checker_v9_7737212b27eb4d1d36d2bd6644a7541a3ebe0883.bundle: OK
+Coppalini_Lean_Checker_v9_7737212b27eb4d1d36d2bd6644a7541a3ebe0883.tar.gz: OK
+EXTERNAL_AUDIT_2026-11-29.md: OK
+HANDLE.md: OK
+Lean_checker_release_surface_7737212.zip: OK
+PAPER_SHA256SUMS: OK
+the_theory_of_everything_v10.pdf: OK
+the_theory_of_everything_v10.tar: OK
+exit_code=0
+
+$ cd /workspace/scratch/6390720cdc6d/hash-verification/site && sha256sum -c ../zenodo/ZENODO_SHA256SUMS
+Coppalini_Lean_Checker_v9_7737212b27eb4d1d36d2bd6644a7541a3ebe0883.bundle: OK
+Coppalini_Lean_Checker_v9_7737212b27eb4d1d36d2bd6644a7541a3ebe0883.tar.gz: OK
+EXTERNAL_AUDIT_2026-11-29.md: OK
+HANDLE.md: OK
+Lean_checker_release_surface_7737212.zip: FAILED open or read
+PAPER_SHA256SUMS: OK
+the_theory_of_everything_v10.pdf: OK
+the_theory_of_everything_v10.tar: OK
+sha256sum: Lean_checker_release_surface_7737212.zip: No such file or directory
+sha256sum: WARNING: 1 listed file could not be read
+exit_code=1
+
+$ cd /workspace/scratch/6390720cdc6d/hash-verification/site && sha256sum -c --ignore-missing ../zenodo/ZENODO_SHA256SUMS
+Coppalini_Lean_Checker_v9_7737212b27eb4d1d36d2bd6644a7541a3ebe0883.bundle: OK
+Coppalini_Lean_Checker_v9_7737212b27eb4d1d36d2bd6644a7541a3ebe0883.tar.gz: OK
+EXTERNAL_AUDIT_2026-11-29.md: OK
+HANDLE.md: OK
+PAPER_SHA256SUMS: OK
+the_theory_of_everything_v10.pdf: OK
+the_theory_of_everything_v10.tar: OK
+exit_code=0

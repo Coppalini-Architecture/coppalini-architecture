@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Build /proofs/checker/ from a release bundle, a git-archive tarball and a CI run.
 
-Inputs are bytes produced from one commit.  The builder never reads a worktree:
-sources, ledgers and scripts are taken from the tarball, and every cross-check
+Proof inputs are bytes produced from one commit: sources, ledgers and scripts
+are taken from the tarball, and every cross-check
 (archive commit id, bundle HEAD, CI head SHA, CI-printed SHA) must agree.
+An existing audit follow-up is retained only for that same checker-source commit.
 """
 from __future__ import annotations
 
@@ -73,6 +74,25 @@ def statement_of(sources: dict[str, bytes], qualified: str):
     end = text.find(":=", m.start())
     decl = text[m.start(): end if end > 0 else m.start() + 600].strip()
     return decl[:1800], line
+
+
+def load_audit_followup(out: Path, commit: str):
+    """Retain the separately recorded addendum without rewriting its bytes."""
+    path = out / "followup" / "receipt.json"
+    if not path.is_file():
+        return None
+    raw = path.read_bytes()
+    doc = json.loads(raw)
+    if doc.get("schema") != "CoppaliniArchitecture.CheckerAuditFollowup/v1":
+        fail("unrecognized audit follow-up receipt schema")
+    if doc.get("checker_source_commit") != commit:
+        fail("audit follow-up receipt belongs to a different checker-source commit")
+    ci = doc.get("ci_run", {})
+    if not all(k in ci for k in ("id", "url", "head_sha", "status", "conclusion")):
+        fail("audit follow-up receipt lacks its CI identity and status")
+    if ci["head_sha"] != doc.get("verification_commit"):
+        fail("audit follow-up CI head differs from its verification commit")
+    return ({"url": BASE + "followup/receipt.json", "sha256": sha(raw), "bytes": len(raw)}, doc)
 
 
 def main():
@@ -161,6 +181,7 @@ def main():
 
     # ---- emit
     out = Path(a.out)
+    audit_followup = load_audit_followup(out, commit)
     (out / "sources").mkdir(parents=True, exist_ok=True)
     (out / "support").mkdir(parents=True, exist_ok=True)
     stem = f"Coppalini_Lean_Checker_v9_{commit}"
@@ -208,6 +229,8 @@ def main():
         "closure_source_count": len(closure),
         "support_files": sup_entries,
     }
+    if audit_followup is not None:
+        manifest["audit_followup"] = audit_followup[0]
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     (out / "claims.json").write_text(json.dumps(claims_doc, indent=2, ensure_ascii=False) + "\n")
 
@@ -253,7 +276,9 @@ def main():
     (out / "receipt.json").write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + "\n")
 
     (out / "statements.html").write_text(render_statements(claims_doc, commit), encoding="utf-8")
-    (out / "START_HERE.html").write_text(render_start(manifest, receipt, claims_doc), encoding="utf-8")
+    (out / "START_HERE.html").write_text(
+        render_start(manifest, receipt, claims_doc,
+                     audit_followup[1] if audit_followup is not None else None), encoding="utf-8")
 
     write_ledger(out)
     print(f"PASS: built {out} for {commit}: {len(src_entries)} sources, {len(claims)} claims, {len(axioms)} axiom reports")
@@ -303,7 +328,7 @@ FOOT = "  </main>\n</body>\n</html>\n"
 e = html.escape
 
 
-def render_start(m, r, cd):
+def render_start(m, r, cd, audit_followup=None):
     rows = "".join(f'<tr><td><a href="{e(s["url"])}">{e(s["name"])}</a></td><td>{e(s["role"])}</td><td><code>{s["sha256"]}</code></td></tr>' for s in m["lean_sources"])
     sup = "".join(f'<tr><td><a href="{e(s["url"])}">{e(s["path"])}</a></td><td><code>{s["sha256"]}</code></td></tr>' for s in m["support_files"])
     cl = "".join(f'<li><code>{e(c["id"])}</code> — {e(c["scope"])}</li>' for c in cd["claims"])
@@ -324,22 +349,31 @@ def render_start(m, r, cd):
     bd = "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>" for a, b, c in placement)
     hd = "".join(f'<tr><td><a href="{e(v["url"])}">{e(k)}</a></td><td>{v["bytes"]}</td><td><code>{v["sha256"]}</code></td></tr>' for k, v in m["handle"].items())
     ci = r["ci"]
+    current_receipts = ""
+    if audit_followup is not None:
+        latest = audit_followup["ci_run"]
+        status = " / ".join(str(latest[k]) for k in ("status", "conclusion") if latest[k] is not None)
+        current_receipts = f"""    <section id="current-receipts"><h2>Current verification receipts</h2>
+      <p><a href="{e(m["audit_followup"]["url"])}">The follow-up receipt</a> records the source identity and verification artifacts. <a href="{e(latest["url"])}">CI run {e(str(latest["id"]))}</a>: <strong>{e(status)}</strong>.</p>
+      <p><a href="HANDLE.md#8-current-receipts--29-november-2026">Scope and findings in the handle</a> · <a href="followup/011-root-usage.md">root-usage report</a> · <a href="followup/ROOT_DERIVED_MAPPING.md">rootDerived mapping</a>. The original checker snapshot remains below.</p>
+    </section>
+"""
     return HEAD.format(title="Lean checker release v9", url=BASE + "START_HERE.html",
         desc="Direct entry to the 011 root-to-physics Lean checker release: bundle, archive, source URLs and hashes, claims ledger, and receipt for one commit.") + f"""
     <section class="r59-hero"><div>
       <p class="eyebrow">Lean checker release v9 / commit <code>{m["commit"][:12]}</code></p>
       <h1>Lean checker — start here</h1>
       <p class="lead">One commit, four artifacts, every source at its own address. Nothing here needs GitHub traversal, a clone, or a Lean installation to read; a checker with a Lean 4.33.0 toolchain can replay the whole chain from the bundle.</p>
-      <p class="r59-note"><strong>Commit</strong> <code>{m["commit"]}</code> (repository <a href="{e(m["repository"])}">Coppalini-Architecture/coppalini-architecture</a>, branch <code>main</code>). The clean CI replay of this exact commit is recorded in <a href="receipt.json">receipt.json</a>: {e(ci["verifier"])}.</p>
+      <p class="r59-note"><strong>Commit</strong> <code>{m["commit"]}</code> (source snapshot in <a href="{e(m["repository"])}">Coppalini-Architecture/coppalini-architecture</a>). The clean CI replay of this exact commit is recorded in <a href="receipt.json">receipt.json</a>: {e(ci["verifier"])}.</p>
     </div></section>
     <section><h2>Read in this order</h2><ol>
-      <li><a href="/theory-of-everything/">The paper this release sits beside</a> — The Theory of Everything v9: the claim, the register, the readers, the 14 Lean files its Appendix A.12 pins, and every hash, on one page.</li>
+      <li><a href="/theory-of-everything/">The current paper</a> — The original checker snapshot and its v9 paper comparison remain in the handle.</li>
       <li><a href="HANDLE.md">HANDLE.md</a> — one file: identifiers, direct download addresses for the whole Lean chain, verify commands, the bridge to the paper's Lean pin, and the disposition of the external audit (<a href="EXTERNAL_AUDIT_2026-11-29.md">carried verbatim</a>).</li>
       <li><a href="manifest.json">manifest.json</a> — every URL, byte count and SHA-256 below, plus the commit, toolchain and Mathlib pin.</li>
       <li><a href="claims.json">claims.json</a> and <a href="statements.html">statements.html</a> — {len(cd["claims"])} typed claims: theorem names, carriers, origin tags, hypotheses, scope, the native content each one places elsewhere.</li>
       <li><a href="receipt.json">receipt.json</a> — commit, archive and bundle hashes, tracked-file ledger, CI run, per-theorem axiom report, build environment, clean-checkout verdict.</li>
       <li>The <a href="sources/">Lean sources</a> (plain text, listed below), then the archive or bundle for a full replay.</li></ol></section>
-    <section><h2>Artifacts</h2><table><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody>
+{current_receipts}    <section><h2>Artifacts</h2><table><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody>
       <tr><td><a href="{e(m["bundle"]["url"])}">git bundle</a> (full history; <code>git clone</code> works)</td><td>{m["bundle"]["bytes"]}</td><td><code>{m["bundle"]["sha256"]}</code></td></tr>
       <tr><td><a href="{e(m["archive"]["url"])}">git archive tar.gz</a> (every tracked byte at the commit; commit id in the pax header)</td><td>{m["archive"]["bytes"]}</td><td><code>{m["archive"]["sha256"]}</code></td></tr>
       <tr><td><a href="ci-log.txt">ci-log.txt</a></td><td></td><td><code>{ci["log_sha256"]}</code></td></tr></tbody></table>

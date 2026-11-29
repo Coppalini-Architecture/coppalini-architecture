@@ -1,0 +1,456 @@
+{
+  "schema": "archive-save-attempts/v1",
+  "repo_head_at_request": "1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd",
+  "created_utc": "2026-11-29T18:31:35.354848+00:00",
+  "authorization": "User item 4; parent confirms exact actions displayed and instructs these two ordinary POST requests.",
+  "capstone_status": "UNSUBMITTED: Wayback requires sign-in; its capture page could not be opened in the browser",
+  "attempts": [
+    {
+      "service": "wayback",
+      "target": "https://zenodo.org/records/24658632",
+      "method": "POST",
+      "url": "https://web.archive.org/save",
+      "headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/x-www-form-urlencoded",
+        "User-Agent": "CoppaliniArchiveCheck/1.0 (requested research preservation)"
+      },
+      "body": "url=https%3A%2F%2Fzenodo.org%2Frecords%2F24658632",
+      "attempt_number": 1,
+      "started_utc": "2026-11-29T18:31:35.355630+00:00",
+      "status": "BLOCKED",
+      "request_body_sha256": "71480a3c17c875f0469f5b42100723f8ebab85ca5f04616a6d1e09c908446444",
+      "http_status": 401,
+      "response_url": "https://web.archive.org/save",
+      "finished_utc": "2026-11-29T18:31:41.399748+00:00",
+      "response_bytes": 60,
+      "response_sha256": "508c5bf4d8d77aceca3896dbd5f0ab1a470169fbf828774a9b397c8db6b195f3",
+      "response_headers": {
+        "server": "envoy",
+        "date": "Sun, 29 Nov 2026 18:31:41 GMT",
+        "content-type": "application/json",
+        "content-length": "60"
+      },
+      "response_body_file": "/workspace/scratch/6390720cdc6d/archive-checks/wayback-save-response.body",
+      "response_json": {
+        "message": "You need to be logged in to use Save Page Now."
+      },
+      "stop_reason": "Authentication/access/rate-limit/service refusal; no retry performed."
+    },
+    {
+      "service": "software-heritage",
+      "target": "https://github.com/Coppalini-Architecture/coppalini-architecture",
+      "method": "POST",
+      "url": "https://archive.softwareheritage.org/api/1/origin/save/git/url/https://github.com/Coppalini-Architecture/coppalini-architecture/",
+      "headers": {
+        "Accept": "application/json",
+        "User-Agent": "CoppaliniArchiveCheck/1.0 (requested research preservation)"
+      },
+      "body": "",
+      "attempt_number": 1,
+      "started_utc": "2026-11-29T18:31:41.404080+00:00",
+      "status": "ACCEPTED_PENDING",
+      "request_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "http_status": 200,
+      "response_url": "https://archive.softwareheritage.org/api/1/origin/save/git/url/https://github.com/Coppalini-Architecture/coppalini-architecture/",
+      "finished_utc": "2026-11-29T18:31:45.549653+00:00",
+      "response_bytes": 490,
+      "response_sha256": "85d3d343372f03028de5e74773dc5cad12dd6d883df35e261eff5999be0255b7",
+      "response_headers": {
+        "content-length": "490",
+        "content-type": "application/json",
+        "date": "Sun, 29 Nov 2026 18:31:45 GMT",
+        "server": "envoy"
+      },
+      "response_body_file": "/workspace/scratch/6390720cdc6d/archive-checks/software-heritage-save-response.body",
+      "response_json": {
+        "id": 2706939,
+        "origin_url": "https://github.com/Coppalini-Architecture/coppalini-architecture",
+        "visit_type": "git",
+        "save_request_date": "2026-11-29T18:31:45.450785+00:00",
+        "save_request_status": "accepted",
+        "save_task_status": "pending",
+        "visit_status": null,
+        "visit_date": null,
+        "loading_task_id": 422740962,
+        "note": "",
+        "from_webhook": false,
+        "webhook_origin": "",
+        "snapshot_swhid": null,
+        "next_run": "2026-11-29T18:31:45.402840Z",
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2706939/"
+      }
+    }
+  ],
+  "status_observations": [
+    {
+      "method": "GET",
+      "url": "https://archive.softwareheritage.org/api/1/origin/save/2706939/",
+      "started_utc": "2026-11-29T18:32:22.569445+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "finished_utc": "2026-11-29T18:32:27.162892+00:00",
+      "response_bytes": 594,
+      "response_sha256": "946af7d95089b050f4fdf0285612919c2c860c14823d81f361b864d41d01dd03",
+      "response_json": {
+        "id": 2706939,
+        "origin_url": "https://github.com/Coppalini-Architecture/coppalini-architecture",
+        "visit_type": "git",
+        "save_request_date": "2026-11-29T18:31:45.450785+00:00",
+        "save_request_status": "accepted",
+        "save_task_status": "running",
+        "visit_status": "created",
+        "visit_date": "2026-11-29T18:31:50.397000+00:00",
+        "loading_task_id": 422740962,
+        "note": "",
+        "from_webhook": false,
+        "webhook_origin": "",
+        "snapshot_swhid": null,
+        "next_run": "2026-11-29T18:31:45.402840Z",
+        "metadata": {
+          "worker": "loader@loader-save-code-now-649497cb88-vhqkn"
+        },
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2706939/"
+      },
+      "response_body_file": "/workspace/scratch/6390720cdc6d/archive-checks/software-heritage-status-1.body"
+    },
+    {
+      "method": "GET",
+      "url": "https://archive.softwareheritage.org/api/1/origin/save/2706939/",
+      "started_utc": "2026-11-29T18:38:16.012492+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "finished_utc": "2026-11-29T18:38:20.833255+00:00",
+      "response_bytes": 752,
+      "response_sha256": "f1f95bd0d4be919f45998bcb25765640fdface13839bcea92190abebe271fa53",
+      "response_json": {
+        "id": 2706939,
+        "origin_url": "https://github.com/Coppalini-Architecture/coppalini-architecture",
+        "visit_type": "git",
+        "save_request_date": "2026-11-29T18:31:45.450785+00:00",
+        "save_request_status": "accepted",
+        "save_task_status": "succeeded",
+        "visit_status": "full",
+        "visit_date": "2026-11-29T18:31:50.397000+00:00",
+        "loading_task_id": 422740962,
+        "note": "",
+        "from_webhook": false,
+        "webhook_origin": "",
+        "snapshot_swhid": "swh:1:snp:813f19685fccf1c342a881eeea16b72a6490c4c4",
+        "next_run": "2026-11-29T18:31:45.402840Z",
+        "metadata": {
+          "worker": "loader@loader-save-code-now-649497cb88-vhqkn"
+        },
+        "snapshot_url": "https://archive.softwareheritage.org/api/1/snapshot/813f19685fccf1c342a881eeea16b72a6490c4c4/",
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2706939/"
+      },
+      "response_body_file": "/workspace/scratch/6390720cdc6d/archive-checks/software-heritage-status-2.body"
+    }
+  ],
+  "browser_observations": [
+    {
+      "service": "wayback",
+      "reported_utc": "2026-11-29T18:38:20.833560+00:00",
+      "source": "Parent agent tool-observation report",
+      "target": "https://web.archive.org/save",
+      "navigation_outcome": "net::ERR_HTTP2_PROTOCOL_ERROR while opening /save",
+      "subsequent_tab_observation": "Denied by browser URL policy",
+      "authentication_state": "UNKNOWN: capture page could not be observed; no authentication attempted",
+      "action_boundary": "No authentication or workaround attempted; no capture request submitted through browser."
+    }
+  ],
+  "latest_status": {
+    "software_heritage": {
+      "observed_utc": "2026-11-29T18:38:20.833255+00:00",
+      "request_id": 2706939,
+      "request_status": "accepted",
+      "task_status": "succeeded",
+      "visit_status": "full",
+      "visit_date": "2026-11-29T18:31:50.397000+00:00",
+      "snapshot_swhid": "swh:1:snp:813f19685fccf1c342a881eeea16b72a6490c4c4",
+      "snapshot_api_url": "https://archive.softwareheritage.org/api/1/snapshot/813f19685fccf1c342a881eeea16b72a6490c4c4/",
+      "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2706939/",
+      "scope": "Full visit succeeded. Snapshot JSON directly confirms HEAD aliases refs/heads/main, main equals 1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd, and s01-011j-corrections equals original checker commit 7737212b27eb4d1d36d2bd6644a7541a3ebe0883.",
+      "snapshot_read_observed_utc": "2026-11-29T18:39:16.583477+00:00",
+      "snapshot_response_sha256": "7e7748ecdaff5765649296b77c5fe342af4b56987c7c24c45b1c8dbc6a78889c",
+      "snapshot_permalink": "https://archive.softwareheritage.org/swh:1:snp:813f19685fccf1c342a881eeea16b72a6490c4c4",
+      "main_branch": {
+        "target": "1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd",
+        "target_type": "revision",
+        "target_url": "https://archive.softwareheritage.org/api/1/revision/1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd/"
+      },
+      "main_matches_expected": true,
+      "revision_permalink": "https://archive.softwareheritage.org/swh:1:rev:1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd",
+      "original_checker_branch": {
+        "target": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+        "target_type": "revision",
+        "target_url": "https://archive.softwareheritage.org/api/1/revision/7737212b27eb4d1d36d2bd6644a7541a3ebe0883/"
+      },
+      "original_checker_permalink": "https://archive.softwareheritage.org/swh:1:rev:7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+      "site_branch": {
+        "target": "10ab824d10a0c88f50c85ece2a20dc2760446667",
+        "target_type": "revision",
+        "target_url": "https://archive.softwareheritage.org/api/1/revision/10ab824d10a0c88f50c85ece2a20dc2760446667/"
+      },
+      "permalink_format_reference": "https://docs.softwareheritage.org/devel/swh-web/uri-scheme-swhids.html"
+    },
+    "wayback": {
+      "api": "BLOCKED: HTTP 401, sign-in required",
+      "browser": "BLOCKED: parent-reported HTTP/2 protocol error followed by browser URL-policy denial",
+      "captures_created_by_this_work": 0,
+      "capstone": "UNSUBMITTED"
+    }
+  },
+  "snapshot_observations": [
+    {
+      "method": "GET",
+      "url": "https://archive.softwareheritage.org/api/1/snapshot/813f19685fccf1c342a881eeea16b72a6490c4c4/",
+      "started_utc": "2026-11-29T18:39:12.970322+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "finished_utc": "2026-11-29T18:39:16.583477+00:00",
+      "response_bytes": 10282,
+      "response_sha256": "7e7748ecdaff5765649296b77c5fe342af4b56987c7c24c45b1c8dbc6a78889c",
+      "response_body_file": "/workspace/scratch/6390720cdc6d/archive-checks/software-heritage-snapshot.body",
+      "response_json": {
+        "id": "813f19685fccf1c342a881eeea16b72a6490c4c4",
+        "branches": {
+          "HEAD": {
+            "target": "refs/heads/main",
+            "target_type": "alias",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd/"
+          },
+          "refs/heads/codex/gauge-matter-v0-5-5": {
+            "target": "81a010e3419414e4203a2bd1652a5cfc5e0945c4",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/81a010e3419414e4203a2bd1652a5cfc5e0945c4/"
+          },
+          "refs/heads/codex/minimum-mechanics-010a": {
+            "target": "690d721e16d041badee92a3ac1eb168a40a0460f",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/690d721e16d041badee92a3ac1eb168a40a0460f/"
+          },
+          "refs/heads/codex/minimum-mechanics-010b": {
+            "target": "a8ad60cf407da03afa788b1f65bf99e07ef7e3b9",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/a8ad60cf407da03afa788b1f65bf99e07ef7e3b9/"
+          },
+          "refs/heads/codex/minimum-mechanics-010c": {
+            "target": "41cbbc1297c1085a750c296e2a8c26c3e16c5a46",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/41cbbc1297c1085a750c296e2a8c26c3e16c5a46/"
+          },
+          "refs/heads/codex/minimum-mechanics-010d": {
+            "target": "d5b0e10838cc29766e06cedaccef7fa7ded29c04",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/d5b0e10838cc29766e06cedaccef7fa7ded29c04/"
+          },
+          "refs/heads/codex/minimum-mechanics-010e": {
+            "target": "690d57c71514fc4759ab73ba2a3963abfe5897d9",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/690d57c71514fc4759ab73ba2a3963abfe5897d9/"
+          },
+          "refs/heads/codex/minimum-mechanics-010f": {
+            "target": "5dfe87874cfe1542b4285008627e127cdfc17dfc",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/5dfe87874cfe1542b4285008627e127cdfc17dfc/"
+          },
+          "refs/heads/codex/minimum-mechanics-010g": {
+            "target": "a39586307e2737b9f16a9b1f50edc8f6a4fab0fd",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/a39586307e2737b9f16a9b1f50edc8f6a4fab0fd/"
+          },
+          "refs/heads/codex/minimum-mechanics-010h": {
+            "target": "18604c9ef5897ed326f2e57e5a07b7c92a5d88f9",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/18604c9ef5897ed326f2e57e5a07b7c92a5d88f9/"
+          },
+          "refs/heads/codex/minimum-mechanics-010i": {
+            "target": "fa39736472c8008f1eb5b54e787c06256353e40a",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/fa39736472c8008f1eb5b54e787c06256353e40a/"
+          },
+          "refs/heads/codex/minimum-mechanics-010j": {
+            "target": "dcbe1455dcfd94d955192aa2d224a90aa5d48562",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/dcbe1455dcfd94d955192aa2d224a90aa5d48562/"
+          },
+          "refs/heads/codex/minimum-mechanics-010k": {
+            "target": "04cb6a80bad4bbcbf607038767c3e119238bb16b",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/04cb6a80bad4bbcbf607038767c3e119238bb16b/"
+          },
+          "refs/heads/codex/minimum-mechanics-010l": {
+            "target": "f818492860bfd541400b6dd77b76336f70311308",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/f818492860bfd541400b6dd77b76336f70311308/"
+          },
+          "refs/heads/codex/minimum-mechanics-010m": {
+            "target": "b25f87ccee46b30dad91db0dbdfd89a327c9d80d",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/b25f87ccee46b30dad91db0dbdfd89a327c9d80d/"
+          },
+          "refs/heads/codex/minimum-mechanics-010n": {
+            "target": "7391bb19b114f5a29211e8c73a12486e4b21be5f",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/7391bb19b114f5a29211e8c73a12486e4b21be5f/"
+          },
+          "refs/heads/codex/minimum-mechanics-010o": {
+            "target": "b63e938c2cb1b583712e0e4201446e10fce3420f",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/b63e938c2cb1b583712e0e4201446e10fce3420f/"
+          },
+          "refs/heads/codex/minimum-mechanics-010p": {
+            "target": "9ddd6407fa689c1c4b0a61bb353350cca9cd5598",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/9ddd6407fa689c1c4b0a61bb353350cca9cd5598/"
+          },
+          "refs/heads/codex/minimum-mechanics-010q-spectral-boundary": {
+            "target": "5fda559c33e9f63d12b8bb2789f88364092272f4",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/5fda559c33e9f63d12b8bb2789f88364092272f4/"
+          },
+          "refs/heads/codex/minimum-mechanics-010r-refusal": {
+            "target": "ad164c628d629cf918ba3ace959a7ad20731fc1d",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/ad164c628d629cf918ba3ace959a7ad20731fc1d/"
+          },
+          "refs/heads/codex/minimum-mechanics-010s-smooth-audit": {
+            "target": "372981a983c221a79784496ea4b0d92d4b57cd7f",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/372981a983c221a79784496ea4b0d92d4b57cd7f/"
+          },
+          "refs/heads/codex/minimum-mechanics-010t-prime-smooth": {
+            "target": "ca6cd5bfd652316d0218fe9f47f2b26e6cd04c30",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/ca6cd5bfd652316d0218fe9f47f2b26e6cd04c30/"
+          },
+          "refs/heads/codex/minimum-mechanics-010u-universal-closure": {
+            "target": "b9e939d514a63fb021592f79a316f70cbc70ed8a",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/b9e939d514a63fb021592f79a316f70cbc70ed8a/"
+          },
+          "refs/heads/codex/paper-archive-overhaul": {
+            "target": "7464cae03ffca9aaf92005028160363cdd0250e5",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/7464cae03ffca9aaf92005028160363cdd0250e5/"
+          },
+          "refs/heads/codex/r60-closure-and-lab": {
+            "target": "f6c26e8aef25434ddcb4d2b2c18b412bad3cc373",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/f6c26e8aef25434ddcb4d2b2c18b412bad3cc373/"
+          },
+          "refs/heads/codex/site-r59-proof-led": {
+            "target": "a103a9164cbd6de952ddecbbd3b40c2d44cf2c46",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/a103a9164cbd6de952ddecbbd3b40c2d44cf2c46/"
+          },
+          "refs/heads/main": {
+            "target": "1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd/"
+          },
+          "refs/heads/release/moonlight-closure-entry": {
+            "target": "095f3a735466c26e62ccaf99e4ee7a192018652c",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/095f3a735466c26e62ccaf99e4ee7a192018652c/"
+          },
+          "refs/heads/release/moonlight-receipts-v01": {
+            "target": "bddc664d77aec158c6c0ef8c8c22ac83107a8e7c",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/bddc664d77aec158c6c0ef8c8c22ac83107a8e7c/"
+          },
+          "refs/heads/release/v9-lean-presence": {
+            "target": "b296b74f2a61ab1c3cf0e1ebe9d39defcd3fe2d3",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/b296b74f2a61ab1c3cf0e1ebe9d39defcd3fe2d3/"
+          },
+          "refs/heads/s01-011j-corrections": {
+            "target": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/7737212b27eb4d1d36d2bd6644a7541a3ebe0883/"
+          },
+          "refs/heads/s01-root-field-lift": {
+            "target": "95b768da82e9c155c55d77e5c6919eb0b64393ed",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/95b768da82e9c155c55d77e5c6919eb0b64393ed/"
+          },
+          "refs/heads/site-checker-v9": {
+            "target": "49632133766b9fa5d6f8aca99f7b2575afc66c5c",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/49632133766b9fa5d6f8aca99f7b2575afc66c5c/"
+          },
+          "refs/heads/site-r57": {
+            "target": "10ab824d10a0c88f50c85ece2a20dc2760446667",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/10ab824d10a0c88f50c85ece2a20dc2760446667/"
+          },
+          "refs/heads/site-v9-handle": {
+            "target": "8d470d9e3b3b05f0df7b0f9f433c9d622e678b90",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/8d470d9e3b3b05f0df7b0f9f433c9d622e678b90/"
+          },
+          "refs/heads/verify/minimum-mechanical-basis-2026-11-15": {
+            "target": "9121e1b468e26566b1ed7ebcd197fa9e373b7e4c",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/9121e1b468e26566b1ed7ebcd197fa9e373b7e4c/"
+          },
+          "refs/heads/verify/suture-critical-fold-2026-11-15": {
+            "target": "751ea0b6f969119615c30b90be61345189d09e38",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/751ea0b6f969119615c30b90be61345189d09e38/"
+          },
+          "refs/heads/verify/suture-differential-bridge-2026-11-15": {
+            "target": "ce044a915108da2bcdd33766efd71765c12d6824",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/ce044a915108da2bcdd33766efd71765c12d6824/"
+          },
+          "refs/heads/verify/suture-euler-2026-11-15": {
+            "target": "7235356c867ca5469dea607131b762083e74b127",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/7235356c867ca5469dea607131b762083e74b127/"
+          },
+          "refs/heads/verify/suture-rank-general-2026-11-15": {
+            "target": "111ffd65159cdac0c0b54ebbf9d608e996e9485b",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/111ffd65159cdac0c0b54ebbf9d608e996e9485b/"
+          },
+          "refs/pull/1/head": {
+            "target": "7464cae03ffca9aaf92005028160363cdd0250e5",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/7464cae03ffca9aaf92005028160363cdd0250e5/"
+          },
+          "refs/pull/2/head": {
+            "target": "f0174c87343c172b9a7fb47e045eef8afb0993ef",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/f0174c87343c172b9a7fb47e045eef8afb0993ef/"
+          },
+          "refs/pull/3/head": {
+            "target": "bddc664d77aec158c6c0ef8c8c22ac83107a8e7c",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/bddc664d77aec158c6c0ef8c8c22ac83107a8e7c/"
+          },
+          "refs/pull/4/head": {
+            "target": "095f3a735466c26e62ccaf99e4ee7a192018652c",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/095f3a735466c26e62ccaf99e4ee7a192018652c/"
+          },
+          "refs/tags/v2026.11.07": {
+            "target": "a6585d06bb099a034ad6584880e2c211904a03a8",
+            "target_type": "revision",
+            "target_url": "https://archive.softwareheritage.org/api/1/revision/a6585d06bb099a034ad6584880e2c211904a03a8/"
+          }
+        },
+        "next_branch": null
+      }
+    }
+  ],
+  "receipt_corrections": [
+    {
+      "previous_receipt_sha256": "47f53f0eb8c6b671e0d991117f88bcb6992f103c76cf6953c7312d806a091311",
+      "previous_authentication_state": "No session/sign-in was available",
+      "correction": "A failed navigation does not determine whether an authenticated session exists. Authentication state remains UNKNOWN.",
+      "corrected_utc": "2026-11-29T18:42:33.917009+00:00"
+    }
+  ]
+}

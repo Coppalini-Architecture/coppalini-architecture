@@ -1,0 +1,4 @@
+COMMAND lake env leanchecker --fresh --verbose proofs.RootToPhysicsManifest011j
+replaying proofs.RootToPhysicsManifest011j with --fresh
+
+CHECKER_EXIT_CODE 0

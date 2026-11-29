@@ -1,0 +1,1277 @@
+proofs/SutureDirac010a.lean:133:17: warning: This simp argument is unused:
+  beforeTerm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [shiftTerm, afterTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/SutureDirac010a.lean:133:29: warning: This simp argument is unused:
+  shiftTerm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [beforeTerm, afterTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/SutureDirac010a.lean:133:40: warning: This simp argument is unused:
+  afterTerm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [beforeTerm, shiftTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SutureDirac010a.B_square' depends on axioms: [propext]
+'SutureDirac010a.B_inverse_right' depends on axioms: [propext]
+'SutureDirac010a.B_inverse_left' depends on axioms: [propext]
+'SutureDirac010a.B_determinant_one' depends on axioms: [propext]
+'SutureDirac010a.C64_fiber_right_inverse' depends on axioms: [propext]
+'SutureDirac010a.C64_fiber_left_inverse' depends on axioms: [propext]
+'SutureDirac010a.cotangent_coefficient' depends on axioms: [propext, Quot.sound]
+'SutureDirac010a.cotangent_sum' depends on axioms: [propext, Quot.sound]
+'SutureDirac010a.cotangent_16' depends on axioms: [propext, Quot.sound]
+'SutureDirac010a.shifted_p0_commutes_C' depends on axioms: [propext, Quot.sound]
+'SutureDirac010a.shifted_p1_commutes_C' depends on axioms: [propext, Quot.sound]
+'SutureDirac010a.shifted_momenta_commute' depends on axioms: [propext, Quot.sound]
+'SutureDirac010a.dirac_exterior_lhs' depends on axioms: [propext]
+'SutureDirac010a.dirac_exterior_rhs' depends on axioms: [propext]
+proofs/Maxwell010b.lean:38:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/Maxwell010b.lean:110:41: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.neg_mul, Int.mul_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/Maxwell010b.lean:141:26: warning: This simp argument is unused:
+  Int.mul_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.neg_mul, Int.mul_neg, Int.mul_add, Int.add_mul, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/Maxwell010b.lean:142:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/Maxwell010b.lean:195:17: warning: This simp argument is unused:
+  Rat.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Rat.mul_comm, swap]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Maxwell010b.product_variation' depends on axioms: [propext, Quot.sound]
+'Maxwell010b.symmetric_electric_pair' depends on axioms: [propext, Quot.sound]
+'Maxwell010b.field_strength_variation' depends on axioms: [propext, Quot.sound]
+'Maxwell010b.gauss_gauge_invariance' depends on axioms: [propext, Quot.sound]
+'Maxwell010b.gauss_preserves_component_energy' depends on axioms: [propext, Quot.sound]
+'Maxwell010b.magnetic_pair' depends on axioms: [propext, Quot.sound]
+'Maxwell010b.maxwell_normal_normal_local' depends on axioms: [propext, Quot.sound]
+'Maxwell010b.maxwell_normal_normal_finite_sum' depends on axioms: [propext, Quot.sound]
+'Maxwell010b.maxwell_physical_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Maxwell010b.spatial_improvement_gives_lie_one_form' depends on axioms: [propext, Quot.sound]
+proofs/ADMGravity010c.lean:94:32: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [localGravBracket, localGravFlux, dewitt_hessian_contraction, Int.mul_sub, Int.sub_mul,
+    Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGravity010c.lean:94:58: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [localGravBracket, localGravFlux, dewitt_hessian_contraction, Int.mul_neg, Int.mul_sub,
+    Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGravity010c.lean:95:4: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [localGravBracket, localGravFlux, dewitt_hessian_contraction, Int.mul_neg, Int.mul_sub, Int.sub_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGravity010c.lean:96:27: warning: This simp argument is unused:
+  Int.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGravity010c.lean:141:30: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivativeFlux, derivativeCurrent, gradientCurrent, Int.mul_add, Int.mul_sub, Int.sub_mul,
+    Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGravity010c.lean:141:43: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivativeFlux, derivativeCurrent, gradientCurrent, Int.mul_add, Int.mul_sub, Int.add_mul,
+    Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGravity010c.lean:141:56: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivativeFlux, derivativeCurrent, gradientCurrent, Int.mul_add, Int.mul_sub, Int.add_mul,
+    Int.sub_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGravity010c.lean:158:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ADMGravity010c.dewitt_hessian_contraction' depends on axioms: [propext, Quot.sound]
+'ADMGravity010c.gravity_normal_normal_local' depends on axioms: [propext, Quot.sound]
+'ADMGravity010c.symmetric_gradient_bilinear' depends on axioms: [propext, Quot.sound]
+'ADMGravity010c.symmetric_gradient_wedge_zero' depends on axioms: [propext, Quot.sound]
+'ADMGravity010c.flux_leibniz_decomposition' depends on axioms: [propext, Quot.sound]
+'ADMGravity010c.ultralocal_gravity_maxwell_cross_cancel' depends on axioms: [propext, Quot.sound]
+'ADMGravity010c.gravitational_ab_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMGravity010c.negative_control_without_trace' does not depend on any axioms
+'ADMFunctional010d.first_integration_by_parts' does not depend on any axioms
+'ADMFunctional010d.second_integration_by_parts' does not depend on any axioms
+'ADMFunctional010d.second_ibp_commuting_scalar' does not depend on any axioms
+'ADMFunctional010d.palatini_mixed_second_transfer' does not depend on any axioms
+'ADMFunctional010d.palatini_trace_laplacian_transfer' does not depend on any axioms
+'ADMFunctional010d.gravitational_divergence_identity' depends on axioms: [propext, Quot.sound]
+'ADMFunctional010d.sum_gravitational_divergence_identity' depends on axioms: [propext, Quot.sound]
+'ADMFunctional010d.gravity_normal_normal_from_boundary' depends on axioms: [propext, Quot.sound]
+'ADMFunctional010d.maxwell_bracket_equals_momentum' depends on axioms: [propext, Quot.sound]
+'ADMFunctional010d.nonzero_boundary_residual' does not depend on any axioms
+'ADMFunctional010d.boundary_hypothesis_is_necessary_on_witness' does not depend on any axioms
+'ADMFunctional010d.einstein_maxwell_normal_normal_conditional' depends on axioms: [propext, Quot.sound]
+'ADMFunctional010d.normal_normal_improved_gauge_presentation' depends on axioms: [propext, Quot.sound]
+proofs/JetStokes010e.lean:129:19: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, h1, add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/JetStokes010e.lean:146:19: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, h1, mul, add, Jet3.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/JetStokes010e.lean:165:26: warning: This simp argument is unused:
+  hj0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, hi0, hj1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/JetStokes010e.lean:175:28: warning: This simp argument is unused:
+  hi0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, hi1, hj0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/JetStokes010e.lean:180:21: warning: This simp argument is unused:
+  hi0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, hi1, hj0, hj1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/JetStokes010e.lean:180:31: warning: This simp argument is unused:
+  hj0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, hi0, hi1, hj1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/JetStokes010e.lean:184:21: warning: This simp argument is unused:
+  hi0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, hi1, hj0, hj1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/JetStokes010e.lean:194:31: warning: This simp argument is unused:
+  hj0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, hi0, hi1, hj1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/JetStokes010e.lean:213:22: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [I, D, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'JetStokes010e.D_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetStokes010e.D_commutes' depends on axioms: [propext, Quot.sound]
+'JetStokes010e.stokes' depends on axioms: [propext, Quot.sound]
+'JetStokes010e.concrete_first_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetStokes010e.concrete_second_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetStokes010e.concrete_palatini_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetStokes010e.nonzero_derivative_witness' depends on axioms: [propext]
+'JetStokes010e.flux_gauge_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JetStokes010e.gauss_commutator_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+proofs/FourierTorus010e.lean:69:27: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [freq, product, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FourierTorus010e.freq_product' depends on axioms: [propext, Quot.sound]
+'FourierTorus010e.monomial_Leibniz' depends on axioms: [propext, Quot.sound]
+'FourierTorus010e.residue_E_zero' depends on axioms: [propext, Quot.sound]
+'FourierTorus010e.stokes_finite_Fourier' depends on axioms: [propext, Quot.sound]
+'FourierTorus010e.integral_add' depends on axioms: [propext]
+'FourierTorus010e.nontrivial_mode_derivative' depends on axioms: [propext]
+'FourierTorus010e.wrong_point_read_negative_control' does not depend on any axioms
+proofs/LaurentPoisson010g.lean:67:27: warning: This simp argument is unused:
+  Int.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_assoc, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LaurentPoisson010g.lean:93:18: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_assoc, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LaurentPoisson010g.lean:93:30: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_assoc, Int.neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LaurentPoisson010g.lean:94:44: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LaurentPoisson010g.lean:104:19: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_assoc, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LaurentPoisson010g.lean:104:32: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_assoc, Int.neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LaurentPoisson010g.lean:105:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LaurentPoisson010g.det_jacobi' depends on axioms: [propext, Quot.sound]
+'LaurentPoisson010g.pb_coefficient_skew' depends on axioms: [propext, Quot.sound]
+'LaurentPoisson010g.nested_coeff_sum_zero' depends on axioms: [propext, Quot.sound]
+'LaurentPoisson010g.monomial_jacobi_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaurentPoisson010g.finite_laurent_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaurentPoisson010g.nonlinear_bracket_witness' does not depend on any axioms
+proofs/ConnectionPalatini010h.lean:75:52: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.mul_assoc, Int.neg_mul, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ConnectionPalatini010h.lean:76:19: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul, Int.mul_assoc, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ConnectionPalatini010h.lean:76:32: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul, Int.mul_assoc, Int.neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ConnectionPalatini010h.lean:77:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ConnectionPalatini010h.lean:104:27: warning: This simp argument is unused:
+  Int.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ConnectionPalatini010h.lean:104:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ConnectionPalatini010h.lean:111:26: warning: This simp argument is unused:
+  Int.neg_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.neg_add, Int.sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ConnectionPalatini010h.product_first_second' depends on axioms: [propext, Quot.sound]
+'ConnectionPalatini010h.curvature_polynomial_variation' depends on axioms: [propext, Quot.sound]
+'ConnectionPalatini010h.palatini_covariant_curvature' depends on axioms: [propext, Quot.sound]
+'ConnectionPalatini010h.curvature_antisymmetric' depends on axioms: [propext, Quot.sound]
+'ConnectionPalatini010h.quadratic_remainder_nonzero' depends on axioms: [propext]
+'ConnectionPalatini010h.flat_first_variation' depends on axioms: [propext]
+'FourierPairing010g.pair_derivative_cancel' depends on axioms: [propext, Quot.sound]
+'FourierPairing010g.pairOne_derivative_cancel' depends on axioms: [propext, Quot.sound]
+'FourierPairing010g.pairing_integration_by_parts' depends on axioms: [propext, Quot.sound]
+'FourierPairing010g.pairing_add_left' depends on axioms: [propext]
+'FourierPairing010g.pairing_add_right' depends on axioms: [propext, Quot.sound]
+'FourierPairing010g.opposite_control' does not depend on any axioms
+'FlatEH010h.pairIndex_symmetry' depends on axioms: [propext]
+'FlatEH010h.H_derivative_symmetry' depends on axioms: [propext]
+'FlatEH010h.H_metric_symmetry' depends on axioms: [propext]
+'FlatEH010h.flat_scalar_curvature_first_variation' depends on axioms: [propext, Quot.sound]
+'FlatEH010h.flat_ricci_symmetry' depends on axioms: [propext, Quot.sound]
+'FlatEH010h.fourier_two_ibp' depends on axioms: [propext, Quot.sound]
+'FlatEH010h.flat_EH_hessian_sign' depends on axioms: [propext, Quot.sound]
+'FlatEHFunctional010h.component_symmetry' depends on axioms: [propext]
+'FlatEHFunctional010h.divDiv_integrated_ibp' depends on axioms: [propext, Quot.sound]
+'FlatEHFunctional010h.lapTrace_integrated_ibp' depends on axioms: [propext, Quot.sound]
+'FlatEHFunctional010h.flat_EH_curvature_functional_variation' depends on axioms: [propext, Quot.sound]
+'FlatEHFunctional010h.flat_EH_normalized_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatEHFunctional010h.flat_metric_volume_cross_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MetricInverse010i.mul_assoc' depends on axioms: [propext, Quot.sound]
+'MetricInverse010i.mul_one' depends on axioms: [propext, Quot.sound]
+'MetricInverse010i.one_mul' depends on axioms: [propext, Quot.sound]
+'MetricInverse010i.right_inverse_differential' depends on axioms: [propext, Quot.sound]
+'MetricInverse010i.left_inverse_differential' depends on axioms: [propext, Quot.sound]
+'MetricInverse010i.inverse_response_unique' depends on axioms: [propext, Quot.sound]
+'MetricInverse010i.formal_first_order_product' depends on axioms: [propext, Quot.sound]
+proofs/MetricDeterminant010i.lean:86:13: warning: This simp argument is unused:
+  Int.mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.add_mul, Int.mul_assoc, Int.neg_add, Int.neg_mul, Int.sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:87:17: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.add_mul, Int.mul_assoc, Int.neg_add, Int.sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:123:13: warning: This simp argument is unused:
+  Int.mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:123:39: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:124:4: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:143:19: warning: This simp argument is unused:
+  Int.mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:143:45: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:144:6: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:156:19: warning: This simp argument is unused:
+  Int.mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:156:32: warning: This simp argument is unused:
+  Int.mul_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.add_mul, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:156:45: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricDeterminant010i.lean:158:50: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MetricDeterminant010i.dTriple_exact' depends on axioms: [propext, Quot.sound]
+'MetricDeterminant010i.determinantDual_first_coefficient' depends on axioms: [propext, Quot.sound]
+'MetricDeterminant010i.determinantDual_base' depends on axioms: [propext, Quot.sound]
+'MetricDeterminant010i.cofactor_is_determinant_variation' depends on axioms: [propext, Quot.sound]
+'MetricDeterminant010i.g_times_adjugate' depends on axioms: [propext, Quot.sound]
+'MetricDeterminant010i.adjugate_times_g' depends on axioms: [propext, Quot.sound]
+'MetricDeterminant010i.determinant_trace_adjugate' depends on axioms: [propext, Quot.sound]
+'MetricDeterminant010i.square_volume_linearization' depends on axioms: [propext, Classical.choice, Quot.sound]
+proofs/CurvedEH010i.lean:71:13: warning: This simp argument is unused:
+  traceAdjH
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [traceProduct, scaleMat, Int.mul_add, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CurvedEH010i.lean:145:52: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.mul_assoc] at hTimes hSq ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CurvedEH010i.lean:195:17: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [twiceGamma, scaleShift, shiftJet, deltaTwiceGamma, secondTwiceGamma, numerator, Int.mul_add,
+    Int.add_mul, Int.mul_sub, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CurvedEH010i.scale_left' depends on axioms: [propext, Quot.sound]
+'CurvedEH010i.adjugate_is_det_inverse' depends on axioms: [propext, Quot.sound]
+'CurvedEH010i.determinant_Jacobi_trace' depends on axioms: [propext, Quot.sound]
+'CurvedEH010i.volume_density_Jacobi' depends on axioms: [propext, Quot.sound]
+'CurvedEH010i.curved_scalar_curvature_differential' depends on axioms: [propext, Quot.sound]
+'CurvedEH010i.curved_EH_density_first_variation' depends on axioms: [propext, Quot.sound]
+'CurvedEH010i.christoffel_polynomial_first_variation' depends on axioms: [propext, Quot.sound]
+'PalatiniBoundary010i.weighted_boundary_integration_by_parts' depends on axioms: [propext, Quot.sound]
+'PalatiniBoundary010i.three_direction_boundary_suture' depends on axioms: [propext, Quot.sound]
+'PalatiniBoundary010i.zero_flux_boundary_suture' depends on axioms: [propext, Quot.sound]
+'PalatiniBoundary010i.palatini_current_additive' depends on axioms: [propext, Quot.sound]
+'PalatiniBoundary010i.nonzero_palatini_current' depends on axioms: [propext]
+'PalatiniBoundary010i.jet_boundary_stokes' depends on axioms: [propext]
+'PalatiniBoundary010i.boundary_flux_nonzero_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PalatiniBoundary010i.nonzero_boundary_is_load_bearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+proofs/ContractedPalatini010j.lean:116:52: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.neg_mul, Int.mul_neg, Int.mul_assoc] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ContractedPalatini010j.lean:117:17: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.neg_mul, Int.mul_assoc] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ContractedPalatini010j.inverse_compatibility_exact' depends on axioms: [propext, Quot.sound]
+'ContractedPalatini010j.current_matches_010i' depends on axioms: [propext]
+'ContractedPalatini010j.contracted_Palatini_is_divergence' depends on axioms: [propext, Quot.sound]
+'ContractedPalatini010j.curved_Ricci_first_variation_to_boundary' depends on axioms: [propext, Quot.sound]
+'CurvedEHVariation010j.trace_curvature_address_identity' depends on axioms: [propext]
+'CurvedEHVariation010j.contracted_Ricci_trace_is_divergence' depends on axioms: [propext, Quot.sound]
+'CurvedEHVariation010j.curved_EH_variation_with_Palatini_flux' depends on axioms: [propext, Quot.sound]
+'CurvedEHVariation010j.EH_bulk_plus_flux_exact' depends on axioms: [propext, Quot.sound]
+'MetricVolume010k.trace_mul_comm' depends on axioms: [propext, Quot.sound]
+'MetricVolume010k.traceMat_add' depends on axioms: [propext, Quot.sound]
+'MetricVolume010k.inverse_metric_contracts_compatible_derivative' depends on axioms: [propext, Quot.sound]
+'MetricVolume010k.determinant_metric_compatibility' depends on axioms: [propext, Quot.sound]
+'MetricVolume010k.volume_compatibility_denominator_free' depends on axioms: [propext, Quot.sound]
+'MetricVolume010k.sample_metric_invertible' depends on axioms: [propext, Quot.sound]
+'MetricVolume010k.sample_volume_response' depends on axioms: [propext]
+proofs/CovariantStokes010k.lean:85:10: warning: This simp argument is unused:
+  Int.mul_left_comm nc (-1) jc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [derivative, densityCurrent, normalIntegrand, gradientIntegrand, covDivergence, volume, traceGamma,
+    multiply, plus, JetStokes010e.D, JetStokes010e.mul, JetStokes010e.add, Int.mul_add, Int.mul_left_comm nc 2 jc,
+    Int.mul_left_comm nc 3 jc, Int.mul_neg, Int.neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CovariantStokes010k.volume_trace_compatible' depends on axioms: [propext]
+'CovariantStokes010k.volume_nonconstant' depends on axioms: [propext]
+'CovariantStokes010k.densitized_current_derivative' depends on axioms: [propext, Quot.sound]
+'CovariantStokes010k.weighted_covariant_stokes_one' depends on axioms: [propext, Quot.sound]
+'CovariantStokes010k.weighted_covariant_stokes_three' depends on axioms: [propext, Quot.sound]
+'CovariantStokes010k.closed_boundary_transfer' depends on axioms: [propext, Quot.sound]
+'CovariantStokes010k.nonzero_boundary_witness' depends on axioms: [propext]
+'CovariantStokes010k.boundary_cannot_be_erased' depends on axioms: [propext]
+'DoubleStokes010l.second_integration_by_parts' depends on axioms: [propext, Quot.sound]
+'DoubleStokes010l.second_ibp_commuting_scalar' depends on axioms: [propext, Quot.sound]
+'DoubleStokes010l.three_dimensional_curvature_boundary_ledger' depends on axioms: [propext, Quot.sound]
+'DoubleStokes010l.zero_boundary_curvature_adjoint' depends on axioms: [propext, Quot.sound]
+'DoubleStokes010l.boundary_witness_second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothTransport010o.stokes_direction' depends on axioms: [propext, Quot.sound]
+'SmoothTransport010o.density_flow_expands' depends on axioms: [propext]
+'SmoothTransport010o.smeared_lie_scalar_expands' depends on axioms: [propext]
+'SmoothTransport010o.density_transport_identity' depends on axioms: [propext, Quot.sound]
+'SmoothTransport010o.Hamiltonian_density_transport' depends on axioms: [propext, Quot.sound]
+'SmoothTransport010o.Gauss_density_transport' depends on axioms: [propext, Quot.sound]
+'CotangentLift010o.cotangent_DD_closure' does not depend on any axioms
+'CotangentLift010o.cotangent_DG_closure' depends on axioms: [propext, Quot.sound]
+'CotangentLift010o.cotangent_GG_closure' depends on axioms: [propext, Quot.sound]
+'CotangentLift010o.two_sector_DD_closure' does not depend on any axioms
+'CotangentLift010o.two_sector_DG_closure' depends on axioms: [propext, Quot.sound]
+'CotangentLift010o.two_sector_GG_closure' depends on axioms: [propext, Quot.sound]
+proofs/ImprovedMaxwell010o.lean:72:13: warning: This simp argument is unused:
+  Int.mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_sub, Int.add_mul, Int.sub_mul, Int.neg_mul, Int.mul_neg, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ImprovedMaxwell010o.lean:73:4: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_neg, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ImprovedMaxwell010o.lean:73:17: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.neg_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ImprovedMaxwell010o.lean:74:27: warning: This simp argument is unused:
+  Int.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ImprovedMaxwell010o.magnetic_is_antisymmetric' depends on axioms: [propext, Quot.sound]
+'ImprovedMaxwell010o.improved_momentum_equals_cotangent_transport' depends on axioms: [propext, Quot.sound]
+'ImprovedMaxwell010o.unimproved_generator_negative_control' depends on axioms: [propext]
+'ImprovedMaxwell010o.improvement_restores_transport' depends on axioms: [propext, Quot.sound]
+proofs/SinglePoisson010o.lean:113:25: warning: This simp argument is unused:
+  CotangentLift010o.bracketDD
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pbDD, canonicalPB, spatialGradient, combinedD, CotangentLift010o.D, CotangentLift010o.canonicalPB,
+    CotangentLift010o.gradDq, CotangentLift010o.gradDp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/SinglePoisson010o.lean:114:4: warning: This simp argument is unused:
+  CotangentLift010o.canonicalPB
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pbDD, canonicalPB, spatialGradient, combinedD, CotangentLift010o.D, CotangentLift010o.bracketDD,
+    CotangentLift010o.gradDq, CotangentLift010o.gradDp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/SinglePoisson010o.lean:114:35: warning: This simp argument is unused:
+  CotangentLift010o.gradDq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pbDD, canonicalPB, spatialGradient, combinedD, CotangentLift010o.D, CotangentLift010o.bracketDD,
+    CotangentLift010o.canonicalPB, CotangentLift010o.gradDp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/SinglePoisson010o.lean:115:4: warning: This simp argument is unused:
+  CotangentLift010o.gradDp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pbDD, canonicalPB, spatialGradient, combinedD, CotangentLift010o.D, CotangentLift010o.bracketDD,
+    CotangentLift010o.canonicalPB, CotangentLift010o.gradDq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/SinglePoisson010o.lean:139:37: warning: This simp argument is unused:
+  S.gravity.pairZeroRight
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [S.gravity.pairZeroLeft, S.electromagnetic.pairZeroLeft, S.electromagnetic.pairZeroRight]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SinglePoisson010o.canonicalPB_antisymmetric' depends on axioms: [propext, Quot.sound]
+'SinglePoisson010o.singlePB_DD' depends on axioms: [propext, Quot.sound]
+'SinglePoisson010o.singlePB_DG' depends on axioms: [propext, Quot.sound]
+'SinglePoisson010o.singlePB_GG' depends on axioms: [propext, Quot.sound]
+'SinglePoisson010o.singlePB_DH_chain_rule' depends on axioms: [propext, Quot.sound]
+'SinglePoisson010o.singlePB_GH_reduction' depends on axioms: [propext, Quot.sound]
+'SinglePoisson010o.singlePB_GH_if_gauge_variation_zero' depends on axioms: [propext, Quot.sound]
+'FunctionalClosure010o.gauge_gauge' depends on axioms: [propext, Quot.sound]
+'FunctionalClosure010o.diffeo_diffeo' depends on axioms: [propext, Quot.sound]
+'FunctionalClosure010o.diffeo_gauss' depends on axioms: [propext, Quot.sound]
+'FunctionalClosure010o.gauss_hamiltonian' depends on axioms: [propext, Quot.sound]
+'FunctionalClosure010o.diffeo_hamiltonian' depends on axioms: [propext, Quot.sound]
+'FunctionalClosure010o.hamiltonian_hamiltonian' depends on axioms: [propext, Quot.sound]
+'FunctionalClosure010o.six_secondary_brackets' depends on axioms: [propext, Quot.sound]
+proofs/DeWittCovariant010p.lean:64:38: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul, scale, Int.mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/DeWittCovariant010p.lean:65:13: warning: This simp argument is unused:
+  Int.mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_left_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/DeWittCovariant010p.lean:65:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'DeWittCovariant010p.trace_kinetic_B' depends on axioms: [propext, Quot.sound]
+'DeWittCovariant010p.trace_kinetic_BHB' depends on axioms: [propext, Quot.sound]
+'DeWittCovariant010p.covariant_dewitt_hessian' depends on axioms: [propext, Quot.sound]
+proofs/MetricShift010p.lean:61:13: warning: This simp argument is unused:
+  Int.mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.add_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/MetricShift010p.lean:62:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MetricShift010p.lowered_raised_equals_product' depends on axioms: [propext, Quot.sound]
+'MetricShift010p.lower_after_raise' depends on axioms: [propext, Quot.sound]
+'MetricShift010p.gravityShift_interchange' depends on axioms: [propext, Quot.sound]
+'MetricShift010p.gravity_shift_metric_address' depends on axioms: [propext, Quot.sound]
+'MetricShift010p.combinedShift_expands' depends on axioms: [propext, Quot.sound]
+'MetricShift010p.same_metric_shift_sources' depends on axioms: [propext, Quot.sound]
+'MetricShift010p.gauss_improved_presentation' depends on axioms: [propext, Quot.sound]
+'MetricShift010p.nonorthogonal_shift_restores_lower' depends on axioms: [propext, Quot.sound]
+proofs/ADMGradient010p.lean:68:6: warning: This simp argument is unused:
+  Int.mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MetricInverse010i.mul_add, mul_scale_left, mul_scale_right, trace_add, trace_scale, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGradient010p.lean:88:4: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_neg, Int.neg_mul, Int.mul_sub, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGradient010p.lean:88:17: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_neg, Int.neg_mul, Int.mul_sub, Int.sub_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/ADMGradient010p.lean:89:27: warning: This simp argument is unused:
+  Int.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ADMGradient010p.gravity_gradients_expand' depends on axioms: [propext, Quot.sound]
+'ADMGradient010p.gravity_normal_normal_covariant' depends on axioms: [propext, Quot.sound]
+'ADMGradient010p.nonorthonormal_einstein_maxwell_gradient' depends on axioms: [propext, Quot.sound]
+'ADMGradient010p.address_local_pb_matches_current' depends on axioms: [propext, Quot.sound]
+'ADMGradient010p.finite_address_sum_current' depends on axioms: [propext, Quot.sound]
+'GaugeEnergy010o.symmetric_hessian_remains_symmetric' does not depend on any axioms
+'GaugeEnergy010o.gauge_curl_pointwise' depends on axioms: [propext, Quot.sound]
+'GaugeEnergy010o.gauge_curl_extensional' depends on axioms: [propext, Quot.sound]
+'GaugeEnergy010o.full_Maxwell_energy_gauge_invariant' depends on axioms: [propext, Quot.sound]
+'GaugeEnergy010o.Maxwell_first_gauge_variation_zero' depends on axioms: [propext, Quot.sound]
+'FieldAttachment010s.shift_lowers_exactly' depends on axioms: [propext, Quot.sound]
+'FieldAttachment010s.source_current_uses_same_metric_shift' depends on axioms: [propext, Quot.sound]
+'FieldAttachment010s.local_normal_bracket_is_current' depends on axioms: [propext, Quot.sound]
+'FieldAttachment010s.packet_three_offices' depends on axioms: [propext, Quot.sound]
+'FieldAttachment010s.finite_normal_bracket_is_current' depends on axioms: [propext, Quot.sound]
+'FieldAttachment010s.fixed_metric_maxwell_gauge_variation_zero' depends on axioms: [propext, Quot.sound]
+'FieldAttachment010s.conditional_six_brackets_preserved' depends on axioms: [propext, Quot.sound]
+proofs/PrimeRationalSymplectic010t.lean:110:4: warning: This simp argument is unused:
+  Rat.zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [canonicalPB, gaugeGradient, pair6, pair3, zeroSym, zeroEM, Rat.add_zero, Rat.sub_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PrimeRationalSymplectic010t.prime_word_two_three' does not depend on any axioms
+'PrimeRationalSymplectic010t.prime_word_three_two' does not depend on any axioms
+'PrimeRationalSymplectic010t.distinct_words_same_value' does not depend on any axioms
+'PrimeRationalSymplectic010t.pair6_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRationalSymplectic010t.pair3_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRationalSymplectic010t.diagonal_pair_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRationalSymplectic010t.offdiagonal_momentum_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PrimeRationalSymplectic010t.rational_canonical_bracket_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PrimeRationalSymplectic010t.rational_canonical_bracket_not_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PrimeRationalSymplectic010t.abelian_gauss_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRationalSymplectic010t.projected_read_is_not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+proofs/YMDiracGapAudit010q.lean:105:30: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'YMDiracGapAudit010q.nonabelian_xy' depends on axioms: [propext, Quot.sound]
+'YMDiracGapAudit010q.nonabelian_yz' depends on axioms: [propext, Quot.sound]
+'YMDiracGapAudit010q.nonabelian_zx' depends on axioms: [propext, Quot.sound]
+'YMDiracGapAudit010q.genuinely_nonabelian' depends on axioms: [propext, Quot.sound]
+'YMDiracGapAudit010q.energy_below_any_positive_rational_threshold' depends on axioms: [propext, Quot.sound]
+'YMDiracGapAudit010q.no_positive_uniform_gap_from_gauss_algebra' depends on axioms: [propext, Quot.sound]
+'YMDiracGapAudit010q.vacuum_has_separate_address' does not depend on any axioms
+'YMDiracGapAudit010q.every_excited_address_positive' depends on axioms: [propext]
+'YMGapRefusal010r.both_denominator_profiles_positive' depends on axioms: [propext]
+'YMGapRefusal010r.constant_excitation_gap' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.accumulating_excitation_no_gap' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.same_gauss_commutators_admit_both_profiles' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.fixed_nonabelian_gauss' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.commutators_do_not_force_positive_gap' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.commutators_do_not_force_gaplessness' depends on axioms: [propext, Quot.sound]
+'YMGapRefusal010r.vacuum_and_excited_addresses_remain_distinct' depends on axioms: [propext]
+proofs/FourierCanonical010n.lean:160:6: warning: This simp argument is unused:
+  pairing_empty_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pb, sum3, coordinateTest, momentumTest, pairing_empty_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierCanonical010n.lean:187:19: warning: This simp argument is unused:
+  Int.mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, freq, Int.mul_left_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierCanonical010n.lean:187:52: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, freq, Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FourierCanonical010n.finite_pairing_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierCanonical010n.pb_antisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierCanonical010n.canonical_fourier_jacobi' depends on axioms: [propext]
+'FourierCanonical010n.coordinate_momentum_bracket' depends on axioms: [propext, Quot.sound]
+'FourierCanonical010n.different_coordinate_momentum_bracket' depends on axioms: [propext, Quot.sound]
+'FourierCanonical010n.inverse_frequency_kronecker' depends on axioms: [propext]
+'FourierCanonical010n.mismatched_frequency_zero' depends on axioms: [propext]
+'FourierCanonical010n.finite_fourier_derivatives_commute' depends on axioms: [propext, Quot.sound]
+'FourierCanonical010n.cross_derivative_pairing' depends on axioms: [propext, Quot.sound]
+'FourierCanonical010n.curl_annihilates_gauss_01' depends on axioms: [propext, Quot.sound]
+'FourierCanonical010n.gauss_gauss_canonical' depends on axioms: [propext, Quot.sound]
+'FourierHamiltonian010n.weighted_pair_symmetric' depends on axioms: [propext, Quot.sound]
+'FourierHamiltonian010n.triple_zero_mode_derivative' depends on axioms: [propext, Quot.sound]
+'FourierHamiltonian010n.weighted_derivative_balance' depends on axioms: [propext, Quot.sound]
+'FourierHamiltonian010n.weighted_quadratic_expansion' depends on axioms: [propext, Quot.sound]
+'FourierHamiltonian010n.exact_smeared_energy_expansion' depends on axioms: [propext, Quot.sound]
+'FourierHamiltonian010n.first_variation_equals_adjoint' depends on axioms: [propext, Quot.sound]
+'FourierHamiltonian010n.nontrivial_smeared_read' does not depend on any axioms
+'FourierNormalBracket010n.monomial_normal_normal' depends on axioms: [propext, Quot.sound]
+'FourierNormalBracket010n.canonical_normal_normal_fourier' depends on axioms: [propext, Quot.sound]
+'FourierNormalBracket010n.nonzero_canonical_normal_bracket' does not depend on any axioms
+'FourierNormalBracket010n.unmatched_wave_bracket_zero' does not depend on any axioms
+proofs/FourierGradient010n.lean:53:4: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [scalarGradientMode, lapFrequency, productMode, E, freq, Int.mul_add, Int.add_mul, Int.mul_neg,
+    Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FourierGradient010n.product_pair_is_triple_read' does not depend on any axioms
+'FourierGradient010n.momentum_gradient_coefficient' does not depend on any axioms
+'FourierGradient010n.scalar_gradient_coefficient' depends on axioms: [propext]
+'FourierGradient010n.momentum_mode_read' depends on axioms: [propext, Quot.sound]
+'FourierGradient010n.momentum_gradient_pairing' depends on axioms: [propext, Quot.sound]
+'FourierGradient010n.scalar_gradient_nonzero_witness' does not depend on any axioms
+proofs/CanonicalTwoSite010m.lean:179:27: warning: This simp argument is unused:
+  Int.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CanonicalTwoSite010m.lean:179:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CanonicalTwoSite010m.lean:235:45: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [D, gap, momentumSum, DGradient, Int.mul_add, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CanonicalTwoSite010m.lean:237:26: warning: This simp argument is unused:
+  Int.mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.one_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CanonicalTwoSite010m.lean:237:39: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.one_mul, Int.mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CanonicalTwoSite010m.lean:238:27: warning: This simp argument is unused:
+  Int.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CanonicalTwoSite010m.lean:238:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CanonicalTwoSite010m.lean:246:26: warning: This simp argument is unused:
+  Int.mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.one_mul, Int.mul_assoc, Int.neg_mul, Int.mul_neg, Int.mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CanonicalTwoSite010m.lean:246:39: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg, Int.mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/CanonicalTwoSite010m.lean:247:4: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.one_mul, Int.mul_one, Int.mul_assoc, Int.mul_neg, Int.mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CanonicalTwoSite010m.weighted_square_shift' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.weighted_square_sub' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.derivative_p0_exact' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.derivative_p1_exact' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.derivative_q0_exact' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.derivative_q1_exact' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.symplectic_antisymmetric' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.Hamiltonian_normal_normal_exact' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.momentum_hamiltonian_exact' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.no_two_site_lapse_representation' depends on axioms: [propext, Quot.sound]
+'CanonicalTwoSite010m.explicit_nonzero_normal_bracket' does not depend on any axioms
+proofs/QuadraticTransport010m.lean:73:36: warning: This simp argument is unused:
+  Int.mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [D, gradD, Int.add_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:74:4: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [D, gradD, Int.add_mul, Int.mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:75:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:101:39: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.sub_mul, Int.neg_mul, Int.mul_neg, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:102:17: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.neg_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:109:32: warning: This simp argument is unused:
+  gradD
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PB_HH, symplectic, gradH, D, normalShift]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:111:4: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_neg, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:111:17: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.neg_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:119:39: warning: This simp argument is unused:
+  Int.neg_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.neg_mul, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:120:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:126:4: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [normalShift, Int.mul_add, Int.mul_sub, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:126:30: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [normalShift, Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/QuadraticTransport010m.lean:127:27: warning: This simp argument is unused:
+  Int.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'QuadraticTransport010m.H_first_q0' depends on axioms: [propext, Quot.sound]
+'QuadraticTransport010m.D_first_p1' depends on axioms: [propext, Quot.sound]
+'QuadraticTransport010m.exact_momentum_hamiltonian' depends on axioms: [propext, Quot.sound]
+'QuadraticTransport010m.exact_normal_normal' depends on axioms: [propext, Quot.sound]
+'QuadraticTransport010m.exact_transport_transport' depends on axioms: [propext, Quot.sound]
+'QuadraticTransport010m.normal_shift_skew' depends on axioms: [propext, Quot.sound]
+'QuadraticTransport010m.isotropic_H_invariant' depends on axioms: [propext, Quot.sound]
+'QuadraticTransport010m.genuine_nonzero_normal_bracket' does not depend on any axioms
+'QuadraticTransport010m.finite_canonical_quadratic_closure' depends on axioms: [propext, Quot.sound]
+proofs/LeviCivitaCurrent010k.lean:99:39: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.sub_mul, Int.mul_assoc, Int.neg_mul, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LeviCivitaCurrent010k.lean:99:52: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.mul_assoc, Int.neg_mul, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LeviCivitaCurrent010k.lean:100:19: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_assoc, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LeviCivitaCurrent010k.lean:100:32: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_assoc, Int.neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LeviCivitaCurrent010k.lean:101:13: warning: This simp argument is unused:
+  Int.mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_left_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LeviCivitaCurrent010k.lean:101:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LeviCivitaCurrent010k.christoffel_variation_lower_symmetry' depends on axioms: [propext, Quot.sound]
+'LeviCivitaCurrent010k.current_from_symmetric_metric_gradient' depends on axioms: [propext, Quot.sound]
+'LeviCivitaCurrent010k.current_nonzero_control' depends on axioms: [propext]
+proofs/FourierDiffeo010l.lean:87:25: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dot, scale, Int.mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierDiffeo010l.lean:88:13: warning: This simp argument is unused:
+  Int.mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_left_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierDiffeo010l.lean:88:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierDiffeo010l.lean:157:39: warning: This simp argument is unused:
+  Int.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.sub_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierDiffeo010l.lean:157:52: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_add, Int.mul_sub, Int.add_mul, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierDiffeo010l.lean:159:27: warning: This simp argument is unused:
+  Int.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierDiffeo010l.lean:159:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierDiffeo010l.lean:176:32: warning: This simp argument is unused:
+  Int.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [vectorBracket, dot, add, sub, scale, zero, V3.mk.injEq, Int.mul_add, Int.mul_sub, Int.add_mul,
+    Int.sub_mul, Int.mul_assoc, Int.mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierDiffeo010l.lean:176:45: warning: This simp argument is unused:
+  Int.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [vectorBracket, dot, add, sub, scale, zero, V3.mk.injEq, Int.mul_add, Int.mul_sub, Int.add_mul,
+    Int.sub_mul, Int.mul_assoc, Int.neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/FourierDiffeo010l.lean:177:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FourierDiffeo010l.vector_frequency_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierDiffeo010l.vector_amplitude_antisym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierDiffeo010l.scalar_semidirect_law' depends on axioms: [propext, Quot.sound]
+'FourierDiffeo010l.scalar_gauge_commutes' does not depend on any axioms
+'FourierDiffeo010l.vector_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierDiffeo010l.noncommuting_diffeomorphisms' does not depend on any axioms
+'FourierDiffeo010l.gauge_shift_nonzero' does not depend on any axioms
+'FourierConstraints010l.finite_fourier_vector_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourierConstraints010l.scalar_residual_zero' depends on axioms: [propext, Quot.sound]
+'FourierConstraints010l.finite_fourier_semidirect' depends on axioms: [propext, Quot.sound]
+'FourierConstraints010l.gauge_action_transport' depends on axioms: [propext, Quot.sound]
+'FourierConstraints010l.lapse_action_transport' depends on axioms: [propext, Quot.sound]
+'FourierConstraints010l.abelian_gauss' does not depend on any axioms
+'CanonicalPoisson010f.pb_antisym' depends on axioms: [propext, Quot.sound]
+'CanonicalPoisson010f.affine_jacobi' depends on axioms: [propext]
+'CanonicalPoisson010f.canonical_xx' does not depend on any axioms
+'CanonicalPoisson010f.canonical_yy' does not depend on any axioms
+'CanonicalPoisson010f.canonical_zz' does not depend on any axioms
+'CanonicalPoisson010f.gauss_gauss' depends on axioms: [propext]
+'CanonicalPoisson010f.gauss_action_x' depends on axioms: [propext]
+'CanonicalPoisson010f.gauss_action_y' depends on axioms: [propext]
+'CanonicalPoisson010f.gauss_action_z' depends on axioms: [propext]
+'CanonicalPoisson010f.electric_invariant_x' depends on axioms: [propext]
+'CanonicalPoisson010f.curl_gauge_xy' depends on axioms: [propext, Quot.sound]
+'CanonicalPoisson010f.curl_gauge_yz' depends on axioms: [propext, Quot.sound]
+'CanonicalPoisson010f.curl_gauge_zx' depends on axioms: [propext, Quot.sound]
+'CanonicalPoisson010f.bare_potential_negative_control' does not depend on any axioms
+'CanonicalPoisson010f.finite_sector_gauss_commutes' depends on axioms: [propext]
+proofs/LinearTransport010f.lean:91:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LinearTransport010f.lean:98:46: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LinearTransport010f.lean:109:44: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LinearTransport010f.lean:116:29: warning: This simp argument is unused:
+  Int.mul_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PB_DD, canonicalPB, gradDq, gradDp, dot, transApply, apply, D, commutator, matAdd, matNeg, matMul,
+    Int.mul_add, Int.add_mul, Int.sub_mul, Int.neg_mul, Int.mul_neg, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LinearTransport010f.lean:116:41: warning: This simp argument is unused:
+  Int.sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PB_DD, canonicalPB, gradDq, gradDp, dot, transApply, apply, D, commutator, matAdd, matNeg, matMul,
+    Int.mul_add, Int.add_mul, Int.mul_sub, Int.neg_mul, Int.mul_neg, Int.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LinearTransport010f.lean:118:44: warning: This simp argument is unused:
+  Int.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Int.mul_comm, Int.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/LinearTransport010f.lean:122:22: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+proofs/LinearTransport010f.lean:123:20: warning: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LinearTransport010f.derivative_in_q' depends on axioms: [propext, Quot.sound]
+'LinearTransport010f.derivative_in_p' depends on axioms: [propext, Quot.sound]
+'LinearTransport010f.PB_Gauss_commutes' depends on axioms: [propext]
+'LinearTransport010f.PB_transport_Gauss' depends on axioms: [propext, Quot.sound]
+'LinearTransport010f.PB_transport_transport' depends on axioms: [propext, Quot.sound]
+'LinearTransport010f.transport_coordinates' does not depend on any axioms
+'LinearTransport010f.noncommuting_transport_control' does not depend on any axioms
+'LinearTransport010f.semidirect_action_control' does not depend on any axioms
+FourierGradient010n.momentum_gradient_pairing (n : FourierTorus010e.Mode) (π r : FourierGradient010n.Polynomial) :
+  FourierPairing010g.pairing (FourierNormalBracket010n.momentumGradient n π) r =
+    2 * FourierHamiltonian010n.weightedPair n π r
+QuadraticTransport010m.finite_canonical_quadratic_closure (t s : Int) (w v : QuadraticTransport010m.W)
+  (x : CanonicalTwoSite010m.Phase) :
+  QuadraticTransport010m.PB_DD t s x = 0 ∧
+    QuadraticTransport010m.PB_DH t w x = QuadraticTransport010m.H (QuadraticTransport010m.transportW t w) x ∧
+      QuadraticTransport010m.PB_HH w v x = QuadraticTransport010m.D (QuadraticTransport010m.normalShift w v) x
+FourierConstraints010l.finite_fourier_semidirect (as bs : List FourierDiffeo010l.VectorMode)
+  (gs : List FourierDiffeo010l.ScalarMode) : FourierConstraints010l.finiteScalarSemidirect as bs gs = 0
+LinearTransport010f.PB_transport_transport (T U : LinearTransport010f.M2) (q p : LinearTransport010f.V2) :
+  LinearTransport010f.PB_DD T U q p = LinearTransport010f.D (LinearTransport010f.commutator T U) q p
+'UniversalClosure010u.admit_requires_owner' does not depend on any axioms
+'UniversalClosure010u.admit_requires_type' does not depend on any axioms
+'UniversalClosure010u.admit_preserves_three_residuals' does not depend on any axioms
+'UniversalClosure010u.admit_requires_survival' does not depend on any axioms
+'UniversalClosure010u.gate_has_exactly_two_typed_outcomes' does not depend on any axioms
+'UniversalClosure010u.folded_refuses_admission' does not depend on any axioms
+'UniversalClosure010u.future_is_not_automatically_admitted' does not depend on any axioms
+'UniversalClosure010u.horizon_future_is_distinct_from_history' does not depend on any axioms
+'UniversalClosure010u.can_retains_prior_history' depends on axioms: [propext]
+'UniversalClosure010u.can_adds_one_occurrence' depends on axioms: [propext]
+'UniversalClosure010u.fold_preserves_history' does not depend on any axioms
+'UniversalClosure010u.enough_selects_unique_receipt' does not depend on any axioms
+'UniversalClosure010u.enough_preserves_owner' does not depend on any axioms
+'UniversalClosure010u.collision_refuses_unsourced_reconstruction' does not depend on any axioms
+'UniversalClosure010u.universal_scoped_closure' depends on axioms: [propext]
+'UniversalClosure010u.finite_enough_witness' does not depend on any axioms
+'UniversalClosure010u.coarse_pair_collision' does not depend on any axioms
+'UniversalClosure010u.supplement_repairs_this_collision' does not depend on any axioms
+'UniversalClosure010u.prime_source_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalClosure010u.spectral_refusal_is_retained' depends on axioms: [propext, Quot.sound]
