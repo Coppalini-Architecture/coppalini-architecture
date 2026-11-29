@@ -32,3 +32,6 @@
   .r60 .cap-chain li { grid-template-columns:2.4rem minmax(0,1fr); }
   .r60 .cap-chain .cap-links { grid-column:2; flex-direction:row; flex-wrap:wrap; gap:.3rem 1rem; }
 }
+.r60 .cap-support > div { min-width:0; }
+.r60 .cap-support > div > dt { margin-top:0; }
+.r60 .page-title { padding-top:clamp(2.6rem,5vw,4.2rem); }
