@@ -31,7 +31,7 @@ Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
 Boundary: The register's verdict is the paper's own and is stated for its jurisdiction only; five demands are declared placements and no native physical theory is derived from the root. The Lean release does not claim the physics target; independent kernel replay and a root-usage report remain open.
 
 <!-- topology:capstone -->
-### The Theory of Everything, v9
+### The Theory of Everything, v10
 
 URL: https://eulershiddenl.ink/theory-of-everything/
 
@@ -39,9 +39,9 @@ Summary: The page states Closed and Complete as holding and Derived as false ove
 
 Formal basis: [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) · [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/)
 
-Source record: [Paper PDF](https://eulershiddenl.ink/papers/theory-of-everything/v9/the_theory_of_everything_v9.pdf) · [Handle and audit dispositions](https://eulershiddenl.ink/proofs/checker/HANDLE.md)
+Source record: [Paper PDF](https://eulershiddenl.ink/papers/theory-of-everything/v10/the_theory_of_everything_v10.pdf) · [Handle and audit dispositions](https://eulershiddenl.ink/proofs/checker/HANDLE.md)
 
-Check / record: [Paper hash manifest](https://eulershiddenl.ink/papers/theory-of-everything/v9/SHA256SUMS) · [Proofs & Verification](https://eulershiddenl.ink/verify)
+Check / record: [Paper hash manifest](https://eulershiddenl.ink/papers/theory-of-everything/v10/SHA256SUMS) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 
 Boundary: Complete does not say a placed demand is met; Derived is false. The Lean carriers place no entry on the register's ladder, and the 011 chain is not cited by the paper. Independent kernel replay and a root-usage report remain open.
 

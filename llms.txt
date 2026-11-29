@@ -18,7 +18,7 @@ Use this index to find the result page; use the full index and that page’s own
 <!-- topology:home -->
 - [The Theory of Everything and its Lean proof chain](https://eulershiddenl.ink/) — The capstone paper, its deterministic readers and its Lean 4 proof chain, with direct downloads and hashes, and the supporting structures around them.
 <!-- topology:capstone -->
-- [The Theory of Everything, v9](https://eulershiddenl.ink/theory-of-everything/) — The v9 paper with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
+- [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
 <!-- topology:lean-checker -->
 - [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:verify -->

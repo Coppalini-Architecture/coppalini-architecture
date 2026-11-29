@@ -90,3 +90,17 @@
 /papers/theory-of-everything/v9/SHA256SUMS
   Content-Type: text/plain; charset=utf-8
   X-Content-Type-Options: nosniff
+
+# Theory of Everything v10: same plain-text serving as v9.
+/papers/theory-of-everything/v10/extracted/*
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff
+/papers/theory-of-everything/v10/extracted/receipt/*
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff
+/papers/theory-of-everything/v10/extracted/lean/*
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff
+/papers/theory-of-everything/v10/SHA256SUMS
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff

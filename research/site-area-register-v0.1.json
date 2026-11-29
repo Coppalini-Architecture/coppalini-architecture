@@ -25,8 +25,8 @@
       "area": "locked",
       "route": "/theory-of-everything/",
       "source_records": [
-        "/papers/theory-of-everything/v9/the_theory_of_everything_v9.pdf",
-        "/papers/theory-of-everything/v9/SHA256SUMS",
+        "/papers/theory-of-everything/v10/the_theory_of_everything_v10.pdf",
+        "/papers/theory-of-everything/v10/SHA256SUMS",
         "/proofs/checker/HANDLE.md",
         "/proofs/checker/START_HERE.html"
       ]

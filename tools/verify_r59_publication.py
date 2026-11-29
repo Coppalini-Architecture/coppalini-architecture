@@ -68,7 +68,8 @@ HOMEPAGE_RESULT_SCOPE_MARKERS = (
  "Closed and Complete hold. Derived is false.",
  "No native physical theory is obtained from the root",
  "Read the claim, then follow it to the register, the readers and the Lean chain",
- 'href="/papers/theory-of-everything/v9/the_theory_of_everything_v9.pdf"',
+ 'href="/papers/theory-of-everything/v10/the_theory_of_everything_v10.pdf"',
+ "Supersedes v9, doi:10.5281/zenodo.24637232",
  'href="/proofs/checker/START_HERE.html"',
  'href="/theory-of-everything/#verify"',
  'href="/theory-of-everything/"',
@@ -81,9 +82,14 @@ HOMEPAGE_RESULT_SCOPE_MARKERS = (
  'href="/research/closure-status-v0.1.md">Read the current closure status</a>',
  "it is not an entry of the register above",
 )
-CAPSTONE_DIR = "papers/theory-of-everything/v9"
-CAPSTONE_PDF_SHA256 = "50d498f41807d868949bc526995f4160f37f31cf6c4df770a558d7e8bbbfafc8"
-CAPSTONE_TAR_SHA256 = "b3e5c07d687106e9981a6d0ae096ea8dccbe63137ada53c646e9ddfdbadd90d4"
+CAPSTONE_DIR = "papers/theory-of-everything/v10"
+CAPSTONE_PDF_SHA256 = "60c40fba61371a781c778849fc58901805cc8148dfcf80520a3e55d2ebe99033"
+CAPSTONE_TAR_SHA256 = "df4480adaaf644fb95dba5560fdfd36f8f87da40a8ba2860e17cb83c4f41ff1e"
+# Earlier edition, retained and cited by v10 as the DOI-bearing record.
+CAPSTONE_V9_DIR = "papers/theory-of-everything/v9"
+CAPSTONE_V9_PDF_SHA256 = "50d498f41807d868949bc526995f4160f37f31cf6c4df770a558d7e8bbbfafc8"
+CAPSTONE_V9_TAR_SHA256 = "b3e5c07d687106e9981a6d0ae096ea8dccbe63137ada53c646e9ddfdbadd90d4"
+CAPSTONE_V9_DOI = "10.5281/zenodo.24637232"
 CAPSTONE_PAGE_MARKERS = (
  "Closed and Complete over J₀. Derived is false.",
  "<strong>22</strong><span>register entries</span>",
@@ -230,24 +236,23 @@ def symmetric_minimum_release(errors):
     except zipfile.BadZipFile:
         errors.append("Symmetric Minimum source bundle is not a readable ZIP")
 
-def capstone_release(errors):
-    """Paper files, their unpacked copies, the A.12 pin table and the capstone page."""
+def capstone_edition_files(errors, base, tag, pdf_sha, tar_sha):
+    """One edition's PDF, tar, manifest and unpacked copies. Returns the PDF path, or None if unusable."""
     import tarfile
-    base = ROOT / CAPSTONE_DIR
-    pdf, tar, sums = base / "the_theory_of_everything_v9.pdf", base / "the_theory_of_everything_v9.tar", base / "SHA256SUMS"
-    for artifact, expected in ((pdf, CAPSTONE_PDF_SHA256), (tar, CAPSTONE_TAR_SHA256)):
+    pdf, tar, sums = base / f"the_theory_of_everything_{tag}.pdf", base / f"the_theory_of_everything_{tag}.tar", base / "SHA256SUMS"
+    for artifact, expected in ((pdf, pdf_sha), (tar, tar_sha)):
         if not artifact.is_file():
             errors.append("capstone artifact missing: " + artifact.name)
         elif sha256(artifact) != expected:
             errors.append("capstone artifact hash mismatch: " + artifact.name)
     if not sums.is_file():
-        errors.append("capstone SHA256SUMS missing")
-        return
+        errors.append(f"capstone {tag} SHA256SUMS missing")
+        return None
     listed = dict((n.strip(), d) for d, n in (l.split(maxsplit=1) for l in sums.read_text(encoding="utf-8").splitlines() if l.strip()))
-    if listed != {pdf.name: CAPSTONE_PDF_SHA256, tar.name: CAPSTONE_TAR_SHA256}:
+    if listed != {pdf.name: pdf_sha, tar.name: tar_sha}:
         errors.append("capstone SHA256SUMS does not list exactly the PDF and tar at their pinned hashes")
     if not tar.is_file() or not pdf.is_file():
-        return
+        return None
     inner_pdf = None
     with tarfile.open(tar) as archive:
         members = {m.name: archive.extractfile(m).read() for m in archive.getmembers() if m.isfile()}
@@ -271,6 +276,14 @@ def capstone_release(errors):
             target = pdf if name.endswith(".pdf") else base / "extracted" / name
             if not target.is_file() or sha256(target) != digest:
                 errors.append("capstone inner manifest mismatch: " + name)
+    return pdf
+
+def capstone_release(errors):
+    """Paper files, their unpacked copies, the A.12 pin table and the capstone page."""
+    base = ROOT / CAPSTONE_DIR
+    if capstone_edition_files(errors, base, "v10", CAPSTONE_PDF_SHA256, CAPSTONE_TAR_SHA256) is None:
+        return
+    capstone_edition_files(errors, ROOT / CAPSTONE_V9_DIR, "v9", CAPSTONE_V9_PDF_SHA256, CAPSTONE_V9_TAR_SHA256)
     pin = base / "extracted/lean/PIN.txt"
     pinned = []
     if pin.is_file():
@@ -290,7 +303,7 @@ def capstone_release(errors):
     for marker in CAPSTONE_PAGE_MARKERS:
         if marker not in page:
             errors.append("capstone page missing marker: " + marker)
-    for digest in (CAPSTONE_PDF_SHA256, CAPSTONE_TAR_SHA256):
+    for digest in (CAPSTONE_PDF_SHA256, CAPSTONE_TAR_SHA256, CAPSTONE_V9_PDF_SHA256, CAPSTONE_V9_TAR_SHA256):
         if digest not in page:
             errors.append("capstone page missing paper hash " + digest)
     for overclaim in ("Derived holds", "is Derived.", "proves the theory", "open license", "CC BY", "MIT License"):
@@ -301,7 +314,9 @@ def capstone_release(errors):
         if needle not in home or needle not in page:
             errors.append("verdict wording missing from home or capstone page: " + needle)
     headers = (ROOT / "_headers").read_text(encoding="utf-8")
-    for route in ("/papers/theory-of-everything/v9/extracted/*", "/papers/theory-of-everything/v9/SHA256SUMS"):
+    if "doi:" + CAPSTONE_V9_DOI not in page or "https://doi.org/" + CAPSTONE_V9_DOI not in page:
+        errors.append("capstone page does not carry the v9 DOI")
+    for route in ("/papers/theory-of-everything/v9/extracted/*", "/papers/theory-of-everything/v9/SHA256SUMS", "/papers/theory-of-everything/v10/extracted/*", "/papers/theory-of-everything/v10/SHA256SUMS"):
         if route + "\n  Content-Type: text/plain" not in headers:
             errors.append("capstone plain-text header missing: " + route)
 
