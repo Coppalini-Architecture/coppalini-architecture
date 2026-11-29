@@ -36,7 +36,7 @@ Boundary: The register's verdict is the paper's own and is stated for its jurisd
 
 URL: https://eulershiddenl.ink/orient/
 
-Summary: Ordinary observations on contact, difference, motion and memory; then the two-by-two root, Euler's identity as one worked case, and the word everything as relative to a stated jurisdiction. A second section lists where the comparison called return already appears in standard formalisms, with its two-by-two translation table and the SI definitions of the second and metre.
+Summary: Ordinary observations on contact, difference, motion and memory; then the two-by-two root, Euler's identity as one worked case, and the word everything as relative to a stated jurisdiction. Later sections give extracts from the essay Orientation (PDF): the three properties of a reference, the notice on the classical reader, where the comparison called return appears in standard formalisms with its two-by-two translation table and the SI definitions of the second and metre, the four laws of thermodynamics and the silence they assume, the three jobs of entropy, and a map key of checkable references with hashes.
 
 Formal basis: [Euler's identity as lossless closure](https://eulershiddenl.ink/about#the-url) · [Condition & Constraint](https://eulershiddenl.ink/papers/condition-and-constraint-001-v0.2.pdf)
 

@@ -116,3 +116,7 @@
 .r60 .orient-return .cap-table.orient-grid th[scope=row]{font:750 .66rem/1.4 ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--r59-muted);white-space:nowrap;}
 .r60 .orient-return .cap-table td:first-child{white-space:nowrap;}
 @media(max-width:39rem){.r60 .orient-return .cap-table:not(.orient-grid) td:first-child{white-space:normal;}.r60 .orient-return .cap-table:not(.orient-grid){min-width:34rem;}}
+/* R61 · Orient: extract tables */
+.r60 .orient-extract .cap-table td,.r60 .orient-extract .cap-table th{vertical-align:top;}
+.r60 .orient-extract .cap-table td:first-child{white-space:nowrap;}
+@media(max-width:39rem){.r60 .orient-extract .cap-table{min-width:34rem;}.r60 .orient-extract .cap-table td:first-child{white-space:normal;}}
