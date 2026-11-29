@@ -111,6 +111,7 @@ CAPSTONE_PAGE_MARKERS = (
  "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
  "Independent kernel replay",
  'id="forward-claim"',
+ 'Meaning of the RH proof in common-sense terms',
  "no Lean source in the checker release defines or uses the Riemann zeta function",
  'href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"',
  'href="/proofs/checker/HANDLE.md"',
