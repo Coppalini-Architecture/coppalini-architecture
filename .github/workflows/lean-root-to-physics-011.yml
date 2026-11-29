@@ -45,6 +45,11 @@ jobs:
         run: |
           lake update
           lake exe cache get Mathlib.Geometry.Manifold.Instances.Real
+          # `lake update` materializes the pinned dependency worktrees, but may
+          # rewrite the manifest with equivalent resolved metadata.  The
+          # certificate is defined against the tracked manifest bytes, so put
+          # those bytes back before the source/hash receipt is checked.
+          git checkout -- lake-manifest.json
       - name: Elaborate root, 010a--010u, and 011 composition sources
         shell: bash
         run: |
