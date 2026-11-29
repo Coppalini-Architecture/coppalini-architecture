@@ -65,9 +65,19 @@ CIVIC_NOTICE_MARKERS = (
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
  "Coppalini Architecture | The Theory of Everything and its Lean proof chain",
  "The Theory of Everything, and the proof beside it.",
- "Closed and Complete hold. Derived is false.",
- "No native physical theory is obtained from the root",
- "Read the claim, then follow it to the register, the readers and the Lean chain",
+ "Closed and Complete hold. Derived is false",
+ "are not obtained from the root",
+ 'id="formal-lineage"',
+ 'data-source="/assets/lineage-1028/lineage-data.json"',
+ 'id="lineage-dialog"',
+ 'id="gauge-matter"',
+ 'href="/models/view/clear-onyx-gauge-laboratory-v0.5.7"',
+ 'id="tools"',
+ 'href="/downloads/llm-diaper-1.2.0.zip"',
+ 'href="/downloads/mirror-audit-v1.0.0.zip"',
+ 'href="/downloads/moneyroot-v0.3-lean.zip"',
+ 'href="/downloads/clear-onyx-gauge-laboratory-v0.5.7-source.zip"',
+ "Read the claim, follow it to the register, the readers and the Lean chain",
  'href="/papers/theory-of-everything/v10/the_theory_of_everything_v10.pdf"',
  "Supersedes v9, doi:10.5281/zenodo.24637232",
  'href="/proofs/checker/START_HERE.html"',
@@ -93,7 +103,7 @@ CAPSTONE_V9_DOI = "10.5281/zenodo.24637232"
 CAPSTONE_V10_DOI = "10.5281/zenodo.24658632"
 CAPSTONE_ALL_VERSIONS_DOI = "10.5281/zenodo.24637231"
 CAPSTONE_PAGE_MARKERS = (
- "Closed and Complete over J₀. Derived is false.",
+ "Closed and Complete over J₀. Derived is false",
  "<strong>22</strong><span>register entries</span>",
  "<strong>8</strong><span>non-closed entries, each with burden and falsifier</span>",
  "no public reuse license is asserted",
@@ -691,6 +701,18 @@ def verify():
     landing=(ROOT/"index.html").read_text()
     for marker in HOMEPAGE_RESULT_SCOPE_MARKERS:
         if marker not in landing: errors.append("landing page missing result/scope marker: "+marker)
+    # Tool shelf: every downloadable named on the landing page is served, and its listed SHA-256 is the file's.
+    for rel in re.findall(r'<a href="(/(?:downloads|code)/[^"]+\.zip)">download</a>', landing):
+        served = ROOT / rel.lstrip("/")
+        if not served.is_file():
+            errors.append("landing page tool download missing: " + rel)
+        elif sha256(served) not in landing:
+            errors.append("landing page lists a different SHA-256 for: " + rel)
+    if len(re.findall(r'<a href="/(?:downloads|code)/[^"]+\.zip">download</a>', landing)) < 8:
+        errors.append("landing page tool shelf lists fewer than eight downloads")
+    lineage_json = ROOT / "assets/lineage-1028/lineage-data.json"
+    if not lineage_json.is_file() or len(json.loads(lineage_json.read_text(encoding="utf-8")).get("cards", json.loads(lineage_json.read_text(encoding="utf-8")))) != 24:
+        errors.append("formal lineage deck data missing or not 24 cards")
     if "It is not a Riemann-hypothesis proof." in landing:
         errors.append("landing page retains withdrawn Riemann-hypothesis disclaimer")
     if "Read the relation before extending the claim." in landing:
