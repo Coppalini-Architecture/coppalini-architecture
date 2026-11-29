@@ -47,3 +47,9 @@ Copyright remains with Anthony Vito Coppa. No public reuse license is asserted
 for this edition. Public availability does not itself grant permission to
 reproduce, adapt, redistribute, or create derivative works; scholarly citation
 and ordinary quotation remain governed by applicable law and academic practice.
+
+## Lean presence (added 29 November 2026)
+
+The release artifacts above are unchanged. The 14 Lean files cited by the paper's Appendix A.12 (`lean/PIN.txt`, commit `b9e939d514a63fb021592f79a316f70cbc70ed8a`) are byte-identical at commit `7737212b27eb4d1d36d2bd6644a7541a3ebe0883`, which has a clean CI replay (run 46281928019) and direct downloads at <https://eulershiddenl.ink/proofs/checker/>. One file holds the identifiers, download addresses, verify commands and the disposition of an outside audit: [`HANDLE.md`](../../../RELEASES/2026-11-29-theory-of-everything-v9-lean-presence/HANDLE.md). Record: [`RELEASES/2026-11-29-theory-of-everything-v9-lean-presence.md`](../../../RELEASES/2026-11-29-theory-of-everything-v9-lean-presence.md).
+
+Correction to the Reproduction section above: `receipt/check_hamiltonian.py` imports `sympy` and `mpmath` (`pip install sympy mpmath`); `receipt/check.py` uses the standard library only.
