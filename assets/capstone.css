@@ -120,3 +120,16 @@
 .r60 .orient-extract .cap-table td,.r60 .orient-extract .cap-table th{vertical-align:top;}
 .r60 .orient-extract .cap-table td:first-child{white-space:nowrap;}
 @media(max-width:39rem){.r60 .orient-extract .cap-table{min-width:34rem;}.r60 .orient-extract .cap-table td:first-child{white-space:normal;}}
+/* R61 · Landing: equilibrium band and unlabeled metric ruler */
+.eq-band{width:100%;background:var(--surface,#fffdf8);border-bottom:1px solid var(--ink,#17212b);}
+.eq-gradient{height:clamp(2.6rem,6.5vw,4.4rem);background:linear-gradient(90deg,#a7c8e2 0%,#c4d9ea 20%,#e6eef5 38%,#fbfcfd 47%,#ffffff 50%,#fdfbfa 53%,#f5e6e3 62%,#e8bdb8 80%,#d9908f 100%);}
+.eq-ruler{height:14px;--tick:var(--ink,#17212b);background:
+  linear-gradient(var(--tick),var(--tick)) 0 100%/1px 14px no-repeat,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 40px) 100%/80px 14px repeat-x,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 20px) 100%/40px 9px repeat-x,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 4px) 100%/8px 5px repeat-x;
+  opacity:.72;}
+@media(max-width:39rem){.eq-ruler{height:12px;background:
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 40px) 100%/80px 12px repeat-x,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 20px) 100%/40px 8px repeat-x,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 4px) 100%/8px 4px repeat-x;}}
