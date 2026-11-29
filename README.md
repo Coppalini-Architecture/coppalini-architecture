@@ -57,6 +57,15 @@ The complete 45-module Lean source chain is directly materialized in
 the commit-pinned source snapshot, file hashes, priority order, and compilation
 carrier for automated and local readers.
 
+## Lean composition continuation · 011
+
+[`011 root-to-physics composition index`](proofs/011_ROOT_TO_PHYSICS_INDEX.md)
+extends the replay line without revising the pinned 010a–010u sources. Its
+first source, `011a / S-01`, formalizes the finite root-field seed and a
+proof-carrying coefficient/provenance ledger. The integrated compiler manifest
+orders root sources, 010a–010u, and then available 011 composition stages; a
+Lean compiler receipt remains distinct from source availability.
+
 ## Principal papers
 
 | Paper | Edition | PDF | Source |

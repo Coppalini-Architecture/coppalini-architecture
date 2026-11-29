@@ -1,0 +1,46 @@
+name: Lean root-to-physics 011
+
+on:
+  push:
+    paths:
+      - 'proofs/**'
+      - 'scripts/compile_lean_011.py'
+      - '.github/workflows/lean-root-to-physics-011.yml'
+      - 'SHA256SUMS'
+  pull_request:
+    paths:
+      - 'proofs/**'
+      - 'scripts/compile_lean_011.py'
+      - '.github/workflows/lean-root-to-physics-011.yml'
+      - 'SHA256SUMS'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Install pinned Lean 4.33.0
+        shell: bash
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.33.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify archive before elaboration
+        run: python3 scripts/verify_archive.py
+      - name: Elaborate root, 010a--010u, and 011 composition sources
+        shell: bash
+        run: |
+          lean --version
+          python3 scripts/compile_lean_011.py
+      - name: Report S-01 axioms and provenance
+        shell: bash
+        run: |
+          printf 'import proofs.RootFieldLift011a\n#print axioms RootFieldLift011a.finiteSeed_carries_root\n#print axioms RootFieldLift011a.finiteSeed_regular\n#print axioms RootFieldLift011a.compose_preserves_origins\n#print axioms RootFieldLift011a.imported_is_not_root_only\n#print axioms RootFieldLift011a.coefficientLedger_covers_declared_offices\n' > /tmp/011-axioms.lean
+          LEAN_PATH=build:proofs lean --root=. /tmp/011-axioms.lean
+          sha256sum proofs/RootFieldLift011a.lean proofs/011_ROOT_TO_PHYSICS_INDEX.md scripts/compile_lean_011.py .github/workflows/lean-root-to-physics-011.yml
+          git rev-parse HEAD
