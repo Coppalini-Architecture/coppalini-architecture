@@ -91,3 +91,20 @@
 .r60 .home-why .home-why-note { max-width:46rem; margin:1.4rem 0 0; font-size:1rem; line-height:1.65; }
 @media (max-width:70rem) { .r60 .home-why .home-why-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:39rem) { .r60 .home-why .home-why-grid { grid-template-columns:1fr; } }
+
+/* Homepage: entry condition */
+.r60 .home-entry .home-entry-body { max-width:46rem; margin-top:1.1rem; }
+.r60 .home-entry .home-entry-body p { margin:0 0 1rem; font-size:1rem; line-height:1.7; }
+.r60 .home-entry .home-entry-lead { font:1.18rem/1.62 ui-serif,Georgia,Cambria,"Times New Roman",serif; }
+.r60 .home-entry .home-entry-links { display:flex; flex-wrap:wrap; gap:.4rem 1.6rem; margin-top:1.3rem; font-weight:700; font-size:.84rem; }
+.r60 .home-entry .home-entry-links a { text-underline-offset:.2em; }
+
+/* Library: Language Mechanics shelf */
+.r60 .lm-shelf .lm-shelf-chain { list-style:none; margin:1.4rem 0 0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; border:1px solid var(--line,#d8d0c0); background:var(--line,#d8d0c0); }
+.r60 .lm-shelf .lm-shelf-chain li { display:flex; flex-direction:column; gap:.3rem; padding:.85rem 1rem; background:#f8f8f3; font-size:.84rem; line-height:1.55; }
+.r60 .lm-shelf .lm-shelf-chain strong { font:700 .66rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.08em; color:var(--red,#b3262a); text-transform:uppercase; }
+.r60 .lm-shelf .r59-actions { margin-top:1.3rem; }
+.r60 .lm-shelf .book-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+@media (max-width:70rem) { .r60 .lm-shelf .book-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } .r60 .lm-shelf .lm-shelf-chain { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:48rem) { .r60 .lm-shelf .book-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:30rem) { .r60 .lm-shelf .lm-shelf-chain { grid-template-columns:1fr; } }
