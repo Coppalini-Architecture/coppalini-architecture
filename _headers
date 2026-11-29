@@ -9,6 +9,13 @@
 /models/view/moonlight-phase-reader-v0.8.4
   Link: <https://eulershiddenl.ink/models/view/moonlight-phase-reader-v0.8.4.html>; rel="canonical"
 
+# Identical bytes ship in the v0.1 and v0.2 verification trees. Byte-pinned, so the
+# canonical is stated in the response header; the v0.2 copy is the one to index.
+/papers/infinity-one-zero-lift-v0.1/verification/geometry_audit/incidence_reader.html
+  Link: <https://eulershiddenl.ink/papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader.html>; rel="canonical"
+/papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader.html
+  Link: <https://eulershiddenl.ink/papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader.html>; rel="canonical"
+
 # Retained 0.5.5 and 0.5.6 artifact bytes remain fetchable for provenance but
 # must not compete with the active 0.5.7 reader in search results.
 /models/view/clear-onyx-gauge-laboratory-v0.5.5
