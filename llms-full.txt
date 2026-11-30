@@ -5,7 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 This is a result-first, source-indexed public reader. It distinguishes exact finite identities, field constructions, conditional formal theorems, local checks, and stated open adapters rather than collapsing them into one claim.
 Each entry below is a discovery annotation. The linked pages and their cited records remain the authority for mathematical statements, pins, DOIs, statuses, and scope.
-Summary at stated weight: the capstone register is Closed and Complete over its five requirements, and Derived is false. Complete means every demand has a closed entry or a declared placement; it does not say a placed demand is met. General relativity, gauge theory and quantum theory are not obtained from the root; they stay placed in their native theories. A stranger can check a deterministic reader (89 PASS, no FAIL; 14 mutations that each change the verdict), 72 Lean 4.33.0 sources proving 20 typed claims from stated hypotheses with only the three standard Lean axioms in the reports, a replay by Lean’s own kernel in clean CI, and a SHA-256 hash for every file. Open and listed with their burdens: eight register entries and 31 root-to-physics offices. The author is independent and the work has not been peer reviewed; none of the checks depends on the author.
+Summary at stated weight: the capstone register is Closed and Complete over its five requirements, and Derived is refused. Complete means every demand has a closed entry or a declared placement; it does not say a placed demand is met. General relativity, gauge theory and quantum theory are not obtained from the root; they stay placed in their native theories. A stranger can check a deterministic reader (89 PASS, no FAIL; 14 mutations that each change the verdict), 72 Lean 4.33.0 sources proving 20 typed claims from stated hypotheses with only the three standard Lean axioms in the reports, a replay by Lean’s own kernel in clean CI, and a SHA-256 hash for every file. Open and listed with their burdens: eight register entries and 31 root-to-physics offices. The author is independent and the work has not been peer reviewed; none of the checks depends on the author.
 
 ## Scope
 
@@ -21,7 +21,7 @@ Summary at stated weight: the capstone register is Closed and Complete over its 
 
 URL: https://eulershiddenl.ink/
 
-Summary: The home page leads with the Theory of Everything v9 (Closed and Complete hold over the stated jurisdiction; Derived is false), points to the Lean proof chain and the verification route, and keeps orientation, proof records, library, readers and archive visible around it.
+Summary: The home page leads with the Theory of Everything v9 (Closed and Complete hold over the stated jurisdiction; Derived is refused), points to the Lean proof chain and the verification route, and keeps orientation, proof records, library, readers and archive visible around it.
 
 Formal basis: [The Theory of Everything v9](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
@@ -47,7 +47,7 @@ Boundary: The observations are motivation and are not part of the checked result
 
 URL: https://eulershiddenl.ink/theory-of-everything/
 
-Summary: The page states Closed and Complete as holding and Derived as false over the stated jurisdiction, lists the register counts, gives five-command verification of the paper and its readers, bridges to the Lean checker release, and lists the placed and open items.
+Summary: The page states Closed and Complete as holding and Derived as refused over the stated jurisdiction, lists the register counts, gives five-command verification of the paper and its readers, bridges to the Lean checker release, and lists the placed and open items.
 
 Formal basis: [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) · [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/)
 
@@ -55,7 +55,7 @@ Source record: [Paper PDF](https://eulershiddenl.ink/papers/theory-of-everything
 
 Check / record: [Paper hash manifest](https://eulershiddenl.ink/papers/theory-of-everything/v10/SHA256SUMS) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 
-Boundary: Complete does not say a placed demand is met; Derived is false. The Lean carriers place no entry on the register's ladder, and the 011 chain is not cited by the paper. Independent kernel replay and a root-usage report remain open.
+Boundary: Complete does not say a placed demand is met; Derived is refused. The Lean carriers place no entry on the register's ladder, and the 011 chain is not cited by the paper. Independent kernel replay and a root-usage report remain open.
 
 <!-- topology:lean-checker -->
 ### Lean Checker Release v9

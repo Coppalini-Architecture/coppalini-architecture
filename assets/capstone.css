@@ -4,6 +4,7 @@
 .r60 .cap-verdict .cap-state { display:block; font:750 1.6rem/1.2 ui-serif,Georgia,Cambria,serif; letter-spacing:-.02em; margin:.25rem 0 .35rem; }
 .r60 .cap-verdict .cap-true { color:var(--blue); }
 .r60 .cap-verdict .cap-false { color:var(--red); }
+.r60 .cap-verdict .cap-refused { color:var(--green); }
 .r60 .cap-verdict small { color:var(--r59-muted); font-size:.8rem; line-height:1.6; display:block; }
 .r60 .cap-chain { list-style:none; counter-reset:cap; margin:1.4rem 0 0; padding:0; border:1px solid var(--r59-rule); background:var(--r59-rule); display:grid; gap:1px; }
 .r60 .cap-chain li { counter-increment:cap; display:grid; grid-template-columns:3.2rem minmax(0,1fr) minmax(10rem,.55fr); gap:1rem; padding:1.05rem 1.2rem; background:var(--surface); align-items:start; }
@@ -204,6 +205,7 @@
 .r60 .rt-verdict li i { font-style:normal; font-size:.72rem; color:var(--r59-muted,var(--muted)); }
 .r60 .rt-verdict li.ok { border-color:var(--green); }
 .r60 .rt-verdict li.ok b::after { content:" \2713"; color:var(--green); }
+.r60 .rt-verdict li.ref { border-color:var(--green); }
 .r60 .rt-verdict li.no { border-color:var(--red); }
 .r60 .rt-verdict li.no b::after { content:" \2717"; color:var(--red); }
 .r60 .rt-now .rt-metrics dt { font-size:1.25rem; }

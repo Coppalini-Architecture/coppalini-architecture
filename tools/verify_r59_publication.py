@@ -65,7 +65,7 @@ CIVIC_NOTICE_MARKERS = (
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
  "Coppalini Architecture | The Theory of Everything and its Lean proof chain",
  "The Theory of Everything &middot; paper v10 &middot; Lean 4 proof chain",
- "Closed and Complete hold. Derived is false",
+ "Closed and Complete hold. Derived is refused",
  "stay where they were built, cited at their sources",
  'id="formal-lineage"',
  'data-source="/assets/lineage-1028/lineage-data.json"',
@@ -103,7 +103,7 @@ CAPSTONE_V9_DOI = "10.5281/zenodo.24637232"
 CAPSTONE_V10_DOI = "10.5281/zenodo.24658632"
 CAPSTONE_ALL_VERSIONS_DOI = "10.5281/zenodo.24637231"
 CAPSTONE_PAGE_MARKERS = (
- "Closed and Complete over J₀. Derived is false",
+ "Closed and Complete over J₀. Derived is refused",
  "<strong>22</strong><span>register entries</span>",
  "<strong>8</strong><span>non-closed entries, each with burden and falsifier</span>",
  "no public reuse license is asserted",
@@ -326,7 +326,7 @@ def capstone_release(errors):
         if overclaim in page:
             errors.append("capstone page carries an overclaim or license marker: " + overclaim)
     home = (ROOT / "index.html").read_text(encoding="utf-8")
-    for needle in ("Derived is false",):
+    for needle in ("Derived is refused",):
         if needle not in home or needle not in page:
             errors.append("verdict wording missing from home or capstone page: " + needle)
     headers = (ROOT / "_headers").read_text(encoding="utf-8")
