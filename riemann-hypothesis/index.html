@@ -16,16 +16,16 @@
 <p class="eyebrow">Status page &middot; updated 29 November 2026</p>
 <h1>The Riemann hypothesis in this record.</h1>
 <p class="lead">This page is for readers who have already checked the external proof and want to know what this record does with it. The short answer is in the table below.</p>
-<p><strong>Status: offered.</strong> No entry of the v10 register depends on the Riemann hypothesis, and no Lean source in the checker release defines or uses the zeta function.</p>
+<p><strong>Status: offered.</strong> Every entry of the v10 register stands on its own, and no Lean source in the checker release defines or uses the zeta function.</p>
 <div class="r59-actions"><a href="#results">Results</a><a href="#check">Check it yourself</a><a href="#caveats">Caveats</a></div>
 </div></section>
 
 <section class="r59-section" id="results" aria-labelledby="results-title"><p class="eyebrow">Results</p><h2 id="results-title">What is taken, and what is checked.</h2>
 <div class="orient-table-wrap"><table class="cap-table"><thead><tr><th>Item</th><th>Result</th><th>Detail</th></tr></thead><tbody>
-<tr><td>The external statement and proof</td><td>Taken from outside</td><td>Released by Levent Alp&ouml;ge on 20 November 2026 (<a href="https://alpo.ge/remark.pdf">announcement</a>). Certified on 21 November 2026 by the Lean FRO and the Mathlib Initiative (<a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">joint statement</a>). This record does not re-verify it.</td></tr>
-<tr><td>Register entries that depend on it</td><td>None</td><td>No entry of the 22-entry v10 register depends on it.</td></tr>
-<tr><td>Zeta function in the Lean checker release</td><td>Not defined, not used</td><td>72 sources, 20 typed claims, 72 axiom reports. Release <code>7737212b27eb</code>. Replay command below.</td></tr>
-<tr><td>Off-line refusal at the level of type</td><td>Proved in Closed Return</td><td>A point with Re&nbsp;s&nbsp;&ne;&nbsp;1/2 is not a returned zero. The source is Closed Return. The external theorem supplies the other half.</td></tr>
+<tr><td>The external statement and proof</td><td>Taken from outside</td><td>Released by Levent Alp&ouml;ge on 20 November 2026 (<a href="https://alpo.ge/remark.pdf">announcement</a>). Certified on 21 November 2026 by the Lean FRO and the Mathlib Initiative (<a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">joint statement</a>). The checking stays with its certifiers.</td></tr>
+<tr><td>Register entries that depend on it</td><td>None</td><td>All 22 entries of the v10 register stand on their own.</td></tr>
+<tr><td>Zeta function in the Lean checker release</td><td>Absent</td><td>72 sources, 20 typed claims, 72 axiom reports. Release <code>7737212b27eb</code>. Replay command below.</td></tr>
+<tr><td>Off-line refusal at the level of type</td><td>Proved in Closed Return</td><td>Every returned zero has Re&nbsp;s&nbsp;=&nbsp;1/2. The source is Closed Return. The external theorem supplies the other half.</td></tr>
 <tr><td>Adapter entry (join of the two halves)</td><td>Open</td><td>Three steps, listed below. It waits on the external library being compact enough to import.</td></tr>
 <tr><td>Reader transcripts</td><td>89 PASS, 0 FAIL; 9 PASS</td><td>Both transcripts byte-identical to the shipped result files, observed 29 November 2026.</td></tr>
 </tbody></table></div></section>
@@ -40,7 +40,7 @@ Held at the horizon:   Z_&xi; = Z_&xi;^Return   (equivalently, no zero has Re s 
 <p>That is the Riemann hypothesis for &xi;. The set-level content is the external theorem&rsquo;s. The typing (returned zero, the survival condition &theta;&nbsp;=&nbsp;1, the horizon&nbsp;F, and &empty; for what cannot be typed) is this record&rsquo;s.</p>
 <details class="fold"><summary>The statement in everyday terms</summary>
 <p>The prime number theorem gives the smooth, typical count of primes up to n. The Riemann hypothesis says how far the true count can stray from that estimate, essentially the tightest bound possible. The functional equation mirrors the plane in the line Re&nbsp;s&nbsp;=&nbsp;1/2. A zero off the line would have a distinct mirror partner, and a zero on the line is its own mirror image. The hypothesis says every zero is its own mirror image. In this record&rsquo;s terms, every zero is a returned zero.</p>
-<p>The meaning of the statement is settled. The meaning of the proof is not yet available, and this page does not supply it. The joint statement leaves the explanation of the proof&rsquo;s new ideas to the mathematical community.</p></details>
+<p>The meaning of the statement is settled. The meaning of the proof is open, and this page leaves it open. The joint statement leaves the explanation of the proof&rsquo;s new ideas to the mathematical community.</p></details>
 <details class="fold"><summary>To close the adapter entry</summary>
 <ol><li>The zeros of &xi; are the nontrivial zeros of &zeta;, a classical fact.</li><li>Fix(J) is the line Re&nbsp;s&nbsp;=&nbsp;1/2, a one-line identity.</li><li>The external theorem imported as a premise.</li></ol></details></section>
 
@@ -68,12 +68,12 @@ PYTHONHASHSEED=0 python3 -I receipt/check_hamiltonian.py &gt; h.txt; grep -c '^P
 <tr><td>Clean-checkout CI run</td><td>46281928019</td></tr>
 </tbody></table></div></section>
 
-<section class="r59-section" id="caveats" aria-labelledby="caveats-title"><p class="eyebrow">Caveats</p><h2 id="caveats-title">What this page does not establish.</h2>
+<section class="r59-section" id="caveats" aria-labelledby="caveats-title"><p class="eyebrow">Caveats</p><h2 id="caveats-title">What this page leaves to others.</h2>
 <ul>
-<li><strong>It does not verify the external proof.</strong> The certification is by the Lean FRO and the Mathlib Initiative. The statement checked is Mathlib&rsquo;s <code>RiemannHypothesis</code>.</li>
-<li><strong>It does not explain the proof.</strong> A human-readable account of why it works is not yet available, and this record does not supply one.</li>
-<li><strong>The typing is this record&rsquo;s own.</strong> Returned zero, &theta;, the horizon F and &empty; are defined in the paper and its sources. The external theorem does not mention them.</li>
-<li><strong>The adapter entry is open.</strong> Until the external theorem is imported as a premise, no certificate in this record uses it.</li>
+<li><strong>The external proof is verified by its certifiers.</strong> The certification is by the Lean FRO and the Mathlib Initiative. The statement checked is Mathlib&rsquo;s <code>RiemannHypothesis</code>.</li>
+<li><strong>The proof&rsquo;s explanation is open.</strong> A human-readable account of why it works is still to be written.</li>
+<li><strong>The typing is this record&rsquo;s own.</strong> Returned zero, &theta;, the horizon F and &empty; are defined in the paper and its sources. They sit outside the external theorem&rsquo;s statement.</li>
+<li><strong>The adapter entry is open.</strong> The external theorem enters a certificate once it is imported as a premise.</li>
 <li><strong>Some archive captures are open.</strong> Software Heritage has completed a snapshot of the verification commit. Wayback captures remain open after a sign-in requirement.</li>
 </ul></section>
 
