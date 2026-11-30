@@ -346,3 +346,12 @@ html body.home-page .page-title h1 { max-width:22ch !important; }
 .r60 .roster-table tbody tr:target{background:color-mix(in srgb,var(--sec) 24%,transparent);}
 .r60 .roster-top .home-entry-links a::before{content:"";display:inline-block;width:.62em;height:.62em;margin-right:.45em;vertical-align:-.04em;background:var(--chip,var(--line));border:1px solid color-mix(in srgb,var(--chip,var(--line)) 60%,var(--ink));}
 .r60 .roster-top .home-entry-links a[href="#gravity-fields"]{--chip:var(--sw-gold);}.r60 .roster-top .home-entry-links a[href="#quantum-gauge"]{--chip:var(--sw-lilac);}.r60 .roster-top .home-entry-links a[href="#classical-horizons"]{--chip:var(--sw-blue);}.r60 .roster-top .home-entry-links a[href="#structures"]{--chip:var(--sw-sage);}.r60 .roster-top .home-entry-links a[href="#kept-apart"]{--chip:var(--sw-rose);}
+
+/* R63 · Home laboratory block: inner padding, date/title spacing, tighter top */
+.r60 .home-latest-build { padding: clamp(1.8rem, 3.6vw, 2.8rem) clamp(1.2rem, 3.4vw, 2.8rem) clamp(1.6rem, 3vw, 2.4rem); }
+.r60 .home-latest-build .eyebrow { margin: 0 0 .55rem; }
+.r60 .home-latest-build .publication-stamp { display: block; margin: 0 0 .3rem; font: .74rem/1.4 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .04em; }
+.r60 .home-latest-build-copy { margin-top: 1.4rem; gap: 1rem clamp(1.4rem, 3.4vw, 2.6rem); }
+.r60 .home-latest-build-links { padding-left: .2rem; }
+.r60 .home-latest-build-others { margin-top: 1.2rem; }
+@media (max-width:48rem) { .r60 .home-latest-build { padding: 1.7rem 1.1rem 1.5rem; } }
