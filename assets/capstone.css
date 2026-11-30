@@ -277,3 +277,8 @@ html body.home-page .page-title h1 { max-width:22ch !important; }
 .r60 .orient-key .k-s dt::before { background:#8a5f12; }
 .r60 .orient-key .k-w dt::before { background:var(--ink); }
 .r60 .orient-key .k-z dt::before { background:var(--green); width:.12rem; height:.7rem; margin-right:.5rem; }
+
+/* r60 orient: return stages */
+.r60 .return-stages { margin:1rem 0 1.2rem; padding-left:1.4rem; display:grid; gap:.55rem; }
+.r60 .return-stages li { line-height:1.6; padding-left:.2rem; }
+.r60 .return-stages li::marker { font:750 .8rem ui-monospace,Consolas,monospace; color:var(--red); }
