@@ -66,7 +66,7 @@ HOMEPAGE_RESULT_SCOPE_MARKERS = (
  "Coppalini Architecture | The Theory of Everything and its Lean proof chain",
  "The Theory of Everything, and the proof beside it.",
  "Closed and Complete hold. Derived is false",
- "are not obtained from the root",
+ "stay where they were built, cited at their sources",
  'id="formal-lineage"',
  'data-source="/assets/lineage-1028/lineage-data.json"',
  'id="lineage-dialog"',
@@ -88,9 +88,9 @@ HOMEPAGE_RESULT_SCOPE_MARKERS = (
  'href="/library"',
  "<strong>72</strong><span>Lean sources</span>",
  "<strong>20</strong><span>typed claims</span>",
- "<strong>89 + 9</strong><span>reader checks, no failures</span>",
+ "<strong>89 + 9</strong><span>reader checks, all passing</span>",
  'href="/research/closure-status-v0.1.md">Read the current closure status</a>',
- "it is not an entry of the register above",
+ "is its own record with its own edition, beside the register above",
 )
 CAPSTONE_DIR = "papers/theory-of-everything/v10"
 CAPSTONE_PDF_SHA256 = "60c40fba61371a781c778849fc58901805cc8148dfcf80520a3e55d2ebe99033"
