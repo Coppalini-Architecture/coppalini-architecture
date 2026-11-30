@@ -20,12 +20,12 @@ DATE = "2026-11-30"
 TITLE = "Back of the card: where the recognizable theories fit and how"
 DESC = ("Where the familiar theories fit in this record: Einstein, Maxwell, Riemann, Hodge, Noether, Dirac, "
         "Yang–Mills, Bell, Boltzmann, Shannon and others, each with its familiar sentence, how it fits, "
-        "its original equation and the equation as it appears here.")
+        "its standard form and the condition and constraint that carry it here.")
 
 LEAD = ("Each row sets one familiar theory beside this record. The sentence column gives the idea in plain words. "
         "The fit column states the actual relation: a shared construction, an exact representation, a specified "
-        "adapter, or a native theory retained with its conditions. The last two columns show the original equation "
-        "in standard modern notation and the equation as it appears here. Riemann and Dirac each have two rows, "
+        "adapter, or a native theory retained with its conditions. The last two columns show the standard form "
+        "in modern notation, which is left as it is, and the same content stated here as a condition and constraint. Riemann and Dirac each have two rows, "
         "because each name covers two separate pieces of work.")
 
 # (id, reference, sentence, fit, original, here)
@@ -240,15 +240,15 @@ def build():
                 f'<tr id="{rid}"><th scope="row" data-label="Reference">{R(ref)}</th>'
                 f'<td data-label="Recognizable sentence">{R(sent)}</td>'
                 f'<td data-label="Fit">{R(fit)}</td>'
-                f'<td class="roster-eq" data-label="Original equation">{R(orig)}</td>'
-                f'<td class="roster-eq" data-label="Equation here">{R(here)}</td></tr>')
+                f'<td class="roster-eq" data-label="Standard form">{R(orig)}</td>'
+                f'<td class="roster-eq" data-label="Condition and constraint here">{R(here)}</td></tr>')
         n = f'<p class="roster-note">{R(note)}</p>' if note else ""
         sec_html.append(
             f'<section class="r59-section roster-section" id="{sid}" aria-labelledby="{sid}-title">'
             f'<h2 id="{sid}-title">{html.escape(head, quote=False)}</h2>'
             f'<div class="roster-scroll"><table class="roster-table"><thead><tr><th scope="col">Reference</th>'
-            f'<th scope="col">Recognizable sentence</th><th scope="col">Fit</th><th scope="col">Original equation</th>'
-            f'<th scope="col">Equation here</th></tr></thead><tbody>{"".join(trs)}</tbody></table></div>{n}</section>')
+            f'<th scope="col">Recognizable sentence</th><th scope="col">Fit</th><th scope="col">Standard form</th>'
+            f'<th scope="col">Condition and constraint here</th></tr></thead><tbody>{"".join(trs)}</tbody></table></div>{n}</section>')
 
     kept = "".join(f"<li>{R(k)}</li>" for k in KEPT_APART)
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "Back of the card", "url": "https://eulershiddenl.ink/roster/",
