@@ -327,3 +327,11 @@ html body.home-page .page-title h1 { max-width:22ch !important; }
   .r60 .roster-table tbody th { font-size:1rem; }
   .r60 .roster-table td::before { content:attr(data-label); display:block; font:750 .62rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--r59-muted); }
 }
+
+/* R63 Roster teaser on the landing: nine linked cards ahead of Step 0 */
+.r60 .roster-tease .home-entry-lead{max-width:46rem;margin:1.1rem 0 0;font:1.18rem/1.62 ui-serif,Georgia,Cambria,"Times New Roman",serif;}
+.r60 .roster-tease .roster-tease-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+.r60 .roster-tease .cap-door-text{display:block;font-size:.9rem;line-height:1.55;color:var(--r59-muted,#4a5560);}
+.r60 .roster-tease .home-entry-links{display:flex;margin-top:1.1rem;font-weight:700;font-size:.84rem;}
+@media(max-width:56rem){.r60 .roster-tease .roster-tease-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:36rem){.r60 .roster-tease .roster-tease-grid{grid-template-columns:1fr;}}
