@@ -120,9 +120,10 @@
 .r60 .orient-extract .cap-table td,.r60 .orient-extract .cap-table th{vertical-align:top;}
 .r60 .orient-extract .cap-table td:first-child{white-space:nowrap;}
 @media(max-width:39rem){.r60 .orient-extract .cap-table{min-width:34rem;}.r60 .orient-extract .cap-table td:first-child{white-space:normal;}}
-/* R61 · Landing: equilibrium band and unlabeled metric ruler */
+/* R61 · Landing: equilibrium band and unlabeled metric ruler.
+   R63: band = visible spectrum, 330-780 nm, centred on 555 nm (peak of the eye's response); UV left, IR right, mirror at the centre tick. */
 .eq-band{width:100%;background:var(--surface,#fffdf8);border-bottom:1px solid var(--ink,#17212b);}
-.eq-gradient{height:clamp(2.6rem,6.5vw,4.4rem);background:linear-gradient(90deg,#a7c8e2 0%,#c4d9ea 20%,#e6eef5 38%,#fbfcfd 47%,#ffffff 50%,#fdfbfa 53%,#f5e6e3 62%,#e8bdb8 80%,#d9908f 100%);}
+.eq-gradient{height:clamp(2.6rem,6.5vw,4.4rem);background:linear-gradient(90deg,#41355d 0.0%,#52356c 3.3%,#63347a 6.7%,#743389 10.0%,#8e31a9 13.3%,#972fd3 16.7%,#842dfd 20.0%,#4a2dfd 23.3%,#2e67fd 26.7%,#2ea5fd 30.0%,#2edcfd 33.3%,#2efed2 36.7%,#2efe2c 40.0%,#6bfe2c 43.3%,#98fe2c 46.7%,#c0fe2c 50.0%,#e6fe2c 53.3%,#fff12c 56.7%,#ffc92c 60.0%,#ff9e2c 63.3%,#ff6e2c 66.7%,#ff2d2c 70.0%,#ff2d2c 73.3%,#ff2d2c 76.7%,#ff2d2c 80.0%,#f72d2d 83.3%,#e22e2e 86.7%,#cc2f2f 90.0%,#b63030 93.3%,#a03131 96.7%,#8a3232 100.0%);}
 .eq-ruler{height:14px;--tick:var(--ink,#17212b);background:
   linear-gradient(var(--tick),var(--tick)) 0 100%/1px 14px no-repeat,
   linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 40px) 100%/80px 14px repeat-x,
