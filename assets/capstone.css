@@ -126,9 +126,9 @@
    Bottom half: luminous response V(lambda), cube-root lightness in one ink, near-symmetric about the centre tick. */
 .eq-band{width:100%;background:var(--surface,#fffdf8);border-bottom:1px solid var(--ink,#17212b);}
 .eq-gradient{height:clamp(2.6rem,6.5vw,4.4rem);background:linear-gradient(90deg,#cdfe2c 0.00%,#e0fe2c 1.67%,#f3fe2c 3.33%,#fff82c 5.00%,#ffe42c 6.67%,#ffd02c 8.33%,#ffbb2c 10.00%,#ffa52c 11.67%,#ff8f2c 13.33%,#ff762c 15.00%,#ff5c2c 16.67%,#ff3d2c 18.33%,#ff2d2c 20.00%,#ff2d2c 21.67%,#ff2d2c 23.33%,#ff2d2c 25.00%,#ff2d2c 26.67%,#ff2d2c 28.33%,#ff2d2c 30.00%,#fd2d2c 31.67%,#fa2d2d 33.33%,#f62e2d 35.00%,#f22e2d 36.67%,#ee2e2d 38.33%,#ea2e2d 40.00%,#e62e2d 41.67%,#e32e2e 43.33%,#d32f2e 45.00%,#d02f48 46.67%,#cc2f61 48.33%,#c92f7b 50.00%,#c53094 51.67%,#c230ae 53.33%,#c730cf 55.00%,#ca2fd1 56.67%,#cd2fd4 58.33%,#d02fd6 60.00%,#c82fde 61.67%,#bd2ee5 63.33%,#b02eec 65.00%,#9f2ef4 66.67%,#8c2dfb 68.33%,#732dfd 70.00%,#552dfd 71.67%,#2e2dfd 73.33%,#2e5bfd 75.00%,#2e7dfd 76.67%,#2e9cfd 78.33%,#2eb8fd 80.00%,#2ed3fd 81.67%,#2eedfd 83.33%,#2efee8 85.00%,#2efea4 86.67%,#2efe54 88.33%,#47fe2c 90.00%,#62fe2c 91.67%,#7afe2c 93.33%,#91fe2c 95.00%,#a6fe2c 96.67%,#bafe2c 98.33%,#cdfe2c 100.00%) 0 0/100% 50% no-repeat,linear-gradient(90deg,#17212b 0.0%,#17212b 1.1%,#17212b 2.2%,#17212b 3.3%,#17212b 4.4%,#17212b 5.6%,#17212b 6.7%,#17212b 7.8%,#17212b 8.9%,#1f2832 10.0%,#212a34 11.1%,#222c35 12.2%,#262f38 13.3%,#28313a 14.4%,#2c353e 15.6%,#2f3841 16.7%,#373f47 17.8%,#3c444b 18.9%,#454c53 20.0%,#4b5259 21.1%,#525960 22.2%,#585f65 23.3%,#5f656a 24.4%,#646a6f 25.6%,#6b7175 26.7%,#71767a 27.8%,#787d81 28.9%,#7e8386 30.0%,#878b8e 31.1%,#8e9294 32.2%,#979b9c 33.3%,#9fa2a3 34.4%,#abadad 35.6%,#b5b7b6 36.7%,#c2c3c2 37.8%,#cececc 38.9%,#dadad7 40.0%,#e4e3e0 41.1%,#ebeae6 42.2%,#f2f0ec 43.3%,#f6f4f0 44.4%,#f9f8f3 45.6%,#fbf9f4 46.7%,#fdfbf6 47.8%,#fdfbf6 48.9%,#fdfbf6 50.0%,#fbf9f4 51.1%,#f9f7f3 52.2%,#f6f4f0 53.3%,#f3f1ed 54.4%,#eeede9 55.6%,#e9e8e4 56.7%,#e3e2df 57.8%,#dcdcd9 58.9%,#d5d5d3 60.0%,#cececc 61.1%,#c6c7c6 62.2%,#bebfbe 63.3%,#b5b7b6 64.4%,#abadad 65.6%,#a2a5a6 66.7%,#989b9d 67.8%,#8f9295 68.9%,#84888b 70.0%,#7c8084 71.1%,#72777b 72.2%,#6a6f74 73.3%,#60666b 74.4%,#5a6066 75.6%,#52595f 76.7%,#4d545a 77.8%,#454d54 78.9%,#414950 80.0%,#3c444b 81.1%,#394149 82.2%,#343d45 83.3%,#323a43 84.4%,#2e3740 85.6%,#2c353e 86.7%,#29333b 87.8%,#28313a 88.9%,#252f38 90.0%,#242d37 91.1%,#222c35 92.2%,#17212b 93.3%,#17212b 94.4%,#17212b 95.6%,#17212b 96.7%,#17212b 97.8%,#17212b 98.9%,#17212b 100.0%) 0 100%/100% 50% no-repeat;}
-/* The landing returns to its compact green header field. Shared reader pages
-   retain their own spectrum-and-ruler rendering above. */
-.home-page .eq-gradient{background:linear-gradient(90deg,#39796d 0%,#2f7569 48%,#153f3b 100%);}
+/* The landing restores its historical rail. Shared reader pages retain their
+   spectrum-and-ruler rendering above. */
+.home-page .eq-gradient{height:clamp(2.8rem,4.5vw,3.5rem);background:linear-gradient(90deg,rgba(190,166,98,.32),rgba(111,151,126,.3),rgba(101,145,158,.29),rgba(101,124,157,.3),rgba(137,116,155,.29),rgba(177,119,128,.28),rgba(194,157,114,.27));}
 .eq-ruler{height:14px;--tick:var(--ink,#17212b);background:
   linear-gradient(var(--tick),var(--tick)) 0 100%/1px 14px no-repeat,
   linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 40px) 100%/80px 14px repeat-x,
@@ -139,6 +139,17 @@
   linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 40px) 100%/80px 12px repeat-x,
   linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 20px) 100%/40px 8px repeat-x,
   linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 4px) 100%/8px 4px repeat-x;}}
+/* Landing only: retain the new ruler as a fine measurement strip rather than
+   a second visual band. */
+.home-page .eq-ruler{height:7px;--tick:color-mix(in srgb,var(--ink,#17212b) 72%,transparent);background:
+  linear-gradient(var(--tick),var(--tick)) 0 100%/1px 7px no-repeat,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 40px) 100%/80px 7px repeat-x,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 20px) 100%/40px 5px repeat-x,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 4px) 100%/8px 3px repeat-x;opacity:.55;}
+@media(max-width:39rem){.home-page .eq-ruler{height:6px;background:
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 40px) 100%/80px 6px repeat-x,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 20px) 100%/40px 4px repeat-x,
+  linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 4px) 100%/8px 2px repeat-x;}}
 
 /* R62 · Orient: map of the record (any order; essay at the centre) */
 .r60 .orient-atlas { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin:1.4rem 0 0; background:var(--r59-rule); border:1px solid var(--r59-rule); }
