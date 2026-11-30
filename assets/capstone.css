@@ -259,3 +259,21 @@ html body.home-page .page-title h1 { max-width:22ch !important; }
   .r60 .chain-body dl { grid-template-columns:1fr; gap:.15rem; }
   .r60 .chain-body dd { margin-bottom:.5rem; }
 }
+
+/* r60 orient figure: year-zero line, clockwise compass, bearing colours */
+.r60 .orient-svg { --bn:var(--blue); --be:var(--violet); --bs:#8a5f12; --bw:var(--ink); --bz:var(--green); }
+.r60 .orient-svg .zero { stroke:var(--bz); stroke-width:2; }
+.r60 .orient-svg text.g { fill:var(--bz); font-weight:750; letter-spacing:.09em; }
+.r60 .orient-svg .star { stroke-width:.6; fill-opacity:.9; }
+.r60 .orient-svg .star.n { fill:var(--bn); stroke:var(--bn); } .r60 .orient-svg .star.e { fill:var(--be); stroke:var(--be); }
+.r60 .orient-svg .star.s { fill:var(--bs); stroke:var(--bs); } .r60 .orient-svg .star.w { fill:var(--bw); stroke:var(--bw); }
+.r60 .orient-svg text.b.n { fill:var(--bn); } .r60 .orient-svg text.b.e { fill:var(--be); }
+.r60 .orient-svg text.b.s { fill:var(--bs); } .r60 .orient-svg text.b.w { fill:var(--bw); }
+.r60 .orient-svg .turn { fill:none; stroke:var(--r59-muted); stroke-width:1.7; stroke-linecap:round; marker-end:url(#rs-ah); }
+.r60 .orient-svg #rs-ah path { fill:var(--r59-muted); }
+.r60 .orient-key [class^="k-"] dt::before { content:""; display:inline-block; width:.58rem; height:.58rem; margin-right:.4rem; vertical-align:-.05rem; }
+.r60 .orient-key .k-n dt::before { background:var(--blue); }
+.r60 .orient-key .k-e dt::before { background:var(--violet); }
+.r60 .orient-key .k-s dt::before { background:#8a5f12; }
+.r60 .orient-key .k-w dt::before { background:var(--ink); }
+.r60 .orient-key .k-z dt::before { background:var(--green); width:.12rem; height:.7rem; margin-right:.5rem; }
