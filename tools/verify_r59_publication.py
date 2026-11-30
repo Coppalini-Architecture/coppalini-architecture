@@ -64,7 +64,7 @@ CIVIC_NOTICE_MARKERS = (
 # structures and the archive visible around it.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
  "Coppalini Architecture | Zero-trust formal bookkeeping, audits, results",
- "The Theory of Everything &middot; paper v10 &middot; Lean 4 proof chain",
+ "Zero-trust formal bookkeeping, audits, results &middot; paper v10 &middot; Lean 4 proof chain",
  "Closed and Complete hold. Derived is refused",
  "stay where they were built, cited at their sources",
  'id="formal-lineage"',
