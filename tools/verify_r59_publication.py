@@ -71,12 +71,12 @@ HOMEPAGE_RESULT_SCOPE_MARKERS = (
  'data-source="/assets/lineage-1028/lineage-data.json"',
  'id="lineage-dialog"',
  'id="gauge-matter"',
- 'href="/models/view/clear-onyx-gauge-laboratory-v0.5.7"',
+ 'href="/models/view/clear-onyx-gauge-laboratory-v0.5.8"',
  'id="tools"',
  'href="/downloads/llm-diaper-1.2.0.zip"',
  'href="/downloads/mirror-audit-v1.0.0.zip"',
  'href="/downloads/moneyroot-v0.3-lean.zip"',
- 'href="/downloads/clear-onyx-gauge-laboratory-v0.5.7-source.zip"',
+ 'href="/downloads/clear-onyx-gauge-laboratory-v0.5.8-source.zip"',
  "Read the claim, follow it to the register, the readers and the Lean chain",
  'href="/papers/theory-of-everything/v10/the_theory_of_everything_v10.pdf"',
  "Supersedes v9, doi:10.5281/zenodo.24637232",
@@ -761,7 +761,7 @@ def verify():
     if "Computational Gauge Invariance — Coppalini Architecture</title>" in home:
         errors.append("old home title retained")
     if "<iframe" in home: errors.append("homepage should not auto-start a heavy field engine: the lab landing is injected by assets/home-lab-landing.js when it nears the viewport")
-    for marker in ('id="lab-landing"', 'data-lab-src="/models/view/clear-onyx-gauge-laboratory-v0.5.7?embed=1"', 'class="home-lab-cta" href="/models/view/clear-onyx-gauge-laboratory-v0.5.7"', 'src="/assets/home-lab-landing.js"'):
+    for marker in ('id="lab-landing"', 'data-lab-src="/models/view/clear-onyx-gauge-laboratory-v0.5.8?embed=1"', 'class="home-lab-cta" href="/models/view/clear-onyx-gauge-laboratory-v0.5.8"', 'src="/assets/home-lab-landing.js"'):
         if marker not in home: errors.append("homepage missing lab landing marker: " + marker)
     landing_js = (ROOT/"assets/home-lab-landing.js").read_text(encoding="utf-8")
     for marker in ("IntersectionObserver", "prefers-reduced-motion"):
@@ -776,43 +776,43 @@ def verify():
         architecture = (ROOT/architecture_file).read_text(encoding="utf-8")
         for marker in (
             'class="architecture-lab-landing"',
-            'clear-onyx-gauge-laboratory-v0.5.7?embed=1',
+            'clear-onyx-gauge-laboratory-v0.5.8?embed=1',
             "One 2D signal aperture. Many declared physical models.",
             "The Signal Frame names exactly what every visible quantity means for the selected model.",
         ):
             if marker not in architecture:
                 errors.append(architecture_file + ": missing lab-first marker: " + marker)
-    lab = (ROOT/"models/view/clear-onyx-gauge-laboratory-v0.5.7.html").read_text(encoding="utf-8")
+    lab = (ROOT/"models/view/clear-onyx-gauge-laboratory-v0.5.8.html").read_text(encoding="utf-8")
     for marker in ("body.lab-embed", "location.search).has('embed')", "requestAnimationFrame(frame)", "ONE VISUAL LANGUAGE · MANY EQUATIONS", "signal-carrier", "rgb-basis", "modeEquationResidual", "exact harmonic step"):
         if marker not in lab:
             errors.append("Gauge & Matter Laboratory missing embed or autostart marker: " + marker)
-    source_zip = ROOT / "downloads/clear-onyx-gauge-laboratory-v0.5.7-source.zip"
+    source_zip = ROOT / "downloads/clear-onyx-gauge-laboratory-v0.5.8-source.zip"
     if not source_zip.is_file():
-        errors.append("Gauge & Matter v0.5.7 source package missing")
+        errors.append("Gauge & Matter v0.5.8 source package missing")
     else:
         try:
             with zipfile.ZipFile(source_zip) as package:
                 required = {
-                    "clear-onyx-gauge-laboratory-v0.5.7/clear-onyx-gauge-laboratory-v0.5.7.html",
-                    "clear-onyx-gauge-laboratory-v0.5.7/source-manifest.json",
-                    "clear-onyx-gauge-laboratory-v0.5.7/AUDIT.md",
-                    "clear-onyx-gauge-laboratory-v0.5.7/tests/check-water-normal-mode.cjs",
+                    "clear-onyx-gauge-laboratory-v0.5.8/clear-onyx-gauge-laboratory-v0.5.8.html",
+                    "clear-onyx-gauge-laboratory-v0.5.8/source-manifest.json",
+                    "clear-onyx-gauge-laboratory-v0.5.8/AUDIT.md",
+                    "clear-onyx-gauge-laboratory-v0.5.8/tests/check-water-normal-mode.cjs",
                 }
                 if not required <= set(package.namelist()):
-                    errors.append("Gauge & Matter v0.5.7 source package membership mismatch")
+                    errors.append("Gauge & Matter v0.5.8 source package membership mismatch")
                 else:
-                    prefix = "clear-onyx-gauge-laboratory-v0.5.7/"
-                    bundled = package.read(prefix + "clear-onyx-gauge-laboratory-v0.5.7.html")
-                    if hashlib.sha256(bundled).hexdigest() != sha256(ROOT / "models/view/clear-onyx-gauge-laboratory-v0.5.7.html"):
-                        errors.append("Gauge & Matter v0.5.7 source package entry differs from live laboratory")
+                    prefix = "clear-onyx-gauge-laboratory-v0.5.8/"
+                    bundled = package.read(prefix + "clear-onyx-gauge-laboratory-v0.5.8.html")
+                    if hashlib.sha256(bundled).hexdigest() != sha256(ROOT / "models/view/clear-onyx-gauge-laboratory-v0.5.8.html"):
+                        errors.append("Gauge & Matter v0.5.8 source package entry differs from live laboratory")
                     manifest = json.loads(package.read(prefix + "source-manifest.json"))
                     if not any(entry.get("path") == "tests/check-water-normal-mode.cjs" for entry in manifest.get("files", [])):
-                        errors.append("Gauge & Matter v0.5.7 source manifest omits water normal-mode test")
+                        errors.append("Gauge & Matter v0.5.8 source manifest omits water normal-mode test")
                     audit = package.read(prefix + "AUDIT.md").decode("utf-8")
                     if "Water normal-mode receipt" not in audit:
-                        errors.append("Gauge & Matter v0.5.7 source package omits water normal-mode receipt")
+                        errors.append("Gauge & Matter v0.5.8 source package omits water normal-mode receipt")
         except zipfile.BadZipFile:
-            errors.append("Gauge & Matter v0.5.7 source package is not a readable ZIP")
+            errors.append("Gauge & Matter v0.5.8 source package is not a readable ZIP")
     about = (ROOT/"about.html").read_text(encoding="utf-8")
     for marker in (
         "Field investigations, read from their records.",

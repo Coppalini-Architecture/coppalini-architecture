@@ -1,9 +1,9 @@
 # Canonical response headers preserve pinned artifact bytes while giving crawlers
 # one stable public address for each current interactive reader.
-/models/view/clear-onyx-gauge-laboratory-v0.5.7
-  Link: <https://eulershiddenl.ink/models/view/clear-onyx-gauge-laboratory-v0.5.7>; rel="canonical"
-/models/view/clear-onyx-gauge-laboratory-v0.5.7.html
-  Link: <https://eulershiddenl.ink/models/view/clear-onyx-gauge-laboratory-v0.5.7>; rel="canonical"
+/models/view/clear-onyx-gauge-laboratory-v0.5.8
+  Link: <https://eulershiddenl.ink/models/view/clear-onyx-gauge-laboratory-v0.5.8>; rel="canonical"
+/models/view/clear-onyx-gauge-laboratory-v0.5.8.html
+  Link: <https://eulershiddenl.ink/models/view/clear-onyx-gauge-laboratory-v0.5.8>; rel="canonical"
 /models/view/moonlight-phase-reader-v0.8.4.html
   Link: <https://eulershiddenl.ink/models/view/moonlight-phase-reader-v0.8.4.html>; rel="canonical"
   X-Robots-Tag: noindex, follow
@@ -27,8 +27,8 @@
   Link: <https://eulershiddenl.ink/papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader.html>; rel="canonical"
   X-Robots-Tag: noindex, follow
 
-# Retained 0.5.5 and 0.5.6 artifact bytes remain fetchable for provenance but
-# must not compete with the active 0.5.7 reader in search results.
+# Retained 0.5.5, 0.5.6 and 0.5.7 artifact bytes remain fetchable for provenance but
+# must not compete with the active 0.5.8 reader in search results.
 /models/view/clear-onyx-gauge-laboratory-v0.5.5
   X-Robots-Tag: noindex, follow
 /models/view/clear-onyx-gauge-laboratory-v0.5.5.html
@@ -36,6 +36,10 @@
 /models/view/clear-onyx-gauge-laboratory-v0.5.6
   X-Robots-Tag: noindex, follow
 /models/view/clear-onyx-gauge-laboratory-v0.5.6.html
+  X-Robots-Tag: noindex, follow
+/models/view/clear-onyx-gauge-laboratory-v0.5.7
+  X-Robots-Tag: noindex, follow
+/models/view/clear-onyx-gauge-laboratory-v0.5.7.html
   X-Robots-Tag: noindex, follow
 
 # Superseded raw records remain fetchable and hash-checkable, but current
