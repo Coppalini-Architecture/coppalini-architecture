@@ -1,6 +1,6 @@
 /* Add after the shared site tokens and .shell rule. */
 :root {
-  --mirror-spectrum: linear-gradient(90deg, #39796d 0%, #2f7569 48%, #153f3b 100%);
+  --mirror-spectrum: linear-gradient(90deg, rgba(190,166,98,.32), rgba(111,151,126,.3), rgba(101,145,158,.29), rgba(101,124,157,.3), rgba(137,116,155,.29), rgba(177,119,128,.28), rgba(194,157,114,.27));
 }
 
 /* R49 integration: the preceding edition keeps its main-width container.
