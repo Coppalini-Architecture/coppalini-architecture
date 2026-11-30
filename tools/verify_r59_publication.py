@@ -63,7 +63,7 @@ CIVIC_NOTICE_MARKERS = (
 # the register verdict at the paper's own weight, and keep the supporting
 # structures and the archive visible around it.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
- "Coppalini Architecture | The Theory of Everything and its Lean proof chain",
+ "Coppalini Architecture | Zero-trust formal bookkeeping, audits, results",
  "The Theory of Everything &middot; paper v10 &middot; Lean 4 proof chain",
  "Closed and Complete hold. Derived is refused",
  "stay where they were built, cited at their sources",

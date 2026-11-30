@@ -17,6 +17,12 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "roster" / "index.html"
 DATE = "2026-11-30"
 
+# The laboratory link follows the active release in the topology register, so a new
+# release only needs the register updated; --check then flags a stale roster page.
+_topo = json.loads((ROOT / "research" / "site-topology-v0.1.json").read_text(encoding="utf-8"))
+_recs = next(v for v in _topo.values() if isinstance(v, list) and v and isinstance(v[0], dict) and "route" in v[0])
+LAB = next(r["route"] for r in _recs if r["id"] == "gauge-matter-lab")
+
 TITLE = "Back of the card: where the recognizable theories fit and how"
 DESC = ("Where the familiar theories fit in this record: Einstein, Maxwell, Riemann, Hodge, Noether, Dirac, "
         "Yang–Mills, Bell, Boltzmann, Shannon and others, each with its familiar sentence, how it fits, "
@@ -32,7 +38,7 @@ LEAD = ("Each row sets one familiar theory beside this record. The sentence colu
 S1 = ("gravity-fields", "1. Gravity, electromagnetism, geometry, and motion", [
  ("einstein", "Einstein — general relativity",
   "Gravity relates the curvature of spacetime to the energy and momentum carried through it.",
-  "The coframe’s symmetric contraction supplies the metric used in the Einstein–Hilbert action. The Suture construction reduces locally to Einstein–Maxwell on its regular branch.",
+  "The coframe’s symmetric contraction supplies the metric used in the Einstein–Hilbert action. The [[Suture construction|/papers/suture-field/05_suture_field.pdf]] reduces locally to [[Einstein–Maxwell|/proofs/smooth-completion/]] on its regular branch.",
   r"$\mathrm{Ein}_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{8\pi G_N}{c^4}T_{\mu\nu}$",
   r"$g=\Pi^{T}\widehat\eta\Pi$, with $\widehat\eta=G_{\rm root}\oplus I_2\oplus I_2\oplus I_2$"),
  ("maxwell", "Maxwell — electromagnetism",
@@ -62,7 +68,7 @@ S1 = ("gravity-fields", "1. Gravity, electromagnetism, geometry, and motion", [
   r"$S^TH+HS=0$, $J=z'^THSz$, $\frac{dJ}{ds}=0$ on $z''=z$"),
  ("dirac-adm", "Dirac · Arnowitt–Deser–Misner — constrained dynamics",
   "Different ways of advancing a spacetime slice must obey one consistent constraint algebra.",
-  "Gravity and electromagnetism share one canonical state and bracket. The classical $C^\\infty$ construction closes on $\\mathbb T^3$; the Lean theorem retains its seven explicit premises.",
+  "Gravity and electromagnetism share one canonical state and bracket. The classical $C^\\infty$ construction closes on $\\mathbb T^3$; the [[Lean theorem|/proofs/minimum-mechanics/]] retains its seven explicit premises.",
   r"Pure gravity: $\{H[N],H[M]\}=D[w]$",
   r"$\{H[N],H[M]\}=D[w]-G_{\rm EM}[w^iA_i]$, where $w^i=\gamma^{ij}(N\partial_jM-M\partial_jN)$"),
 ])
@@ -73,17 +79,17 @@ S1_NOTE = ("For these field rows, regular branch has a specific meaning: $\\oper
 S2 = ("quantum-gauge", "2. Quantum states, matter, and gauge fields", [
  ("dirac-spinor", "Dirac — relativistic spinors",
   "Relativistic quantum motion carries spin through matrices whose multiplication retains the spacetime metric.",
-  "The laboratory implements a declared 2+1-dimensional Dirac carrier with exact spectral evolution, positive and negative energy branches, and norm checks.",
+  "The [[laboratory|@LAB@?carrier=dirac]] implements a declared 2+1-dimensional Dirac carrier with exact spectral evolution, positive and negative energy branches, and norm checks.",
   r"$(i\gamma^\mu D_\mu-m)\psi=0,\ \{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}I$, in natural units",
   r"$H_D(k)=k_x\sigma_x+k_y\sigma_y+m\sigma_z$, $H_D^2=(k_x^2+k_y^2+m^2)I$"),
  ("yang-mills", "Yang–Mills — non-Abelian gauge theory",
   "A gauge connection compares internal states across space, and its curvature records the dependence on the path.",
-  "Finite SU(3) link transport realizes local gauge covariance and invariant loop traces. Continuum interacting dynamics and the spectral-gap obligation retain their stated scope.",
+  "Finite [[SU(3) link transport|@LAB@?carrier=su3]] realizes local gauge covariance and invariant loop traces. Continuum interacting dynamics and the spectral-gap obligation retain their stated scope.",
   r"$F_A=dA+A\wedge A,\ D_A\star F_A=0$, in an anti-Hermitian convention",
   r"$U_{xy}\mapsto G_xU_{xy}G_y^\dagger$; $\operatorname{tr}\prod_{\ell}U_{xy}$ is unchanged around a closed loop"),
  ("higgs", "Brout–Englert–Higgs — electroweak mass",
   "The Higgs vacuum gives the weak bosons mass while retaining a massless photon direction.",
-  "The neutral mass matrix has an exactly checked rank-one form. Couplings and vacuum scale retain their supplied physical values.",
+  "The neutral mass matrix has an [[exactly checked|@LAB@?carrier=higgs]] rank-one form. Couplings and vacuum scale retain their supplied physical values.",
   r"$m_W=g_2v/2,\ m_Z=v\sqrt{g_2^2+g_Y^2}/2$",
   r"$M_{\rm neutral}=\tfrac{v^2}{4}uu^T$, $u=(g_2,-g_Y)^T$; $\det M_{\rm neutral}=0$"),
  ("schrodinger", "Schrödinger — quantum evolution",
@@ -103,7 +109,7 @@ S2 = ("quantum-gauge", "2. Quantum states, matter, and gauge fields", [
   r"$\mathcal B=\sqrt2(H\otimes H+S\otimes S)$, with $\langle\Phi^+\rvert\mathcal B\lvert\Phi^+\rangle=2\sqrt2$"),
  ("quantum-geometry", "Ashtekar–Lewandowski · Rovelli and collaborators — quantum geometry",
   "Quantum geometry carries connections and fluxes through states whose physical meaning must survive constraints and refinement.",
-  "Contact Recognition specifies compatibility, the physical quotient, and a positive spin-two readout. The continuum interface retains its premises and its fixed-packet overlap obligation.",
+  "[[Contact Recognition|/papers/contact_recognition_continuum.pdf]] specifies compatibility, the physical quotient, and a positive spin-two readout. The [[continuum interface|/papers/continuum-closure-covariant-lqg-v1.1.pdf]] retains its premises and its fixed-packet overlap obligation.",
   r"Native construction: connection holonomies $h_e=\mathcal P\exp\int_eA$, with a physical quotient formed under the rigging-map hypotheses",
   r"$F_{\rm comp}=0$ together with $W_2[P_{\rm phys}]=Z_h^{-1}\Pi^{(2)}$, $Z_h^{-1}>0$"),
 ])
@@ -113,7 +119,7 @@ S2_NOTE = ("The Bell row connects the recognizable theorem to the actual $H,S$ m
 S3 = ("classical-horizons", "3. Classical motion, entropy, information, and horizons", [
  ("newton-euler", "Newton · Euler — gravitation and the three-body orbit",
   "Force changes momentum; mutual gravitation gives a worked system of moving bodies.",
-  "On the hyperbolic plane of the specified Euler-orbit linearization, sampled Newtonian evolution is conjugate to $Q^2$, and its reversor becomes the root mirror.",
+  "On the hyperbolic plane of the specified [[Euler-orbit linearization|/papers/the-3-body-mirror.pdf]], sampled Newtonian evolution is conjugate to $Q^2$, and its reversor becomes the root mirror.",
   r"$\mathbf F=d\mathbf p/dt$",
   r"$e^{A_h\sigma_*}C=CQ^2$, $R_hC=CH$, with $\sigma_*=2\log\Phi/\nu$"),
  ("navier-stokes", "Navier–Stokes — fluid motion",
@@ -123,12 +129,12 @@ S3 = ("classical-horizons", "3. Classical motion, entropy, information, and hori
   r"$\Delta_{\rm NS}=0$; $\Lambda_{\rm NS}(q)=\log(q_*/q)$, so $\Lambda_{\rm NS}(\Phi^{-2}q)=\Lambda_{\rm NS}(q)+2\log\Phi$"),
  ("boltzmann", "Boltzmann — statistical entropy",
   "Entropy reads the multiplicity of microscopic states compatible with one macroscopic condition.",
-  "A declared coarse read fixes the compatible fiber; the supplied physical measure counts it. Finite refinement identities retain the relation between coarse and finer counts.",
+  "A declared [[coarse read|/papers/coarse-grained-entropy-and-exterior-records-v0.1.pdf]] fixes the compatible fiber; the supplied physical measure counts it. Finite refinement identities retain the relation between coarse and finer counts.",
   r"$S_B=k_B\log\Omega$",
   r"$E(m)=\pi_{\rm th}^{-1}(m)$, $\Omega(m)=\mu(E(m))$, $S_B(m)=k_B\log\mu(\pi_{\rm th}^{-1}(m))$"),
  ("clausius", "Clausius — entropy balance",
   "Entropy accounts separately for transfer and irreversible production.",
-  "The thermodynamic reader retains heat, work, reservoirs, entropy supply, and production in their own physical roles.",
+  "The [[thermodynamic reader|/papers/thermodynamics-typed-root-of-entropy-reader-v0.2.pdf]] retains heat, work, reservoirs, entropy supply, and production in their own physical roles.",
   r"$dS=\delta Q_{\rm rev}/T,\ \Delta S_{\rm tot}\ge0$",
   r"$\nabla_\mu s^\mu=r+\sigma$, $\sigma\ge0$, with the corresponding process receipt"),
  ("shannon", "Shannon — information and recoverability",
@@ -138,12 +144,12 @@ S3 = ("classical-horizons", "3. Classical motion, entropy, information, and hori
   r"$d_{\rm req}=\delta_{\rm req}\circ\rho$"),
  ("bekenstein-hawking", "Bekenstein · Hawking — black-hole thermodynamics",
   "A semiclassical black-hole horizon carries temperature and entropy related to its surface gravity and area.",
-  "The horizon laws enter as native physical inputs. The exterior-record theorem fixes which historical distinctions a specified exterior record can resolve.",
+  "The horizon laws enter as native physical inputs. The [[exterior-record theorem|/papers/coarse-grained-entropy-and-exterior-records-v0.1.pdf]] fixes which historical distinctions a specified exterior record can resolve.",
   r"Natural units: $T_H=\kappa_H/(2\pi),\ S_{\rm BH}=A_H/4$",
   r"$P_{\rm ext}(h_1)=P_{\rm ext}(h_2)\Rightarrow R_{\rm ext}P_{\rm ext}(h_1)=R_{\rm ext}P_{\rm ext}(h_2)$"),
  ("aharonov-bohm", "Aharonov · Bohm — loop phase",
   "Coherent paths can register enclosed magnetic flux through their relative phase.",
-  "An explicit connection gives independently adjustable local curvature and global loop transport. The phase keeps the loop’s information available to the reader.",
+  "An explicit connection gives [[independently adjustable local curvature and global loop transport|/papers/independent-tunability.pdf]]. The phase keeps the loop’s information available to the reader.",
   r"$\Delta\phi_{\rm AB}=\frac q\hbar\oint_\gamma A\pmod{2\pi}$",
   r"$A_a=a\eta+f(u)\,dy$, $F=f'(u)\,du\wedge dy$, $\operatorname{Hol}_{A_a}(\ell)=e^{-2\pi aC_1}$"),
 ])
@@ -151,7 +157,7 @@ S3 = ("classical-horizons", "3. Classical motion, entropy, information, and hori
 S4 = ("structures", "4. The mathematical structures that make the references legible", [
  ("euler-phase", "Euler — phase",
   "A turn can return the visible phase while the completed traversal remains in the record.",
-  "Complex phase has an exact real-matrix representation. The escapement keeps phase return and carriage advance as separately readable coordinates.",
+  "Complex phase has an exact real-matrix representation. The [[escapement|/papers/mirror-escapement-time-lift.pdf]] keeps phase return and carriage advance as separately readable coordinates.",
   r"$e^{i\alpha}=\cos\alpha+i\sin\alpha$",
   r"$U(\alpha)=I\cos\alpha+C_1\sin\alpha$; $F_{\rm esc}^{4}(\varphi,z)=(\varphi,L_{\rm ax}z)$"),
  ("fibonacci", "Fibonacci — recurrence",
@@ -161,12 +167,12 @@ S4 = ("structures", "4. The mathematical structures that make the references leg
   r"$Q(F_{n+1},F_n)^T=(F_{n+2},F_{n+1})^T$, $Q^2=Q+I$"),
  ("poincare", "Poincaré — winding and lifted return",
   "A closed loop returns its position while retaining an integer winding class.",
-  "The quotient records the returned phase; the lifted coordinate retains the completed cells. The loop class and the occurrence receipt keep their respective roles.",
+  "The quotient records the returned phase; the [[lifted coordinate|/papers/central_lift_representation_difference_and_retained_occurrence_draft_0_1.pdf]] retains the completed cells. The loop class and the occurrence receipt keep their respective roles.",
   r"$\pi_1(S^1)\cong\mathbb Z$",
   r"$\Lambda=kT+v$, $0\le v<T$, with $[\Lambda+T]=[\Lambda]$ and an advanced lift"),
  ("riemann-zeta", "Riemann II — zeta, the critical line, and the i-machine",
   "The completed zeta function reads arithmetic through a reflected complex variable and an oscillating phase kernel.",
-  "The cosine kernel becomes the trace of the root’s phase transport. Logarithmic carriage cells retain the analytic traversal. The current RH adapter carries its separately stated status; see [[the Riemann hypothesis in this record|/riemann-hypothesis/]].",
+  "The [[cosine kernel|/papers/metric-mirror-symmetry-riemanns-i-machine-2026-09-09.pdf]] becomes the trace of the root’s phase transport. Logarithmic carriage cells retain the analytic traversal. The current RH adapter carries its separately stated status; see [[the Riemann hypothesis in this record|/riemann-hypothesis/]].",
   r"$\xi(s)=\xi(1-s),\ \Xi(t)=\xi(\tfrac12+it)$",
   r"$\rho_t(\lambda)=e^{(t\lambda/2)C_1}$, $\Xi(t)=\int_0^\infty K(\lambda)\,\tfrac12\operatorname{tr}\rho_t(\lambda)\,d\lambda$"),
  ("godel-rosser", "Gödel · Rosser — the formal horizon",
@@ -207,6 +213,7 @@ def collect(strings):
 
 
 def render_text(s, cache):
+    s = s.replace("@LAB@", LAB)
     parts = s.split("$")
     out = []
     for i, part in enumerate(parts):

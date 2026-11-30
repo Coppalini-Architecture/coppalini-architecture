@@ -3,7 +3,7 @@
 
 Canonical site: https://eulershiddenl.ink/
 
-Zero-trust formal audit, bookkeeping, and results. Result-first reader for named mathematical and physical work. The full index links each route’s formal basis, source record or check, and boundary where separately addressable.
+Zero-trust formal bookkeeping, audits, results. Result-first reader for named mathematical and physical work. The full index links each route’s formal basis, source record or check, and boundary where separately addressable.
 Use this index to find the result page; use the full index and that page’s own linked records for the corresponding evidence.
 Summary at stated weight: the capstone register is Closed and Complete over its five requirements, and Derived is refused. Complete means every demand has a closed entry or a declared placement; it does not say a placed demand is met. General relativity, gauge theory and quantum theory are not obtained from the root; they stay placed in their native theories. A stranger can check a deterministic reader (89 PASS, no FAIL; 14 mutations that each change the verdict), 72 Lean 4.33.0 sources proving 20 typed claims from stated hypotheses with only the three standard Lean axioms in the reports, a replay by Lean’s own kernel in clean CI, and a SHA-256 hash for every file. Open and listed with their burdens: eight register entries and 31 root-to-physics offices. The author is independent and the work has not been peer reviewed; none of the checks depends on the author.
 
@@ -17,7 +17,7 @@ Summary at stated weight: the capstone register is Closed and Complete over its 
 ## Start here
 
 <!-- topology:home -->
-- [The Theory of Everything and its Lean proof chain](https://eulershiddenl.ink/) — The capstone paper, its deterministic readers and its Lean 4 proof chain, with direct downloads and hashes, and the supporting structures around them.
+- [Zero-trust formal bookkeeping, audits, results](https://eulershiddenl.ink/) — The capstone paper, its deterministic readers and its Lean 4 proof chain, with direct downloads and hashes, and the supporting structures around them.
 <!-- topology:orient -->
 - [Orient: where this starts](https://eulershiddenl.ink/orient/) — Orientation: a short note on where the record starts, with the main tables of the full essay (how a reading is oriented, return, the four laws of thermodynamics, the three jobs of entropy) and a map of where each claim can be checked.
 <!-- topology:capstone -->
