@@ -300,3 +300,30 @@ html body.home-page .page-title h1 { max-width:22ch !important; }
 .r60 .return-stages { margin:1rem 0 1.2rem; padding-left:1.4rem; display:grid; gap:.55rem; }
 .r60 .return-stages li { line-height:1.6; padding-left:.2rem; }
 .r60 .return-stages li::marker { font:750 .8rem ui-monospace,Consolas,monospace; color:var(--red); }
+
+/* R63 · Roster ("Back of the card"): five-column table of familiar theories; MathML equations; rows stack on narrow screens */
+.r60 .roster-top { padding-bottom:.4rem; }
+.r60 .roster-section { margin-top:1.6rem; }
+.r60 .roster-scroll { overflow-x:auto; }
+.r60 .roster-table { width:100%; border-collapse:collapse; table-layout:fixed; min-width:60rem; }
+.r60 .roster-table th, .r60 .roster-table td { padding:.65rem .7rem; vertical-align:top; text-align:left; font-size:.83rem; line-height:1.5; border-bottom:1px solid var(--r59-rule); }
+.r60 .roster-table thead th { font:750 .66rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--r59-muted); }
+.r60 .roster-table tbody th { font-weight:700; color:var(--ink); }
+.r60 .roster-table col, .r60 .roster-table th:nth-child(1) { width:11rem; }
+.r60 .roster-table th:nth-child(2) { width:15rem; }
+.r60 .roster-table th:nth-child(3) { width:17rem; }
+.r60 .roster-eq { font-size:.86rem; overflow-wrap:anywhere; }
+.r60 .roster-eq math, .r60 .roster-table math { font-family:"STIX Two Math","Cambria Math","Latin Modern Math","Times New Roman",serif; font-size:1.14em; }
+.r60 .roster-table tbody tr:target { background:color-mix(in srgb, var(--green) 9%, transparent); }
+.r60 .roster-note { margin:.9rem 0 0; font-size:.88rem; line-height:1.55; color:var(--r59-muted); max-width:62rem; }
+.r60 .roster-kept { margin:.6rem 0 1rem; padding-left:1.1rem; max-width:62rem; }
+.r60 .roster-kept li { margin:.5rem 0; line-height:1.6; }
+@media(max-width:56rem){
+  .r60 .roster-table { min-width:0; table-layout:auto; }
+  .r60 .roster-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  .r60 .roster-table, .r60 .roster-table tbody, .r60 .roster-table tr, .r60 .roster-table th, .r60 .roster-table td { display:block; width:auto !important; }
+  .r60 .roster-table tr { padding:.7rem 0; border-bottom:1px solid var(--r59-rule); }
+  .r60 .roster-table th, .r60 .roster-table td { border:0; padding:.2rem 0; }
+  .r60 .roster-table tbody th { font-size:1rem; }
+  .r60 .roster-table td::before { content:attr(data-label); display:block; font:750 .62rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--r59-muted); }
+}

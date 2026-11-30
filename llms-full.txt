@@ -21,7 +21,7 @@ Summary at stated weight: the capstone register is Closed and Complete over its 
 
 URL: https://eulershiddenl.ink/
 
-Summary: The home page leads with the Theory of Everything v9 (Closed and Complete hold over the stated jurisdiction; Derived is refused), points to the Lean proof chain and the verification route, and keeps orientation, proof records, library, readers and archive visible around it.
+Summary: The home page leads with the Theory of Everything v10 (Closed and Complete hold over the stated jurisdiction; Derived is refused), points to the Lean proof chain and the verification route, and keeps orientation, proof records, library, readers and archive visible around it.
 
 Formal basis: [The Theory of Everything v9](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
@@ -56,6 +56,21 @@ Source record: [Paper PDF](https://eulershiddenl.ink/papers/theory-of-everything
 Check / record: [Paper hash manifest](https://eulershiddenl.ink/papers/theory-of-everything/v10/SHA256SUMS) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 
 Boundary: Complete does not say a placed demand is met; Derived is refused. The Lean carriers place no entry on the register's ladder, and the 011 chain is not cited by the paper. Independent kernel replay and a root-usage report remain open.
+
+<!-- topology:roster -->
+### Back of the card: where the recognizable theories fit and how
+
+URL: https://eulershiddenl.ink/roster/
+
+Summary: Four tables: gravity, electromagnetism, geometry and motion; quantum states, matter and gauge fields; classical motion, entropy, information and horizons; and the mathematical structures that make the references legible. The fit column names the relation as a shared construction, an exact representation, a specified adapter, or a native theory retained with its conditions. Each row has a fixed address.
+
+Formal basis: [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
+
+Source record: [Pinned CHSH proof](https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean)
+
+Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
+
+Boundary: A fit is a statement about this record's relation to a theory, and each theory keeps its own domain and sources. Continuum interacting dynamics, the spectral-gap obligation, whole-root action and flow, and observable transport remain separate obligations; the Riemann adapter entry is open.
 
 <!-- topology:lean-checker -->
 ### Lean Checker Release v9

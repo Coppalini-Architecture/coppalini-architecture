@@ -17,7 +17,7 @@ import zipfile
 
 ROOT = Path(".")
 STAGE_SENTINEL = ".coppalini-public-stage"
-CURRENT = ("index.html","theory-of-everything/index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
+CURRENT = ("index.html","theory-of-everything/index.html","roster/index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
            "architecture.html","architecture/index.html","formalism.html",
            "language-mechanics.html","external-formalization/index.html",
            "archive/index.html","proofs/minimum-mechanics/index.html",
