@@ -79,12 +79,12 @@ h1, h2, h3 {
 }
 h1 {
   max-width: 15ch;
-  font-size: clamp(2.5rem, 8vw, 5.7rem);
+  font-size: clamp(2.1rem, 5.4vw, 3.9rem);
   font-weight: 530;
   letter-spacing: -.045em;
   margin: 0;
 }
-h2 { font-size: clamp(1.6rem, 4vw, 2.75rem); margin: 0 0 1rem; letter-spacing: -.025em; }
+h2 { font-size: var(--hd2,clamp(1.3rem,1.05rem + 1vw,1.75rem)); margin: 0 0 1rem; letter-spacing: -.015em; }
 h3 { font-size: 1.18rem; margin: 0 0 .55rem; }
 .deck {
   max-width: 49rem;
@@ -1112,3 +1112,8 @@ body { background: var(--paper); }
 .site-footer .footer-about { color: var(--muted); font-size: .78rem; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-underline-offset: .18em; }
 .site-footer .footer-about:hover, .site-footer .footer-about:focus-visible { color: var(--blue); }
 .site-footer nav { display: none; }
+
+/* R63 · one header scale for every page title (h1) */
+:root{--hd1:clamp(1.85rem,1.2rem + 2.1vw,2.6rem);--hd2:clamp(1.3rem,1.05rem + 1vw,1.75rem)}
+html body h1{font-family:ui-serif,Georgia,Cambria,"Times New Roman",serif!important;font-size:var(--hd1)!important;font-weight:560!important;line-height:1.1!important;letter-spacing:-.022em!important}
+html body.home-page h1{font-size:clamp(2rem,1.3rem + 2.5vw,2.8rem)!important}

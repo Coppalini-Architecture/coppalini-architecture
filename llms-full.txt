@@ -131,6 +131,17 @@ Formal basis: [Basis & Scope](https://eulershiddenl.ink/formalism) · [Construct
 
 Boundary: A correspondence annotation is not itself a theorem, a source pin, or a replacement for the linked record.
 
+<!-- topology:riemann-hypothesis -->
+### The Riemann hypothesis in this record
+
+URL: https://eulershiddenl.ink/riemann-hypothesis/
+
+Summary: The page lists, in a results table, what this record takes from the external proof and what it checks. No register entry depends on the Riemann hypothesis, and no Lean source in the checker release uses the zeta function. It carries the check commands, the version and hash table, and the caveats.
+
+Formal basis: [Capstone](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
+
+Boundary: The set-level content is the external theorem's. The typing is this record's. The adapter entry is open and no certificate here uses the external theorem.
+
 <!-- topology:notice -->
 ### Notice
 

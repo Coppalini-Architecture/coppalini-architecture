@@ -37,6 +37,8 @@ Summary at stated weight: the capstone register is Closed and Complete over its 
 
 <!-- topology:formal-correspondence -->
 - [Formal Correspondence Ledger](https://eulershiddenl.ink/formal-correspondence/) — A correspondence ledger connecting public formal sources, Coppalini constructions, exact receipts, and named conditions.
+<!-- topology:riemann-hypothesis -->
+- [The Riemann hypothesis in this record](https://eulershiddenl.ink/riemann-hypothesis/) — Status of the Riemann hypothesis in this record: what is taken from the external certified proof, what is checked here, and the commands and hashes.
 <!-- topology:notice -->
 - [Notice](https://eulershiddenl.ink/notice/) — A civic and classical notice on conditions for readable shared life, including the return/lift relation used in The Displacement of the Origin.
 <!-- topology:proof-atlas -->

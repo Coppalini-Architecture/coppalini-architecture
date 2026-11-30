@@ -11,7 +11,7 @@
 .notice-hero h1 {
   max-width: 12ch;
   margin: .35rem 0 0;
-  font: 650 clamp(2.5rem, 5.5vw, 4.45rem)/.95 ui-sans-serif, system-ui, sans-serif;
+  font: 650 clamp(2rem, 4vw, 3.3rem)/.95 ui-sans-serif, system-ui, sans-serif;
   letter-spacing: -.065em;
 }
 .notice-hero .notice-deck {
@@ -46,8 +46,8 @@
 .notice-section h2 {
   max-width: 24ch;
   margin: .35rem 0 1rem;
-  font: 650 clamp(1.55rem, 3.2vw, 2.4rem)/1.08 ui-sans-serif, system-ui, sans-serif;
-  letter-spacing: -.045em;
+  font: 700 clamp(1.3rem,1.05rem + 1vw,1.75rem)/1.15 ui-serif, Georgia, Cambria, "Times New Roman", serif;
+  letter-spacing: -.015em;
 }
 .notice-section p { max-width: 52rem; font-size: .97rem; line-height: 1.75; }
 .notice-section .notice-lead { max-width: 47rem; color: var(--ink); font: 1.13rem/1.58 ui-serif, Georgia, Cambria, serif; }
@@ -76,12 +76,12 @@
 .notice-closing .notice-closing-line { margin-top: 1.35rem; color: var(--ink); font: 700 .78rem/1.55 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .06em; text-transform: uppercase; }
 @media (max-width: 44rem) {
   .notice-hero { display: block; padding-block: 2.25rem; }
-  .notice-hero h1 { max-width: 9ch; font-size: clamp(2.55rem, 13vw, 3.35rem); }
+  .notice-hero h1 { max-width: 9ch; font-size: clamp(2.1rem, 10.5vw, 2.75rem); }
   .notice-hero .notice-deck { font-size: 1.14rem; }
   .notice-hero .notice-summary { font-size: .94rem; }
   .notice-signal { display: block; margin-top: 1.5rem; padding: 1rem 0 0; border-top: 1px solid var(--red); border-left: 0; }
   .notice-section { padding-block: 2.35rem; }
-  .notice-section h2 { font-size: 1.7rem; }
+  .notice-section h2 { font-size: 1.45rem; }
   .notice-section p { font-size: .95rem; }
   .notice-contrast { grid-template-columns: 1fr; }
 }

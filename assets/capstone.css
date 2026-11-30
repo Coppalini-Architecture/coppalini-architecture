@@ -133,3 +133,96 @@
   linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 40px) 100%/80px 12px repeat-x,
   linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 20px) 100%/40px 8px repeat-x,
   linear-gradient(90deg,var(--tick) 1px,transparent 1px) calc(50% + 4px) 100%/8px 4px repeat-x;}}
+
+/* R62 · Orient: map of the record (any order; essay at the centre) */
+.r60 .orient-atlas { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin:1.4rem 0 0; background:var(--r59-rule); border:1px solid var(--r59-rule); }
+.r60 .orient-atlas > * { display:block; padding:1.2rem 1.2rem 1.3rem; background:var(--surface); text-decoration:none; color:var(--ink); }
+.r60 .orient-atlas > a:hover { background:#fff; }
+.r60 .orient-atlas .mini-label { display:block; color:var(--red); text-transform:uppercase; font:750 .63rem/1.45 ui-monospace,Consolas,monospace; letter-spacing:.09em; }
+.r60 .orient-atlas strong { display:block; font:750 1.12rem/1.3 ui-serif,Georgia,serif; margin:.4rem 0 .45rem; }
+.r60 .orient-atlas .cap-door-text { display:block; font-size:.84rem; line-height:1.62; color:var(--r59-muted); }
+.r60 .orient-atlas .orient-atlas-links { display:flex; flex-direction:column; gap:.3rem; margin-top:.8rem; font-size:.8rem; font-weight:700; }
+.r60 .orient-atlas .orient-atlas-links a { text-underline-offset:.2em; }
+.r60 .orient-atlas .orient-atlas-centre { background:#fff; border-left:3px solid var(--red); }
+.r60 .orient-atlas .orient-atlas-centre strong { font-size:1.3rem; }
+@media (max-width:52rem) { .r60 .orient-atlas { grid-template-columns:1fr; } .r60 .orient-atlas .orient-atlas-centre { order:-1; } }
+
+/* R62 · Orient: "You are here" figure (time line + four bearings) */
+.r60 .orient-figure { margin:1.8rem 0 0; }
+.r60 .orient-figure-row { display:flex; flex-wrap:wrap; gap:1.2rem 2rem; align-items:center; }
+.r60 .orient-figure-scroll { flex:1 1 34rem; min-width:0; overflow-x:auto; direction:rtl; }
+.r60 .orient-figure-scroll .orient-svg { direction:ltr; }
+.r60 .orient-figure-scroll .orient-svg { display:block; width:100%; min-width:38rem; max-width:54rem; height:auto; }
+.r60 .orient-rose { flex:0 0 auto; }
+.r60 .orient-rose .orient-rose-svg { display:block; width:min(100%,20rem); height:auto; }
+.r60 .orient-svg text { font:600 11px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.04em; fill:var(--ink); }
+.r60 .orient-svg text.m { font-weight:500; fill:var(--r59-muted); letter-spacing:.02em; }
+.r60 .orient-svg text.r { fill:var(--red); font-weight:750; letter-spacing:.09em; }
+.r60 .orient-svg .axis { stroke:var(--ink); stroke-width:1.4; }
+.r60 .orient-svg .tk { stroke:var(--ink); stroke-width:1.1; opacity:.78; }
+.r60 .orient-svg .tk.named { stroke-width:1.8; opacity:1; }
+.r60 .orient-svg .lead { stroke:var(--r59-rule); stroke-width:1; }
+.r60 .orient-svg .brk { fill:none; stroke:var(--r59-muted); stroke-width:1; }
+.r60 .orient-svg .pin { stroke:var(--red); stroke-width:1.6; }
+.r60 .orient-svg .pinhead { fill:var(--red); }
+.r60 .orient-svg .ring { fill:none; stroke:var(--r59-rule); stroke-width:1; }
+.r60 .orient-svg .ring.faint { stroke-dasharray:2 4; }
+.r60 .orient-svg .star { fill:var(--ink); fill-opacity:.88; stroke:var(--ink); stroke-width:.6; stroke-linejoin:round; }
+.r60 .orient-svg .hub { fill:var(--paper,#f7f3eb); }
+.r60 .orient-key-title { margin:1.2rem 0 .4rem; font:750 .66rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.09em; text-transform:uppercase; color:var(--red); }
+.r60 .orient-key { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.55rem 1.8rem; margin:0; font-size:.84rem; line-height:1.55; }
+.r60 .orient-key > div { min-width:0; }
+.r60 .orient-key dt { font:750 .64rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--r59-muted); }
+.r60 .orient-key dd { margin:.1rem 0 0; color:var(--ink); }
+.r60 .orient-top .home-entry-body { margin-top:1.4rem; }
+@media (max-width:52rem) { .r60 .orient-key { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:30rem) { .r60 .orient-key { grid-template-columns:1fr; } }
+
+/* R62 · Orient: route strip (field · path · where it stands) */
+.r60 .orient-route { padding-top:clamp(1.6rem,3vw,2.4rem); }
+.r60 .orient-route-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; margin:1.2rem 0 0; border:1px solid var(--ink); background:var(--surface); }
+.r60 .rt-zone { padding:1.1rem 1.2rem 1.2rem; border-left:1px solid var(--r59-rule,var(--line)); min-width:0; }
+.r60 .rt-zone:first-child { border-left:0; }
+.r60 .rt-label { margin:0 0 .15rem; font:750 .66rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.09em; text-transform:uppercase; color:var(--red); }
+.r60 .rt-what { margin:0 0 .8rem; font-size:.95rem; font-weight:650; }
+.r60 .rt-metrics { display:grid; gap:.5rem; margin:0; }
+.r60 .rt-metrics div { display:grid; grid-template-columns:3rem 1fr; align-items:baseline; gap:.6rem; }
+.r60 .rt-metrics dt { font:700 1.5rem/1 ui-monospace,Consolas,monospace; color:var(--ink); }
+.r60 .rt-metrics dd { margin:0; font-size:.86rem; line-height:1.45; color:var(--r59-muted,var(--muted)); }
+.r60 .rt-note { margin:.9rem 0 0; font-size:.84rem; line-height:1.5; color:var(--r59-muted,var(--muted)); }
+.r60 .rt-svg { display:block; width:100%; height:auto; margin:.2rem 0 .6rem; }
+.r60 .rt-svg .mo { stroke:var(--ink); stroke-width:1; opacity:.55; }
+.r60 .rt-chain { list-style:none; margin:0; padding:0; display:grid; gap:.3rem; font-size:.86rem; line-height:1.45; counter-reset:none; }
+.r60 .rt-chain li { padding-left:.9rem; position:relative; }
+.r60 .rt-chain li::before { content:"\2192"; position:absolute; left:0; color:var(--red); }
+.r60 .rt-chain b { font-family:ui-monospace,Consolas,monospace; }
+.r60 .rt-verdict { list-style:none; margin:0 0 .9rem; padding:0; display:flex; flex-wrap:wrap; gap:.4rem; }
+.r60 .rt-verdict li { display:inline-flex; flex-direction:column; min-width:5.2rem; padding:.35rem .6rem; border:1px solid var(--ink); font-size:.82rem; line-height:1.3; }
+.r60 .rt-verdict li b { font-weight:700; }
+.r60 .rt-verdict li i { font-style:normal; font-size:.72rem; color:var(--r59-muted,var(--muted)); }
+.r60 .rt-verdict li.ok { border-color:var(--green); }
+.r60 .rt-verdict li.ok b::after { content:" \2713"; color:var(--green); }
+.r60 .rt-verdict li.no { border-color:var(--red); }
+.r60 .rt-verdict li.no b::after { content:" \2717"; color:var(--red); }
+.r60 .rt-now .rt-metrics dt { font-size:1.25rem; }
+@media (max-width:52rem) {
+  .r60 .orient-route-grid { grid-template-columns:1fr; }
+  .r60 .rt-zone { border-left:0; border-top:1px solid var(--r59-rule,var(--line)); }
+  .r60 .rt-zone:first-child { border-top:0; }
+}
+.r60 .rt-now .rt-metrics div { grid-template-columns:4.6rem 1fr; }
+.r60 .rt-now .rt-metrics dt { white-space:nowrap; }
+/* Atlas: four places in two columns, the sources card across the foot */
+.r60 .orient-atlas { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.r60 .orient-atlas .orient-atlas-centre { grid-column:1 / -1; border-left:0; border-top:3px solid var(--red); }
+.r60 .orient-atlas .orient-atlas-centre .orient-atlas-links { flex-direction:row; flex-wrap:wrap; gap:.4rem 1.4rem; }
+@media (max-width:52rem) { .r60 .orient-atlas { grid-template-columns:1fr; } .r60 .orient-atlas .orient-atlas-centre { order:0; border-top:3px solid var(--red); } }
+
+/* R63 · landing hero: result first, scope in one line, detail on request */
+.r60 .page-title .hero-actions { margin-top:1.1rem; }
+.r60 .page-title .hero-scope { max-width:45rem; margin:1.1rem 0 0; border-top:1px solid var(--r59-rule,var(--line)); padding-top:.7rem; }
+.r60 .page-title .hero-scope summary { cursor:pointer; font:650 .84rem/1.4 ui-sans-serif,system-ui,sans-serif; color:var(--ink); }
+.r60 .page-title .hero-scope[open] summary { margin-bottom:.6rem; }
+.r60 .page-title .hero-scope-text { margin:.6rem 0 0; font:400 .9rem/1.62 ui-sans-serif,system-ui,sans-serif; color:var(--r59-muted,var(--muted)); }
+html body.home-page .page-title h1 { max-width:22ch !important; }
+.r60 main code { overflow-wrap:anywhere; }

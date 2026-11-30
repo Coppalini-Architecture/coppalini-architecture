@@ -47,8 +47,8 @@ a:hover { color: var(--four-blue); }
 .paper-hero { display: grid; gap: 2rem; padding: clamp(3rem, 8vw, 6.5rem) 0 clamp(2.5rem, 6vw, 4rem); border-bottom: 1px solid var(--four-line); }
 .eyebrow { margin: 0 0 .8rem; color: var(--four-red); font-size: .75rem; font-weight: 760; letter-spacing: .11em; text-transform: uppercase; }
 h1, h2, h3 { margin: 0; color: var(--four-ink); font-family: ui-serif, Georgia, Cambria, "Times New Roman", serif; line-height: 1.06; }
-h1 { max-width: 13ch; font-size: clamp(2.65rem, 8vw, 5.6rem); font-weight: 530; letter-spacing: -.045em; }
-h2 { font-size: clamp(1.5rem, 3.4vw, 2.45rem); letter-spacing: -.025em; }
+h1 { max-width: 13ch; font-size: clamp(2.1rem, 5.4vw, 3.9rem); font-weight: 530; letter-spacing: -.045em; }
+h2 { font-size: clamp(1.3rem,1.05rem + 1vw,1.75rem); letter-spacing: -.015em; }
 h3 { font-size: 1.07rem; }
 .subtitle { max-width: 38rem; margin: 1.1rem 0 0; color: var(--four-muted); font-family: ui-serif, Georgia, Cambria, "Times New Roman", serif; font-size: clamp(1.18rem, 2.5vw, 1.55rem); line-height: 1.34; }
 .meta { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: 1.25rem 0 0; color: var(--four-muted); font-size: .88rem; }
@@ -77,3 +77,8 @@ h3 { font-size: 1.07rem; }
   .primary-nav { justify-content: flex-end; }
   .paper-hero { grid-template-columns: 1fr minmax(12rem, 19rem); align-items: end; }
 }
+
+/* R63 · one header scale for every page title (h1) */
+:root{--hd1:clamp(1.85rem,1.2rem + 2.1vw,2.6rem);--hd2:clamp(1.3rem,1.05rem + 1vw,1.75rem)}
+html body h1{font-family:ui-serif,Georgia,Cambria,"Times New Roman",serif!important;font-size:var(--hd1)!important;font-weight:560!important;line-height:1.1!important;letter-spacing:-.022em!important}
+html body.home-page h1{font-size:clamp(2rem,1.3rem + 2.5vw,2.8rem)!important}

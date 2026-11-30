@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Anthony Vito Coppa">
+<meta name="description" content="Status of the Riemann hypothesis in this record, as of 29 November 2026: what is taken from the external certified proof, what this record checks, the exact commands and hashes, and the caveats.">
+<link rel="canonical" href="https://eulershiddenl.ink/riemann-hypothesis/">
+<title>The Riemann hypothesis in this record | Coppalini Architecture</title>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Coppalini Architecture"><meta property="og:title" content="The Riemann hypothesis in this record"><meta property="og:description" content="What this record takes from the external certified proof, what it checks, and the commands and hashes to check it."><meta property="og:url" content="https://eulershiddenl.ink/theory-of-everything/">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/coppalini-seam-matrix-favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#f7f3eb">
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/proof-led-r59.css"><link rel="stylesheet" href="/assets/capstone.css">
+</head><body class="r59 r60 disclosure-page"><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner"><a class="brand" href="/">Coppalini Architecture</a><nav class="primary-nav" aria-label="Primary"><a href="/">Home</a><a href="/theory-of-everything/">Paper</a><a href="/proofs/checker/START_HERE.html">Lean proof</a><a href="/verify">Verify</a><a href="/library">Library</a><a href="/notice/">Notice</a><a href="/about">About</a></nav></div></header>
+<main id="main">
+
+<section class="r59-hero"><div>
+<p class="eyebrow">Status page &middot; updated 29 November 2026</p>
+<h1>The Riemann hypothesis in this record.</h1>
+<p class="lead">This page is for readers who have already checked the external proof and want to know what this record does with it. The short answer is in the table below.</p>
+<p><strong>Status: offered.</strong> No entry of the v10 register depends on the Riemann hypothesis, and no Lean source in the checker release defines or uses the zeta function.</p>
+<div class="r59-actions"><a href="#results">Results</a><a href="#check">Check it yourself</a><a href="#caveats">Caveats</a></div>
+</div></section>
+
+<section class="r59-section" id="results" aria-labelledby="results-title"><p class="eyebrow">Results</p><h2 id="results-title">What is taken, and what is checked.</h2>
+<div class="orient-table-wrap"><table class="cap-table"><thead><tr><th>Item</th><th>Result</th><th>Detail</th></tr></thead><tbody>
+<tr><td>The external statement and proof</td><td>Taken from outside</td><td>Released by Levent Alp&ouml;ge on 20 November 2026 (<a href="https://alpo.ge/remark.pdf">announcement</a>). Certified on 21 November 2026 by the Lean FRO and the Mathlib Initiative (<a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">joint statement</a>). This record does not re-verify it.</td></tr>
+<tr><td>Register entries that depend on it</td><td>None</td><td>No entry of the 22-entry v10 register depends on it.</td></tr>
+<tr><td>Zeta function in the Lean checker release</td><td>Not defined, not used</td><td>72 sources, 20 typed claims, 72 axiom reports. Release <code>7737212b27eb</code>. Replay command below.</td></tr>
+<tr><td>Off-line refusal at the level of type</td><td>Proved in Closed Return</td><td>A point with Re&nbsp;s&nbsp;&ne;&nbsp;1/2 is not a returned zero. The source is Closed Return. The external theorem supplies the other half.</td></tr>
+<tr><td>Adapter entry (join of the two halves)</td><td>Open</td><td>Three steps, listed below. It waits on the external library being compact enough to import.</td></tr>
+<tr><td>Reader transcripts</td><td>89 PASS, 0 FAIL; 9 PASS</td><td>Both transcripts byte-identical to the shipped result files, observed 29 November 2026.</td></tr>
+</tbody></table></div></section>
+
+<section class="r59-section" id="statement" aria-labelledby="statement-title"><p class="eyebrow">What is stated</p><h2 id="statement-title">The statement, in this record&rsquo;s terms.</h2>
+<pre class="cap-code">Z_&xi;        = { s : &xi;(s) = 0 }         -- zeros of the completed function
+J(s)       = 1 &minus; conj(s)              -- the mirror
+Z_&xi;^Return = { s in Z_&xi; : J(s) = s }  -- zeros the mirror returns to themselves
+Fix(J)     = { s : Re s = 1/2 }       -- a one-line identity
+
+Held at the horizon:   Z_&xi; = Z_&xi;^Return   (equivalently, no zero has Re s &ne; 1/2)</pre>
+<p>That is the Riemann hypothesis for &xi;. The set-level content is the external theorem&rsquo;s. The typing (returned zero, the survival condition &theta;&nbsp;=&nbsp;1, the horizon&nbsp;F, and &empty; for what cannot be typed) is this record&rsquo;s.</p>
+<details class="fold"><summary>The statement in everyday terms</summary>
+<p>The prime number theorem gives the smooth, typical count of primes up to n. The Riemann hypothesis says how far the true count can stray from that estimate, essentially the tightest bound possible. The functional equation mirrors the plane in the line Re&nbsp;s&nbsp;=&nbsp;1/2. A zero off the line would have a distinct mirror partner, and a zero on the line is its own mirror image. The hypothesis says every zero is its own mirror image. In this record&rsquo;s terms, every zero is a returned zero.</p>
+<p>The meaning of the statement is settled. The meaning of the proof is not yet available, and this page does not supply it. The joint statement leaves the explanation of the proof&rsquo;s new ideas to the mathematical community.</p></details>
+<details class="fold"><summary>To close the adapter entry</summary>
+<ol><li>The zeros of &xi; are the nontrivial zeros of &zeta;, a classical fact.</li><li>Fix(J) is the line Re&nbsp;s&nbsp;=&nbsp;1/2, a one-line identity.</li><li>The external theorem imported as a premise.</li></ol></details></section>
+
+<section class="r59-section" id="downloads" aria-labelledby="downloads-title"><p class="eyebrow">Downloads</p><h2 id="downloads-title">Files.</h2>
+<ul><li><a href="/papers/theory-of-everything/v10/the_theory_of_everything_v10.pdf">The Theory of Everything, v10 (PDF, 26 pages)</a>, with the register and its Riemann entry</li><li><a href="/proofs/checker/START_HERE.html">Lean checker release: every source and address</a></li><li><a href="/theory-of-everything/#verify">The five-command check for the paper and its readers</a></li><li><a href="https://github.com/leanprover-community/riemann-hypothesis">External library and mirror (Lean community repository)</a></li></ul></section>
+
+<section class="r59-section" id="check" aria-labelledby="check-title"><p class="eyebrow">Check it yourself</p><h2 id="check-title">Commands.</h2>
+<p>Any POSIX shell with Python 3. The first reader needs only the standard library; the second needs <code>sympy</code> and <code>mpmath</code>.</p>
+<pre class="cap-code">B=https://eulershiddenl.ink/papers/theory-of-everything/v10/
+curl -fsSLO ${B}the_theory_of_everything_v10.pdf -O ${B}the_theory_of_everything_v10.tar -O ${B}SHA256SUMS
+sha256sum -c SHA256SUMS            # expect: both OK
+tar -xf the_theory_of_everything_v10.tar &amp;&amp; cd toe &amp;&amp; sha256sum -c SHA256SUMS   # expect: 9 files OK
+PYTHONHASHSEED=0 python3 -I receipt/check.py &gt; c.txt; grep -c '^PASS' c.txt; grep -c '^FAIL' c.txt; diff c.txt receipt/RESULTS.txt
+pip install sympy mpmath
+PYTHONHASHSEED=0 python3 -I receipt/check_hamiltonian.py &gt; h.txt; grep -c '^PASS' h.txt; diff h.txt receipt/RESULTS-hamiltonian.txt
+# expect: 89 / 0 / no diff, then 9 / no diff</pre>
+<p>The Lean replay is a separate procedure with its own commands and expected output, in the checker release&rsquo;s <a href="/proofs/checker/START_HERE.html">start page</a>.</p></section>
+
+<section class="r59-section" id="provenance" aria-labelledby="provenance-title"><p class="eyebrow">Provenance</p><h2 id="provenance-title">Versions and hashes.</h2>
+<div class="orient-table-wrap"><table class="cap-table"><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody>
+<tr><td>Paper</td><td>The Theory of Everything, v10 rev a, 29 November 2026. PDF SHA-256 <code>60c40fba61371a781c778849fc58901805cc8148dfcf80520a3e55d2ebe99033</code></td></tr>
+<tr><td>Lean checker release</td><td>Commit <code>7737212b27eb4d1d36d2bd6644a7541a3ebe0883</code>. Lean 4.33.0.</td></tr>
+<tr><td>Follow-up verification commit</td><td><code>1967ba1d71e05eaedf7fd88a0dbe689746fbc1cd</code>. All 72 proof-source hashes match the release.</td></tr>
+<tr><td>Fresh replay log SHA-256</td><td><code>f090f40651f87452f63ba8d7fb7aec113752d0e2b26fc6866dd468b3fc546691</code></td></tr>
+<tr><td>Clean-checkout CI run</td><td>46281928019</td></tr>
+</tbody></table></div></section>
+
+<section class="r59-section" id="caveats" aria-labelledby="caveats-title"><p class="eyebrow">Caveats</p><h2 id="caveats-title">What this page does not establish.</h2>
+<ul>
+<li><strong>It does not verify the external proof.</strong> The certification is by the Lean FRO and the Mathlib Initiative. The statement checked is Mathlib&rsquo;s <code>RiemannHypothesis</code>.</li>
+<li><strong>It does not explain the proof.</strong> A human-readable account of why it works is not yet available, and this record does not supply one.</li>
+<li><strong>The typing is this record&rsquo;s own.</strong> Returned zero, &theta;, the horizon F and &empty; are defined in the paper and its sources. The external theorem does not mention them.</li>
+<li><strong>The adapter entry is open.</strong> Until the external theorem is imported as a premise, no certificate in this record uses it.</li>
+<li><strong>Some archive captures are open.</strong> Software Heritage has completed a snapshot of the verification commit. Wayback captures remain open after a sign-in requirement.</li>
+</ul></section>
+
+</main>
+<footer class="site-footer"><div class="footer-inner"><span>© 2026 Coppalini Architecture</span><nav aria-label="Secondary"><a href="/theory-of-everything/">Capstone</a><a href="/proofs/checker/START_HERE.html">Lean proof</a><a href="/verify">Verify</a><a href="/library">Library</a><a href="/notice/">Notice</a><a href="/about">About</a></nav></div></footer></body></html>
