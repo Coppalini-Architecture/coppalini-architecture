@@ -64,7 +64,7 @@ CIVIC_NOTICE_MARKERS = (
 # structures and the archive visible around it.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
  "Coppalini Architecture | The Theory of Everything and its Lean proof chain",
- "The Theory of Everything, and the proof beside it.",
+ "The Theory of Everything &middot; paper v10 &middot; Lean 4 proof chain",
  "Closed and Complete hold. Derived is false",
  "stay where they were built, cited at their sources",
  'id="formal-lineage"',
