@@ -9,7 +9,7 @@
     "pdf_sha256": "60c40fba61371a781c778849fc58901805cc8148dfcf80520a3e55d2ebe99033",
     "tar_sha256": "df4480adaaf644fb95dba5560fdfd36f8f87da40a8ba2860e17cb83c4f41ff1e",
     "served_at": "/papers/theory-of-everything/v10/",
-    "verdict": "Closed and Complete hold over the stated jurisdiction; Derived is false (the paper's own statement)",
+    "verdict": "Closed and Complete hold over the stated jurisdiction; Derived is refused (the paper's own verdict)",
     "lean_chain": "/proofs/checker/START_HERE.html",
     "lean_commit": "7737212b27eb4d1d36d2bd6644a7541a3ebe0883",
     "paper_lean_pin": "b9e939d514a63fb021592f79a316f70cbc70ed8a"
