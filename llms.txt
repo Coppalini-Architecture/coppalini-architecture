@@ -23,7 +23,7 @@ Summary at stated weight: the capstone register is Closed and Complete over its 
 <!-- topology:capstone -->
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
 <!-- topology:roster -->
-- [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-six familiar theories and results (Einstein, Maxwell, Riemann, Hodge, Noether, Dirac, Yang–Mills, Bell, Boltzmann, Shannon and others), each with its familiar sentence, how it fits this record, its standard form and its mechanical form here.
+- [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-six familiar theories and results (Einstein, Maxwell, Riemann, Hodge, Noether, Dirac, Yang–Mills, Bell, Boltzmann, Shannon and others), each with its familiar sentence, how it fits this record, its standard form and its mechanical minimum here.
 <!-- topology:lean-checker -->
 - [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:verify -->
