@@ -6,15 +6,26 @@
   Link: <https://eulershiddenl.ink/models/view/clear-onyx-gauge-laboratory-v0.5.7>; rel="canonical"
 /models/view/moonlight-phase-reader-v0.8.4.html
   Link: <https://eulershiddenl.ink/models/view/moonlight-phase-reader-v0.8.4.html>; rel="canonical"
+  X-Robots-Tag: noindex, follow
 /models/view/moonlight-phase-reader-v0.8.4
   Link: <https://eulershiddenl.ink/models/view/moonlight-phase-reader-v0.8.4.html>; rel="canonical"
+  X-Robots-Tag: noindex, follow
 
 # Identical bytes ship in the v0.1 and v0.2 verification trees. Byte-pinned, so the
-# canonical is stated in the response header; the v0.2 copy is the one to index.
+# canonical is stated in the response header. These embedded readers are retained
+# for direct verification, not result discovery.
+/papers/infinity-one-zero-lift-v0.1/verification/geometry_audit/incidence_reader
+  Link: <https://eulershiddenl.ink/papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader.html>; rel="canonical"
+  X-Robots-Tag: noindex, follow
 /papers/infinity-one-zero-lift-v0.1/verification/geometry_audit/incidence_reader.html
   Link: <https://eulershiddenl.ink/papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader.html>; rel="canonical"
+  X-Robots-Tag: noindex, follow
+/papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader
+  Link: <https://eulershiddenl.ink/papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader.html>; rel="canonical"
+  X-Robots-Tag: noindex, follow
 /papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader.html
   Link: <https://eulershiddenl.ink/papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/incidence_reader.html>; rel="canonical"
+  X-Robots-Tag: noindex, follow
 
 # Retained 0.5.5 and 0.5.6 artifact bytes remain fetchable for provenance but
 # must not compete with the active 0.5.7 reader in search results.
@@ -60,6 +71,25 @@
 /library-archive
   X-Robots-Tag: noindex, follow
 /library-archive.html
+  X-Robots-Tag: noindex, follow
+
+# Topology routes marked discovery:"exclude" remain reachable for direct
+# reference, but do not compete with the declared sitemap result set.
+/diagrams/*
+  X-Robots-Tag: noindex, follow
+/downloads/cordis-v0.3
+  X-Robots-Tag: noindex, follow
+/models/view/clear-onyx-field-matrix-v0.1
+  X-Robots-Tag: noindex, follow
+/models/view/clear-onyx-gauge-laboratory-v0.5.4
+  X-Robots-Tag: noindex, follow
+/models/view/clear-onyx-lab-v0.3
+  X-Robots-Tag: noindex, follow
+/models/view/clear-onyx-mitosis-reader-v0.1
+  X-Robots-Tag: noindex, follow
+/models/view/color-meaning-memory-motion-v0.1
+  X-Robots-Tag: noindex, follow
+/models/view/mirror-i-eye-r2-phase-desk.html
   X-Robots-Tag: noindex, follow
 
 # Lean checker release: sources and support files are served as plain text so a

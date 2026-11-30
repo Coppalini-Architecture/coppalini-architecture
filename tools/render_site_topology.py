@@ -12,6 +12,7 @@ Run from the repository root:
 from __future__ import annotations
 
 import argparse
+from fnmatch import fnmatchcase
 import json
 import re
 from datetime import date
@@ -120,6 +121,31 @@ def response_headers(root: Path) -> dict[str, dict[str, list[str]]]:
         current = stripped
         entries.setdefault(current, {})
     return entries
+
+
+def response_header_values(headers: dict[str, dict[str, list[str]]], route: str, name: str) -> list[str]:
+    """Return Netlify response-header values matching one request route."""
+    values: list[str] = []
+    for pattern, header_map in headers.items():
+        if fnmatchcase(route, pattern):
+            values.extend(header_map.get(name.casefold(), []))
+    return values
+
+
+def redirect_sources(root: Path) -> set[str]:
+    """Return source paths that intentionally issue a 3xx redirect."""
+    path = root / "_redirects"
+    if not path.is_file():
+        return set()
+    sources: set[str] = set()
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        stripped = raw.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        fields = stripped.split()
+        if len(fields) >= 3 and fields[2].removesuffix("!").startswith("3"):
+            sources.add(fields[0])
+    return sources
 
 
 def in_nested_stage(root: Path, path: Path) -> bool:
@@ -252,6 +278,7 @@ def validate_manifest(root: Path, manifest: dict, rendered_nav: bool = False) ->
             fail("site " + key + " must be a non-empty string list")
     by_id, groups, profiles = topology_maps(manifest)
     headers = response_headers(root)
+    redirects = redirect_sources(root)
     seen_group_routes: set[str] = set()
     for group in groups.values():
         for route_id in group["routes"]:
@@ -295,7 +322,10 @@ def validate_manifest(root: Path, manifest: dict, rendered_nav: bool = False) ->
         if nav_profile == "primary" and active is not None and active not in {item["id"] for item in profiles["primary"]}:
             fail(route_id + ": unknown nav_active item")
         robots_header = record.get("robots_header")
-        header_noindex = False
+        header_noindex = any(
+            "noindex" in value.casefold()
+            for value in response_header_values(headers, record["route"], "x-robots-tag")
+        )
         if robots_header is not None:
             if not isinstance(robots_header, str) or not robots_header:
                 fail(route_id + ": robots_header must be a non-empty string")
@@ -305,10 +335,11 @@ def validate_manifest(root: Path, manifest: dict, rendered_nav: bool = False) ->
             if not isinstance(robot_paths, list) or not robot_paths or not all(isinstance(item, str) and item.startswith("/") for item in robot_paths):
                 fail(route_id + ": robots_header_paths must be a non-empty route list")
             for robot_path in robot_paths:
-                values = headers.get(robot_path, {}).get("x-robots-tag", [])
+                values = response_header_values(headers, robot_path, "x-robots-tag")
                 if not any(robots_header.casefold() == value.casefold() for value in values):
                     fail(route_id + ": missing X-Robots-Tag header for " + robot_path)
             header_noindex = True
+        source_noindex = False
         resolved_sources: set[Path] = set()
         for source in source_files:
             path = root_path(root, source, route_id)
@@ -337,15 +368,11 @@ def validate_manifest(root: Path, manifest: dict, rendered_nav: bool = False) ->
                     fail(route_id + ": canonical_header_paths must be a non-empty route list")
                 expected = f"<{base + record['route']}>; rel=\"canonical\""
                 for header_path in header_paths:
-                    if expected not in headers.get(header_path, {}).get("link", []):
+                    if expected not in response_header_values(headers, header_path, "link"):
                         fail(route_id + ": missing canonical Link header for " + header_path)
             elif metadata.canonicals:
                 fail(route_id + ": canonical must be absent in " + source)
-            noindex = any("noindex" in value.casefold() for value in metadata.robots)
-            if discovery == "sitemap" and (noindex or header_noindex):
-                fail(route_id + ": noindex source cannot be sitemap-discovered")
-            if discovery == "exclude" and record.get("area") == "development" and not noindex:
-                fail(route_id + ": development source must be noindex")
+            source_noindex = source_noindex or any("noindex" in value.casefold() for value in metadata.robots)
             nav_count = len(PRIMARY_NAV.findall(path.read_text(encoding="utf-8")))
             if nav_profile == "primary":
                 if nav_count != 1:
@@ -360,6 +387,10 @@ def validate_manifest(root: Path, manifest: dict, rendered_nav: bool = False) ->
         resolved_route = route_file(root, record["route"])
         if resolved_route is None or resolved_route.resolve() not in resolved_sources:
             fail(route_id + ": route does not resolve to a declared source file")
+        if discovery == "sitemap" and (source_noindex or header_noindex):
+            fail(route_id + ": noindex source cannot be sitemap-discovered")
+        if discovery == "exclude" and not (source_noindex or header_noindex or record["route"] in redirects):
+            fail(route_id + ": excluded route needs noindex metadata, a noindex response header, or an intentional redirect")
         if discovery == "sitemap":
             for key in ("title", "summary", "detail", "group"):
                 required_string(record, key, route_id)

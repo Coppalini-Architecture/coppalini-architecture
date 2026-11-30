@@ -72,6 +72,11 @@
 /verify.html  /verify  301!
 /papers/infinity-one-zero-lift.html  /papers/infinity-one-zero-lift  301!
 
+# The checker’s source table is the public directory index: individual Lean
+# files retain their direct /proofs/checker/sources/<file>.lean addresses.
+/proofs/checker/sources  /proofs/checker/START_HERE.html  301!
+/proofs/checker/sources/index.html  /proofs/checker/START_HERE.html  301!
+
 # Current integrated routes and retained historical-source aliases.
 /proofs  /proofs/minimum-mechanics/  301!
 /library/full  /library  301!
