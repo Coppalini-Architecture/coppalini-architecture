@@ -104,6 +104,9 @@
 /proofs/checker/support/*
   Content-Type: text/plain; charset=utf-8
   X-Content-Type-Options: nosniff
+/downloads/lean-root-to-physics-011.yml
+  Content-Type: text/plain; charset=utf-8
+  X-Content-Type-Options: nosniff
 /proofs/checker/ci-log.txt
   Content-Type: text/plain; charset=utf-8
 /proofs/checker/*.md

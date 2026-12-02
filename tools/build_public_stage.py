@@ -140,6 +140,13 @@ def main() -> int:
         target = stage / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, target)
+    # Netlify omits the dot-prefixed workflow from its static file store.
+    # Its manifest URL rewrites to this copy outside the checksummed release.
+    support = stage / "proofs" / "checker" / "support"
+    workflow_alias = stage / "downloads" / "lean-root-to-physics-011.yml"
+    if workflow_alias.exists():
+        fail(f"checker workflow alias already exists: {workflow_alias.name}")
+    shutil.copyfile(support / ".github__workflows__lean-root-to-physics-011.yml", workflow_alias)
     run_staged_check(
         stage,
         str(stage / "tools/render_site_topology.py"),

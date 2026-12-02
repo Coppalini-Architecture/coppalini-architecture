@@ -7,6 +7,14 @@
 [build.processing.html]
   pretty_urls = false
 
+# Preserve the filename pinned in the checker manifest. Netlify serves the
+# same bytes from the non-hidden copy created by the public-stage build.
+[[redirects]]
+  from = "/proofs/checker/support/.github__workflows__lean-root-to-physics-011.yml"
+  to = "/downloads/lean-root-to-physics-011.yml"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/models/view/clear-onyx-native-engine-v0.2"
   to = "/models/view/clear-onyx-native-engine-v0.2.html"
