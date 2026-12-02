@@ -23,7 +23,7 @@ URL: https://eulershiddenl.ink/
 
 Summary: The home page leads with the capstone paper v10 (Closed and Complete hold over the stated jurisdiction; Derived is refused), points to the Lean proof chain and the verification route, and keeps orientation, proof records, library, readers and archive visible around it.
 
-Formal basis: [The Theory of Everything v9](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
+Formal basis: [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
 Source record: [Current closure status](https://eulershiddenl.ink/research/closure-status-v0.1.json)
 
