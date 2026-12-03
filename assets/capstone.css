@@ -355,3 +355,15 @@ html body.home-page .page-title h1 { max-width:22ch !important; }
 .r60 .home-latest-build-links { padding-left: .2rem; }
 .r60 .home-latest-build-others { margin-top: 1.2rem; }
 @media (max-width:48rem) { .r60 .home-latest-build { padding: 1.7rem 1.1rem 1.5rem; } }
+
+/* R64 · Homepage publication sequence */
+.r60.home-page .home-main { display:flex; flex-direction:column; }
+.r60.home-page .page-title { order:0; }
+.r60.home-page #roster-tease { order:1; }
+.r60.home-page #formal-lineage { order:2; }
+.r60.home-page #one-record { order:3; }
+.r60.home-page #chain { order:4; }
+.r60.home-page #lab-landing { order:5; }
+.r60.home-page #gauge-matter { order:6; }
+.r60.home-page #tools { order:7; }
+.r60.home-page #around { order:8; }
