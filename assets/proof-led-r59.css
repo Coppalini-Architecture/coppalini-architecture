@@ -172,12 +172,12 @@
   }
   .r59 .primary-nav{
     display:grid;
-    grid-template-columns:repeat(4,minmax(0,1fr));
+    grid-template-columns:repeat(2,minmax(0,1fr));
     width:100%;
-    gap:.4rem .55rem;
-    font-size:.70rem;
+    gap:.55rem 1rem;
+    font-size:.74rem;
   }
-  .r59 .primary-nav a{white-space:nowrap;}
+  .r59 .primary-nav a{min-height:1.7rem;white-space:normal;}
   .r59.disclosure-page .r59-hero{
     display:block;
     grid-template-columns:none;
