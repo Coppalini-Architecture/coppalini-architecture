@@ -59,17 +59,23 @@ CIVIC_NOTICE_MARKERS = (
  "1 + 1 = 2",
  "Keep 4. Turn 2. Fold 1. Return 0.",
 )
-# Homepage contract: lead with the capstone paper and its Lean proof chain, state
-# the register verdict at the paper's own weight, and keep the supporting
-# structures and the archive visible around it.
+# Homepage contract: lead with UFT, retain its public replay path, add the
+# LQG continuum criterion beneath the lineage deck, and keep the supporting
+# structures and archive visible around it.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
- "Coppalini Architecture | Zero-trust formal bookkeeping, audits, results",
- "Zero-trust formal bookkeeping, audits, results &middot; paper v10 &middot; Lean 4 proof chain",
- "Closed and Complete hold. Derived is refused",
- "stay where they were built, cited at their sources",
+ "Unified Field Theory v1.0 | Coppalini Architecture",
+ "A 2&times;2 integer root",
+ "two simultaneous algebraic reads",
+ 'href="/unified-field-theory/"',
+ 'href="/papers/unified-field-theory/v1/unified_field_theory.pdf"',
+ 'href="/proofs/uft-v1/START_HERE.html"',
  'id="formal-lineage"',
  'data-source="/assets/lineage-1028/lineage-data.json"',
  'id="lineage-dialog"',
+ "Continuum closure keeps the spin-two read.",
+ "F<sub>comp</sub> = 0",
+ "W<sub>2</sub>[G<sub>phys</sub>] ≠ 0",
+ "POSI indexes Contact Recognition",
  'id="gauge-matter"',
  'href="/models/view/clear-onyx-gauge-laboratory-v0.5.8"',
  'id="tools"',
@@ -77,20 +83,10 @@ HOMEPAGE_RESULT_SCOPE_MARKERS = (
  'href="/downloads/mirror-audit-v1.0.0.zip"',
  'href="/downloads/moneyroot-v0.3-lean.zip"',
  'href="/downloads/clear-onyx-gauge-laboratory-v0.5.8-source.zip"',
- "Read the claim, follow it to the register, the readers and the Lean chain",
- 'href="/papers/theory-of-everything/v10/the_theory_of_everything_v10.pdf"',
- "Supersedes v9, doi:10.5281/zenodo.24637232",
- 'href="/proofs/checker/START_HERE.html"',
- 'href="/theory-of-everything/#verify"',
  'href="/theory-of-everything/"',
  'href="/archive/"',
  'href="/notice/"',
  'href="/library"',
- "<strong>72</strong><span>Lean sources</span>",
- "<strong>20</strong><span>typed claims</span>",
- "<strong>89 + 9</strong><span>reader checks, all passing</span>",
- 'href="/research/closure-status-v0.1.md">Read the current closure status</a>',
- "is its own record with its own edition, beside the register above",
 )
 CAPSTONE_DIR = "papers/theory-of-everything/v10"
 CAPSTONE_PDF_SHA256 = "60c40fba61371a781c778849fc58901805cc8148dfcf80520a3e55d2ebe99033"
@@ -325,10 +321,9 @@ def capstone_release(errors):
     for overclaim in ("Derived holds", "is Derived.", "proves the theory", "open license", "CC BY", "MIT License"):
         if overclaim in page:
             errors.append("capstone page carries an overclaim or license marker: " + overclaim)
-    home = (ROOT / "index.html").read_text(encoding="utf-8")
     for needle in ("Derived is refused",):
-        if needle not in home or needle not in page:
-            errors.append("verdict wording missing from home or capstone page: " + needle)
+        if needle not in page:
+            errors.append("verdict wording missing from capstone page: " + needle)
     headers = (ROOT / "_headers").read_text(encoding="utf-8")
     if "doi:" + CAPSTONE_V9_DOI not in page or "https://doi.org/" + CAPSTONE_V9_DOI not in page:
         errors.append("capstone page does not carry the v9 DOI")
@@ -845,7 +840,7 @@ def verify():
         if page.startswith("archive/"): continue
         if page=="proofs/minimum-mechanics/index.html": continue
         body=(ROOT/page).read_text()
-        if "proofs/minimum-mechanics" not in body and "proofs/checker/" not in body:
+        if "proofs/minimum-mechanics" not in body and "proofs/checker/" not in body and "proofs/uft-v1/" not in body:
             errors.append(page+": missing proof route (atlas or Lean checker)")
     for page in ("archive/r59-home.html","archive/r59-library.html","archive/r58-home.html","archive/r58-library.html","archive/r58-verify.html",
                  "archive/r58-constructions.html","archive/r58-basis.html"):

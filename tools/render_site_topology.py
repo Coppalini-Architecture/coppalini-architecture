@@ -316,10 +316,10 @@ def validate_manifest(root: Path, manifest: dict, rendered_nav: bool = False) ->
         if not isinstance(source_files, list) or not source_files or not all(isinstance(item, str) and item for item in source_files):
             fail(route_id + ": source_files must be a non-empty string list")
         nav_profile = record.get("nav_profile")
-        if nav_profile not in {"primary", "frozen", "none"}:
+        if nav_profile not in {"primary", "frozen", "package", "none"}:
             fail(route_id + ": invalid nav_profile")
         active = record.get("nav_active")
-        if nav_profile in {"primary", "frozen"} and (nav_profile in profiles) and active is not None and active not in {item["id"] for item in profiles[nav_profile]}:
+        if nav_profile in {"primary", "frozen", "package"} and (nav_profile in profiles) and active is not None and active not in {item["id"] for item in profiles[nav_profile]}:
             fail(route_id + ": unknown nav_active item")
         robots_header = record.get("robots_header")
         header_noindex = any(
@@ -348,7 +348,7 @@ def validate_manifest(root: Path, manifest: dict, rendered_nav: bool = False) ->
                 fail(route_id + ": source file also owned by " + source_owners[normalized_source] + ": " + normalized_source)
             source_owners[normalized_source] = route_id
             resolved_sources.add(path)
-            if nav_profile in {"primary", "frozen"}:
+            if nav_profile in {"primary", "frozen", "package"}:
                 primary_sources.add(normalized_source)
             if not path.is_file():
                 fail(route_id + ": missing source file " + source)
@@ -374,7 +374,7 @@ def validate_manifest(root: Path, manifest: dict, rendered_nav: bool = False) ->
                 fail(route_id + ": canonical must be absent in " + source)
             source_noindex = source_noindex or any("noindex" in value.casefold() for value in metadata.robots)
             nav_count = len(PRIMARY_NAV.findall(path.read_text(encoding="utf-8")))
-            if nav_profile in {"primary", "frozen"}:
+            if nav_profile in {"primary", "frozen", "package"}:
                 if nav_count != 1:
                     fail(route_id + ": primary profile must have exactly one primary nav in " + source)
                 if rendered_nav:
@@ -534,7 +534,7 @@ def render_navigation(root: Path, manifest: dict) -> int:
     _, _, profiles = topology_maps(manifest)
     changed = 0
     for record in manifest["routes"]:
-        if record.get("nav_profile") not in {"primary", "frozen"}:
+        if record.get("nav_profile") not in {"primary", "frozen", "package"}:
             continue
         expected = nav_html(profiles[record["nav_profile"]], record.get("nav_active"))
         for source in record["source_files"]:

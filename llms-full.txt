@@ -5,7 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 This is a result-first, source-indexed public reader. It distinguishes exact finite identities, field constructions, conditional formal theorems, local checks, and stated open adapters rather than collapsing them into one claim.
 Each entry below is a discovery annotation. The linked pages and their cited records remain the authority for mathematical statements, pins, DOIs, statuses, and scope.
-Summary at stated weight: the capstone register is Closed and Complete over its five requirements, and Derived is refused. Complete means every demand has a closed entry or a declared placement; it does not say a placed demand is met. General relativity, gauge theory and quantum theory are not obtained from the root; they stay placed in their native theories. A stranger can check a deterministic reader (89 PASS, no FAIL; 14 mutations that each change the verdict), 72 Lean 4.33.0 sources proving 20 typed claims from stated hypotheses with only the three standard Lean axioms in the reports, a replay by Lean’s own kernel in clean CI, and a SHA-256 hash for every file. Open and listed with their burdens: eight register entries and 31 root-to-physics offices. The author is independent and the work has not been peer reviewed; none of the checks depends on the author.
+Unified Field Theory v1.0 carries a Lorentzian metric and an electromagnetic two-form through one declared four-dimensional coframe, with exact arithmetic readers, a Lean kernel replay, and SHA-256 manifests. Its empirical protocol has one clear test: calibrated clock-and-range data and electromagnetic phase or charged-particle data must admit the same invertible coframe within declared residual bounds; a data set for which every coframe exceeds either bound falsifies that realization at its carrier. The formal lineage also carries the covariant-LQG continuum criterion F_comp = 0 together with W2[G_phys] ≠ 0. The Theory of Everything v10 retains its own dated register verdict and source boundary.
 
 ## Scope
 
@@ -17,19 +17,19 @@ Summary at stated weight: the capstone register is Closed and Complete over its 
 ## Start here
 
 <!-- topology:home -->
-### Zero-trust formal bookkeeping, audits, results
+### Unified Field Theory v1.0 | Coppalini Architecture
 
 URL: https://eulershiddenl.ink/
 
-Summary: The home page leads with the capstone paper v10 (Closed and Complete hold over the stated jurisdiction; Derived is refused), points to the Lean proof chain and the verification route, and keeps orientation, proof records, library, readers and archive visible around it.
+Summary: The home page leads with Unified Field Theory v1.0, then its Formal Roster, Formal Lineage Deck, the featured covariant-LQG continuum criterion, Theory of Everything register, stepwise result, Gauge & Matter Laboratory, tools, and supporting structures. Every displayed release has its published or updated date.
 
-Formal basis: [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
+Formal basis: [Unified Field Theory v1.0](https://eulershiddenl.ink/unified-field-theory/) · [UFT replay route](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
-Source record: [Current closure status](https://eulershiddenl.ink/research/closure-status-v0.1.json)
+Source record: [UFT release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [Covariant LQG continuum closure](https://eulershiddenl.ink/papers/continuum-closure-covariant-lqg-v1.1.pdf) · [POSI index record](https://posi.panorama-sg.com/work/?id=10.5281/zenodo.23479630)
 
-Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
+Check / record: [UFT SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v1/SHA256SUMS)
 
-Boundary: The register's verdict is the paper's own and is stated for its jurisdiction only; five demands are declared placements and no native physical theory is derived from the root. The Lean release does not claim the physics target; independent kernel replay and a root-usage report remain open.
+Boundary: The shared-frame experiment binds one data set, its calibrations, fitted coframe, residual bounds, and result. Each formal result retains its declared carrier, source, receipt class, and continuing certificate path.
 
 <!-- topology:orient -->
 ### Orient: where this starts
@@ -62,7 +62,7 @@ Boundary: Complete does not say a placed demand is met; Derived is refused. The 
 
 URL: https://eulershiddenl.ink/unified-field-theory/
 
-Summary: The release begins with Q and Omega, constructs the signed root form G and four-dimensional reference eta-hat, and reads the metric g and electromagnetic two-form f through one declared coframe. The page links every result to its source, receipt, and replay route.
+Summary: The release begins with Q and Omega, constructs the signed root form G and four-dimensional reference eta-hat, and reads the metric g and electromagnetic two-form f through one declared coframe. Its empirical protocol compares clock-and-range metric observations with charged-particle or interferometric electromagnetic observations in one local carrier. A calibrated data set for which every invertible coframe exceeds either declared residual bound falsifies the shared-frame realization at that carrier.
 
 Formal basis: [Canonical release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [UFT replay route](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
 
@@ -70,7 +70,7 @@ Source record: [Release paper](https://eulershiddenl.ink/papers/unified-field-th
 
 Check / record: [SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v1/SHA256SUMS) · [Replay guide](https://eulershiddenl.ink/papers/unified-field-theory/v1/REPLAY.md)
 
-Boundary: Each result retains its declared carrier, source, receipt class, and continuing certificate path.
+Boundary: The empirical comparison becomes a physical receipt when its raw observations, calibration, fitted coframe, residual bounds, and outcome travel together.
 
 <!-- topology:roster -->
 ### Back of the card: where the recognizable theories fit and how
