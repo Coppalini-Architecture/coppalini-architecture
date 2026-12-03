@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Anthony Vito Coppa">
+<meta name="description" content="Unified Field Theory v1.0 replay route: pinned source commit, Lean toolchain, fresh kernel command, CI artifact, exact readers, and SHA-256 addresses.">
+<link rel="canonical" href="https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html">
+<title>Unified Field Theory v1.0 · Replay | Coppalini Architecture</title>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/coppalini-seam-matrix-favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#f7f3eb">
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/proof-led-r59.css"><link rel="stylesheet" href="/assets/capstone.css"><link rel="stylesheet" href="/assets/uft-v1.css">
+</head><body class="r59 r60 disclosure-page uft-page"><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner"><a class="brand" href="/">Coppalini Architecture</a><nav class="primary-nav" aria-label="Primary"><a href="/">Home</a><a href="/unified-field-theory/">Paper</a><a href="/roster/">Roster</a><a href="/proofs/uft-v1/START_HERE.html" aria-current="page">Lean proof</a><a href="/verify">Verify</a><a href="/library">Library</a><a href="/notice/">Notice</a><a href="/about">About</a></nav></div></header>
+<main id="main">
+<section class="r59-hero"><div><p class="eyebrow">Unified Field Theory · v1.0 · replay route</p><h1>Start with the exact bytes.</h1><p class="lead">The release binds its field reader, source commit, Lean toolchain, CI artifact, and replay commands in one place.</p><p class="sublead">Read the paper for the construction. Use this page for the deterministic route from downloaded bytes to recorded result.</p><div class="r59-actions"><a href="/papers/unified-field-theory/v1/START_HERE.md">Download start guide</a><a class="secondary" href="/papers/unified-field-theory/v1/REPLAY.md">Open replay guide</a><a class="secondary" href="/unified-field-theory/">Return to paper</a></div></div><aside class="hero-side"><p class="eyebrow">Pinned source</p><span class="mono">312aedb76dc04216245a2a2f3f0d23f9727ca0be</span><span class="mono">Lean 4.33.0</span><span class="mono">Mathlib db584cd6d46c92f209a44c0f1c829460d327499d</span><small>GitHub Actions run 46299956623 holds the retained fresh kernel replay receipt.</small></aside></section>
+
+<section class="r59-section"><p class="eyebrow">1 · verify release</p><h2>Check the package before replay.</h2><pre class="uft-code">sha256sum -c SHA256SUMS
+PYTHONHASHSEED=0 python3 -I check_uft.py | cmp - RESULTS.txt
+PYTHONHASHSEED=1 python3 -I check_uft.py | cmp - RESULTS.txt
+python3 -I check_card.py
+python3 -I check_ci_artifact.py
+python3 -I crosscheck_paper.py</pre><p class="section-lead">The source outputs are 129 exact UFT passes, 8 reader-card passes, 3 Lean-artifact binding passes, and 8 paper-record crosscheck passes. The two seeded UFT runs are byte-identical to the shipped transcript.</p></section>
+
+<section class="r59-section"><p class="eyebrow">2 · bind source</p><h2>Clone the complete source history at the declared commit.</h2><pre class="uft-code">git clone -b main coppalini-architecture-312aedb.bundle source
+git -C source checkout 312aedb76dc04216245a2a2f3f0d23f9727ca0be
+python3 -I check_closure.py source</pre><p class="section-lead">The closure reader checks clean source state, twenty-five source hashes, local action receipts, and the source-backed ledger. Its final lines are <code>STATUS KERNEL_REPLAYED=10 OPEN=1</code> and <code>RESULT PASS</code>.</p></section>
+
+<section class="r59-section"><p class="eyebrow">3 · replay Lean</p><h2>Use the pinned toolchain and fresh kernel command.</h2><pre class="uft-code">cd source
+python3 scripts/verify_archive.py
+python3 scripts/compile_lean_011.py
+python3 scripts/verify_lean_011.py --log build/011-lean.log
+python3 scripts/replay_lean_011.py
+lake env leanchecker --fresh --verbose proofs.RootToPhysicsManifest011j</pre><p class="section-lead">The retained CI artifact records the successful fresh command with 23 closure sources, 106 theorem-axiom reports, 26 pinned hashes, and root usage across 68 theorems and 20 claims.</p><p class="uft-links"><a href="/papers/unified-field-theory/v1/lean-011-ci-46299956623.zip">Download CI artifact</a><a href="/papers/unified-field-theory/v1/CI_RECEIPT.json">Read CI receipt</a><a href="https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46299956623">Open CI run</a></p></section>
+
+<section class="r59-section"><p class="eyebrow">Receipt key</p><h2>Three receipt classes.</h2><div class="uft-frame"><div><span class="uft-kicker">Exact replay</span><h3>Local deterministic reader</h3><p>An included reader reproduces its included transcript from the included bytes.</p></div><div><span class="uft-kicker">Lean kernel replay</span><h3>Pinned source and toolchain</h3><p>The retained fresh Lean receipt binds its source, toolchain, command, and CI artifact.</p></div><div><span class="uft-kicker">Source-pinned continuation</span><h3>Next certificate named</h3><p>Exact source bytes remain present while their subsequent compiler receipt takes its own address.</p></div></div><p class="uft-links"><a href="/papers/unified-field-theory/v1/CLAIMS.json">Full claim register</a><a href="/papers/unified-field-theory/v1/uft_verification_record.pdf">Verification record</a><a href="/papers/unified-field-theory/v1/SHA256SUMS">SHA-256 manifest</a></p></section>
+</main>
+<footer class="site-footer"><div class="footer-inner"><span>© 2026 Coppalini Architecture</span><nav aria-label="Secondary"><a href="/unified-field-theory/">Unified Field Theory</a><a href="/verify">Verify</a><a href="/library">Library</a><a href="/about">About</a></nav></div></footer>
+</body></html>

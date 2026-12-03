@@ -1,0 +1,33 @@
+.uft-page .r59-hero { grid-template-columns:minmax(0,1.35fr) minmax(15rem,.65fr); }
+.uft-page .r59-hero h1 { max-width:18ch; }
+.uft-page .hero-side { border-left-color:var(--red); }
+.uft-page .hero-side .mono { font-size:.77rem; }
+.uft-page .uft-equation { max-width:100%; margin:1.25rem 0; padding:1.05rem 1.15rem; overflow-x:auto; border-block:1px solid var(--r59-rule); color:var(--ink); background:var(--surface); font:500 clamp(.92rem,1.75vw,1.15rem)/1.65 ui-monospace,SFMono-Regular,Consolas,monospace; text-align:center; white-space:pre-wrap; }
+.uft-page .uft-equation + .uft-equation { margin-top:-1.25rem; border-top:0; }
+.uft-page .uft-equation .accent { color:var(--red); font-weight:750; }
+.uft-page .uft-frame { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin-top:1.45rem; border:1px solid var(--r59-rule); background:var(--r59-rule); }
+.uft-page .uft-frame > div { min-width:0; padding:1.2rem 1.15rem; background:var(--surface); }
+.uft-page .uft-frame h3 { margin:.35rem 0 .5rem; font-size:1.1rem; }
+.uft-page .uft-frame p { margin:0; color:var(--r59-muted); font-size:.87rem; line-height:1.62; }
+.uft-page .uft-kicker { color:var(--red); font:750 .63rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.1em; text-transform:uppercase; }
+.uft-page .uft-receipts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; margin:1.45rem 0 0; border:1px solid var(--r59-rule); background:var(--r59-rule); }
+.uft-page .uft-receipt { min-width:0; padding:1.15rem 1.1rem 1.2rem; background:var(--surface); }
+.uft-page .uft-receipt h3 { margin:.35rem 0 .55rem; font-size:1.02rem; }
+.uft-page .uft-receipt p { margin:0; color:var(--r59-muted); font-size:.82rem; line-height:1.6; }
+.uft-page .uft-receipt strong { display:block; margin-top:.75rem; color:var(--ink); font:750 .74rem/1.45 ui-monospace,SFMono-Regular,Consolas,monospace; overflow-wrap:anywhere; }
+.uft-page .uft-register { width:100%; border-collapse:collapse; margin:1.4rem 0 0; }
+.uft-page .uft-register th,.uft-page .uft-register td { padding:.82rem .7rem; border-bottom:1px solid var(--r59-rule); text-align:left; vertical-align:top; font-size:.83rem; line-height:1.58; }
+.uft-page .uft-register th { color:var(--r59-muted); font:750 .64rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; }
+.uft-page .uft-register td:first-child { width:3.5rem; color:var(--red); font:750 .71rem/1.45 ui-monospace,SFMono-Regular,Consolas,monospace; }
+.uft-page .uft-register .receipt-class { color:var(--ink); font:700 .72rem/1.45 ui-monospace,SFMono-Regular,Consolas,monospace; }
+.uft-page .uft-files { width:100%; border-collapse:collapse; margin:1.2rem 0 0; }
+.uft-page .uft-files th,.uft-page .uft-files td { padding:.72rem .6rem; border-bottom:1px solid var(--r59-rule); vertical-align:top; text-align:left; font-size:.82rem; line-height:1.55; }
+.uft-page .uft-files th { color:var(--r59-muted); font:750 .64rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; }
+.uft-page .uft-files code { font-size:.73rem; overflow-wrap:anywhere; word-break:break-word; }
+.uft-page .uft-code { margin:1.2rem 0 0; padding:1rem 1.1rem; overflow-x:auto; background:#111a21; border-left:3px solid var(--red); color:#e8eee9; font:.77rem/1.65 ui-monospace,SFMono-Regular,Consolas,monospace; white-space:pre-wrap; }
+.uft-page .uft-links { display:flex; flex-wrap:wrap; gap:.55rem 1rem; margin:1.2rem 0 0; font-size:.82rem; font-weight:750; }
+.uft-page .uft-links a { text-underline-offset:.18em; }
+.uft-page .uft-route-mark { padding:.9rem 1rem; border-left:3px solid var(--blue); background:#fffdf8; color:var(--r59-muted); font-size:.86rem; line-height:1.65; }
+@media (max-width:62rem) { .uft-page .uft-receipts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:52rem) { .uft-page .r59-hero,.uft-page .uft-frame { grid-template-columns:1fr; } .uft-page .uft-register,.uft-page .uft-files { min-width:42rem; } .uft-page .uft-scroll { overflow-x:auto; } }
+@media (max-width:34rem) { .uft-page .uft-receipts { grid-template-columns:1fr; } .uft-page .uft-equation { padding:.85rem .8rem; font-size:.8rem; } }

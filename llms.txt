@@ -22,6 +22,8 @@ Summary at stated weight: the capstone register is Closed and Complete over its 
 - [Orient: where this starts](https://eulershiddenl.ink/orient/) — Orientation: a short note on where the record starts, with the main tables of the full essay (how a reading is oriented, return, the four laws of thermodynamics, the three jobs of entropy) and a map of where each claim can be checked.
 <!-- topology:capstone -->
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
+<!-- topology:unified-field-theory -->
+- [Unified Field Theory, v1.0](https://eulershiddenl.ink/unified-field-theory/) — One exact four-dimensional coframe carries a Lorentzian metric and an electromagnetic two-form, with paper, deterministic readers, source bundle, Lean replay receipt, and SHA-256 manifest.
 <!-- topology:roster -->
 - [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-six familiar theories and results (Einstein, Maxwell, Riemann, Hodge, Noether, Dirac, Yang–Mills, Bell, Boltzmann, Shannon and others), each with its familiar sentence, how it fits this record, its standard form and its mechanical minimum here.
 <!-- topology:lean-checker -->
@@ -47,6 +49,8 @@ Summary at stated weight: the capstone register is Closed and Complete over its 
 - [Minimum Mechanics Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) — A source-indexed atlas of 45 Lean 4 modules over 010a–010u with stated theorem scopes, CI receipts, provenance, and formal boundaries.
 <!-- topology:lean-checker-statements -->
 - [Lean Checker Claims and Statements](https://eulershiddenl.ink/proofs/checker/statements.html) — Twenty typed claims with Lean declarations, carriers, origin tags, hypotheses, scope, and explicit non-claims.
+<!-- topology:uft-v1-replay -->
+- [Unified Field Theory v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) — Replay route for the UFT v1.0 exact readers, pinned source bundle, Lean 4.33.0 toolchain, fresh leanchecker command, and retained CI artifact.
 <!-- topology:formalism -->
 - [Basis & Scope](https://eulershiddenl.ink/formalism) — The stated formal basis for jurisdiction, reference, typed difference, Gate, Survival, readable evidence, and future horizon F.
 <!-- topology:language-mechanics -->
@@ -84,6 +88,8 @@ Summary at stated weight: the capstone register is Closed and Complete over its 
 
 ## Papers and constructions
 
+<!-- topology:unified-field-theory-package -->
+- [Unified Field Theory v1.0 release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/) — Canonical UFT v1.0 package with the paper, verification record, executable readers, result transcripts, source bundle, Lean CI artifact, claim register, and SHA-256 manifest.
 <!-- topology:gravity-light -->
 - [Gravity Light](https://eulershiddenl.ink/papers/four-dual-forms/gravity-light) — A Four Dual Forms paper on metric invariance and fixed null directions, with source, finite verifier, receipt, and declared boundary.
 <!-- topology:memory-motion -->

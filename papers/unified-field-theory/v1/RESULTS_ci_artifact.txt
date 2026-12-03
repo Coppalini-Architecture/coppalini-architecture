@@ -1,0 +1,5 @@
+PASS L1 CI artifact bytes equal the declared SHA-256 and byte count
+PASS L2 CI artifact members are readable and include the replay receipt, log, and checksum file
+PASS L3 embedded fresh Lean receipt binds the declared commit, toolchain, command, clean source, and PASS verdict
+COUNT PASS=3 FAIL=0
+RESULT PASS

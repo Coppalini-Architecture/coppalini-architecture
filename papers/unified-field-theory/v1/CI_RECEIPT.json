@@ -1,0 +1,47 @@
+{
+  "artifact": {
+    "archive": "lean-011-ci-46299956623.zip",
+    "artifact_id": 15324869855,
+    "artifact_name": "011-verification-46299956623-1",
+    "bytes": 1899433,
+    "embedded_receipt": "011-leanchecker-receipt.json",
+    "sha256": "de61d2269d4b556e47e5492be8912ff2272072f14f46f2c8fe751b0deadac86a"
+  },
+  "ci": {
+    "conclusion": "success",
+    "event": "push",
+    "job": "lean",
+    "repository": "Coppalini-Architecture/coppalini-architecture",
+    "run_id": 46299956623,
+    "run_number": 17,
+    "run_url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/46299956623",
+    "workflow": "Lean root-to-physics 011",
+    "workflow_file": ".github/workflows/lean-root-to-physics-011.yml"
+  },
+  "fresh_kernel_replay": {
+    "command": [
+      "lake",
+      "env",
+      "leanchecker",
+      "--fresh",
+      "--verbose",
+      "proofs.RootToPhysicsManifest011j"
+    ],
+    "exit_code": 0,
+    "target": "proofs.RootToPhysicsManifest011j"
+  },
+  "source": {
+    "commit": "312aedb76dc04216245a2a2f3f0d23f9727ca0be",
+    "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "source_bundle": "coppalini-architecture-312aedb.bundle",
+    "source_bundle_sha256": "43eebbeb27d4dd93396fd8f5033265b8df79e4c97963c8f79a9afe3300dcd5d6",
+    "toolchain": "leanprover/lean4:v4.33.0"
+  },
+  "summary": {
+    "archive_audit": "472 files and 2 aliases",
+    "closure_sources": 23,
+    "pinned_hashes": 26,
+    "root_usage": "68 theorems across 20 claims",
+    "theorem_axiom_reports": 106
+  }
+}

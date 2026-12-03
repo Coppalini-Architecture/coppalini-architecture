@@ -1,5 +1,13 @@
 window.ARCHIVE_PAPERS = [
   {
+    id: 'unified-field-theory', section: 'physical', code: 'UFT 1.0', principal: true,
+    title: 'Unified Field Theory',
+    status: 'Release v1.0 · 2 Dec 2026',
+    summary: 'One exact four-dimensional coframe carries a Lorentzian metric and an electromagnetic two-form, with paper, readers, source bundle, Lean receipt, and SHA-256 manifest.',
+    pdf: 'papers/unified-field-theory/v1/unified_field_theory.pdf',
+    links: [['unified-field-theory/', 'Read release'], ['proofs/uft-v1/START_HERE.html', 'Replay path'], ['papers/unified-field-theory/v1/SHA256SUMS', 'SHA-256 manifest']]
+  },
+  {
     id: 'scope-recognition', section: 'physical', code: 'PHYSICAL CLOSURE',
     title: 'Scope Recognition: Metric Minimum',
     status: 'Formal construction · 31 Oct 2026',

@@ -1,0 +1,13 @@
+PASS R1 Root [KERNEL_REPLAYED]: Q, Omega -> G, eta^, Chat, B, J_Sigma -- UFT receipt, sections A, B, H (check_uft.py, RESULTS.txt pinned by SHA-256)
+PASS R2 Coframe [KERNEL_REPLAYED]: g = Pi^T eta^ Pi, f = chi Pi^T Chat Pi -- UFT receipt, sections C (check_uft.py, RESULTS.txt pinned by SHA-256)
+PASS R3 Seam [KERNEL_REPLAYED]: B, J_Sigma, transport, joint return (Q^2, I) -- UFT receipt, sections D (check_uft.py, RESULTS.txt pinned by SHA-256)
+PASS R4 Field realization [KERNEL_REPLAYED]: Einstein-Maxwell-Dirac in the root frame (Theorems 6.1-6.6) -- UFT receipt, sections K (check_uft.py, RESULTS.txt pinned by SHA-256)
+PASS R5 Spin [KERNEL_REPLAYED]: real Majorana/Dirac matrices, Clifford square eta^, g_Dirac = 2 -- UFT receipt, sections K (check_uft.py, RESULTS.txt pinned by SHA-256)
+PASS R6 Reader [KERNEL_REPLAYED]: Z/4 + Z/137 = Z/548, phi(q, s) = (2 pi/548)(137 q + 4 s) -- UFT receipt, sections F (check_uft.py, RESULTS.txt pinned by SHA-256)
+PASS R7 Regular branch [KERNEL_REPLAYED]: selected minor det DS_{Pi*}[I, J] = 368640 != 0, rank DS_Pi = 16 on an open branch -- GitHub Actions run 46299956623 (lean-root-to-physics-011, #17, success, commit 312aedb); 12 source files pinned
+PASS R8 Action [KERNEL_REPLAYED]: axial Euler-Lagrange z'' = z of L = (1/2) z'^T H z' + (1/2) z^T H z, Noether invariants E, J -- ToE v11 receipt and Hamiltonian receipt replayed here, byte-identical; 4 source files pinned
+PASS R9 Correlation [OPEN]: CHSH witness on the root carrier -- source bytes pinned; no compiler receipt pinned to these bytes yet; 3 source files pinned
+PASS R10 Gauge ledger [KERNEL_REPLAYED]: sl3 + sl2 + u1 (8 + 3 + 1 = 12), 66-dim pair ledger, Higgs mass identities, 19-coordinate register -- GitHub Actions run 46299956623 (lean-root-to-physics-011, #17, success, commit 312aedb); 2 source files pinned
+PASS R11 Empirical gate [KERNEL_REPLAYED]: frozen-declaration admission of calibrated records; obligation ledger and manifest (ledger only; its named offices stay open) -- GitHub Actions run 46299956623 (lean-root-to-physics-011, #17, success, commit 312aedb); 6 source files pinned
+STATUS KERNEL_REPLAYED=10 OPEN=1
+RESULT PASS

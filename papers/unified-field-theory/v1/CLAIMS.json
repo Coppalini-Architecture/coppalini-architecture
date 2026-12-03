@@ -1,0 +1,88 @@
+{
+  "release": "Unified Field Theory v1.0",
+  "source_commit": "312aedb76dc04216245a2a2f3f0d23f9727ca0be",
+  "receipt_classes": {
+    "exact-replay": "Included deterministic reader and included receipt agree on included bytes.",
+    "lean-kernel-replay": "Pinned source and toolchain are bound to the retained fresh Lean kernel replay.",
+    "source-pinned": "Exact source bytes are present; the next replay certificate is named."
+  },
+  "claims": [
+    {
+      "id": "R1",
+      "name": "Root",
+      "content": "Q, Omega, G, eta-hat, C-hat, B, and J-Sigma",
+      "status": "exact-replay",
+      "reader": "check_uft.py sections A, B, H"
+    },
+    {
+      "id": "R2",
+      "name": "Coframe",
+      "content": "g = Pi^T eta-hat Pi and f = chi-cal Pi^T C-hat Pi",
+      "status": "exact-replay",
+      "reader": "check_uft.py section C"
+    },
+    {
+      "id": "R3",
+      "name": "Seam",
+      "content": "Axial and compact transport with joint return (Q^2, I)",
+      "status": "exact-replay",
+      "reader": "check_uft.py section D"
+    },
+    {
+      "id": "R4",
+      "name": "Field realization",
+      "content": "Stress, plane-sphere carrier, charged transport, spin, and replayed k = 1, 2 modes",
+      "status": "exact-replay",
+      "reader": "check_uft.py section K"
+    },
+    {
+      "id": "R5",
+      "name": "Spin",
+      "content": "Real Majorana/Dirac frame matrices and g-Dirac = 2",
+      "status": "exact-replay",
+      "reader": "check_uft.py K15-K20"
+    },
+    {
+      "id": "R6",
+      "name": "Phase reader",
+      "content": "Z/4 plus Z/137 isomorphic to Z/548",
+      "status": "exact-replay",
+      "reader": "check_uft.py section F"
+    },
+    {
+      "id": "R7",
+      "name": "Regular branch",
+      "content": "Selected minor 368640 and rank 16 on an open branch",
+      "status": "lean-kernel-replay",
+      "reader": "CI run 46299956623; RootFieldLift011a through SutureLDUEntries011c"
+    },
+    {
+      "id": "R8",
+      "name": "Action",
+      "content": "Axial Euler-Lagrange equation and Noether invariants",
+      "status": "exact-replay",
+      "reader": "Theory of Everything v11 action receipts"
+    },
+    {
+      "id": "R9",
+      "name": "Correlation",
+      "content": "CHSH root-carrier source line",
+      "status": "source-pinned",
+      "reader": "proofs/CHSH.lean and proofs/RootCarrier.lean"
+    },
+    {
+      "id": "R10",
+      "name": "Gauge ledger",
+      "content": "sl3 plus sl2 plus u1, ledger identities, and the 19-coordinate register",
+      "status": "lean-kernel-replay",
+      "reader": "CI run 46299956623; GaugeMatterTrunk011f"
+    },
+    {
+      "id": "R11",
+      "name": "Empirical gate",
+      "content": "Frozen calibrated-record admission rule and obligation ledger",
+      "status": "lean-kernel-replay",
+      "reader": "CI run 46299956623; QuantumStateBoundary011g through RootToPhysicsManifest011j"
+    }
+  ]
+}

@@ -32,6 +32,17 @@
       ]
     },
     {
+      "id": "unified-field-theory-v1",
+      "area": "locked",
+      "route": "/unified-field-theory/",
+      "source_records": [
+        "/papers/unified-field-theory/v1/unified_field_theory.pdf",
+        "/papers/unified-field-theory/v1/uft_verification_record.pdf",
+        "/papers/unified-field-theory/v1/SHA256SUMS",
+        "/proofs/uft-v1/START_HERE.html"
+      ]
+    },
+    {
       "id": "field-result",
       "area": "locked",
       "route": "/papers/symmetric-minimum/",

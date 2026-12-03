@@ -57,6 +57,21 @@ Check / record: [Paper hash manifest](https://eulershiddenl.ink/papers/theory-of
 
 Boundary: Complete does not say a placed demand is met; Derived is refused. The Lean carriers place no entry on the register's ladder, and the 011 chain is not cited by the paper. Independent kernel replay and a root-usage report remain open.
 
+<!-- topology:unified-field-theory -->
+### Unified Field Theory, v1.0
+
+URL: https://eulershiddenl.ink/unified-field-theory/
+
+Summary: The release begins with Q and Omega, constructs the signed root form G and four-dimensional reference eta-hat, and reads the metric g and electromagnetic two-form f through one declared coframe. The page links every result to its source, receipt, and replay route.
+
+Formal basis: [Canonical release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [UFT replay route](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
+
+Source record: [Release paper](https://eulershiddenl.ink/papers/unified-field-theory/v1/unified_field_theory.pdf) · [Verification record](https://eulershiddenl.ink/papers/unified-field-theory/v1/uft_verification_record.pdf)
+
+Check / record: [SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v1/SHA256SUMS) · [Replay guide](https://eulershiddenl.ink/papers/unified-field-theory/v1/REPLAY.md)
+
+Boundary: Each result retains its declared carrier, source, receipt class, and continuing certificate path.
+
 <!-- topology:roster -->
 ### Back of the card: where the recognizable theories fit and how
 
@@ -189,6 +204,21 @@ Summary: Each claim lists its theorem names with quoted Lean declarations, the p
 Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 
 Boundary: Origin tags appear only where a Certified term carries them; other theorems are kernel-checked statements about their stated carriers.
+
+<!-- topology:uft-v1-replay -->
+### Unified Field Theory v1.0 replay
+
+URL: https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html
+
+Summary: The route gives the release manifest, local exact-reader commands, clean source checkout at 312aedb, and the Lean replay path recorded by CI run 46299956623.
+
+Formal basis: [UFT release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/)
+
+Source record: [CI receipt](https://eulershiddenl.ink/papers/unified-field-theory/v1/CI_RECEIPT.json) · [Source bundle](https://eulershiddenl.ink/papers/unified-field-theory/v1/coppalini-architecture-312aedb.bundle)
+
+Check / record: [Closure reader](https://eulershiddenl.ink/papers/unified-field-theory/v1/check_closure.py)
+
+Boundary: The route separates deterministic replay, Lean kernel replay, and source-pinned continuation in the claim register.
 
 <!-- topology:formalism -->
 ### Basis & Scope
@@ -359,6 +389,21 @@ Source record: [MOONLIGHT Lambda schema](https://eulershiddenl.ink/verification/
 Boundary: The Dome is a display-side finite reader with no phase-mirror writeback; it does not license an untyped feedback map.
 
 ## Papers and constructions
+
+<!-- topology:unified-field-theory-package -->
+### Unified Field Theory v1.0 release package
+
+URL: https://eulershiddenl.ink/papers/unified-field-theory/v1/
+
+Summary: The package serves every release file directly and also as a deterministic archive. START_HERE and REPLAY state the local command path from bytes to result.
+
+Formal basis: [Unified Field Theory landing](https://eulershiddenl.ink/unified-field-theory/)
+
+Source record: [Archive](https://eulershiddenl.ink/papers/unified-field-theory/Unified_Field_Theory_v1.0.tar.gz) · [Package manifest](https://eulershiddenl.ink/papers/unified-field-theory/v1/SHA256SUMS)
+
+Check / record: [Release replay guide](https://eulershiddenl.ink/papers/unified-field-theory/v1/REPLAY.md)
+
+Boundary: The package preserves every claim at the source and receipt class recorded in CLAIMS.json.
 
 <!-- topology:gravity-light -->
 ### Gravity Light

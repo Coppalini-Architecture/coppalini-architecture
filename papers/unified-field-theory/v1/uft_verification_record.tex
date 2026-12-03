@@ -1,0 +1,235 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathrsfs,booktabs,array,tabularx,float,seqsplit,graphicx,needspace}
+\usepackage{longtable}
+\usepackage[hidelinks,bookmarksnumbered=true,pdftitle={UFT Verification Record},pdfauthor={Anthony Vito Coppa},pdfsubject={Receipt, register, refutation list and controls for Unified Field Theory, Version 1.0},pdfkeywords={verification, receipt, exact arithmetic}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.55em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\hash}[1]{{\scriptsize\texttt{\seqsplit{#1}}}}
+\newcommand{\lab}[1]{\textsc{\small #1}}
+\newcommand{\C}{\mathcal C}
+\newcommand{\Sg}{\Sigma_G}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\chk}[1]{\texttt{#1}}
+
+\begin{document}
+\begin{center}
+{\huge\bfseries UFT Verification Record}\\[0.5em]
+{\large for \emph{Unified Field Theory}, Version 1.0}\\[0.6em]
+{\small Anthony Vito Coppa\quad$\cdot$\quad Coppalini Architecture\quad$\cdot$\quad 2 December 2026}
+\end{center}
+\vspace{0.3em}\hrule\vspace{0.6em}
+This record carries the verification apparatus of \emph{Unified Field Theory}: the four claim words and their certificates, the refutation list, the register over the jurisdiction $J_U$, the full receipt with its one-fault controls and hashes, and the replay commands. Theorem numbers refer to the paper. The paper states and proves the results; this record shows how each one is checked and what would refute it.
+
+\section{Claim}
+\paragraph{The claim.} Over the jurisdiction $J_U$ of \S\ref{sec:register}, the register of \emph{Unified Field Theory} is \emph{closed}, \emph{unified}, \emph{certified} and \emph{exact}. Each word is a predicate with a named certificate.
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{0.14\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.2\textwidth}@{}}
+\toprule
+Word & Predicate & Lines\\
+\midrule
+Closed & The register has exactly the demands D1--D7, one entry each; each entry has status closed-exact, a preserved relation, a falsifier from N1--N11, and certificate lines that exist and pass. & I1, I2\\
+Unified & One source: each of the nine fixed matrices $G,H,S,\hat\eta,\hat C,B,J_\Sigma,L,U_\pi$ is a word in $Q$, $\Omega$ and $I$ with the scalars $\sqrt5$, $\tfrac12$; the coframe $\Pi$ and the constant $\chi_{\rm cal}$ are the declared inputs. H1 checks that the word table holds exactly these nine names and evaluates each at the root; H2 applies them to a second pair $(Q',\Omega')$ and checks each against the definitions recomputed there. One coframe carries both reads $g$ and $f$. One seam, whose parts commute, stabilises both reads and is exactly their common symmetry. & H1, H2, C1--C8, D1--D3, K5\\
+Certified & The receipt passes in full, byte-identical under two hash seeds, and each of the 32 one-fault controls fails the audit at the predicate it targets. & I3, all J lines\\
+Exact & Every verdict is an identity in $\mathbb Q(\sqrt5)$, in integers or in rationals, or a symbolic trigonometric identity, or a seeded finite trial that is marked as one (C3--C5, C7). No verdict uses floating point. & whole receipt\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\paragraph{Direction.} This is a record. Readers precede records: a reader that notices a mirror difference marks a return, and a record keeps that mark so that it can be returned to. The word \emph{derived} below is a relation between records and no arrow runs from a record to a physical condition. The jurisdiction $J_U$ is the finite root--coframe--period algebra together with the standard Einstein--Maxwell, Lorentz-force and Dirac equations read in its frame and Riemann's cosine form read on its seam; no entry is made outside it.
+
+\section{Refutation}
+The paper is false if any of the following is exhibited. Each item is a finite computation, and the third column names the line of the receipt that rules it out.
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}c X c@{}}
+\toprule
+ & Exhibit & Ruled out by\\
+\midrule
+N1 & $G\neq[Q,\Omega]$ or $G^2\neq5I$ & A3, A4\\
+N2 & an invertible $4\times4$ matrix $\Pi$ and a nonzero real $\chi_{\rm cal}$ for which $g(\Pi)$ does not have signature $(3,1)$, or $f(\Pi)$ is not antisymmetric of rank $2$ & Thm~4.2; C1, C3, C4, C9\\
+N3 & $L^2\neq Q^2$, where $L=(Q+2I)/\sqrt5$ & A17, A18\\
+N4 & $[\sqrt5B,J_\Sigma]\neq0$, or $B$ or $J_\Sigma$ outside the stabiliser of $\hat\eta$ or of $\hat C$ & D1--D3\\
+N5 & an angle $\theta\notin\pi\mathbb Z$ with $\Sigma_G(e^{\theta C_1})=0$, or $\Sigma_G(-I)\neq0$ & E1, E3, E4\\
+N6 & a vector $v\neq0$ with $U_\pi v\neq-v$ or $[U_\pi v]\neq[v]$ & E5--E7\\
+N7 & a flux $\lambda$ among $\tfrac12\log\Phi$, $\log\Phi$, $2\log\Phi$ at which the pair (axial read, phase read) differs from $(L_{\lambda},U)$ with $U=-I,I,I$ and $L_{2\log\Phi}=Q^2$, or a boundary holonomy that differs from the exponential of the flux; a flux $\lambda$ at which the seam's phase holonomy differs from $\rho_{t_\Phi}(\lambda)$, or a cell $\lambda=v+kT_\Phi$ on which the phase read does not return or the axial read does not advance by $Q^{2k}$ & D8--D10, D12--D14, K21, K22\\
+N8 & two pairs $(q,s)\neq(q',s')$ with the same $A=137q+4s \pmod{548}$, or with the same $\varphi$ & F2, F9\\
+N9 & one of the controls M1--M32 whose targeted predicate the audit does not fail & all J lines\\
+N10 & a \texttt{FAIL} line from \chk{check\_uft.py}, or output that differs under another hash seed & receipt\\
+N11 & a coframe $\Pi$ and $\chi_{\rm cal}\neq0$ whose stress differs from $\tfrac{\chi_{\rm cal}^2}{2}\Pi^{T}(-G\oplus I_2)\Pi$; an angle $\alpha$ with $T(\cos\alpha f+\sin\alpha\,{\star}f)\neq T(f)$; a turn keeping $\hat\eta$ and $\hat C$ outside the span of $B$ and $J_\Sigma$; a failure of the Einstein--Maxwell equations by the solution of Theorem~6.2 at $r^2=2/(\kappa_{\rm E}\chi_{\rm cal}^2)$; a velocity whose norm the Lorentz force changes; or a failure of the worldline of Theorem~6.3(4) to solve the equations of motion; a pair of the root's matrices $\Gamma_a$ whose anticommutator is not $2\eta_{ab}$; a real matrix outside $\mathbb RI$ commuting with every $\Gamma_a$; or a Pauli term other than twice the spinor generator of the field; a charged spinor single valued on the solution with $2q\chi r^2\notin\mathbb Z$; or a sphere level $k\le2$ whose value or count differs from $k(k+n)/r^2$ and $n+2k$ & K1--K20, K23--K26\\
+\bottomrule
+\end{tabularx}
+\end{center}
+A reader who says that an entry fails owes one of N1--N11. A reader who says that a further statement is closed by this record owes a certificate line for it.
+
+
+\section{The register over $J_U$}\label{sec:register}
+\begin{definition}[Jurisdiction, ladder]
+A \emph{demand} is a named statement; a \emph{jurisdiction} $J$ is a finite list of demands. The \emph{ladder} of statuses is: defined office, declared placement, unbuilt, conditional adapter, closed-typed, closed-exact. An \emph{entry} has a demand, a status, a preserved relation, a falsifier, and certificate lines of the receipt. A register is \emph{closed} over $J$ when every demand has exactly one entry, every entry has status closed-exact, a falsifier, and certificate lines that exist and pass. $J_U=\{D1,\dots,D7\}$ is the jurisdiction of the paper.
+\end{definition}
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}c>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.08\textwidth}c@{}}
+\toprule
+ & Demand & Preserved relation & Refute & Status\\
+\midrule
+D1 & Root & $Q^2=Q+I$, $\Omega^2=-I$, $G=[Q,\Omega]$, $G^2=5I$, $L^2=Q^2$, $L$ scales the light lines by $\Phi^{\pm1}$ & N1, N3 & closed-exact\\
+D2 & Lorentzian reference & $\operatorname{sig}G=(1,1)$, null lines are the eigenlines of $Q$, $\operatorname{sig}\hat\eta=(3,1)$ & N1 & closed-exact\\
+D3 & Coframe reads & $g=\Pi^{T}\hat\eta\Pi$ of signature $(3,1)$, $f=\chi_{\rm cal}\Pi^{T}\hat C\Pi$ antisymmetric of rank 2 for $\chi_{\rm cal}\neq0$, $fg^{-1}f=-\chi_{\rm cal}^2\Pi^{T}(0\oplus I_2)\Pi$ & N2 & closed-exact\\
+D4 & Seam and curvature reads & $[\sqrt5B,J_\Sigma]=0$, both stabilise $\hat\eta$ and $\hat C$, joint return $(Q^2,I)$ at $\lambda=2\log\Phi$, boundary holonomies of $\mathcal A_{\mathcal R}$, $\mathcal A_{\mathcal F}$, Riemann's reader as the seam's phase, $u_\pi=2u_\Phi$ & N4, N7 & closed-exact\\
+D5 & Recognition reader & $\Sigma_G(U_\theta)=0\iff\theta\in\pi\mathbb Z$, recognition only at $U_\pi=-I$ & N5, N6 & closed-exact\\
+D6 & Phase address & $\mathbb Z/4\oplus\mathbb Z/137\cong\mathbb Z/548$, $\varphi(q,s)=\tfrac{2\pi}{548}(137q+4s)$ well defined and injective, $q\equiv A\pmod4$ & N8 & closed-exact\\
+D7 & Field equations, motion and spin & $T=\tfrac{\chi^2}{2}\Pi^{T}(-G\oplus I_2)\Pi$, $(T^{\mu}{}_{\nu})^2=\tfrac{\chi^4}{4}\delta$, $T$ unchanged by every duality turn, the turns keeping $\hat\eta$ and $\hat C$ are exactly the span of $B$ and $J_\Sigma$, the plane--sphere solution with $r^2=2/(\kappa_{\rm E}\chi^2)$ and curvature $-\tfrac1{r^2}(B\,\mathrm{vol}+J_\Sigma\,\mathrm{vol})$, $\hat\eta^{-1}f=\chi J_\Sigma$ and $\hat\eta^{-1}{\star}f=\chi B$, the Lorentz force as the seam's turn, the latitude orbit, $R(2\pi)=-I=U_\pi$, the root's real Dirac matrices with Clifford square $\hat\eta$, $g=2$, Dirac's integer $n=2q\chi r^2$, the sphere's $n$ zero modes and levels $k(k+n)/r^2$ & N11 & closed-exact\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The preserved relation of each entry is a list of claims from a fixed claim table of the checker, and each claim names the line that certifies it; the receipt prints every entry's claims with their lines. The audit lines I1--I3 check that the entry ids are exactly D1--D7, that each entry has status closed-exact, a relation made only of claims from the table and a falsifier from N1--N11, that every cited line exists and passes, that each entry cites the line named by each of its claims, and that H1 (one source) holds. Ten register controls (M17--M23, M25, M26, M30) show that the audit refuses seven fabricated entries, a lowered status, an empty falsifier, an empty relation, a relation that is not a claim of the table (``$0=1$''), a citation of a line that does not exist, a dropped demand, and citation lists that omit the lines their claims name (M26, M30). The joint return of D4 is two claims, the phase factor certified by D9 and the axial factor by D10. That the claim table states the right relation for each demand is a reader's judgment. The value of $\chi_{\rm cal}$ is a declared input of the reads and is not an entry: no demand of $J_U$ asks for it.
+
+\section{Receipt}\label{sec:receipt}
+\begin{center}
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+\toprule
+section & PASS & section & PASS\\
+\midrule
+A root & 20 & F phase address & 7\\
+B reference & 4 & H one source & 2\\
+C coframe reads & 9 & I register audit & 3\\
+D seam and returns & 14 & J controls & 34\\
+E reader & 10 & K fields spin and reader & 26\\
+\cmidrule(r){1-2}\cmidrule(l){3-4}
+ & & \textbf{total} & \textbf{129}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The reader \chk{check\_uft.py} (Python~3 with \texttt{sympy}~1.14) works in exact arithmetic: matrices over $\mathbb Q(\sqrt5)$ with canonical expansion, rationals, integers and symbolic trigonometric and hyperbolic identities; the signature of a symmetric matrix is computed exactly by Descartes' rule on its characteristic polynomial. Seeded trials use \texttt{random.Random(35)}. It prints 129 \texttt{PASS} lines, no \texttt{FAIL}, and exits nonzero on any \texttt{FAIL}. Two runs under \texttt{PYTHONHASHSEED}\,=\,0 and 1 produce identical output; the reader writes LF line ends on every platform, and the output hash is over those bytes. A second reader, \chk{crosscheck\_paper.py} (standard library, and the \texttt{pdftotext} program for its last line), first checks that the six files are present: both documents as source and as PDF, the reader and its receipt. It counts the literal verdict lines of the receipt and checks that they agree with its one COUNT line and its final RESULT line. It checks that the numbers printed beside PASS, FAIL, exact check lines and one-fault controls, and those of the section table, read in both documents, as source and as PDF, as whole numerals, any sign and separators included, equal the receipt, and that the two hashes printed in each document match the files. It reads the control table twice: in the source as a check of the spellings used in this record (X5), and in the printed record, where every id followed by a kind word must be a row of the one control table, printed once with the receipt's kind and failed set (X7). It does not certify where on a page a number is printed, and its source reading is not a parser of \TeX; what the documents show is fixed by the printed check. Each receipt target must lie in its failed set, and the receipt must end in exactly one LF. The reader prints eight \texttt{PASS} lines and no \texttt{FAIL}; if a file is missing, or it stops for any other reason, it prints the failed line and \texttt{RESULT FAIL}.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\texttt{check\_uft.py} & \hash{fa0872804c950c56175e05e69a33e6761d6a04d51d044f05a9c82193596b5cc7}\\
+output, LF line ends (SHA-256) & \hash{b3c5374e6dda448e8e70934c3d23cf29289ad897a45f3b8014ca6b273475140a}\\
+\end{tabular}
+\end{center}
+
+\paragraph{One-fault controls.} A control changes one fact and runs the predicates of its kind. The instance audit has sixteen predicates (Q2, Om2, G2, sig, Chat, seam, stab, return, kappa, crt, prime, recog, gsig, fnz, stress, fieldseam); the register audit has six (ids, status, falsifier, relation, covers, certs); the word audit has three (names, root, read). The audit must fail the predicate the control targets.
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}ll>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.3\textwidth}@{}}
+\toprule
+ & Kind & Fault & Failed predicates\\
+\midrule
+M1 & instance & $\Omega$ replaced by $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ & Chat, G2, Om2, fieldseam, fnz, gsig, return, sig, stab\\
+M2 & instance & $G$ taken as the product $Q\Omega$ & G2, fieldseam, gsig, return, sig, stab\\
+M3 & instance & corner $-2$ of $G$ replaced by $+2$ & G2, fieldseam, gsig, return, sig, stab\\
+M4 & instance & tail $I_2$ of $\hat\eta$ replaced by $-I_2$ & fieldseam, gsig, sig\\
+M5 & instance & tail of $\hat\eta$ replaced by $0$ & fieldseam, gsig, sig, stress\\
+M6 & instance & $\hat C$ given the symmetric tail $I_2$ & Chat, fieldseam, fnz\\
+M7 & instance & $J_\Sigma$ moved to the first block & fieldseam, seam, stab\\
+M8 & instance & $L$ replaced by $I+\tfrac12S$ & return\\
+M9 & instance & modulus $137$ replaced by $136$ & crt, prime\\
+M10 & instance & $\kappa_\Phi$ replaced by $\pi/(2\log\Phi)$ (half a turn) & kappa\\
+M11 & instance & a singular coframe $\Pi$ & gsig\\
+M12 & instance & recognition reader $-I$ replaced by $C_1$ & recog\\
+M13 & instance & $Q$ replaced by $\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$ & G2, Q2, fieldseam, return\\
+M14 & instance & $\chi_{\rm cal}=0$ & fnz\\
+M15 & instance & $\kappa_\Phi$ replaced by $2\pi/\log\Phi$ (two turns) & kappa\\
+M16 & instance & modulus $137$ replaced by the composite $135$ & prime\\
+M24 & instance & tail $I_2$ of $\hat\eta$ replaced by $\operatorname{diag}(1,2)$ & fieldseam, stab, stress\\
+M31 & instance & $\hat C$ given a field on both blocks, $C_1\oplus C_1$ & Chat, fieldseam, fnz, stress\\
+M32 & instance & the seam boost $B$ replaced by $-B$ & fieldseam\\
+\midrule
+M17 & register & register of seven entries X0--X6 each citing A1 & certs, ids, relation\\
+M18 & register & status of D3 lowered to declared placement & status\\
+M19 & register & falsifier of D5 emptied & falsifier\\
+M20 & register & D4 cites a line D99 that does not exist & certs\\
+M21 & register & D6 dropped & ids\\
+M22 & register & preserved relation of D2 emptied & relation\\
+M23 & register & citations of D6 replaced by A1 alone & covers\\
+M25 & register & preserved relation of D2 replaced by ``$0=1$'' & relation\\
+M26 & register & D2 stops citing A10 and A11 & covers\\
+M30 & register & D4 stops citing D9 (phase factor of the joint return) & covers\\
+\midrule
+M27 & word & registered word for $G$ replaced by its literal matrix & read\\
+M28 & word & word table emptied & names, read, root\\
+M29 & word & word $U_\pi$ removed from the table & names, read, root\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The failed sets above are copied from the receipt (lines J~M1--J~M32) and compared with it by \chk{crosscheck\_paper.py}. Each of the sixteen predicates of the instance audit is the target of at least one control (J14).
+
+
+\section{Architecture closure manifest}
+The rows of the paper's architecture closure are checked by \chk{check\_closure.py}. Rows R1--R6 (root, coframe, seam, field realization, spin, phase reader) are certified by the receipt of the paper, pinned by the two hashes of \S\ref{sec:receipt}. The other rows cite source bytes in \texttt{coppalini-architecture} at commit \texttt{312aedb76dc04216245a2a2f3f0d23f9727ca0be}; their SHA-256 values follow. The Lean rows were compiled by the clean GitHub Actions run 46299956623 (workflow \texttt{lean-root-to-physics-011}, run 17) on that commit, which is the receipt authority the 011 index names; the action row is replayed here byte-identical; the correlation row has its bytes pinned and no compiler receipt pinned to them yet, so it stays \texttt{OPEN} until one is.
+{\scriptsize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.46\textwidth}>{\raggedright\arraybackslash}p{0.5\textwidth}@{}}
+\toprule
+\multicolumn{2}{@{}l}{\textbf{R7} Regular branch \quad \texttt{KERNEL\_REPLAYED}}\\
+\quad\texttt{proofs/\allowbreak{}RootFieldLift011a.lean} & \hash{74f272efe5507678e3463672d2c5fd71a15002f63c0f3b4cfa5dc8ff9e15947c}\\
+\quad\texttt{proofs/\allowbreak{}SutureSignature011b.lean} & \hash{e6ec4e37a1c96bb4c510b8905b04183ce4b6ec7d36ebfcae07e973ecee8fa7ae}\\
+\quad\texttt{proofs/\allowbreak{}SmoothSuture011c.lean} & \hash{33b8aa442da975bcff85425dbea8dea09e86219cbf5ba407f45283ad9475df99}\\
+\quad\texttt{proofs/\allowbreak{}SutureCovariance011c.lean} & \hash{1bdee7a80d6c094d5c4e5243b62fd6608949c7629871c83deb6e6aabf1d3a88a}\\
+\quad\texttt{proofs/\allowbreak{}SutureRegular011c.lean} & \hash{6d7b48da0d88b98410286a954312dcf3427fe4ec1cdaf1d23a9b0fcb39871f52}\\
+\quad\texttt{proofs/\allowbreak{}SutureOpenBranch011c.lean} & \hash{cf87f7ebb9b3e426475ab16db539deeee6db1774dd90a1e01db6b1cc57ecc7b8}\\
+\quad\texttt{proofs/\allowbreak{}SutureActualMinor011c.lean} & \hash{f0541ba474e80dd3164c635f0aace47aaa46533e59631a5ccac7cb69d4fdbdeb}\\
+\quad\texttt{proofs/\allowbreak{}SutureLDU011c.lean} & \hash{71d6b5d2eeb3ec0a5d7373f73dbaf53366da3339f98f596bb09ad06d64134cfd}\\
+\quad\texttt{proofs/\allowbreak{}SutureLDUCertificate011c.lean} & \hash{88ac0b9813a49f031cb54f17eb2a976d33974515c415d6982813ce595e633231}\\
+\quad\texttt{proofs/\allowbreak{}SutureLDUWitness011c.lean} & \hash{1415a43bf55327d037a0eac9e0268060403cb3b0ac368622f7b8adf73fb86580}\\
+\quad\texttt{proofs/\allowbreak{}SutureLDUEntries011c.lean} & \hash{1f0604d78c638b1651c5c9349f2c0b11c9b33d25f2b5947207e3597880756c34}\\
+\quad\texttt{.github/\allowbreak{}workflows/\allowbreak{}lean-root-to-physics-011.yml} & \hash{5ab8b082cc2b546b44a1a37b0f0731355876778f2d0d806be053ba735b4b5966}\\
+\multicolumn{2}{@{}l}{\textbf{R8} Action \quad \texttt{KERNEL\_REPLAYED}}\\
+\quad\texttt{papers/\allowbreak{}theory-of-everything/\allowbreak{}v11/\allowbreak{}source/\allowbreak{}receipt/\allowbreak{}check.py} & \hash{a17fbce29a88bd31c9b50e256b9ba2bc1fdf9089e939c1154b4c8a7877887b01}\\
+\quad\texttt{papers/\allowbreak{}theory-of-everything/\allowbreak{}v11/\allowbreak{}source/\allowbreak{}receipt/\allowbreak{}RESULTS.txt} & \hash{7a1d3c4000a02cd0c00ca61443ff5ccc74253745047d7dff48f8e687c661f6aa}\\
+\quad\texttt{papers/\allowbreak{}theory-of-everything/\allowbreak{}v11/\allowbreak{}source/\allowbreak{}receipt/\allowbreak{}check\_hamiltonian.py} & \hash{7159604f59210faec3a95605cc78d316e6af8019f9996071bf8750448524bc56}\\
+\quad\texttt{papers/\allowbreak{}theory-of-everything/\allowbreak{}v11/\allowbreak{}source/\allowbreak{}receipt/\allowbreak{}RESULTS-hamiltonian.txt} & \hash{c56906f62492e2d2066904d64913df370eefd5b464e5fbc73023ace185295583}\\
+\multicolumn{2}{@{}l}{\textbf{R9} Correlation \quad \texttt{OPEN}}\\
+\quad\texttt{proofs/\allowbreak{}CHSH.lean} & \hash{bea123b7643911b1aaffd75f753819b2ad42d28465212c13d2614f67640ff72e}\\
+\quad\texttt{proofs/\allowbreak{}RootCarrier.lean} & \hash{9a73b710327f166734179b25867ddfbb796b8b5c1595c6c6f60a9d3eda1723bb}\\
+\quad\texttt{.github/\allowbreak{}workflows/\allowbreak{}lean-root-carrier-chsh.yml} & \hash{bc29722f30f23b255b0a39347fc7c80809b6827bc3aed630d8692eab1f9c2fe9}\\
+\multicolumn{2}{@{}l}{\textbf{R10} Gauge ledger \quad \texttt{KERNEL\_REPLAYED}}\\
+\quad\texttt{proofs/\allowbreak{}GaugeMatterTrunk011f.lean} & \hash{f274a6163d6695ae72828eb8fce01cca452e39a68df432628864dcdf1a9a6e58}\\
+\quad\texttt{.github/\allowbreak{}workflows/\allowbreak{}lean-root-to-physics-011.yml} & \hash{5ab8b082cc2b546b44a1a37b0f0731355876778f2d0d806be053ba735b4b5966}\\
+\multicolumn{2}{@{}l}{\textbf{R11} Empirical gate \quad \texttt{KERNEL\_REPLAYED}}\\
+\quad\texttt{proofs/\allowbreak{}QuantumStateBoundary011g.lean} & \hash{3941f8bae64d20231bede50c8a03a50b27d1f950aa0824d3a69569e2013aaa5f}\\
+\quad\texttt{proofs/\allowbreak{}ObservableExposure011h.lean} & \hash{cedb17868f06775dc990effd2bf3465773aa82b1df5ffeb350540af58006cc32}\\
+\quad\texttt{proofs/\allowbreak{}GlobalCoverage011i.lean} & \hash{cde03df861bdc36366cb1505dd47c6177e16b1e195d9431cad5b0f5f03a859c5}\\
+\quad\texttt{proofs/\allowbreak{}RootToPhysicsManifest011j.lean} & \hash{8dfad7019d94343af5aba2cee26d02483092ae022ded18cc7cbcc849337cda22}\\
+\quad\texttt{proofs/\allowbreak{}011\_ROOT\_TO\_PHYSICS\_INDEX.md} & \hash{5618e47ca1b1a5ded601e61ab3bfe285ba3203068cfc00b7c555583ac00dbe46}\\
+\quad\texttt{.github/\allowbreak{}workflows/\allowbreak{}lean-root-to-physics-011.yml} & \hash{5ab8b082cc2b546b44a1a37b0f0731355876778f2d0d806be053ba735b4b5966}\\
+\bottomrule
+\end{longtable}}
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\texttt{check\_closure.py} & \hash{75185757a570e3f466aaa8dde0a232db2b38fcd2e7acb9159de4398a54534ae5}\\
+its output, LF line ends & \hash{5fef2e7c4c35022997f4341ae68d36ea8b7017ffc9e37aecda01058b0f81b68d}\\
+\end{tabular}
+\end{center}
+
+\section{Replay}
+From a directory holding the release files:
+\begin{center}\footnotesize
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+\texttt{sha256sum -c SHA256SUMS} & the release files are the ones hashed here\\
+\texttt{python3 check\_uft.py > RESULTS.txt} & the receipt of the paper\\
+\texttt{PYTHONHASHSEED=1 python3 check\_uft.py | cmp - RESULTS.txt} & byte-identical under a second hash seed\\
+\texttt{python3 crosscheck\_paper.py} & the printed numbers of the paper and this record against the receipt\\
+\texttt{python3 check\_card.py} & the arithmetic of the reader card\\
+\texttt{python3 check\_closure.py} \textit{checkout} & the source bytes of every closure row, and the action receipt replayed\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The cross-check reads both documents as source and as printed text; it prints the lines X0--X7 and a final verdict.
+
+\section{Reader card}
+The reader card carries a compact fixture for the seven moves, the slide index $u$, the packed index $P=137q+u$, and the three declared colour addresses. Its arithmetic is checked by \chk{check\_card.py}: six lines P1--P6 (the signature flip, the half turn, the three marks and their distinctness, and $A-P\equiv3u\pmod{548}$ with agreement exactly at $u=0$) and two one-fault controls Q1, Q2.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\texttt{check\_card.py} & \hash{d541a1be84ed4daff625300ebac368c07bf74f10b3c9c23cb8ef93a534fc12c2}\\
+its output, LF line ends & \hash{7a2d2672229b830e0c8ad3d59d47f2b682b44883d8195e1a08eb81b9c7064123}\\
+\end{tabular}
+\end{center}
+The phase result itself, $\varphi(q,s)=\tfrac{2\pi}{548}(137q+4s)$ with $\mathbb Z/4\oplus\mathbb Z/137\cong\mathbb Z/548$, stays in the paper (Proposition 8.1).
+
+\section{Bound of the record}
+The audit tests that a certificate exists, is unique and passes; that a cited line is the right line for its claim is a reader's judgment, and N1--N11 name what to check. The controls M1--M16, M24, M31 and M32 mutate one fact of the instance, M17--M23, M25, M26 and M30 one fact of the register, and M27--M29 the word table; they are not a complete schema of mutations, and this record claims no more of them than the lines J~M1--J~M32.
+\end{document}
