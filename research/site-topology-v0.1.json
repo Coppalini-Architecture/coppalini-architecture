@@ -22,7 +22,7 @@
   "nav_profiles": {
     "primary": [
       {"id": "home", "label": "Home", "route": "/"},
-      {"id": "paper", "label": "Unified Field Theory", "route": "/unified-field-theory/"},
+      {"id": "paper", "label": "Field Theory", "route": "/unified-field-theory/"},
       {"id": "roster", "label": "Roster", "route": "/roster/"},
       {"id": "proofs", "label": "Lean proof", "route": "/proofs/uft-v1/START_HERE.html"},
       {"id": "verify", "label": "Verify", "route": "/verify"},
