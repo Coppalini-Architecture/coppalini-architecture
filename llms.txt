@@ -24,6 +24,8 @@ Unified Field Theory v0.3.4 uses one integer matrix pair to construct the refere
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
 <!-- topology:unified-field-theory -->
 - [Unified Field Theory, v0.3.4](https://eulershiddenl.ink/unified-field-theory/) — One coframe reads a Lorentzian metric and a simple electromagnetic two-form. The same integer root supplies the real Clifford carrier for Dirac spinors and a local adapter to the weak doublet algebra.
+<!-- topology:continuum-dynamics -->
+- [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Unified Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
 <!-- topology:roster -->
 - [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-six familiar theories and results (Einstein, Maxwell, Riemann, Hodge, Noether, Dirac, Yang–Mills, Bell, Boltzmann, Shannon and others), each with its familiar sentence, how it fits this record, its standard form and its mechanical minimum here.
 <!-- topology:lean-checker -->

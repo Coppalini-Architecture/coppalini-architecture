@@ -25,7 +25,7 @@ Summary: The homepage introduces the integer root, its coframe construction for 
 
 Formal basis: [Unified Field Theory v0.3.4](https://eulershiddenl.ink/unified-field-theory/) · [UFT v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
-Source record: [UFT v0.3.4 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf) · [Zenodo record for v0.3.4](https://doi.org/10.5281/zenodo.24842498) · [UFT v1.0 package (2 December 2026)](https://eulershiddenl.ink/papers/unified-field-theory/v1/)
+Source record: [UFT v0.3.4 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf) · [Zenodo record for v0.3.4](https://doi.org/10.5281/zenodo.24842498) · [UFT v1.0 package (2 December 2026)](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/)
 
 Check / record: [UFT v0.3.4 publication manifest](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/UFT_Publication_Manifest_v0_3_4.sha256)
 
@@ -66,11 +66,26 @@ Summary: The paper identifies exactly which changes of coframe preserve both fie
 
 Formal basis: [UFT v0.3.4 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf) · [UFT v1.0 package (2 December 2026)](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [UFT v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
 
-Source record: [Zenodo record for v0.3.4](https://doi.org/10.5281/zenodo.24842498) · [Markdown source](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.md) · [TeX source](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.tex) · [UFT v1.0 paper](https://eulershiddenl.ink/papers/unified-field-theory/v1/unified_field_theory.pdf) · [UFT v1.0 verification record](https://eulershiddenl.ink/papers/unified-field-theory/v1/uft_verification_record.pdf)
+Source record: [Zenodo record for v0.3.4](https://doi.org/10.5281/zenodo.24842498) · [Markdown source](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.md) · [TeX source](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.tex) · [UFT v1.0 paper](https://eulershiddenl.ink/papers/unified-field-theory/v1/unified_field_theory.pdf) · [UFT v1.0 verification record](https://eulershiddenl.ink/papers/unified-field-theory/v1/uft_verification_record.pdf) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/)
 
 Check / record: [UFT v0.3.4 receipt bundle](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/UFT_Receipt_Bundle_v0_3_4.zip) · [UFT v0.3.4 publication manifest](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/UFT_Publication_Manifest_v0_3_4.sha256) · [UFT v1.0 SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v1/SHA256SUMS) · [UFT v1.0 replay guide](https://eulershiddenl.ink/papers/unified-field-theory/v1/REPLAY.md)
 
 Boundary: The coframe construction covers the simple rank-two electromagnetic sector. Generic rank-four Maxwell fields require a wider carrier. The self-sourced Einstein–Maxwell–Dirac solution remains open.
+
+<!-- topology:continuum-dynamics -->
+### Continuum Dynamics
+
+URL: https://eulershiddenl.ink/continuum-dynamics/
+
+Summary: The boost relating inertial and accelerated coframes preserves their metric and field read. In the accelerated chart the paper computes proper clock rates, local photon energy, the round-trip echo time, and the logarithmic null coordinate that advances at twice the rapidity rate. The edition checker reports 91 checks with zero failures.
+
+Formal basis: [Continuum Dynamics paper (PDF)](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.pdf) · [Unified Field Theory v0.3.4](https://eulershiddenl.ink/unified-field-theory/)
+
+Source record: [Markdown source](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.md) · [TeX source](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.tex)
+
+Check / record: [CD v0.5.5 receipt bundle](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/CD_Receipt_Bundle_v0_5_5.zip) · [CD v0.5.5 publication manifest](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/CD_Publication_Manifest_v0_5_5.sha256)
+
+Boundary: The accelerated chart is flat. Shapiro delay and solar deflection require a source of curvature. The neutrino phase calculation uses a declared energy convention and a leading-order mass approximation.
 
 <!-- topology:roster -->
 ### Back of the card: where the recognizable theories fit and how

@@ -17,7 +17,7 @@ import zipfile
 
 ROOT = Path(".")
 STAGE_SENTINEL = ".coppalini-public-stage"
-CURRENT = ("index.html","unified-field-theory/index.html","theory-of-everything/index.html","roster/index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
+CURRENT = ("index.html","unified-field-theory/index.html","continuum-dynamics/index.html","theory-of-everything/index.html","roster/index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
            "architecture.html","architecture/index.html","formalism.html",
            "language-mechanics.html","external-formalization/index.html",
            "archive/index.html","proofs/minimum-mechanics/index.html",
@@ -50,6 +50,15 @@ UFT_FILES = {
  "UFT_Receipt_Bundle_v0_3_4.zip": "4ec5fcd5918e290905cac54bbfc2fb2f5f0abedfcc40085f7b7de2f4a28a5250",
  "UFT_Publication_Manifest_v0_3_4.sha256": "c83f9a62eaaeed1e4ef1d1802cc31ab4147c1a8445edac606b667899ed9d409f",
 }
+CD_DIR = "papers/continuum-dynamics/v0.5.5"
+CD_PAPER = "Continuum_Dynamics_v0_5_5_2026-12-04"
+CD_FILES = {
+ f"{CD_PAPER}.md": "c06a75291843207b1c04aeee0c7d2a1d6a57ea1d1af93794307337fdcb26dfc1",
+ f"{CD_PAPER}.tex": "1ff73cc05c764e67c7368094dddb2f6dd3869ed7b4ec849f03faa9cdb9c90da8",
+ f"{CD_PAPER}.pdf": "e7830a288879cf922e85f905c712a822b6b412263555132aa69f2eb29d8dceb9",
+ "CD_Receipt_Bundle_v0_5_5.zip": "6b4c2e3cdba4a72a3644ee51ef965f5c3d5fd0c88aaaa722edb880c80c8e986f",
+ "CD_Publication_Manifest_v0_5_5.sha256": "ed7d610f6fe052fe7d555bc45b1ee07b8bd99790296d7771c6f15c3dcee64457",
+}
 SYMMETRIC_MINIMUM_VERSION = "1.7.16"
 SYMMETRIC_MINIMUM_FILES = {
  "papers/symmetric-minimum/symmetric_minimum_v1_7_16.pdf": "74af9c4df7221853594c6290df261950d5294b5e9f88c9be015ab72457ae22c1",
@@ -74,6 +83,7 @@ CIVIC_NOTICE_MARKERS = (
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
  UFT_TITLE,
  'href="/unified-field-theory/"',
+ 'href="/continuum-dynamics/"',
  f'href="/{UFT_DIR}/{UFT_PAPER}.pdf"',
  f'href="/{UFT_DIR}/UFT_Receipt_Bundle_v0_3_4.zip"',
  f'href="/{UFT_DIR}/UFT_Publication_Manifest_v0_3_4.sha256"',
@@ -234,14 +244,14 @@ def is_staged_subtree(path):
 def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
-def unified_field_theory_release(errors):
-    base = ROOT / UFT_DIR
-    if not base.is_dir() or {item.name for item in base.iterdir()} != set(UFT_FILES):
-        errors.append("UFT v0.3.4 release directory must contain exactly the five publication files")
-    for name, digest in UFT_FILES.items():
+def verify_publication_files(errors, directory, files):
+    base = ROOT / directory
+    if not base.is_dir() or {item.name for item in base.iterdir()} != set(files):
+        errors.append(directory + " must contain exactly the sealed publication files")
+    for name, digest in files.items():
         path = base / name
         if not path.is_file() or sha256(path) != digest:
-            errors.append("UFT v0.3.4 file missing or hash mismatch: " + name)
+            errors.append(directory + ": file missing or hash mismatch: " + name)
 
 def symmetric_minimum_release(errors):
     manifest_path = ROOT / SYMMETRIC_MINIMUM_MANIFEST
@@ -600,12 +610,18 @@ def verify():
             required_links = {f"/{UFT_DIR}/{name}" for name in UFT_FILES}
             required_links.update((
                 UFT_DOI_URL,
+                "/continuum-dynamics/",
                 "/papers/unified-field-theory/v1/",
                 "/papers/unified-field-theory/Unified_Field_Theory_v1.0.tar.gz",
                 "/proofs/uft-v1/START_HERE.html",
             ))
             for missing in sorted(required_links.difference(parser.anchors)):
                 errors.append("Field Theory landing missing release link: " + missing)
+        if page == "continuum-dynamics/index.html":
+            required_links = {f"/{CD_DIR}/{name}" for name in CD_FILES}
+            required_links.add("/unified-field-theory/")
+            for missing in sorted(required_links.difference(parser.anchors)):
+                errors.append("Continuum Dynamics landing missing release link: " + missing)
         if parser.h1 != 1: errors.append(f"{page}: expected one h1, found {parser.h1}")
         if len(set(parser.ids)) != len(parser.ids): errors.append(page+": duplicate IDs")
         if not parser.canonical: errors.append(page+": missing canonical")
@@ -777,7 +793,8 @@ def verify():
     ):
         if stale in landing:
             errors.append("landing page retains superseded process-first marker: "+stale)
-    unified_field_theory_release(errors)
+    verify_publication_files(errors, UFT_DIR, UFT_FILES)
+    verify_publication_files(errors, CD_DIR, CD_FILES)
     symmetric_minimum_release(errors)
     capstone_release(errors)
     smooth_completion_receipt(errors)
