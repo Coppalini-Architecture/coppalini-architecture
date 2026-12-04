@@ -1,0 +1,862 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,longtable,float,seqsplit}
+\usepackage{needspace}
+\usepackage[hidelinks,pdftitle={Unified Field Theory},pdfauthor={Anthony Vito Coppa}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{0.55em}
+\setlength{\LTpre}{0.4em}\setlength{\LTpost}{0.4em}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\mk}[1]{{\small\texttt{#1}}}
+\newcommand{\sect}[1]{\Needspace{6\baselineskip}\refstepcounter{section}\phantomsection\addcontentsline{toc}{section}{#1}\par\vspace{1.1em}{\Large\bfseries #1}\par\vspace{0.3em}}
+\newcommand{\subsect}[1]{\Needspace{4\baselineskip}\phantomsection\addcontentsline{toc}{subsection}{#1}\par\vspace{0.7em}{\large\bfseries #1}\par\vspace{0.1em}}
+\title{\textbf{Unified Field Theory}\\[0.5em]\large Einstein--Maxwell--Dirac--Higgs--Yukawa--Yang--Mills\\ on a coframe read from a $2\times2$ integer root}
+\author{Anthony Vito Coppa\\Coppalini Architecture}
+\date{Version 0.3.4\\4 December 2026}
+\newcommand{\refitem}[2]{\par\noindent\hangindent=2.1em\hangafter=1\makebox[2.1em][l]{#1.}#2\par}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=1.6em,itemsep=0.15em,topsep=0.2em}
+
+\begin{document}
+\maketitle
+\sect{0. Statement, inputs, and typing}
+\textbf{Statement.} One matrix pair $(Q,\Omega)$ of integers gives a Lorentzian reference form $\widehat\eta$ and a rank-two alternating form $\widehat C$. A local coframe $\Pi$ reads them as a metric $g$ and a two-form $f$:
+
+\begin{equation*}
+g=\Pi^{\mathsf T}\widehat\eta\,\Pi,\qquad f=\chi\,\Pi^{\mathsf T}\widehat C\,\Pi,\qquad \widehat\eta=G\oplus I_2,\quad \widehat C=0\oplus C_1,\quad G=[Q,\Omega].
+\tag{R}
+\end{equation*}
+
+Equation (R) is the dual read. It has three terms: a reference fixed by the root, a coframe $\Pi$ written by one eye, and a read $(g,f)$ taken by another. Two coframes give the same read exactly when they differ by an element of $\operatorname{Stab}(\widehat\eta,\widehat C)$ (§9.1). Every root read is carried by a local coframe, and the coframe is a configuration argument of the action (8.1), not an observer outside it. Independently declared gauge and matter fields keep their stated offices. The declared Einstein–\allowbreak{}Maxwell equations are satisfied exactly by the named witnesses; the Dirac equation has a real Clifford carrier inside the root; the root's compact $\mathfrak{su}(2)$ is carried to the weak doublet algebra by an exact local adapter; and the electroweak Higgs, Yukawa and Yang–\allowbreak{}Mills sectors are assembled in their standard form on $g$. The order of the paper is the order a textbook takes: metric, fields, action, field equations, symmetry breaking and spectrum, then the classical offices, and last the reader of (R).
+
+\textbf{Electromagnetic boundary.} On the rank-two coframe sector fix $\chi\in\mathbb R^\times$. For every invertible $\Pi$, $\operatorname{rank}(\chi\Pi^{\mathsf T}\widehat C\Pi)=\operatorname{rank}\widehat C=2$ and $f\wedge f=0$ (\mk{U2:C02\allowbreak{}}). The coframe read is a simple $2+2$ electromagnetic sector. A generic rank-four Maxwell form, a generic electromagnetic $\theta$-density, and a generic duality-rotated field need a wider carrier and are a named extension (§8.3).
+
+\textbf{Three kinds of statement.}
+
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.2200\dimexpr\linewidth-4\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.7800\dimexpr\linewidth-4\tabcolsep\relax}@{}}
+\toprule
+\textbf{Kind} & \textbf{Content here} \\ \midrule \endhead
+\bottomrule \endlastfoot
+Read from the root & $(Q,\Omega)\to(\widehat\eta,\widehat C)\xrightarrow{\Pi}(g,f)$; the Einstein–\allowbreak{}Maxwell witnesses of §2; the real Clifford carrier; the compact triple and its doublet adapter \\[0.15em]
+Declared & the field equations (I1–\allowbreak{}I3), the gauge algebra and representations (I4), couplings and masses (I5), the assembled action (§8.1), the global gauge quotient \\[0.15em]
+Aperture & Dirac and Higgs stress in the root frame, self-sourced solutions, neutrino carrier, native color completion, global $\mathrm{Spin}^c$ packet, and the instrument, state update and record channel downstream of the reader (§8.3) \\[0.15em]
+\end{longtable}
+}
+
+The chain is kept apart at every step: finite algebra, declared field input, physical realization, empirical receipt.
+
+\textbf{Conventions.} Signature $(-,+,+,+)$; $\kappa$ the Einstein constant; $\{\gamma^A,\gamma^B\}=2\eta^{AB}$; $D_\mu=\partial_\mu-ig_AA_\mu$ with $g_A$ the coupling of $A$; $Q_{\rm em}=T_3+Y/2$ with $Y_\Phi=1$. The Einstein tensor of $g$ is $G_{\mu\nu}[g]$; the color curvature is $\mathcal F^A_{\mu\nu}$.
+
+\subsect{0.1 Status marks}
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.2200\dimexpr\linewidth-4\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.7800\dimexpr\linewidth-4\tabcolsep\relax}@{}}
+\toprule
+\textbf{Mark} & \textbf{Meaning} \\ \midrule \endhead
+\bottomrule \endlastfoot
+\mk{EXACT\allowbreak{}} & Exact statement on the stated carrier; receipt named. \\[0.15em]
+\mk{CHART\allowbreak{}} & A coordinate or gauge condition; no physical content added. \\[0.15em]
+\mk{DECLARED\allowbreak{}} & Supplied to the action or the carrier; no root derivation is claimed. \\[0.15em]
+\mk{ADAPTER\allowbreak{}} & A named passage between two jurisdictions, with its own receipt or boundary. \\[0.15em]
+\mk{EXTERNAL[ref]\allowbreak{}} & A standard theorem, convention, or measured input from outside this paper. A name and year point to an entry of References; \mk{measured\allowbreak{}} and \mk{standard\allowbreak{}} name a class of input, not a work. \\[0.15em]
+\mk{CARRIED[address]\allowbreak{}} & Taken at its stated strength from a named source and not replayed here. The address is the full name of the paper, its version, the place in it, and its library path; for a record in this bundle, its file name, which \mk{UFT2\_\allowbreak{}SHA256SUMS\allowbreak{}} and \mk{uft2\_\allowbreak{}check.\allowbreak{}py\allowbreak{}} pin by hash. \\[0.15em]
+\mk{IF[condition]\allowbreak{}} & Holds under the named added data. \\[0.15em]
+\mk{CONVENTION GATE\allowbreak{}} & A convention that must be fixed field by field before the statement is closed. \\[0.15em]
+\mk{APERTURE[new;\allowbreak{} searched: \ldots{}]\allowbreak{}} & A required passage that no source named in the brackets constructs, with each place searched named in full. \\[0.15em]
+\mk{UNSEARCHED[row]\allowbreak{}} & No source search has been recorded for the passage; the row of §8.3 names it. \\[0.15em]
+\mk{OPEN-\allowbreak{}OVERLAP[address]\allowbreak{}} & A finite algebra is checked in the source named; the concrete physical overlap is not evaluated. \\[0.15em]
+\end{longtable}
+}
+
+Receipt addresses: \mk{U2:\allowbreak{}} lines of \mk{uft2\_\allowbreak{}check.\allowbreak{}py\allowbreak{}} (the receipt of this edition); \mk{MR\#k\allowbreak{}} the $k$-th line of \mk{einstein\_\allowbreak{}dirac\_\allowbreak{}minimum\_\allowbreak{}check.\allowbreak{}py\allowbreak{}}, the Einstein–\allowbreak{}Dirac minimum-resolution translation record (44 checks); \mk{EH:Enn\allowbreak{}} entries of \mk{edhy\_\allowbreak{}check.\allowbreak{}py\allowbreak{}}, the Einstein-Dirac-Higgs-Yukawa standard-form record v0.1 (26 checks); \mk{UFT-\allowbreak{}11:K\ldots{}\allowbreak{}} the closure entries of Unified Field Theory, version 1.0 of 2 December 2026 (unified\_field\_theory\_11.tex in this bundle), carried and not replayed. The row numbers \mk{O-\allowbreak{}14\allowbreak{}}, \mk{O-\allowbreak{}22\allowbreak{}}, \mk{O-\allowbreak{}25\allowbreak{}} and \mk{O-\allowbreak{}27\allowbreak{}} address rows of §8.3.
+
+\subsect{0.2 Inputs}
+Every item below enters from outside the root. Nothing in the paper derives them.
+
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.0600\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.6000\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.3400\dimexpr\linewidth-6\tabcolsep\relax}@{}}
+\toprule
+\textbf{\#} & \textbf{Input} & \textbf{Mark} \\ \midrule \endhead
+\bottomrule \endlastfoot
+I1 & Einstein's equation $G_{\mu\nu}+\Lambda g_{\mu\nu}=\kappa T_{\mu\nu}$ (constants $\kappa,\Lambda$) & \mk{EXTERNAL[Einstein 1915;\allowbreak{} Lovelock 1971]\allowbreak{}} \\[0.15em]
+I2 & Maxwell's equations: source-free $df=0$, $d{\star}f=0$ for the witnesses; $dF=0$, $d{\star}F={\star}j$ for charged matter (§2.1); the stress $T[F]$ & \mk{EXTERNAL[Maxwell 1865]\allowbreak{}}; $F_{\rm em}=f$ is a \mk{DECLARED\allowbreak{}} electromagnetic adapter (§5.3) \\[0.15em]
+I3 & The Dirac equation, with the chiral covariant derivative of §8.1 & \mk{EXTERNAL[Dirac 1928]\allowbreak{}} / \mk{CONVENTION GATE\allowbreak{}} \\[0.15em]
+I4 & Gauge algebra $\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)$ and the representation content of §5.1 & \mk{DECLARED\allowbreak{}} \\[0.15em]
+I5 & Couplings, masses, mixing: 19 parameters (13 flavor, 3 gauge, 2 Higgs, $\bar\theta_{\rm QCD}$), plus $\kappa$ and $\Lambda$ & \mk{EXTERNAL[measured]\allowbreak{}} \\[0.15em]
+I6 & Local coframes $\Pi_\alpha:TU_\alpha\to E$ with $\Pi_\beta=L_{\alpha\beta}\Pi_\alpha$ on overlaps, $L_{\alpha\beta}^{\mathsf T}\widehat\eta L_{\alpha\beta}=\widehat\eta$ and $L_{\alpha\beta}^{\mathsf T}\widehat C L_{\alpha\beta}=\widehat C$; a single global $\Pi$ is \mk{IF[global trivialization or specified solder-\allowbreak{}form data]\allowbreak{}}; $\lvert\det\Pi\rvert=1/\sqrt5$ is a chart condition & \mk{DECLARED\allowbreak{}} / \mk{CHART\allowbreak{}} \\[0.15em]
+I7 & Spin$^c$ lift, determinant line, orientation and Chern number for flux $n\ne0$ & \mk{IF[global]\allowbreak{}} \\[0.15em]
+\end{longtable}
+}
+
+\subsect{0.3 What is established}
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.0600\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.6000\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.3400\dimexpr\linewidth-6\tabcolsep\relax}@{}}
+\toprule
+\textbf{\#} & \textbf{Result} & \textbf{Receipt} \\ \midrule \endhead
+\bottomrule \endlastfoot
+E1 & The root algebra, its reference and its two reads, exactly & \mk{U2:R01\textrm{–}R07,\allowbreak{} C01\textrm{–}C04\allowbreak{}} \\[0.15em]
+E2 & One local coframe gives $g$ and $f$; on $\chi\in\mathbb R^\times$, $f$ is simple of rank two for every $\Pi$; the full common transition stabilizer is typed; $G$ reaches fields only through $\Pi$ & \mk{U2:C01\textrm{–}C04\allowbreak{}}, \mk{MR\#1\textrm{–}5,\allowbreak{} 10\textrm{–}12\allowbreak{}}; \mk{MR\#13\allowbreak{}} is the \mk{DECLARED\allowbreak{}} $2+2$ sector \\[0.15em]
+E3 & Einstein–\allowbreak{}Maxwell witnesses: $\mathrm{AdS}_2(r_1)\times S^2(r_2)$ with $\Lambda_e$, read from an explicit root coframe, its curvature-sign boundary, and a null non-homogeneous wave & \mk{U2:E01\textrm{–}E12\allowbreak{}}, \mk{MR\#10\textrm{–}22,\allowbreak{} 25\textrm{–}27,\allowbreak{} 29\allowbreak{}}, \mk{EH:E17\textrm{–}E20\allowbreak{}}; \mk{MR\#23\textrm{–}24,\allowbreak{} 28\allowbreak{}} are \mk{CHART\allowbreak{}}-dependent \\[0.15em]
+E4 & Dirac: real Clifford algebra in the root, mass shell, Hamiltonian form, chirality, current, Yukawa sign & \mk{U2:D01\textrm{–}D14\allowbreak{}}, \mk{MR\#30\textrm{–}33\allowbreak{}}, \mk{EH:E26\allowbreak{}} \\[0.15em]
+E5 & Root $\mathfrak{su}(2)$ carried to the weak doublet algebra by an exact local adapter; $\Omega=\epsilon$; independent hypercharge line; the Higgs vacuum line is the $\Phi$-eigenline of $Q$ & \mk{U2:W01\textrm{–}W05\allowbreak{}}, \mk{EH:E01\textrm{–}E06\allowbreak{}} \\[0.15em]
+E6 & Higgs potential form, vacuum, $W,Z,\gamma$ masses, Weinberg rotation, Yukawa masses & \mk{U2:H01\textrm{–}H07\allowbreak{}}, \mk{EH:E07\textrm{–}E12\allowbreak{}} \\[0.15em]
+E7 & Hypercharge ratios and the charge ratios they fix, from Yukawa invariance and anomaly cancellation & \mk{U2:Y01\textrm{–}Y06\allowbreak{}}, \mk{EH:E08\allowbreak{}}, \mk{EH:E13\textrm{–}E14\allowbreak{}} \\[0.15em]
+E8 & $\Lambda_{\rm eff}$ shift by the Higgs vacuum & \mk{EH:E17\textrm{–}E20\allowbreak{}}, \mk{MR\#41\allowbreak{}} \\[0.15em]
+E9 & Flavor census 13 / 19 / 26 / 28 and the common $\mathbb Z_6$ kernel & \mk{U2:F01\textrm{–}F03,\allowbreak{} G02\allowbreak{}}, \mk{EH:E15\textrm{–}E16\allowbreak{}} \\[0.15em]
+E10 & Bianchi and current conservation on the witness & \mk{U2:N01\textrm{–}N02\allowbreak{}} \\[0.15em]
+E11 & Root-pair CHSH carrier: dichotomic pair $H,S$, the CHSH operator and its spectrum, the Tsirelson bound attained on a Bell vector & \mk{U2:B01\textrm{–}B03\allowbreak{}} \\[0.15em]
+E12 & The reader of (R): equal reads iff coframes differ by the stabilizer; two distinct read-invisible $\mathbb Z_2$ returns, $U_\pi$ on root coframes and the central $-1$ on spinors; the mirror $Q$ relaxing to the boost $Q^2$; the limit of iterated reads on the null line; the $+1$ step of the address & \mk{U2:K01\textrm{–}K03\allowbreak{}}, \mk{U2:D09\allowbreak{}}, §9.3 \\[0.15em]
+\end{longtable}
+}
+
+Section 8 lists what is not established.
+
+\sect{1. Root, reference, coframe}
+\subsect{1.1 The root}
+\begin{equation*}
+Q=\begin{pmatrix}1&1\\1&0\end{pmatrix},\quad
+\Omega=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\quad
+C_1=-\Omega,\quad
+G=[Q,\Omega]=\begin{pmatrix}-2&1\\1&2\end{pmatrix},\quad
+H=\frac{G}{\sqrt5},\quad S=\Omega H .
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:R01\textrm{–}R04\allowbreak{}}]. $Q^2=Q+I$, $\Omega^2=C_1^2=-I$, $G^2=5I$, $\operatorname{tr}G=0$, $\det G=-5$, $\Omega G=-G\Omega$. Further $H^2=S^2=I$, $S=(2Q-I)/\sqrt5=HC_1$, $\{H,S\}=0$, $S^{\mathsf T}G+GS=0$.
+
+With $\Phi=(1+\sqrt5)/2$, $Q$ has eigenvalues $\Phi$ on the line $(\Phi,1)$ and $1-\Phi=-\Phi^{-1}$ on the line $(1,-\Phi)$; $\det Q=-1=\Phi(1-\Phi)$. These two eigenlines are the null lines of $G$. $Q^2$ keeps $G$, with eigenvalues $\Phi^2$ and $\Phi^{-2}$; $Q$ itself reverses it, $Q^{\mathsf T}GQ=-G$. The boost $L_\lambda=e^{\lambda S}$ keeps $G$; $L_{\log\Phi}=(Q+2I)/\sqrt5$ and $L_{\log\Phi}^2=Q^2=\tfrac32I+\tfrac{\sqrt5}2S$.
+
+\subsect{1.2 Reference and coframe reads}
+Adjoin a Euclidean plane and put
+
+\begin{equation*}
+\widehat\eta=G\oplus I_2,\qquad \widehat C=0\oplus C_1 .
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:R05\allowbreak{}}]. $\widehat\eta$ has signature $(3,1)$. With $N=\begin{pmatrix}1/\sqrt2&1/\sqrt{10}\\0&2/\sqrt{10}\end{pmatrix}$, $N^{\mathsf T}GN=\operatorname{diag}(-1,1)$ and $\det N=1/\sqrt5$.
+
+A coframe is local. On a chart $U_\alpha$ it is an invertible $\Pi_\alpha:TU_\alpha\to E$. On an overlap $U_\alpha\cap U_\beta$, the transition is $\Pi_\beta=L_{\alpha\beta}\Pi_\alpha$ with $L_{\alpha\beta}^{\mathsf T}\widehat\eta L_{\alpha\beta}=\widehat\eta$ and $L_{\alpha\beta}^{\mathsf T}\widehat C L_{\alpha\beta}=\widehat C$, so both reads patch. A single global $\Pi:TM\to E$ exists \mk{IF[global trivialization or specified solder-\allowbreak{}form data]\allowbreak{}}; it is not automatic for a Lorentzian solution. On each chart:
+
+\begin{equation*}
+g=\Pi^{\mathsf T}\widehat\eta\,\Pi,\qquad f=\chi\,\Pi^{\mathsf T}\widehat C\,\Pi .
+\tag{R}
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:C01\textrm{–}C02\allowbreak{}}, \mk{MR\#11\textrm{–}13\allowbreak{}}]. $g$ is symmetric, Lorentzian, with $\det g=-5(\det\Pi)^2$. With $\theta^2,\theta^3$ the rows 2 and 3 of $\Pi$, $f=-\chi\big(\theta^2(\theta^3)^{\mathsf T}-\theta^3(\theta^2)^{\mathsf T}\big)$ is a simple two-form: its Pfaffian vanishes identically, so, on the declared $\chi\in\mathbb R^\times$ sector,
+
+\begin{equation*}
+f\wedge f=0,\qquad \operatorname{rank}f=\operatorname{rank}\widehat C=2 \quad\text{for every invertible }\Pi .
+\tag{1.2}
+\end{equation*}
+
+This is the simple, commuting $2+2$ electromagnetic sector. Generic rank-four electromagnetism lies outside the carrier (\mk{DECLARED\allowbreak{}} sector; extension in §8.3).
+
+\mk{CHART\allowbreak{}}. $\sqrt{-g}=1\iff|\det\Pi|=1/\sqrt5$ (\mk{U2:C01\allowbreak{}}). This is Einstein's unimodular coordinate condition read as a condition on $\Pi$. In such a chart the second term of Einstein's 1915 curvature split vanishes before any field equation is imposed (\mk{MR\#8\allowbreak{}}), and Einstein's trace identity holds (\mk{MR\#9\allowbreak{}}).
+
+\subsect{1.3 The seam}
+$J_R=S\oplus0$ and $J_\Sigma=0\oplus C_1$. \mk{EXACT\allowbreak{}} [\mk{U2:C03\allowbreak{}}]. Each satisfies both $X^{\mathsf T}\widehat\eta+\widehat\eta X=0$ and $X^{\mathsf T}\widehat C+\widehat CX=0$; they are independent and commute; the solution space of the two equations has dimension two, so it is spanned by $J_R$ and $J_\Sigma$, and every solution is $X=\lambda J_R+\theta J_\Sigma$. The boost $e^{\lambda J_R}$ is $L_\lambda\oplus I_2$; the turn $e^{\theta J_\Sigma}$ is $I_2\oplus(\cos\theta I+\sin\theta C_1)$.
+
+\subsect{1.3.1 Group-level seam stabilizer}
+\mk{EXACT\allowbreak{}} [\mk{U2:C04\allowbreak{}}]. The full common stabilizer is
+
+\begin{equation*}
+\operatorname{Stab}(\widehat\eta,\widehat C)
+=O(G)\times SO(2)
+\cong O(1,1)\times SO(2).
+\tag{1.3}
+\end{equation*}
+
+Indeed, write $M=\begin{pmatrix}A&P\\L&D\end{pmatrix}$. The equation $M^{\mathsf T}\widehat C M=\widehat C$ gives $D^{\mathsf T}C_1D=C_1$ and $D^{\mathsf T}C_1L=0$. Thus $D$ is invertible and $L=0$. The $\widehat\eta$ equation then gives $A^{\mathsf T}GA=G$, $A^{\mathsf T}GP=0$, and $D^{\mathsf T}D=I$, so $P=0$. In dimension two, $D^{\mathsf T}C_1D=(\det D)C_1$, hence $\det D=1$ and $D\in SO(2)$. The converse is immediate from the block reads.
+
+Its identity component is
+
+\begin{equation*}
+\operatorname{Stab}^{0}(\widehat\eta,\widehat C)
+=\{e^{\lambda S}\oplus e^{\theta C_1}:\lambda,\theta\in\mathbb R\}
+=\{e^{\lambda J_R+\theta J_\Sigma}:\lambda,\theta\in\mathbb R\}.
+\tag{1.4}
+\end{equation*}
+
+The discrete matrix $H\oplus I_2$ preserves both forms and has determinant $-1$, witnessing a disconnected component. In contrast, $I_2\oplus\operatorname{diag}(1,-1)$ preserves $\widehat\eta$ but sends $\widehat C$ to $-\widehat C$, so a plane reflection is excluded.
+
+\subsect{1.4 The metric passage}
+\begin{equation*}
+G\in\operatorname{Sym}^2(\mathbb R^{2*})
+\ \longmapsto\ \widehat\eta\in\operatorname{Sym}^2(E^*)
+\ \xrightarrow{\ \Pi\ }\ g\in\operatorname{Sym}^2(T^*M),
+\qquad G_{\mu\nu}[g]=\text{Einstein tensor of }g .
+\tag{1.5}
+\end{equation*}
+
+\mk{ADAPTER\allowbreak{}}. This is the only metric passage out of the root. Every kinetic, Yukawa, Higgs and curved-Dirac term below is built from $g$, its volume form, its Clifford bundle, and its covariant derivatives.
+
+\subsect{1.5 Conditional differential bridge}
+\mk{CARRIED[Einstein\textrm{–}Dirac minimum-\allowbreak{}resolution translation record,\allowbreak{} einstein\_\allowbreak{}dirac\_\allowbreak{}minimum\_\allowbreak{}check.\allowbreak{}py in this bundle]\allowbreak{}}, \mk{IF[torsion-\allowbreak{}free,\allowbreak{} $\widehat\eta$- and $\widehat C$-compatible reduced connection]\allowbreak{}}. Let $\omega_{\rm red}=a_RJ_R+a_FJ_\Sigma$. Then $\omega_{\rm red}^{\mathsf T}\widehat\eta+\widehat\eta\,\omega_{\rm red}=0$ and $\omega_{\rm red}^{\mathsf T}\widehat C+\widehat C\omega_{\rm red}=0$ (\mk{U2:C03\allowbreak{}}), and the structure equation is $d\Pi+\omega_{\rm red}\wedge\Pi=0$. Under that same condition $\nabla g=0$ and $\nabla f=0$, which gives
+
+\begin{equation*}
+df=0,\qquad d{\star}_gf=0 .
+\tag{1.6}
+\end{equation*}
+
+This is the coframe-to-source-free-Maxwell bridge. It does not make Maxwell's equations a consequence of every coframe, and $F_{\rm em}=f$ stays a declared adapter.
+
+\sect{2. Gravity and electromagnetism}
+\subsect{2.1 Field equations}
+\begin{equation*}
+G_{\mu\nu}[g]+\Lambda g_{\mu\nu}=\kappa T_{\mu\nu},\qquad
+T_{\mu\nu}=F_{\mu\alpha}F_\nu{}^\alpha-\tfrac14g_{\mu\nu}F_{\alpha\beta}F^{\alpha\beta} .
+\tag{2.1}
+\end{equation*}
+
+\mk{EXTERNAL[Einstein 1915]\allowbreak{}}. In four dimensions the only natural, symmetric, divergence-free, second-order tensors built from a metric are $a\,G_{\mu\nu}+b\,g_{\mu\nu}$ (\mk{EXTERNAL[Lovelock 1971]\allowbreak{}}). A coframe supplies a metric $g$ like any other, so that theorem applies to $g$ unchanged: (2.1) is the Lovelock form on the coframe carrier, with $\kappa$ and $\Lambda$ the two free constants. The root adds no condition to it.
+
+Two Maxwell systems are kept apart.
+
+\emph{Source-free} (witnesses; \mk{EXTERNAL[Maxwell 1865]\allowbreak{}}):
+
+\begin{equation*}
+dF=0,\qquad d{\star}F=0 .
+\tag{2.2a}
+\end{equation*}
+
+\emph{Charged matter} (\mk{DECLARED\allowbreak{}}, with $j$ normalized as below):
+
+\begin{equation*}
+dF=0,\qquad d{\star}F={\star}j,\qquad \nabla_\mu F^{\mu\nu}=j^\nu,\quad j^\nu=iq\,\bar\psi\gamma^\nu\psi .
+\tag{2.2b}
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:D13\allowbreak{}}]: $i\beta\gamma^\nu$ is Hermitian, so $j$ is real; $j^0=-q\psi^\dagger\psi$; varying $-\tfrac14F^2+\bar\psi(\gamma^\mu(\partial_\mu-iqA_\mu)-m)\psi$ in $A_\nu$ gives $\partial_\mu F^{\mu\nu}=j^\nu$, and with $E^i=F^{0i}$ the Gauss law is $\nabla\!\cdot\!E=q\psi^\dagger\psi$. \mk{EXACT\allowbreak{}} [\mk{U2:N02\allowbreak{}}]: $\nabla_\mu\nabla_\nu F^{\mu\nu}=0$ identically, so $j$ is conserved. Equation (2.2a) is the case $j=0$ and is not carried into the charged-matter system.
+
+Likewise $-\tfrac14F^2$ and the topological $F\wedge F$ are the only gauge- and Lorentz-invariant terms quadratic in $F$ without further derivatives (\mk{EXTERNAL[standard]\allowbreak{}}).
+
+\subsect{2.2 Witness A: $\mathrm{AdS}_2\times S^2$ with equal radii}
+With
+
+\begin{equation*}
+A_{\rm BR}=\operatorname{diag}\!\Big(\tfrac{\sqrt{1+X^2}}{r^3},\tfrac r{\sqrt{1+X^2}},\tfrac r{\sqrt{1-Y^2}},r\sqrt{1-Y^2}\Big),\qquad
+\Pi_{\rm BR}=(N\oplus I_2)A_{\rm BR},
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{MR\#10\textrm{–}12\allowbreak{}}]: $\det A_{\rm BR}=1$, $\det\Pi_{\rm BR}=1/\sqrt5$; the single coframe $\Pi_{\rm BR}$ reads
+
+\begin{equation*}
+g=\operatorname{diag}\!\Big(-\tfrac{1+X^2}{r^6},\tfrac{r^2}{1+X^2},\tfrac{r^2}{1-Y^2},r^2(1-Y^2)\Big),\qquad
+f=-\chi r^2\,dY\wedge d\phi ,
+\end{equation*}
+
+with $F_{\rm em}=f$ (\mk{DECLARED\allowbreak{}} adapter). \mk{EXACT\allowbreak{}} [\mk{MR\#15\textrm{–}21\allowbreak{}}]: $f$ satisfies (2.2a), $T^\mu{}_\nu=\tfrac{\chi^2}{2}\operatorname{diag}(-1,-1,1,1)$ is trace-free, and (2.1) holds at $\Lambda_{\rm eff}=0$, $\kappa=2/(\chi^2r^2)$. This is the Bertotti–\allowbreak{}Robinson solution.
+
+\subsect{2.3 Witness A\ensuremath{{}'}: $\mathrm{AdS}_2(r_1)\times S^2(r_2)$ with $\Lambda_e$, read from a coframe}
+For this Einstein–\allowbreak{}Maxwell witness take $\kappa>0$ and the declared nonzero amplitude $\chi\in\mathbb R^\times$; thus $a:=\kappa\chi^2/2>0$.
+
+The coframe
+
+\begin{equation*}
+\Pi=(N\oplus I_2)\operatorname{diag}(r_1\cosh\rho,\ r_1,\ r_2,\ r_2\sin\vartheta)
+\end{equation*}
+
+reads, in coordinates $(t,\rho,\vartheta,\varphi)$,
+
+\begin{equation*}
+g=\operatorname{diag}\!\big(-r_1^2\cosh^2\rho,\ r_1^2,\ r_2^2,\ r_2^2\sin^2\vartheta\big),\qquad f=-\chi r_2^2\sin\vartheta\,d\vartheta\wedge d\varphi .
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:E01\allowbreak{}}]. Here $\det\Pi=r_1^2r_2^2\cosh\rho\sin\vartheta/\sqrt5$, so this chart is not unimodular; local unimodular coordinates are a separate \mk{CHART\allowbreak{}} (\mk{EXTERNAL[volume-\allowbreak{}form straightening]\allowbreak{}}). \mk{EXACT\allowbreak{}} [\mk{U2:E02\textrm{–}E03\allowbreak{}}]: the Ricci scalar is $-2/r_1^2+2/r_2^2$; the Einstein tensor is $G^\mu{}_\nu=\operatorname{diag}(-r_2^{-2},-r_2^{-2},r_1^{-2},r_1^{-2})$; $f$ satisfies (2.2a); $T^\mu{}_\nu=\tfrac{\chi^2}2\operatorname{diag}(-1,-1,1,1)$; and (2.1) with $\Lambda_e$ holds exactly when
+
+\begin{equation*}
+r_1^{-2}=\tfrac{\kappa\chi^2}2-\Lambda_e,\qquad r_2^{-2}=\tfrac{\kappa\chi^2}2+\Lambda_e .
+\tag{2.3}
+\end{equation*}
+
+For finite positive $r_1,r_2$ with $\kappa>0$, this witness additionally requires $\tfrac{\kappa\chi^2}2-\Lambda_e>0$ and $\tfrac{\kappa\chi^2}2+\Lambda_e>0$, equivalently $|\Lambda_e|<\kappa\chi^2/2$. The trace-free equations give $r_1^{-2}+r_2^{-2}=\kappa\chi^2$ for every admissible $\Lambda_e$; the trace equation $R=4\Lambda_e$ fixes the difference. Under I1, $\Lambda_e$ is the supplied/effective cosmological parameter of this witness. Only \mk{IF[unimodular field equations]\allowbreak{}} may it instead be read as an integration constant of the trace equation (\mk{EXTERNAL[unimodular gravity]\allowbreak{}}). \mk{EXACT\allowbreak{}} [\mk{U2:E04\allowbreak{}}]: $\Lambda_e=0$ returns $r_1=r_2=r$ with $r^2=2/(\kappa\chi^2)$. Earlier receipts for the same metric family with the electric placement $F=\chi\,\mathrm{vol}(\mathrm{AdS}_2)$: \mk{EH:E18\textrm{–}E20\allowbreak{}}; \mk{U2:E01\textrm{–}E03\allowbreak{}} read $f$ on $S^2$.
+
+Let $K_L=\Lambda_e-a$ and $K_R=\Lambda_e+a$ be the curvatures of the Lorentzian and Riemannian factors (in the finite-radius row $K_L=-r_1^{-2}$ and $K_R=r_2^{-2}$). \mk{EXACT\allowbreak{}} [\mk{U2:E06\allowbreak{}}] gives the curvature-sign boundary:
+
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.3600\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.3000\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.3400\dimexpr\linewidth-6\tabcolsep\relax}@{}}
+\toprule
+\textbf{Range} & \textbf{$(K_L,K_R)$} & \textbf{Status in this paper} \\ \midrule \endhead
+\bottomrule \endlastfoot
+$-a<\Lambda_e<a$ & $(-,+)$ & the finite-radius $\mathrm{AdS}_2\times S^2$ coframe above \\[0.15em]
+$\Lambda_e=a$ & $(0,2a)$ & \mk{EXACT\allowbreak{}} [\mk{U2:E07\allowbreak{}}] $\mathbb R^{1,1}\times S^2(r_2)$ with $r_2^{-2}=\kappa\chi^2$ \\[0.15em]
+$\Lambda_e=-a$ & $(-2a,0)$ & \mk{EXACT\allowbreak{}} [\mk{U2:E08\allowbreak{}}] $\mathrm{AdS}_2(r_1)\times\mathbb R^2$ with $r_1^{-2}=\kappa\chi^2$ \\[0.15em]
+$\Lambda_e>a$ & $(+,+)$ & \mk{EXACT\allowbreak{}} [\mk{U2:E09\allowbreak{}}] $\mathrm{dS}_2(r_1)\times S^2(r_2)$ with $r_1^{-2}=\Lambda_e-a$, $r_2^{-2}=\Lambda_e+a$ \\[0.15em]
+$\Lambda_e<-a$ & $(-,-)$ & \mk{EXACT\allowbreak{}} [\mk{U2:E10\allowbreak{}}] $\mathrm{AdS}_2(r_1)\times H^2(r_2)$ with $r_1^{-2}=a-\Lambda_e$, $r_2^{-2}=-(\Lambda_e+a)$ \\[0.15em]
+\end{longtable}
+}
+
+At either equality a displayed inverse radius vanishes, so the finite-radius coframe above reaches its boundary and the four remaining rows are separate coframes, each read from the same root pair and each replayed in full:
+
+\begin{equation*}
+\small \begin{aligned}
+\Lambda_e=a:&\quad \Pi=(N\oplus I_2)\operatorname{diag}(1,1,r_2,r_2\sin\vartheta), && g=\operatorname{diag}(-1,1,r_2^2,r_2^2\sin^2\vartheta),\\
+\Lambda_e=-a:&\quad \Pi=(N\oplus I_2)\operatorname{diag}(r_1\cosh\rho,r_1,1,1), && g=\operatorname{diag}(-r_1^2\cosh^2\rho,r_1^2,1,1),\\
+\Lambda_e>a:&\quad \Pi=(N\oplus I_2)\operatorname{diag}(1,r_1\cosh(t/r_1),r_2,r_2\sin\vartheta), && g=\operatorname{diag}(-1,r_1^2\cosh^2(t/r_1),r_2^2,r_2^2\sin^2\vartheta),\\
+\Lambda_e<-a:&\quad \Pi=(N\oplus I_2)\operatorname{diag}(r_1\cosh\rho,r_1,r_2,r_2\sinh\vartheta), && g=\operatorname{diag}(-r_1^2\cosh^2\rho,r_1^2,r_2^2,r_2^2\sinh^2\vartheta).
+\end{aligned}
+\end{equation*}
+
+In every row $f=-\chi\,d_2d_3\,dx^2\wedge dx^3$ ($d_2,d_3$ the last two diagonal entries), which is closed and source-free; $G^\mu{}_\nu=\operatorname{diag}(-K_R,-K_R,-K_L,-K_L)$; $T^\mu{}_\nu=\tfrac{\chi^2}2\operatorname{diag}(-1,-1,1,1)$; and (2.1) holds exactly at the stated radii (\mk{U2:E07\textrm{–}E10\allowbreak{}}). The two-form sits on the $I_2$ block in every row, because $\widehat C$ lives there; only the diagonal changes. On this $a>0$ witness domain, $K_R-K_L=2a>0$, so exactly five sign pairs $(K_L,K_R)$ occur and the five rows cover the whole $\Lambda_e$ line (\mk{U2:E11\allowbreak{}}). As for $\Pi$ above, none of these charts is unimodular. The polar charts are singular on the axis, the $R^{1,1}$ and $\mathbb R^2$ charts are global, and the flux integer $n=2q\chi r_2^2$ of \mk{U2:E04\allowbreak{}} is defined only where the plane factor is a compact $S^2$.
+
+The electric and magnetic placements ($F=\chi e^0\wedge e^1$ and $\chi e^2\wedge e^3$) are different two-forms with the same trace-free stress (\mk{MR\#19\allowbreak{}}). The duality turn $f\mapsto\cos\alpha\,f+\sin\alpha\,{\star}f$ leaves $T[f]$ unchanged (\mk{CARRIED[Unified Field Theory,\allowbreak{} version 1.0 of 2 December 2026 (unified\_\allowbreak{}field\_\allowbreak{}theory\_\allowbreak{}11.tex in this bundle),\allowbreak{} K1\textrm{–}K5]\allowbreak{}}); Rainich's converse is \mk{EXTERNAL[Rainich 1925]\allowbreak{}}.
+
+\subsect{2.4 Witness B: a non-homogeneous null wave}
+\begin{equation*}
+g_{\rm pp}=-2\,du\,dv+dX^2+dy^2-\kappa q(u)^2y^2\,du^2,\qquad F_{\rm pp}=q(u)\,du\wedge dy .
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{MR\#26\textrm{–}27,\allowbreak{} 29\allowbreak{}}], \mk{CHART\allowbreak{}} [\mk{MR\#28\allowbreak{}}]: $\det g_{\rm pp}=-1$, $R_{\mu\nu}=\kappa q^2\delta^u_\mu\delta^u_\nu$, $T_{\mu\nu}=q^2\delta^u_\mu\delta^u_\nu$ with $T=0$, and (2.1) holds with $\Lambda=0$ for arbitrary $q(u)$; $F_{\rm pp}$ satisfies (2.2a). A flat term $a\,\varrho^{-1}dX$ in the potential changes neither $F$, $T$, nor the curvature; a physical holonomy from it is \mk{IF[declared loop,\allowbreak{} connection,\allowbreak{} representation,\allowbreak{} comparison]\allowbreak{}}.
+
+\subsect{2.5 Signature display map}
+\mk{EXACT\allowbreak{}} [\mk{EH:E24\textrm{–}E25\allowbreak{}}]. The map $g\mapsto-g$ leaves the Christoffel symbols, the Ricci tensor and the Einstein tensor (lower indices) unchanged, and flips $R$ and the sign of $\Lambda g$. The scalar stress read from the $(-,+,+,+)$ and $(+,-,-,-)$ displays agrees as a lower-index tensor, and $\Lambda_e=\Lambda+\kappa V_{\rm vac}$ is the same in both.
+
+\subsect{2.6 Noether and Bianchi interface}
+\mk{EXACT\allowbreak{}} [\mk{U2:N01\allowbreak{}}]: on Witness A\ensuremath{{}'}, $\nabla_\mu G^\mu{}_\nu=0$ and $\nabla_\mu T^\mu{}_\nu=0$. For the declared $g$-metric action, gauge and diffeomorphism invariance enter at their ordinary jurisdiction:
+
+\begin{equation*}
+D\mathcal F=0,\qquad D{\star}_g\mathcal F={\star}_gJ,\qquad \nabla_\mu T^{\mu\nu}=0 \quad\text{`IF[EOM, boundary terms]`}.
+\tag{2.4}
+\end{equation*}
+
+\mk{EXTERNAL[Noether 1918;\allowbreak{} Bianchi 1902]\allowbreak{}}. This closes the ordinary $g$-metric conservation interface. It does not close root-frame stress descent or a self-sourced solution (§8.3).
+
+\subsect{2.7 Hodge, Gauss and flux interface}
+An orientation and the coframe-read metric supply ${\star}_g$. The local-to-global sequence is
+
+\begin{equation*}
+F\ \xrightarrow{\ dF=0\ }\ [F]_{\rm dR}\ \xrightarrow{\ \mathrm{Spin}^c\ \text{patch data}\ }\ \frac q{2\pi}\int_{S^2}F=n\in\mathbb Z .
+\tag{2.5}
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:E04\textrm{–}E05\allowbreak{}}] on Witness A\ensuremath{{}'} with the declared orientation: $\int_{S^2}F=4\pi\chi r_2^2$ (and $\int_{S^2}|F|=4\pi|\chi|r_2^2$), so $n=2q\chi r_2^2$; the sphere factor has $K=r_2^{-2}$ and $\int K\,dA=4\pi=2\pi\chi_{\rm Euler}(S^2)$. The global statement is \mk{IF[global]\allowbreak{}} (I7). Hodge decomposition needs its own global hypotheses (\mk{EXTERNAL[Hodge 1941]\allowbreak{}}); the core uses only the form, orientation, bundle and flux offices.
+
+\mk{EXACT\allowbreak{}} [\mk{U2:E12\allowbreak{}}] on the rows with an $S^2$ factor. There $r_2^{-2}=\Lambda_e+a$ with $a=\kappa\chi^2/2$ (§2.3), and $n=2q\chi r_2^2$ makes $x=r_2^{-2}$ satisfy
+
+\begin{equation*}
+\frac{\kappa n^2}{8q^2}\,x^2-x+\Lambda_e=0 .
+\tag{2.6}
+\end{equation*}
+
+Real solutions exist exactly when $\kappa n^2\Lambda_e\le2q^2$, and at $\Lambda_e=0$ the radius is $r_2^2=\kappa n^2/(8q^2)$. On a flux-quantized sphere the vacuum constant $\Lambda_e$ is therefore measured against $q^2/\kappa$, and the dimensionless combination is $\kappa n^2\Lambda_e/q^2$. \mk{IF[global]\allowbreak{}} (I7). Reading $q^2$ as the fine-structure constant is a \mk{CONVENTION GATE\allowbreak{}} (units of $F$ and $q$). Letting it drift needs couplings that are fields of an action; (8.1) carries them as constants, so that passage is \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4]\allowbreak{}}.
+
+\sect{3. Dirac on the carrier}
+\subsect{3.1 Equation and Hamiltonian form}
+With $\{\gamma^A,\gamma^B\}=2\eta^{AB}$, $\eta=(-,+,+,+)$:
+
+\begin{equation*}
+\mathcal L_\psi=\bar\psi\,(\gamma^\mu D_\mu-m)\,\psi,\qquad \bar\psi=\psi^\dagger\beta,\qquad (\gamma^\mu D_\mu-m)\psi=0 .
+\tag{3.1}
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:D01\textrm{–}D04\allowbreak{}}, \mk{MR\#30\textrm{–}32\allowbreak{}}, \mk{EH:E26\allowbreak{}}]. The matrices $\gamma^0=i\beta$, $\gamma^i=i\beta\alpha_i$ are the complex Dirac realization (the genuinely real Clifford matrices are the $\Gamma_a$ of §3.3). The Clifford relations hold; $\gamma^{\mu\dagger}\beta=-\beta\gamma^\mu$ (so the action is real up to a total derivative); the equation is $i\partial_t\psi=(\alpha\!\cdot\!p+\beta m)\psi$; $H^2=(p^2+m^2)I$ with two eigenvalues $\pm\sqrt{p^2+m^2}$ of multiplicity two. The form $(i\gamma^\mu D_\mu-m)\psi=0$ has the tachyonic mass shell under this Clifford sign and belongs to $\{\gamma,\gamma\}=-2\eta$ or $(+,-,-,-)$.
+
+\subsect{3.2 Chirality}
+$\gamma_5=i\gamma^0\gamma^1\gamma^2\gamma^3$, $P_{L,R}=\tfrac12(1\mp\gamma_5)$. \mk{EXACT\allowbreak{}} [\mk{U2:D05\textrm{–}D08\allowbreak{}}]: $\gamma_5^2=I$, $\gamma_5$ is Hermitian and anticommutes with every $\gamma^\mu$; $P_L,P_R$ are complementary rank-two projectors; $\gamma^\mu P_L=P_R\gamma^\mu$. Consequently
+
+\begin{equation*}
+\bar\psi\gamma^\mu\psi=\bar\psi_L\gamma^\mu\psi_L+\bar\psi_R\gamma^\mu\psi_R,\qquad
+\bar\psi\psi=\bar\psi_L\psi_R+\bar\psi_R\psi_L,
+\end{equation*}
+
+the kinetic term and gauge coupling are chirality-blind, the mass term couples the two chiralities, and $\bar\psi_u\gamma^\mu(1-\gamma_5)d=2\bar\psi_u\gamma^\mu P_Ld$ is purely left-handed. When the two chiral sectors carry different gauge connections, the covariant derivative is
+
+\begin{equation*}
+D_\mu=D^L_\mu P_L+D^R_\mu P_R ,
+\tag{3.2}
+\end{equation*}
+
+with the connection on each sector read from the table of §5.1; weak $SU(2)_L$ acts on the left sector only. The field-by-field form is a \mk{CONVENTION GATE\allowbreak{}} (§8.1). A two-component $\sigma$-matrix display is \mk{ADAPTER\allowbreak{}} not constructed here; nothing below uses it.
+
+\subsect{3.3 The Clifford algebra inside the root}
+\begin{equation*}
+\Gamma_0=C_1\otimes I,\quad \Gamma_1=H\otimes I,\quad \Gamma_2=-S\otimes H,\quad \Gamma_3=-S\otimes S .
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:D10\textrm{–}D12\allowbreak{}}]. These are real $4\times4$ matrices with $\{\Gamma_a,\Gamma_b\}=2\eta_{ab}$, $\eta=\operatorname{diag}(-1,1,1,1)$. Further $\Gamma_0\Gamma_1=-S\otimes I$, $\Gamma_2\Gamma_3=I\otimes C_1$, and the volume element $w=\Gamma_0\Gamma_1\Gamma_2\Gamma_3=-S\otimes C_1$ has $w^2=-I$. The real matrices commuting with all four are the multiples of $I$, so a charge phase acts on the complexified spinor. Squaring the Dirac operator with $[D_a,D_b]=iq f_{ab}$ gives the Pauli term $\tfrac12f_{ab}\Gamma^a\Gamma^b=2\operatorname{rep}(\chi J_\Sigma)$, twice the spinor generator of the field's own turn, with $e^{2\pi\operatorname{rep}J_\Sigma}=-I$. This is the tree-level, minimal Dirac read $g=2$ of the Pauli bivector; it is not a radiative QED anomalous-moment prediction. The carried form is \mk{CARRIED[Unified Field Theory,\allowbreak{} version 1.0 of 2 December 2026 (unified\_\allowbreak{}field\_\allowbreak{}theory\_\allowbreak{}11.tex in this bundle),\allowbreak{} K15\textrm{–}K20]\allowbreak{}}; the checks above replay it.
+
+\subsect{3.4 Curved space, spin lift, double cover}
+\begin{equation*}
+\Big[\hbar c\,\gamma^\mu\big(\partial_\mu+\tfrac14\omega^{\rm LC}_{\mu AB}\gamma^A\gamma^B-\tfrac{iq}{\hbar c}A_\mu\big)-mc^2\Big]\psi=0 .
+\tag{3.3}
+\end{equation*}
+
+\mk{ADAPTER\allowbreak{}} on $g$ through $\Pi_\alpha$: $\Pi_\alpha\to g\to\operatorname{Cl}(T^*M,g)\to(S,\gamma,\nabla)$. \mk{EXACT\allowbreak{}} [\mk{U2:D09\allowbreak{}}, \mk{MR\#33\allowbreak{}}]: the spatial rotor $\exp(\tfrac\theta2\gamma^2\gamma^3)$ lifts a rotation by $\theta$ and at $\theta=2\pi$ equals $-I$. The oriented, time-oriented Spin$^c(3,1)$ lift and its determinant line are \mk{IF[global]\allowbreak{}} (I7).
+
+\subsect{3.5 Charged Dirac field on Witness A\ensuremath{{}'}}
+\mk{EXACT\allowbreak{}} [\mk{MR\#44\allowbreak{}}, \mk{U2:E04\allowbreak{}}]. With orientation $-d\vartheta\wedge d\varphi$, $\int_{S^2}F=4\pi\chi r_2^2$, and a charge-$q$ field is single-valued on two patches exactly when
+
+\begin{equation*}
+n=2q\chi r_2^2\in\mathbb Z .
+\tag{3.4}
+\end{equation*}
+
+\mk{CARRIED[Unified Field Theory,\allowbreak{} version 1.0 of 2 December 2026 (unified\_\allowbreak{}field\_\allowbreak{}theory\_\allowbreak{}11.tex in this bundle),\allowbreak{} K23\textrm{–}K26]\allowbreak{}}: for $q\chi>0$ the sphere operator has $n$ zero modes of one chirality, and the levels $k=1,2$ have $\mu^2r^2=k(k+n)$ with the counts $n+2$ and $n+4$; the plane then carries a Dirac field of mass $M^2=m^2+\mu^2$. The general spectrum $k(k+n)/r^2$ is the monopole-harmonic result (\mk{EXTERNAL[Wu\textrm{–}Yang 1976]\allowbreak{}}). This is a test Dirac field on the Einstein–\allowbreak{}Maxwell background of (2.2a); its own current $j$ is not fed back, so the background does not solve (2.2b) with that source.
+
+\subsect{3.6 Source of gravity}
+The Dirac stress tensor in the root frame and the self-sourced Einstein–\allowbreak{}Maxwell–\allowbreak{}Dirac system are \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §3.6 and §8.3 rows O-\allowbreak{}22 and O-\allowbreak{}14;\allowbreak{} Unified Field Theory,\allowbreak{} version 1.0 of 2 December 2026 (unified\_\allowbreak{}field\_\allowbreak{}theory\_\allowbreak{}11.tex in this bundle),\allowbreak{} field realization;\allowbreak{} Einstein-\allowbreak{}Dirac-\allowbreak{}Higgs-\allowbreak{}Yukawa standard-\allowbreak{}form record v0.1 (edhy\_\allowbreak{}check.\allowbreak{}py in this bundle)]\allowbreak{}}. The ordinary $g$-metric Dirac stress (symmetric stress formula and its on-shell conservation) is \mk{EXTERNAL[standard]\allowbreak{}} and ready to import, separately from root-frame descent.
+
+\sect{4. The weak frame}
+\begin{equation*}
+T_1=\tfrac12\Omega,\qquad T_2=\tfrac i2H,\qquad T_3=\tfrac i2S .
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:W01\textrm{–}W05\allowbreak{}}, \mk{EH:E01\textrm{–}E04\allowbreak{}}]:
+
+\begin{itemize}
+\item $[T_a,T_b]=\epsilon_{abc}T_c$, $-2\operatorname{tr}(T_aT_b)=\delta_{ab}$, all $T_a$ anti-Hermitian.
+\item The unitary $U=(2+\Phi)^{-1/2}\begin{pmatrix}-i&i\Phi\\ \Phi&1\end{pmatrix}$ satisfies $UT_aU^{-1}=-\tfrac i2\sigma_a$, with the intertwiner unique up to phase:
+\end{itemize}
+
+\begin{equation*}
+\mathfrak{su}(2)_{\rm root}\ \xrightarrow{\ \text{exact local coordinate/representation adapter}\ }\ \mathfrak{su}(2)_L .
+\tag{4.1}
+\end{equation*}
+
+\begin{itemize}
+\item $\Omega T_a^*\Omega^{-1}=T_a$ with $\Omega=i\sigma_2$: $\Omega$ is the pseudoreality tensor of $\widetilde\Phi=\Omega\Phi^*$.
+\item The Higgs vacuum representative $\psi_0=(\Phi,1)^{\mathsf T}$ is the $\Phi$-eigenline of $Q$, satisfies $S\psi_0=\psi_0$, and is sent by $U$ to $(0,\sqrt{2+\Phi})^{\mathsf T}$, the standard neutral vacuum direction (\mk{CHART\allowbreak{}}; its physical radial value $v/\sqrt2$ remains I5).
+\end{itemize}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:W04\allowbreak{}}, \mk{EH:E05\textrm{–}E06\allowbreak{}}]: the centralizer of $\mathfrak{su}(2)$ in $\mathfrak u(2)$ is one-dimensional (the central line $Z_0=-iI$), and the invariant forms on $\mathfrak{su}(2)\oplus\mathfrak u(1)$ form a two-parameter family $\operatorname{diag}(a,a,a,b)$. Hypercharge is therefore independent data, and $\tan\theta_W=g_1/g_2$ is not selected by the root (\mk{DECLARED\allowbreak{}}, I5).
+
+The physical weak gauge choice $SU(2)_L$, its action on the field content, the couplings and the hypercharge are \mk{DECLARED\allowbreak{}} (I4, I5).
+
+\sect{5. The electroweak sector}
+\subsect{5.1 Representation content (\mk{DECLARED\allowbreak{}}, I4)}
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.2800\dimexpr\linewidth-8\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2400\dimexpr\linewidth-8\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2400\dimexpr\linewidth-8\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2400\dimexpr\linewidth-8\tabcolsep\relax}@{}}
+\toprule
+\textbf{Field} & \textbf{$SU(3)_c$} & \textbf{$SU(2)_L$} & \textbf{$Y$ (doubled units)} \\ \midrule \endhead
+\bottomrule \endlastfoot
+$Q_L$ & $\mathbf3$ & $\mathbf2$ & $1/3$ \\[0.15em]
+$u_R$ & $\mathbf3$ & $\mathbf1$ & $4/3$ \\[0.15em]
+$d_R$ & $\mathbf3$ & $\mathbf1$ & $-2/3$ \\[0.15em]
+$L_L$ & $\mathbf1$ & $\mathbf2$ & $-1$ \\[0.15em]
+$e_R$ & $\mathbf1$ & $\mathbf1$ & $-2$ \\[0.15em]
+$\Phi$ & $\mathbf1$ & $\mathbf2$ & $1$ \\[0.15em]
+\end{longtable}
+}
+
+Fifteen Weyl components per generation, three generations (\mk{DECLARED\allowbreak{}}).
+
+\subsect{5.2 Hypercharge from Yukawa invariance and anomaly cancellation}
+\mk{EXACT\allowbreak{}} [\mk{U2:Y01\textrm{–}Y06\allowbreak{}}, \mk{EH:E13\textrm{–}E14\allowbreak{}}]. Given the representations, invariance of the three Yukawa terms together with the $[SU(2)]^2U(1)$ and gravitational–\allowbreak{}$U(1)$ conditions fixes
+
+\begin{equation*}
+(Y_Q,Y_u,Y_d,Y_L,Y_e;Y_\Phi)=c_Y\,(1,4,-2,-3,-6;3)
+\end{equation*}
+
+up to the scale $c_Y$. On that line the coefficients of $[SU(3)]^2U(1)$, $[SU(2)]^2U(1)$, gravitational, and $U(1)^3$ anomalies all vanish, and the number of $SU(2)$ doublets, $3+1=4$, is even (Witten's global condition, \mk{EXTERNAL[Witten 1982]\allowbreak{}}). Anomaly cancellation alone leaves the cubic $18\,Y_Q(2Y_Q+Y_d)(4Y_Q-Y_d)$, that is three branches; Yukawa invariance keeps the line $Y_d=-2Y_Q$ and forces every hypercharge to zero on the other two. The receipt \mk{EH:E13\allowbreak{}} solves the same conditions with the three singlets written as left-handed conjugates ($u^c,d^c,e^c$), so it prints $(1,-4,2,-3,6;3)$; the two lines differ by that conjugation ($Y\to-Y$ on $u_R,d_R,e_R$) only. Among the bilinears $\bar L\,\Phi^{(\sim)}R$ with matching color, exactly three are hypercharge-neutral: $\bar Q\Phi d_R$, $\bar Q\widetilde\Phi u_R$, $\bar L\Phi e_R$.
+
+The exact result is a hypercharge \emph{ratio} line. With the selected normalization $c_Y=1/3$ (\mk{DECLARED\allowbreak{}}) and $Q_{\rm em}=T_3+Y/2$, \mk{EXACT\allowbreak{}} [\mk{U2:Y04\textrm{–}Y05\allowbreak{}}]: $u:\tfrac23$, $d:-\tfrac13$, $\nu:0$, $e:-1$, $\Phi^+:+1$, $\Phi^0:0$; left and right components of each Dirac field carry equal charge; the proton ($uud$) has charge $+1$, the neutron ($udd$) is neutral, and hydrogen is neutral. These ratios follow from the representations and the two conditions above. Absolute charge quantization also needs a compact $U(1)$ and a global quotient (§6.4).
+
+\subsect{5.3 Higgs potential, vacuum, spectrum}
+$\mathrm{SU}(2)$ is transitive on each sphere $\Phi^\dagger\Phi=\text{const}$ (\mk{U2:H01\allowbreak{}}, explicit element sending $\Phi$ to $(0,|\Phi|)^{\mathsf T}$), and the $SU(2)\times U(1)$-invariant polynomials in a doublet of degree $1,2,3,4$ form spaces of dimension $0,1,0,1$ (\mk{U2:H02\allowbreak{}}). Hence, with renormalizability (\mk{EXTERNAL[criterion]\allowbreak{}}), the general potential is
+
+\begin{equation*}
+V(\Phi)=-\mu^2\Phi^\dagger\Phi+\lambda(\Phi^\dagger\Phi)^2 \quad(\text{up to a constant}).
+\tag{5.1}
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:H03\allowbreak{}}, \mk{EH:E12\allowbreak{}}]: with $\Phi_{\rm vac}=(0,v/\sqrt2)^{\mathsf T}$, $v^2=\mu^2/\lambda$, and
+
+\begin{equation*}
+V(h)=V_{\rm vac}+\lambda v^2h^2+\lambda vh^3+\tfrac\lambda4h^4,\qquad V_{\rm vac}=-\tfrac{\lambda v^4}{4},\qquad m_h^2=2\lambda v^2=2\mu^2 .
+\end{equation*}
+
+The stabilizer of $\Phi_{\rm vac}$ is generated by $Q_{\rm em}=\operatorname{diag}(1,0)$ (\mk{EH:E07\allowbreak{}}).
+
+\mk{EXACT\allowbreak{}} [\mk{U2:H04\textrm{–}H07\allowbreak{}}, \mk{EH:E10\textrm{–}E11\allowbreak{}}]. $(D\Phi_{\rm vac})^\dagger(D\Phi_{\rm vac})=\tfrac{v^2}8\big[g_2^2(W_1^2+W_2^2)+(g_2W_3-g_1B)^2\big]$; the gauge-boson mass-square matrix on $(W_1,W_2,W_3,B)$ has rank three, with the photon direction $(0,0,g_1,g_2)$ in its kernel and eigenvalues $\tfrac{g_2^2v^2}4$ (twice) and $\tfrac{(g_2^2+g_1^2)v^2}4$. The rotation $R_W=e^{-\theta_W\Omega}=\begin{pmatrix}c&-s\\s&c\end{pmatrix}$, $\tan\theta_W=g_1/g_2$, takes $(W_3,B)$ to $(Z,A_{\rm em})$ and the neutral block to $\operatorname{diag}(m_Z^2,0)$:
+
+\begin{equation*}
+\begin{gathered}
+\begin{pmatrix}Z\\A_{\rm em}\end{pmatrix}=\begin{pmatrix}\cos\theta_W&-\sin\theta_W\\ \sin\theta_W&\cos\theta_W\end{pmatrix}\begin{pmatrix}W^3\\B\end{pmatrix},\\[0.3em]
+m_W=\tfrac{g_2v}2,\quad m_Z=\tfrac v2\sqrt{g_2^2+g_1^2},\quad m_A=0,\quad m_W=m_Z\cos\theta_W,\quad e=g_2\sin\theta_W=g_1\cos\theta_W
+\end{gathered}
+\tag{5.2}
+\end{equation*}
+
+The relation $m_W=m_Z\cos\theta_W$ (tree-level $\rho=1$) and the masslessness of the photon follow from the content of §5.1 and the vacuum; $g_2$, $g_1$, $v$ are inputs (I5).
+
+\emph{Residual electromagnetic adapter.} In the broken vacuum and the residual Abelian, pure-photon sector, $F_{\rm em}=dA_{\rm em}$. The identification
+
+\begin{equation*}
+F_{\rm em}=f
+\tag{5.3}
+\end{equation*}
+
+of a selected background with the coframe two-form is a \mk{DECLARED\allowbreak{}} electromagnetic adapter. It is not a root derivation of every electromagnetic configuration.
+
+\subsect{5.4 Yukawa terms and fermion masses}
+\begin{equation*}
+\mathcal L_Y=-\bar Q_LY_d\Phi d_R-\bar Q_LY_u\widetilde\Phi u_R-\bar L_LY_e\Phi e_R+\text{h.c.},\qquad \widetilde\Phi=\Omega\Phi^* .
+\tag{5.4}
+\end{equation*}
+
+\mk{EXACT\allowbreak{}} [\mk{U2:Y06\allowbreak{}}, \mk{U2:D14\allowbreak{}}, \mk{EH:E09\allowbreak{}}, \mk{MR\#42\textrm{–}43\allowbreak{}}]. The three terms are hypercharge neutral; $\widetilde\Phi_{\rm vac}=(v/\sqrt2,0)^{\mathsf T}$ puts the vacuum in the up slot; at the vacuum $\mathcal L_Y=-m_f\bar\psi\psi$ with $m_f=y_fv/\sqrt2$, which is the Dirac mass term of (3.1). The mass bilinear is $\bar\psi_L\psi_R+\bar\psi_R\psi_L$ with no $LL$ or $RR$ part. The action therefore contains $+\mathcal L_Y$ (§8.1); the coefficient $-1$ would give $+m_f\bar\psi\psi$. The Yukawa matrices $Y_{u,d,e}$ are inputs (I5).
+
+\subsect{5.5 Vacuum energy and $\Lambda_{\rm eff}$}
+\mk{EXACT\allowbreak{}} [\mk{EH:E17\allowbreak{}}, \mk{E19\allowbreak{}}, \mk{MR\#41\allowbreak{}}]. For a covariantly constant vacuum, $T^{\Phi}_{\mu\nu}=-V_{\rm vac}\,g_{\mu\nu}$ has no trace-free part, and (2.1) becomes the same equation with
+
+\begin{equation*}
+\Lambda_e=\Lambda+\kappa V_{\rm vac},\qquad V_{\rm vac}=-\tfrac{\lambda v^4}{4},
+\end{equation*}
+
+which enters (2.3). The magnitude of $\Lambda_e$ against observation is \mk{EXTERNAL[measured]\allowbreak{}}.
+
+\subsect{5.6 Phase–\allowbreak{}Higgs coordinate}
+Let $\rho_{\rm ph}(x,y)=x+iy$, $\iota_+(z)=(z,0)^{\mathsf T}$, $U^H_\theta=\operatorname{diag}(e^{i\theta},1)$. \mk{EXACT\allowbreak{}} [\mk{MR\#38\textrm{–}39\allowbreak{}}]: $\rho_{\rm ph}(C_1q)=i\rho_{\rm ph}(q)$ and
+
+\begin{equation*}
+U^H_\theta\,\iota_+\rho_{\rm ph}=\iota_+\rho_{\rm ph}\,e^{\theta C_1}.
+\tag{5.5}
+\end{equation*}
+
+The real turn $C_1$ winds the charged Higgs coordinate, fixes the neutral vacuum and the Higgs modulus, and rotates the degenerate charged-$W$ plane while commuting with the mass matrix. A physical Bohm–\allowbreak{}Aharonov holonomy is \mk{IF[declared connection,\allowbreak{} loop,\allowbreak{} phase comparison]\allowbreak{}}.
+
+\subsect{5.7 Flavor census}
+\mk{EXACT\allowbreak{}} [\mk{U2:F01\textrm{–}F03\allowbreak{}}, \mk{EH:E16\allowbreak{}}]. Three $3\times3$ complex Yukawa matrices carry 54 real parameters; the flavor symmetry $U(3)^5$ has 45 generators, of which 4 remain unbroken ($U(1)_B\times U(1)_{e,\mu,\tau}$), leaving $54-41=13$: six quark masses, three mixing angles, one phase, three charged-lepton masses. The CKM matrix has $9-5=4$ parameters. The minimal register is $13+3+2+1=19$; a Dirac-neutrino extension gives 26 and a Majorana extension 28.
+
+\subsect{5.8 Neutrinos}
+The minimal register has no right-handed neutrino and no renormalizable neutrino Yukawa term. The carrier of neutrino mass is \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §5 and §8.3 row O-\allowbreak{}27;\allowbreak{} Einstein-\allowbreak{}Dirac-\allowbreak{}Higgs-\allowbreak{}Yukawa standard-\allowbreak{}form record v0.1 (edhy\_\allowbreak{}check.\allowbreak{}py in this bundle)]\allowbreak{}}. Standard carriers are available as \mk{EXTERNAL\allowbreak{}} choices: a right-handed singlet with a Dirac term (26 parameters), or the unique dimension-five operator of the minimal field content, of the form $LL\Phi\Phi$ (\mk{EXTERNAL[Weinberg 1979]\allowbreak{}}; 28 parameters). This paper selects none; one packet with its mixing observables is the closure (§8.3).
+
+\sect{6. Color and Yang–\allowbreak{}Mills}
+\subsect{6.1 Gauge ledger}
+\mk{CARRIED[Root-\allowbreak{}to-\allowbreak{}Physics Composition Continuation 011,\allowbreak{} entry 011f /\allowbreak{} S-\allowbreak{}03,\allowbreak{} root-\allowbreak{}aware gauge/\allowbreak{}matter trunk;\allowbreak{} proofs/\allowbreak{}GaugeMatterTrunk011f.\allowbreak{}lean,\allowbreak{} index proofs/\allowbreak{}011\_\allowbreak{}ROOT\_\allowbreak{}TO\_\allowbreak{}PHYSICS\_\allowbreak{}INDEX.md;\allowbreak{} and QFT + Standard Model + Electroweak + QCD: Field-\allowbreak{}Source Ownership,\allowbreak{} Constrained Dynamics,\allowbreak{} Control,\allowbreak{} and Receipt v0.1,\allowbreak{} 28 August 2026,\allowbreak{} §D,\allowbreak{} The 28-\allowbreak{}Seam Color-\allowbreak{}Bracket Adapter;\allowbreak{} papers/\allowbreak{}09 QFT\_\allowbreak{}STANDARD\_\allowbreak{}MODEL\_\allowbreak{}ELECTROWEAK\_\allowbreak{}QCD\_\allowbreak{}Field\_\allowbreak{}Source\_\allowbreak{}Ownership\_\allowbreak{}v0\_\allowbreak{}1.md]\allowbreak{}}, with the color-bracket adapter audit verdict ADMIT recorded by the author: $\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)$ has dimension $8+3+1=12$; the alternating-pair carrier has dimension $\binom{12}2=66$ with bracket image of dimension 11 and kernel 55; the electroweak block maps $\binom42=6\to3$ and the color block $\binom82=28\to8$ with kernel 20. The arithmetic is replayed (\mk{U2:G01\allowbreak{}}); the bracket images are carried (\mk{EH:E22\allowbreak{}}, numeric rank on exact generators).
+
+\subsect{6.2 Entry of the root into color}
+\mk{CARRIED[QFT + Standard Model + Electroweak + QCD: Field-\allowbreak{}Source Ownership,\allowbreak{} Constrained Dynamics,\allowbreak{} Control,\allowbreak{} and Receipt v0.1,\allowbreak{} 28 August 2026,\allowbreak{} §D,\allowbreak{} The 28-\allowbreak{}Seam Color-\allowbreak{}Bracket Adapter;\allowbreak{} papers/\allowbreak{}09 QFT\_\allowbreak{}STANDARD\_\allowbreak{}MODEL\_\allowbreak{}ELECTROWEAK\_\allowbreak{}QCD\_\allowbreak{}Field\_\allowbreak{}Source\_\allowbreak{}Ownership\_\allowbreak{}v0\_\allowbreak{}1.md]\allowbreak{}}: there is a proper inclusion $\beta_c:\mathfrak{su}(2)\hookrightarrow\mathfrak{su}(3)_c$, with $\dim\operatorname{im}\beta_c=3<8$; five color directions remain native to $\mathfrak{su}(3)$. The root supplies the compact $\mathfrak{su}(2)$ exactly (§4), and it enters $\mathfrak{su}(3)_c$ as a three-dimensional subalgebra; the remaining five directions, the full connection and the matter carrier are \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §6.2;\allowbreak{} QFT + Standard Model + Electroweak + QCD: Field-\allowbreak{}Source Ownership,\allowbreak{} Constrained Dynamics,\allowbreak{} Control,\allowbreak{} and Receipt v0.1,\allowbreak{} 28 August 2026,\allowbreak{} §D;\allowbreak{} papers/\allowbreak{}09 QFT\_\allowbreak{}STANDARD\_\allowbreak{}MODEL\_\allowbreak{}ELECTROWEAK\_\allowbreak{}QCD\_\allowbreak{}Field\_\allowbreak{}Source\_\allowbreak{}Ownership\_\allowbreak{}v0\_\allowbreak{}1.md]\allowbreak{}}.
+
+\subsect{6.3 Yang–\allowbreak{}Mills action}
+\begin{equation*}
+\mathcal L_{\rm gauge}=-\tfrac14\mathcal F^A_{\mu\nu}\mathcal F^{A\mu\nu}-\tfrac14W^a_{\mu\nu}W^{a\mu\nu}-\tfrac14B_{\mu\nu}B^{\mu\nu}\ \ (+\ \theta\text{-terms}).
+\tag{6.1}
+\end{equation*}
+
+\mk{DECLARED\allowbreak{}} (I4), on $g$ through the metric passage (§1.4). The $\theta$ terms are the topological invariants $\operatorname{tr}\mathcal F\wedge\mathcal F$; $\bar\theta_{\rm QCD}$ is one of the 19 inputs (I5).
+
+The eigenvalues $\Phi$ and $1-\Phi=-\Phi^{-1}$ of $Q$ enter no coupling here. A coupling from them is \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4]\allowbreak{}}: it needs a representation of the gauge group, a connection and curvature, an action with a coupling, a gauge-invariant observable, and a receipt.
+
+\subsect{6.4 Global quotient and charge scope}
+\mk{EXACT\allowbreak{}} [\mk{U2:G02\allowbreak{}}, \mk{EH:E15\allowbreak{}}]: $k=(e^{2\pi i/3},-1,e^{i\pi/3})$ in $\mathbb Z_3\times\mathbb Z_2\times U(1)$-torsion acts trivially on $Q_L,u_R,d_R,L_L,e_R,\Phi$ and has order 6. The global group is therefore at most $(SU(3)\times SU(2)\times U(1))/\Gamma$ with
+
+\begin{equation*}
+\Gamma\le\mathbb Z_6\quad\text{an external global choice}
+\tag{6.2}
+\end{equation*}
+
+(\mk{EXTERNAL[convention /\allowbreak{} measurement of allowed charges]\allowbreak{}}). The kernel computed here does not select $\Gamma$.
+
+\subsect{6.5 Strong–\allowbreak{}weak joint}
+The charged current $J^\mu_{ud}=\bar u\gamma^\mu(1-\gamma_5)d$ is an $SU(3)_c$ singlet whose matrix element retains QCD response (the chirality structure is \mk{U2:D08\allowbreak{}}). \mk{CARRIED[QFT + Standard Model + Electroweak + QCD: Field-\allowbreak{}Source Ownership,\allowbreak{} Constrained Dynamics,\allowbreak{} Control,\allowbreak{} and Receipt v0.1,\allowbreak{} 28 August 2026,\allowbreak{} §G,\allowbreak{} The Neutron Beta-\allowbreak{}Decay Cross-\allowbreak{}Sector Receipt;\allowbreak{} papers/\allowbreak{}09 QFT\_\allowbreak{}STANDARD\_\allowbreak{}MODEL\_\allowbreak{}ELECTROWEAK\_\allowbreak{}QCD\_\allowbreak{}Field\_\allowbreak{}Source\_\allowbreak{}Ownership\_\allowbreak{}v0\_\allowbreak{}1.md]\allowbreak{}}: the traversal from the action through this current to $n\to p+e^-+\bar\nu_e$, with the arithmetic $Q=1.29333236-0.51099895=0.78233341$ MeV replayed in \mk{EH:E23\allowbreak{}}.
+
+\subsect{6.6 Frontiers}
+Rigorous four-dimensional continuum Yang–\allowbreak{}Mills with a positive mass gap is \mk{EXTERNAL[Jaffe and Witten,\allowbreak{} Clay Millennium problem]\allowbreak{}}; this is not a gluon mass term. The smallness of $\bar\theta_{\rm QCD}$ is \mk{EXTERNAL[measured bound]\allowbreak{}}.
+
+\sect{7. Classical offices}
+Each lineage below enters at one office and no other.
+
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.3400\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.4000\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2600\dimexpr\linewidth-6\tabcolsep\relax}@{}}
+\toprule
+\textbf{Lineage} & \textbf{Office here} & \textbf{Receipt} \\ \midrule \endhead
+\bottomrule \endlastfoot
+Euclid & Geometric construction: the Euclidean plane $I_2$ in $\widehat\eta$, the diagonalization $N$, Pythagorean $\sum x_i^2$ & \mk{U2:R05\allowbreak{}} \\[0.15em]
+Euler & Exact finite turns and transport: $U_\theta=\cos\theta\,I+\sin\theta\,C_1$ and the recognition step; the address $137\iota+4s$ & \mk{U2:R06\textrm{–}R07\allowbreak{}} \\[0.15em]
+Gauss & Curvature, divergence, flux, global charge: $K=r_2^{-2}$, $\int K=4\pi$, $\nabla\!\cdot\!E=q\psi^\dagger\psi$, $n=2q\chi r_2^2$ & \mk{U2:E04\textrm{–}E05,\allowbreak{} D13\allowbreak{}} \\[0.15em]
+Riemann & Metric and curvature of $g$: Ricci, Einstein tensor, $\mathrm{AdS}_2\times S^2$; the reader relation is carried & \mk{U2:E02\textrm{–}E03\allowbreak{}}; \mk{CARRIED[Unified Field Theory,\allowbreak{} version 1.0 of 2 December 2026 (unified\_\allowbreak{}field\_\allowbreak{}theory\_\allowbreak{}11.tex in this bundle),\allowbreak{} the reader]\allowbreak{}} \\[0.15em]
+Hodge & ${\star}_g$, $d{\star}F={\star}j$, the form-to-flux sequence (2.5) & §2.1, §2.7 \\[0.15em]
+Noether & Symmetry to current and stress: $\nabla_\mu G^\mu{}_\nu=0$, $\nabla_\mu j^\mu=0$, (2.4) & \mk{U2:N01\textrm{–}N02\allowbreak{}} \\[0.15em]
+\end{longtable}
+}
+
+\subsect{7.1 Recognition and address}
+\mk{EXACT\allowbreak{}} [\mk{U2:R06\allowbreak{}}]. For $U_\theta=\cos\theta\,I+\sin\theta\,C_1$: $U_\theta^{\mathsf T}GU_\theta-G=GM_\theta$ with $M_\theta=(\cos2\theta-1)I+\sin2\theta\,C_1$ and $\det M_\theta=4\sin^2\theta$. Since $G$ is invertible, the difference vanishes exactly when $\sin\theta=0$, that is $\theta\in\pi\mathbb Z$. The step $U_\pi=-I$ keeps $G$, keeps every line, and retains a difference ($\Delta_v=-2v$); §9.3 types this as the root-plane/coframe return, separate from the spinorial central lift of §3.4.
+
+\mk{EXACT\allowbreak{}} [\mk{U2:R07\allowbreak{}}]. $137$ is prime, $137\equiv1\pmod 4$, and $(\iota,s)\mapsto137\iota+4s$ is a bijection $\mathbb Z/4\oplus\mathbb Z/137\to\mathbb Z/548$ with $\iota\equiv n\pmod4$. The finite reader $\rho_t(\lambda)=e^{(t\lambda/2)C_1}$ with phase return and axial advance typed separately is \mk{CARRIED[Unified Field Theory,\allowbreak{} version 1.0 of 2 December 2026 (unified\_\allowbreak{}field\_\allowbreak{}theory\_\allowbreak{}11.tex in this bundle),\allowbreak{} the reader and the address]\allowbreak{}}.
+
+\subsect{7.2 Bounded reader interface}
+The read (R) itself is typed in §9; this section keeps the measurement interface downstream of it.
+
+A measurement is a map $\rho\mapsto(\Pr_\rho(B),\rho_B)$: a probability record with a conditional returned state; the admitted instrument declares the read seam (\mk{EXTERNAL[standard quantum measurement]\allowbreak{}}). Its construction from the finite reader and the field content is \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §7.2;\allowbreak{} Quantum Mechanics + Measurement + Dirac: Field-\allowbreak{}Source Ownership,\allowbreak{} Control,\allowbreak{} Return,\allowbreak{} and Refusal v0.1,\allowbreak{} 28 August 2026,\allowbreak{} papers/\allowbreak{}08 QUANTUM\_\allowbreak{}MECHANICS\_\allowbreak{}MEASUREMENT\_\allowbreak{}DIRAC\_\allowbreak{}Field\_\allowbreak{}Source\_\allowbreak{}Ownership\_\allowbreak{}v0\_\allowbreak{}1.md]\allowbreak{}}. The finite helicity and reader algebra on the boundary carrier is checked (\mk{CARRIED[Ultraviolet Fixed-\allowbreak{}Point Closure: Gaussian Carrier and Minimum TT Reader v0.6,\allowbreak{} 25 September 2026;\allowbreak{} papers/\allowbreak{}Ultraviolet\_\allowbreak{}Fixed\_\allowbreak{}Point\_\allowbreak{}Closure\_\allowbreak{}Minimum\_\allowbreak{}TT\_\allowbreak{}Reader\_\allowbreak{}v0\_\allowbreak{}6 (1).md]\allowbreak{}}); the concrete overlap $\beta_\pm(\mathfrak P_{\rm TT})\ne0$ is \mk{OPEN-\allowbreak{}OVERLAP[Ultraviolet Fixed-\allowbreak{}Point Closure: Gaussian Carrier and Minimum TT Reader v0.6,\allowbreak{} 25 September 2026;\allowbreak{} papers/\allowbreak{}Ultraviolet\_\allowbreak{}Fixed\_\allowbreak{}Point\_\allowbreak{}Closure\_\allowbreak{}Minimum\_\allowbreak{}TT\_\allowbreak{}Reader\_\allowbreak{}v0\_\allowbreak{}6 (1).md]\allowbreak{}}.
+
+\mk{EXACT\allowbreak{}} [\mk{U2:B01\textrm{–}B03\allowbreak{}}]. On the root plane $\mathsf A_0=H$ and $\mathsf A_1=S$ are dichotomic with $HS=C_1=-SH$; with $\mathsf B_0=(H+S)/\sqrt2$ and $\mathsf B_1=(H-S)/\sqrt2$ the CHSH operator (\mk{EXTERNAL[Clauser,\allowbreak{} Horne,\allowbreak{} Shimony and Holt 1969]\allowbreak{}}) is
+
+\begin{equation*}
+\begin{gathered}
+\mathcal X=\mathsf A_0\otimes\mathsf B_0+\mathsf A_0\otimes\mathsf B_1+\mathsf A_1\otimes\mathsf B_0-\mathsf A_1\otimes\mathsf B_1=\sqrt2\,(H\otimes H+S\otimes S)=\tfrac{\sqrt2}{5}\Xi,\\[0.3em]
+\Xi=G\otimes G+(2Q-I)\otimes(2Q-I),
+\end{gathered}
+\end{equation*}
+
+an integer matrix over $\sqrt2/5$. Then $\Xi^2=50(I+C_1\otimes C_1)$, $\mathcal X^2=4(I+C_1\otimes C_1)$, $\mathcal X^4=8\mathcal X^2$ and $\operatorname{spec}\mathcal X=\{-2\sqrt2,0,0,2\sqrt2\}$; $8I-\mathcal X^2=4(I-C_1\otimes C_1)\ge0$, so $\|\mathcal X\|\le2\sqrt2$; and on $(1,0,0,1)/\sqrt2$ the expectation is $2\sqrt2$. This is the Tsirelson value for orthogonal settings (\mk{EXTERNAL[Tsirelson 1980]\allowbreak{}}), attained. It is the algebra of two settings on a two-dimensional carrier: the state, the instruments and the Born rule are as above.
+
+\subsect{7.3 Companions outside this paper}
+Each needs its own carrier before admission; none is a term of the action above.
+
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.2800\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.4000\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.3200\dimexpr\linewidth-6\tabcolsep\relax}@{}}
+\toprule
+\textbf{Companion} & \textbf{Material} & \textbf{Required carrier} \\ \midrule \endhead
+\bottomrule \endlastfoot
+Field to measurement & Bell & state, settings, outcome algebra, instruments, Born rule; the root-pair CHSH algebra is \mk{U2:B01\textrm{–}B03\allowbreak{}} (§7.2) \\[0.15em]
+ & Read equation & declared state, instrument, returned record, update law \\[0.15em]
+ & Mechanical eye & optical field, transduction, sensor and nerve carrier, calibration, record channel \\[0.15em]
+ & Wittgenstein & picture and rule use; typed in §9.5, semantic and not a field term \\[0.15em]
+ & Gödel–\allowbreak{}Rosser & proof-relation horizon of a formal reader; typed in §9.5, metatheory and not a force \\[0.15em]
+Field to thermodynamics and life & Boltzmann & species, ensemble, measure on the fiber of a coarse read, temperature (§9.5) \\[0.15em]
+ & Mitochondria & ions, activities, membrane law, molecular machinery, electromagnetic potential \\[0.15em]
+ & DNA & nucleotides, duplex chemistry, polymerases, ATP work, molecular state variables \\[0.15em]
+ & Darwin / Sapolsky & variables, interventions, selection dynamics, empirical receipts \\[0.15em]
+ & Body & anatomical, chemical, neural and feedback carriers \\[0.15em]
+Field to experience and computation & Mozart, AlphaZero, minimum flow, Magnus & score/performance/listener model; environment, policy, objective, benchmark; canonical equation and observable; canonical source and office \\[0.15em]
+\end{longtable}
+}
+
+The Linear Infinity records carry Hodge/de Rham, Noether and Bell constructions whose cited verifier scripts are not in this bundle (\mk{APERTURE[new;\allowbreak{} searched: the six files of this bundle]\allowbreak{}}); they are recovered and hash-pinned before they are presented as receipts of this paper. No biological or experiential object is identified here with $C_1$, $G$ or $\Phi$.
+
+\Needspace{18\baselineskip}\sect{8. The assembled action and the closure ledger}
+\Needspace{14\baselineskip}\subsect{8.1 Action}
+\begin{equation*}
+\begin{gathered}
+\mathcal S[\Pi_\alpha,A,\psi,\Phi]=\int d^4x\sqrt{-g}\Big[\frac{R-2\Lambda}{2\kappa}\\
+-\tfrac14\mathcal F^2-\tfrac14W^2-\tfrac14B^2
+-g^{\mu\nu}(D_\mu\Phi)^\dagger D_\nu\Phi-V(\Phi)
++\mathcal L^{\rm chiral}_{\rm ferm}+\mathcal L_Y\Big],\\[0.3em]
+g=\Pi_\alpha^{\mathsf T}\widehat\eta\Pi_\alpha
+\end{gathered}
+\tag{8.1}
+\end{equation*}
+
+The fermion term is
+
+\begin{equation*}
+\mathcal L^{\rm chiral}_{\rm ferm}=\sum_{\rm fields}\bar\psi\gamma^\mu D_\mu\psi,\qquad D_\mu=D^L_\mu P_L+D^R_\mu P_R,\qquad \bar\psi=\psi^\dagger\beta,
+\end{equation*}
+
+\mk{CONVENTION GATE\allowbreak{}} / \mk{DECLARED\allowbreak{}} shorthand: the table of §5.1 decides which connection acts on each chiral sector. The sign of $\mathcal L_Y$ is fixed by §5.4: at the vacuum $\mathcal L_Y=-m_f\bar\psi\psi$ matches the Dirac mass term. In the residual Abelian QED test sector, variation with respect to $A_{\rm em}$ gives (2.2b) with that sector's total electromagnetic current. \mk{U2:D13\allowbreak{}} fixes the fermion-current reality and sign convention; it does not replay this Euler–\allowbreak{}Lagrange variation. The full broken-phase $W,B\to(A_{\rm em},Z)$ variation and its total current remain a \mk{CONVENTION GATE\allowbreak{}}. The joint is \mk{DECLARED\allowbreak{}} (I1–\allowbreak{}I5); no independent variation with respect to $\Pi$ is claimed by the shorthand, and the variation to a sourced metric equation is \mk{EXTERNAL\allowbreak{}}.
+
+\subsect{8.2 Ledger}
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.5800\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2000\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2200\dimexpr\linewidth-6\tabcolsep\relax}@{}}
+\toprule
+\textbf{Layer} & \textbf{Status} & \textbf{Address} \\ \midrule \endhead
+\bottomrule \endlastfoot
+Root, reference, coframe reads and full common stabilizer & \mk{EXACT\allowbreak{}} & \mk{U2:R01\textrm{–}R05,\allowbreak{} C01\textrm{–}C04\allowbreak{}} \\[0.15em]
+Simple rank-two electromagnetic sector for every $\Pi$ & \mk{EXACT\allowbreak{}} & \mk{U2:C02\allowbreak{}} \\[0.15em]
+Coframe local; global $\Pi$ & \mk{IF[global]\allowbreak{}} & I6 \\[0.15em]
+Unimodular condition as a coframe condition & \mk{CHART\allowbreak{}} & \mk{U2:C01\allowbreak{}}, \mk{MR\#8\textrm{–}10\allowbreak{}} \\[0.15em]
+$G\to\widehat\eta\xrightarrow{\Pi}g$ as sole metric passage & \mk{ADAPTER\allowbreak{}} & §1.4 \\[0.15em]
+Conditional torsion bridge to (1.6) & \mk{CARRIED\allowbreak{}} / \mk{IF[torsion-\allowbreak{}free,\allowbreak{} compatible]\allowbreak{}} & §1.5 \\[0.15em]
+Einstein equation & \mk{EXTERNAL\allowbreak{}} & I1 \\[0.15em]
+Source-free witnesses, equal radius and null wave & \mk{EXACT\allowbreak{}} / \mk{CHART\allowbreak{}} & \mk{MR\#10\textrm{–}29\allowbreak{}} (\mk{MR\#23\textrm{–}24,\allowbreak{} 28\allowbreak{}} chart-dependent) \\[0.15em]
+$\mathrm{AdS}_2(r_1)\times S^2(r_2)$ with $\Lambda_e$ read from a coframe & \mk{EXACT\allowbreak{}} / \mk{IF[positive-\allowbreak{}radius domain]\allowbreak{}} & \mk{U2:E01\textrm{–}E06\allowbreak{}}, §2.3, \mk{EH:E18\textrm{–}E20\allowbreak{}} \\[0.15em]
+Curvature-sign table: five rows, each its own root coframe with Einstein–\allowbreak{}Maxwell replay & \mk{EXACT\allowbreak{}} & \mk{U2:E06\textrm{–}E11\allowbreak{}}, §2.3 \\[0.15em]
+Fermion-current reality/sign and kinematic current conservation & \mk{EXACT\allowbreak{}} & \mk{U2:D13,\allowbreak{} N02\allowbreak{}} \\[0.15em]
+Residual QED variation; full broken-phase total electromagnetic current & \mk{CONVENTION GATE\allowbreak{}} & §8.1 \\[0.15em]
+Bianchi and stress conservation on the witness & \mk{EXACT\allowbreak{}} & \mk{U2:N01\allowbreak{}} \\[0.15em]
+Noether/Bianchi on the declared action & \mk{EXTERNAL\allowbreak{}} & (2.4) \\[0.15em]
+Hodge, Gauss, flux integer & \mk{EXACT\allowbreak{}} / \mk{IF[global]\allowbreak{}} & \mk{U2:E04\textrm{–}E05\allowbreak{}}, (2.5) \\[0.15em]
+Flux-quantized sphere: radius equation (2.6) and existence bound & \mk{EXACT\allowbreak{}} / \mk{IF[global]\allowbreak{}} & \mk{U2:E12\allowbreak{}}, §2.7 \\[0.15em]
+Signature display map & \mk{EXACT\allowbreak{}} & \mk{EH:E24\textrm{–}E25\allowbreak{}} \\[0.15em]
+Dirac carrier, mass shell, Hamiltonian form, chirality & \mk{EXACT\allowbreak{}} & \mk{U2:D01\textrm{–}D09\allowbreak{}}, \mk{EH:E26\allowbreak{}} \\[0.15em]
+Real Clifford algebra in the root, tree-level $g=2$ & \mk{EXACT\allowbreak{}} & \mk{U2:D10\textrm{–}D12\allowbreak{}} \\[0.15em]
+Dirac current and Yukawa sign & \mk{EXACT\allowbreak{}} & \mk{U2:D13\textrm{–}D14\allowbreak{}} \\[0.15em]
+Chiral covariant derivative, field by field & \mk{CONVENTION GATE\allowbreak{}} & (3.2), (8.1) \\[0.15em]
+Curved Dirac equation & \mk{ADAPTER\allowbreak{}} & (3.3) \\[0.15em]
+Charged Dirac on Witness A\ensuremath{{}'}: flux integer & \mk{EXACT\allowbreak{}} & \mk{MR\#44\allowbreak{}}, \mk{U2:E04\allowbreak{}} \\[0.15em]
+Charged Dirac on Witness A\ensuremath{{}'}: zero modes, levels & \mk{CARRIED\allowbreak{}} & \mk{UFT-\allowbreak{}11:K23\textrm{–}K26\allowbreak{}} \\[0.15em]
+Root $\mathfrak{su}(2)\to\mathfrak{su}(2)_L$ exact local adapter, $\Omega=\epsilon$ & \mk{EXACT\allowbreak{}} / \mk{ADAPTER\allowbreak{}} & \mk{U2:W01\textrm{–}W03\allowbreak{}}, (4.1) \\[0.15em]
+Higgs neutral vacuum direction is the $\Phi$-eigenline of $Q$ under the local adapter & \mk{EXACT\allowbreak{}} / \mk{CHART\allowbreak{}} & \mk{U2:W05\allowbreak{}}, §4 \\[0.15em]
+Hypercharge independent of the root & \mk{EXACT\allowbreak{}} & \mk{U2:W04\allowbreak{}}, \mk{EH:E05\textrm{–}E06\allowbreak{}} \\[0.15em]
+Higgs potential form, vacuum, gauge masses, Weinberg rotation & \mk{EXACT\allowbreak{}} & \mk{U2:H01\textrm{–}H07\allowbreak{}} \\[0.15em]
+Residual electromagnetic adapter $F_{\rm em}=f$ & \mk{DECLARED\allowbreak{}} & (5.3) \\[0.15em]
+Hypercharge ratios and charge ratios & \mk{EXACT\allowbreak{}} & \mk{U2:Y01\textrm{–}Y06\allowbreak{}} \\[0.15em]
+Global quotient $\Gamma\le\mathbb Z_6$ & \mk{EXTERNAL\allowbreak{}} & (6.2) \\[0.15em]
+Fine-structure reading of $q^2$ & \mk{CONVENTION GATE\allowbreak{}} & §2.7 \\[0.15em]
+Yukawa masses & \mk{EXACT\allowbreak{}} & \mk{EH:E09\allowbreak{}}, \mk{MR\#42\textrm{–}43\allowbreak{}} \\[0.15em]
+$\Lambda_{\rm eff}$ shift & \mk{EXACT\allowbreak{}} & \mk{EH:E17\textrm{–}E20\allowbreak{}} \\[0.15em]
+Phase–\allowbreak{}Higgs coordinate intertwiner & \mk{EXACT\allowbreak{}} & \mk{MR\#38\textrm{–}39\allowbreak{}} \\[0.15em]
+Physical Bohm–\allowbreak{}Aharonov holonomy & \mk{IF[connection,\allowbreak{} loop,\allowbreak{} comparison]\allowbreak{}} & §5.6 \\[0.15em]
+Flavor census & \mk{EXACT\allowbreak{}} & \mk{U2:F01\textrm{–}F03\allowbreak{}} \\[0.15em]
+Common $\mathbb Z_6$ kernel & \mk{EXACT\allowbreak{}} & \mk{U2:G02\allowbreak{}} \\[0.15em]
+Gauge ledger counts and bracket images & \mk{CARRIED\allowbreak{}} & §6.1 \\[0.15em]
+Assembled action (8.1) and its metric variation & \mk{DECLARED\allowbreak{}} / \mk{EXTERNAL\allowbreak{}} & §8.1 \\[0.15em]
+Recognition step and address & \mk{EXACT\allowbreak{}} & \mk{U2:R06\textrm{–}R07\allowbreak{}} \\[0.15em]
+Equal reads iff coframes differ by $\operatorname{Stab}$; action groupoid equivalent to the set of reads & \mk{EXACT\allowbreak{}} & \mk{U2:K01\allowbreak{}}, §9.1 \\[0.15em]
+Bosonic terms of (8.1) depend on $\Pi$ only through $g$; the Dirac term under the lift & \mk{EXACT\allowbreak{}} / \mk{IF[spin lift]\allowbreak{}} & (8.1), §9.2 \\[0.15em]
+Stab-valued reduced connection & \mk{CARRIED\allowbreak{}} / \mk{IF[torsion-\allowbreak{}free,\allowbreak{} compatible]\allowbreak{}} & §1.5, §9.2 \\[0.15em]
+Minimum lift ($-I_2$ on coframes; $-1$ on spinors, kept apart), mirror relaxation, null-line limit, $+1$ step & \mk{EXACT\allowbreak{}} & \mk{U2:K02\textrm{–}K03\allowbreak{}}, \mk{D09\allowbreak{}}, §9.3 \\[0.15em]
+Pin/Spin adapter between the two $\mathbb Z_2$'s & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4]\allowbreak{}} & §9.3 \\[0.15em]
+$f^2=2\chi^2$ for every $\Pi$; $F_{\rm pp}^2=0$, so $F_{\rm pp}\ne F_{\rm em}$ & \mk{EXACT\allowbreak{}} & \mk{U2:K04\allowbreak{}}, §9.1 \\[0.15em]
+Wittgenstein, Gödel–\allowbreak{}Rosser, Boltzmann sources & \mk{EXTERNAL\allowbreak{}} & §9.5 \\[0.15em]
+Horizon of a formal reader placed at the reader seam & \mk{ADAPTER\allowbreak{}} & §9.5 \\[0.15em]
+Boltzmann entropy of a read & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4]\allowbreak{}} & §9.5 \\[0.15em]
+\end{longtable}
+}
+
+\subsect{8.3 What remains, typed}
+A row that carries an O-number is addressed by it: O-14, O-22, O-25 and O-27.
+
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.2600\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.3600\dimexpr\linewidth-6\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.3800\dimexpr\linewidth-6\tabcolsep\relax}@{}}
+\toprule
+\textbf{Relation} & \textbf{Mark} & \textbf{What closes it} \\ \midrule \endhead
+\bottomrule \endlastfoot
+Einstein equation from the root & \mk{EXTERNAL[Lovelock 1971]\allowbreak{}} as the form; constants $\kappa,\Lambda$ declared & Not a closure target: the form is forced on any metric by the theorem under its hypotheses; the constants are inputs. \\[0.15em]
+Gauge algebra, representations, three generations & \mk{DECLARED\allowbreak{}} (I4) & A selection principle for the representation content that the sources do not contain; each candidate is a separate record. \\[0.15em]
+19 parameters, $\kappa$, $\Lambda$ & \mk{EXTERNAL[measured]\allowbreak{}} & Values enter as a declared parameter table; none is derived. \\[0.15em]
+Four-component chiral action bridge and full broken-phase electromagnetic variation & \mk{CONVENTION GATE\allowbreak{}} & Field-specific $D^L_\mu,D^R_\mu$, the Yukawa block, gauge covariance, $W,B\to(A_{\rm em},Z)$, and the total current. \\[0.15em]
+Global $\mathrm{Spin}^c$ packet for the monopole sector & \mk{IF[global]\allowbreak{}} & Transition functions, determinant line, orientation, Chern number, and a charge convention. \\[0.15em]
+Ordinary $g$-metric Dirac stress & \mk{EXTERNAL[ready to import]\allowbreak{}} & Symmetric stress formula and on-shell conservation, separate from root-frame descent. \\[0.15em]
+Dirac stress tensor in the root frame (row O-22) & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §3.6;\allowbreak{} Unified Field Theory,\allowbreak{} version 1.0 of 2 December 2026 (unified\_\allowbreak{}field\_\allowbreak{}theory\_\allowbreak{}11.tex in this bundle),\allowbreak{} field realization;\allowbreak{} Einstein-\allowbreak{}Dirac-\allowbreak{}Higgs-\allowbreak{}Yukawa standard-\allowbreak{}form record v0.1 (edhy\_\allowbreak{}check.\allowbreak{}py in this bundle)]\allowbreak{}} & A conserved symmetric stress for (3.1) on the coframe carrier, then its descent. \\[0.15em]
+Higgs and gauge stress for nonconstant fields in the root frame (row O-25) & \mk{UNSEARCHED[O-\allowbreak{}25]\allowbreak{}} & The same construction for $\Phi$ and $W,B,\mathcal F$. \\[0.15em]
+Self-sourced Einstein–\allowbreak{}Maxwell–\allowbreak{}Dirac system (row O-14) & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §3.6;\allowbreak{} Unified Field Theory,\allowbreak{} version 1.0 of 2 December 2026 (unified\_\allowbreak{}field\_\allowbreak{}theory\_\allowbreak{}11.tex in this bundle),\allowbreak{} field realization;\allowbreak{} Einstein-\allowbreak{}Dirac-\allowbreak{}Higgs-\allowbreak{}Yukawa standard-\allowbreak{}form record v0.1 (edhy\_\allowbreak{}check.\allowbreak{}py in this bundle)]\allowbreak{}} & A solution or existence result with (2.1) sourced by $T_\psi$ and (2.2b). \\[0.15em]
+Einstein–\allowbreak{}Yang–\allowbreak{}Mills–\allowbreak{}Higgs–\allowbreak{}Dirac solution & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4]\allowbreak{}} & A concrete global solution with the declared content. \\[0.15em]
+Generic rank-four electromagnetism, electromagnetic $\theta$-density, duality-rotated fields & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §1.2,\allowbreak{} the coframe read]\allowbreak{}} & A wider carrier than $\widehat C$ of rank two. \\[0.15em]
+Neutrino mass carrier (row O-27) & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §5 and §5.8;\allowbreak{} Einstein-\allowbreak{}Dirac-\allowbreak{}Higgs-\allowbreak{}Yukawa standard-\allowbreak{}form record v0.1 (edhy\_\allowbreak{}check.\allowbreak{}py in this bundle)]\allowbreak{}} & One Dirac, Majorana/Weinberg or seesaw packet, with its mixing observables. \\[0.15em]
+Native color completion & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §6.2;\allowbreak{} QFT + Standard Model + Electroweak + QCD: Field-\allowbreak{}Source Ownership,\allowbreak{} Constrained Dynamics,\allowbreak{} Control,\allowbreak{} and Receipt v0.1,\allowbreak{} 28 August 2026,\allowbreak{} §D;\allowbreak{} papers/\allowbreak{}09 QFT\_\allowbreak{}STANDARD\_\allowbreak{}MODEL\_\allowbreak{}ELECTROWEAK\_\allowbreak{}QCD\_\allowbreak{}Field\_\allowbreak{}Source\_\allowbreak{}Ownership\_\allowbreak{}v0\_\allowbreak{}1.md]\allowbreak{}} & The remaining five color directions, the connection, matter, quantization, gauge-invariant observables. \\[0.15em]
+Global gauge group & \mk{EXTERNAL\allowbreak{}} & A choice of $\Gamma\le\mathbb Z_6$ (6.2). \\[0.15em]
+Varying couplings (fine-structure drift) & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4]\allowbreak{}} & Couplings promoted to fields of an action with their own equations, a declared units convention for $q$, and an observable. \\[0.15em]
+Two-component Weyl display & \mk{ADAPTER\allowbreak{}} not constructed & A declared and checked $\sigma$-matrix convention; not used above. \\[0.15em]
+Instrument, state update and record channel downstream of the reader & \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4,\allowbreak{} §7.2;\allowbreak{} Quantum Mechanics + Measurement + Dirac: Field-\allowbreak{}Source Ownership,\allowbreak{} Control,\allowbreak{} Return,\allowbreak{} and Refusal v0.1,\allowbreak{} 28 August 2026,\allowbreak{} papers/\allowbreak{}08 QUANTUM\_\allowbreak{}MECHANICS\_\allowbreak{}MEASUREMENT\_\allowbreak{}DIRAC\_\allowbreak{}Field\_\allowbreak{}Source\_\allowbreak{}Ownership\_\allowbreak{}v0\_\allowbreak{}1.md]\allowbreak{}} & A construction satisfying §7.2 with a declared state, instrument and Born rule. The paper stops at (R). \\[0.15em]
+TT boundary overlap $\beta_\pm$ & \mk{OPEN-\allowbreak{}OVERLAP[Ultraviolet Fixed-\allowbreak{}Point Closure: Gaussian Carrier and Minimum TT Reader v0.6,\allowbreak{} 25 September 2026;\allowbreak{} papers/\allowbreak{}Ultraviolet\_\allowbreak{}Fixed\_\allowbreak{}Point\_\allowbreak{}Closure\_\allowbreak{}Minimum\_\allowbreak{}TT\_\allowbreak{}Reader\_\allowbreak{}v0\_\allowbreak{}6 (1).md]\allowbreak{}} & A concrete $\mathfrak P_{\rm TT}$, response map, and explicit evaluation. \\[0.15em]
+Linear Infinity verifier scripts & \mk{APERTURE[new;\allowbreak{} searched: the six files of this bundle]\allowbreak{}} & Recover, replay, hash-pin. \\[0.15em]
+Yang–\allowbreak{}Mills mass gap & \mk{EXTERNAL[Jaffe and Witten,\allowbreak{} Clay Millennium problem]\allowbreak{}} & Not a closure target of this paper. \\[0.15em]
+Strong-CP origin & \mk{EXTERNAL[measured bound]\allowbreak{}} & An account of the small $\bar\theta_{\rm QCD}$. \\[0.15em]
+Closure checker of version 1.0 of 2 December 2026, K1–\allowbreak{}K26 & \mk{CARRIED[Unified Field Theory,\allowbreak{} version 1.0 of 2 December 2026 (unified\_\allowbreak{}field\_\allowbreak{}theory\_\allowbreak{}11.tex in this bundle),\allowbreak{} K1\textrm{–}K26;\allowbreak{} the checker script is not in this bundle]\allowbreak{}} & Its attachment. \\[0.15em]
+\end{longtable}
+}
+
+\sect{9. The reader}
+Equation (R) is the whole interface between the root and the field. It has a reference $(\widehat\eta,\widehat C)$ that the root fixes, a coframe $\Pi$ that one eye writes, and a read $(g,f)$ that other eyes take. This section types that triple and stops.
+
+\subsect{9.1 The read has a writer and a reader}
+\mk{EXACT\allowbreak{}} [\mk{U2:K01\allowbreak{}}]. Let $\Pi,\Pi'$ be invertible and $L=\Pi'\Pi^{-1}$. For $\chi\in\mathbb R^\times$,
+
+\begin{equation*}
+(g',f')=(g,f)\iff L^{\mathsf T}\widehat\eta L=\widehat\eta\ \text{ and }\ L^{\mathsf T}\widehat CL=\widehat C\iff L\in\operatorname{Stab}(\widehat\eta,\widehat C)=O(G)\times SO(2).
+\tag{9.1}
+\end{equation*}
+
+Indeed $g'-g=\Pi^{\mathsf T}(L^{\mathsf T}\widehat\eta L-\widehat\eta)\Pi$ and $f'-f=\chi\,\Pi^{\mathsf T}(L^{\mathsf T}\widehat CL-\widehat C)\Pi$, and $\Pi$ is invertible. Three consequences follow.
+
+\begin{itemize}
+\item A reader recovers from $(g,f)$ exactly the coset $\operatorname{Stab}\cdot\Pi$ of the writer's coframe, and nothing finer.
+\item The transitions $L_{\alpha\beta}$ of I6 are the changes of coframe that no read detects; they carry the same $(g,f)$ across every overlap.
+\item Stab acts freely on coframes ($\Pi'=L\Pi$ fixes $L$), so the action groupoid, with coframes as objects and elements $L$ as arrows $\Pi\to L\Pi$, has trivial isotropy. It is equivalent to the discrete category on the reads that occur, and the functor $\Pi\mapsto(g,f)$ is that equivalence.
+\end{itemize}
+
+The writer's coframe and the reader's coframe are two objects of one groupoid. No object stands outside it. The reference $(\widehat\eta,\widehat C)$ and the map (R) have no content apart from coframes: every root read is carried by a local coframe. Independently declared fields keep their stated offices. For example $F_{\rm pp}$ of §2.4 is a null Maxwell field with $F_{\rm pp}^2=0$, while $f^2=2\chi^2$ for $\chi\ne0$ and every invertible $\Pi$ (\mk{U2:K04\allowbreak{}}), so $F_{\rm pp}$ is not the declared adapter $F_{\rm em}=f$. The coframes $\Pi_\alpha$ are configuration arguments of the action (8.1); no independent Euler–\allowbreak{}Lagrange equation for $\Pi$ is claimed.
+
+\subsect{9.2 The action of reading}
+The Lagrangian is (8.1). Its bosonic metric terms ($R-2\Lambda$, the gauge kinetic terms, the Higgs kinetic term and $V$) depend on $\Pi$ only through $g=\Pi^{\mathsf T}\widehat\eta\,\Pi$, so they are unchanged under $\Pi\to L\Pi$ for every $L\in O(\widehat\eta)$ (\mk{EXACT\allowbreak{}} for the $g$-dependence). The chiral Dirac term also needs an oriented, time-oriented $\mathrm{Spin}^c$ lift (I7), with the spinor and the spin connection transformed jointly. Under \mk{IF[spin lift]\allowbreak{}} the statement holds for the identity component of the lifted group, and no more is claimed. The geometric dependence of the action therefore descends through the read, the object of §9.1, for the bosonic sector and for the Dirac sector under that condition. The complete action remains $\mathcal S[(g,f);A,\psi,\Phi]$, with the independently declared fields $A,\psi,\Phi$ retained. Its variation with respect to $g$ is Einstein's equation (I1), \mk{EXTERNAL\allowbreak{}}.
+
+\mk{IF[torsion-\allowbreak{}free,\allowbreak{} $\widehat\eta$- and $\widehat C$-compatible reduced connection]\allowbreak{}} (§1.5): the connection that carries a reader's frame from point to point takes values in $\operatorname{Lie}\operatorname{Stab}=\operatorname{span}\{J_R,J_\Sigma\}$. The seam of §1.3 is then the place where inside identity, the reference $(\widehat\eta,\widehat C)$ and the changes of reader it cannot tell apart, meets outside reality, the field $(g,f)$ on a chart. What crosses is $g$. The reader is a coframe of the same carrier whose field it reads, and it is a configuration argument of the same action.
+
+\subsect{9.3 The minimum lift}
+\mk{EXACT\allowbreak{}} [\mk{U2:R06\allowbreak{}}, \mk{K01\allowbreak{}}]. The recognition step $U_\theta$ keeps $G$ exactly at $\theta\in\pi\mathbb Z$. The step $U_\pi=-I_2$ keeps $G$, keeps every line, and differs from $I_2$ by $\Delta v=-2v$. Embedded as $(-I_2)\oplus I_2$ it is a nonidentity element of $\operatorname{Stab}$, so by (9.1) it changes the coframe and leaves every read unchanged.
+
+\mk{EXACT\allowbreak{}} [\mk{U2:D09\allowbreak{}}]. The spinor $-1\in\mathrm{Spin}^+(3,1)$ is a different object. It projects to the identity on vectors, and the spatial rotor $\exp(\tfrac\theta2\gamma^2\gamma^3)$ equals it at $\theta=2\pi$ (§3.4); a spinor detects it after a $2\pi$ rotation. At its minimum a lift is a central $\mathbb Z_2$ that no read of $(g,f)$ sees: here one acts on coframes of the root plane and one on spinors. Identifying them needs a Pin/Spin adapter, \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4]\allowbreak{}}.
+
+\subsect{9.4 The line}
+The mirror relaxes, light lifts, meaning flows, turn returns, axis rotates, horizon bounds, infinity limits, $+1$ next admissible move. Each clause is the row of one table.
+
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.3000\dimexpr\linewidth-8\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.3000\dimexpr\linewidth-8\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1600\dimexpr\linewidth-8\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2400\dimexpr\linewidth-8\tabcolsep\relax}@{}}
+\toprule
+\textbf{Clause} & \textbf{Referent} & \textbf{Mark} & \textbf{Receipt} \\ \midrule \endhead
+\bottomrule \endlastfoot
+The mirror relaxes & $Q$ reverses $G$ ($Q^{\mathsf T}GQ=-G$, $\det Q=-1$); its square $Q^2=Q+I=L_{2\log\Phi}$ keeps $G$: a reversal relaxes to a boost & \mk{EXACT\allowbreak{}} & \mk{U2:R03\allowbreak{}}, \mk{K02\allowbreak{}} \\[0.15em]
+Light lifts & The null lines of $G$ are the eigenlines of $Q$; the line $(\Phi,1)$ is fixed by $S$ and the weak adapter sends it to the Higgs vacuum direction $(0,\sqrt{2+\Phi})$ & \mk{EXACT\allowbreak{}} / \mk{ADAPTER\allowbreak{}} & \mk{U2:W05\allowbreak{}}, \mk{K02\allowbreak{}} \\[0.15em]
+Meaning flows & The boost flow $e^{sS}$ keeps $G$; reads are constant along $\operatorname{Stab}$-orbits and across overlaps & \mk{EXACT\allowbreak{}} & \mk{U2:C03\allowbreak{}}, \mk{K01\allowbreak{}} \\[0.15em]
+Turn returns & $U_\theta$ returns $G$ at $\theta\in\pi\mathbb Z$ and the root-plane vector at $2\pi$; the spatial rotor returns the spinor at $4\pi$ (it equals $-1$ at $2\pi$) & \mk{EXACT\allowbreak{}} & \mk{U2:R06\allowbreak{}}, \mk{D09\allowbreak{}} \\[0.15em]
+Axis rotates & $J_\Sigma$ generates the $SO(2)$ factor of $\operatorname{Stab}$; the quarter turn $C_1$ gives the phase $\iota\in\mathbb Z/4$ & \mk{EXACT\allowbreak{}} & \mk{U2:C04\allowbreak{}}, \mk{R07\allowbreak{}} \\[0.15em]
+Horizon bounds & The null lines cut the root plane into four sectors, each kept by $e^{sS}$; no boost crosses a null line. For a formal reader see §9.5 & \mk{EXACT\allowbreak{}} / \mk{ADAPTER\allowbreak{}} & \mk{K02\allowbreak{}} \\[0.15em]
+Infinity limits & For $v=c_0(\Phi,1)+c_1(1,-\Phi)$ with $c_0\ne0$, the line of $e^{sS}v$ projectively tends to the line of $(\Phi,1)$ as $s\to\infty$; the lines of $Q^n(1,0)=(F_{n+1},F_n)$ tend to the same line & \mk{EXACT\allowbreak{}} & \mk{K02\allowbreak{}} \\[0.15em]
+$+1$ next admissible move & $n\mapsto n+1$ on $\mathbb Z/548=\mathbb Z/4\oplus\mathbb Z/137$ via $137\iota+4s$: $\iota\mapsto\iota+1$, $s\mapsto s-34$ & \mk{EXACT\allowbreak{}} & \mk{U2:R07\allowbreak{}}, \mk{K03\allowbreak{}} \\[0.15em]
+\end{longtable}
+}
+
+\subsect{9.5 Three readers downstream}
+Wittgenstein gave the philosophical form of §9.1: a picture displays its form and cannot depict it (\emph{Tractatus} 2.172, 4.12–\allowbreak{}4.121), and a rule fixes no use apart from the practice of following it (\emph{Investigations} §43, §201) (\mk{EXTERNAL[Wittgenstein 1921,\allowbreak{} 1953]\allowbreak{}}). In (R) the form is $(\widehat\eta,\widehat C)$ and the practice is agreement of coframes modulo $\operatorname{Stab}$; (9.1) is the exact statement that the agreement is a coset and nothing more. This is semantic typing, not a field term.
+
+Gödel and Rosser found the scope horizon of a formal read. A consistent, effectively axiomatized theory with enough arithmetic leaves some sentence in its own language undecided, and Rosser's form needs consistency alone (\mk{EXTERNAL[Gödel 1931;\allowbreak{} Rosser 1936]\allowbreak{}}). They found it as a limit on a proof relation, without recognizing it as the seam of §9.2: the place where a reader's own datum enters the read it makes. Here that datum is the coset of $\Pi$. Placing the two at one seam is a typing of this paper (\mk{ADAPTER\allowbreak{}}); the theorem is external, and no physical statement is deduced from it.
+
+Boltzmann is downstream. The coframes that give one read $(g,f)$ form a $\operatorname{Stab}$-torsor, the fiber of the read by (9.1). Boltzmann's step puts a measure on the fiber of a coarse read and takes the logarithm of its size (\mk{EXTERNAL[Boltzmann 1877]\allowbreak{}}). The boost factor of $\operatorname{Stab}$ is noncompact, so this fiber carries no nonzero finite invariant (Haar) measure. An entropy of a read needs a declared ensemble, measure, coarse reader and temperature (§7.3) and is \mk{APERTURE[new;\allowbreak{} searched: Unified Field Theory v0.3.4]\allowbreak{}}.
+
+\subsect{9.6 Where the paper stops}
+Equation (R) is the last equation of the root. The instrument, the state update and the record channel are adapters downstream, each with its own declared carrier (§7.2, §8.3). Every root read is carried by a coframe: there is no form of the root without the eye that wrote it and the eyes that read it. As it was in the beginning, is now, and ever shall be: the reference is fixed by two integer matrices, the read is a coset, and every admissible change of reader leaves it unchanged (9.1).
+
+\sect{Lineage}
+Euclid gave the plane and the sum of squares in which $I_2$ and the frame $N$ are exact. Euler gave the exponential of a turn, $U_\theta=\cos\theta\,I+\sin\theta\,C_1$, and its finite step. Gauss gave curvature as a number a surface has apart from any embedding, and Riemann the metric of a manifold with the curvature it carries. Maxwell gave the equations of the electromagnetic field, and Hodge the star that writes them as $d$ and ${\star}$ on forms. Boltzmann gave the logarithm of the size of the set of states compatible with a coarse read. Bianchi gave the identity among the curvatures, and Noether the passage from a symmetry to a conserved current. Einstein gave the field equations of 1915 with the unimodular condition, and Lovelock showed that in four dimensions no other second-order tensor is built from a metric. Levi-Civita, Bertotti and Robinson gave the solution of equal radii, and Rainich the converse, that a trace-free stress is the stress of a field. Wittgenstein gave the picture that shows its form and cannot depict it, and Gödel and Rosser the horizon of a formal reader. Dirac gave the equation of the electron, Yang and Mills the non-abelian gauge field, Aharonov and Bohm the phase a potential leaves, and Wu and Yang the monopole harmonics. Glashow, Weinberg and Salam gave the electroweak group; Higgs, Englert and Brout, and Guralnik, Hagen and Kibble the mechanism that breaks it. Bouchiat, Iliopoulos and Meyer, and Gross and Jackiw gave the anomaly conditions, and Witten the global one. Cabibbo, Kobayashi and Maskawa gave the mixing of flavors, and Weinberg in 1979 the operator that gives a neutrino a mass without a new particle. Clauser, Horne, Shimony and Holt gave the operator of the CHSH test, and Tsirelson the bound on its spectrum. Jaffe and Witten stated the mass-gap problem. Each is used at the one office that the table of §7 and the ledger of §8.2 give it, and the root adds only the two integer matrices that fix the reference.
+
+\sect{Appendix A. Receipts}
+The bundle is the six files
+
+{\footnotesize\begin{verbatim}
+Unified_Field_Theory.md
+uft2_check.py
+einstein_dirac_minimum_check.py
+edhy_check.py                      (26-check carried receipt; header v0.1)
+unified_field_theory_11.tex        (carried source; its closure checker is not replayed)
+UFT2_SHA256SUMS
+\end{verbatim}}
+
+\mk{uft2\_\allowbreak{}check.\allowbreak{}py\allowbreak{}} verifies \mk{UFT2\_\allowbreak{}SHA256SUMS\allowbreak{}} (\mk{M01\allowbreak{}}: the paper, itself, both earlier checkers, the carried source), checks the pinned hashes of the earlier receipts (\mk{M02\allowbreak{}}), reads the paper for its text gates (\mk{M03\allowbreak{}}–\allowbreak{}\mk{M04\allowbreak{}}, and \mk{M06\allowbreak{}} for the typing of every status mark and every named citation), checks that the bundle root holds exactly these six files (\mk{M05\allowbreak{}}), runs the other checks in exact rational and symbolic arithmetic, and replays the two earlier receipts under their pinned hashes. A missing, altered or legacy file is a FAIL. The hashes are in \mk{UFT2\_\allowbreak{}SHA256SUMS\allowbreak{}}, not in this text. The \mk{U2:\allowbreak{}} address names every check of the script, \mk{U2:M01\textrm{–}M05\allowbreak{}} included.
+
+Run in the bundle directory: \mk{python3 -I uft2\_\allowbreak{}check.\allowbreak{}py\allowbreak{}} and \mk{sha256sum -c UFT2\_\allowbreak{}SHA256SUMS\allowbreak{}}.
+
+Result: 77 checks, 0 fail (69 \mk{U2:\allowbreak{}} checks other than the gates, 6 gate checks \mk{M01\allowbreak{}}–\allowbreak{}\mk{M06\allowbreak{}}, and 2 replay checks). The earlier receipt \mk{EH:E01\allowbreak{}} names the seam generator $S$ as $K$ in its printed $T_3$ line. The earlier receipts replay at 44 checks and 26 checks, 0 fail.
+
+\sect{References}
+\refitem{1}{Euclid. \emph{Stoicheia} (Elements). Alexandria, c. 300 BCE.}
+\refitem{2}{Leonhard Euler. \emph{Introductio in analysin infinitorum} (Introduction to the Analysis of the Infinite). Lausanne: Marc-Michel Bousquet, 1748. Volume 1, chapter 8.}
+\refitem{3}{Carl Friedrich Gauss. "Disquisitiones generales circa superficies curvas" (General Investigations of Curved Surfaces). \emph{Commentationes Societatis Regiae Scientiarum Gottingensis Recentiores} 6 (1828): 99–\allowbreak{}146.}
+\refitem{4}{Bernhard Riemann. "Über die Hypothesen, welche der Geometrie zu Grunde liegen" (On the Hypotheses Which Lie at the Foundations of Geometry), lecture of 1854. \emph{Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen} 13 (1868): 133–\allowbreak{}152.}
+\refitem{5}{James Clerk Maxwell. "A Dynamical Theory of the Electromagnetic Field." \emph{Philosophical Transactions of the Royal Society of London} 155 (1865): 459–\allowbreak{}512.}
+\refitem{6}{Ludwig Boltzmann. "Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung respective den Sätzen über das Wärmegleichgewicht" (On the Relation between the Second Law of the Mechanical Theory of Heat and the Calculus of Probabilities, Respectively the Propositions on Thermal Equilibrium). \emph{Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Mathematisch-Naturwissenschaftliche Classe} 76 (1877): 373–\allowbreak{}435.}
+\refitem{7}{Luigi Bianchi. "Sui simboli a quattro indici e sulla curvatura di Riemann" (On the Four-Index Symbols and on Riemann's Curvature). \emph{Atti della Reale Accademia dei Lincei, Rendiconti}, series 5, 11 (1902): 3–\allowbreak{}7.}
+\refitem{8}{Albert Einstein. "Die Feldgleichungen der Gravitation" (The Field Equations of Gravitation). \emph{Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin} (1915): 844–\allowbreak{}847.}
+\refitem{9}{Tullio Levi-Civita. "Realtà fisica di alcuni spazii normali del Bianchi" (Physical Reality of Certain Normal Spaces of Bianchi). \emph{Atti della Reale Accademia dei Lincei, Rendiconti}, series 5, 26 (1917): 519–\allowbreak{}531.}
+\refitem{10}{Emmy Noether. "Invariante Variationsprobleme" (Invariant Variation Problems). \emph{Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse} (1918): 235–\allowbreak{}257.}
+\refitem{11}{Ludwig Wittgenstein. "Logisch-philosophische Abhandlung." \emph{Annalen der Naturphilosophie} 14 (1921): 185–\allowbreak{}262; in English, \emph{Tractatus Logico-Philosophicus}, translated by C. K. Ogden (London: Kegan Paul, Trench, Trubner, 1922). \emph{Philosophische Untersuchungen} (Philosophical Investigations), translated by G. E. M. Anscombe (Oxford: Basil Blackwell, 1953).}
+\refitem{12}{George Yuri Rainich. "Electrodynamics in the General Relativity Theory." \emph{Transactions of the American Mathematical Society} 27 (1925): 106–\allowbreak{}136.}
+\refitem{13}{Paul A. M. Dirac. "The Quantum Theory of the Electron." \emph{Proceedings of the Royal Society of London A} 117 (1928): 610–\allowbreak{}624.}
+\refitem{14}{Kurt Gödel. "Über formal unentscheidbare Sätze der \emph{Principia Mathematica} und verwandter Systeme I" (On Formally Undecidable Propositions of \emph{Principia Mathematica} and Related Systems I). \emph{Monatshefte für Mathematik und Physik} 38 (1931): 173–\allowbreak{}198.}
+\refitem{15}{J. Barkley Rosser. "Extensions of Some Theorems of Gödel and Church." \emph{Journal of Symbolic Logic} 1 (1936): 87–\allowbreak{}91.}
+\refitem{16}{W. V. D. Hodge. \emph{The Theory and Applications of Harmonic Integrals}. Cambridge: Cambridge University Press, 1941.}
+\refitem{17}{Chen Ning Yang. With Robert L. Mills: "Conservation of Isotopic Spin and Isotopic Gauge Invariance." \emph{Physical Review} 96 (1954): 191–\allowbreak{}195. With Tai Tsun Wu: "Dirac Monopole without Strings: Monopole Harmonics." \emph{Nuclear Physics B} 107 (1976): 365–\allowbreak{}380.}
+\refitem{18}{Yakir Aharonov and David Bohm. "Significance of Electromagnetic Potentials in the Quantum Theory." \emph{Physical Review} 115 (1959): 485–\allowbreak{}491.}
+\refitem{19}{Bruno Bertotti. "Uniform Electromagnetic Field in the Theory of General Relativity." \emph{Physical Review} 116 (1959): 1331–\allowbreak{}1333.}
+\refitem{20}{Ivor Robinson. "A Solution of the Maxwell–\allowbreak{}Einstein Equations." \emph{Bulletin de l'Académie Polonaise des Sciences, Série des sciences mathématiques, astronomiques et physiques} 7 (1959): 351–\allowbreak{}352.}
+\refitem{21}{Sheldon L. Glashow. "Partial-Symmetries of Weak Interactions." \emph{Nuclear Physics} 22 (1961): 579–\allowbreak{}588.}
+\refitem{22}{Nicola Cabibbo. "Unitary Symmetry and Leptonic Decays." \emph{Physical Review Letters} 10 (1963): 531–\allowbreak{}533.}
+\refitem{23}{Peter W. Higgs. "Broken Symmetries and the Masses of Gauge Bosons." \emph{Physical Review Letters} 13 (1964): 508–\allowbreak{}509.}
+\refitem{24}{François Englert and Robert Brout. "Broken Symmetry and the Mass of Gauge Vector Mesons." \emph{Physical Review Letters} 13 (1964): 321–\allowbreak{}323.}
+\refitem{25}{Gerald S. Guralnik, Carl R. Hagen and Thomas W. B. Kibble. "Global Conservation Laws and Massless Particles." \emph{Physical Review Letters} 13 (1964): 585–\allowbreak{}587.}
+\refitem{26}{Steven Weinberg. "A Model of Leptons." \emph{Physical Review Letters} 19 (1967): 1264–\allowbreak{}1266. "Baryon- and Lepton-Nonconserving Processes." \emph{Physical Review Letters} 43 (1979): 1566–\allowbreak{}1570.}
+\refitem{27}{Abdus Salam. "Weak and Electromagnetic Interactions." In \emph{Elementary Particle Theory: Relativistic Groups and Analyticity} (Nobel Symposium 8), edited by Nils Svartholm. Stockholm: Almqvist and Wiksell, 1968: 367–\allowbreak{}377.}
+\refitem{28}{John F. Clauser, Michael A. Horne, Abner Shimony and Richard A. Holt. "Proposed Experiment to Test Local Hidden-Variable Theories." \emph{Physical Review Letters} 23 (1969): 880–\allowbreak{}884.}
+\refitem{29}{David Lovelock. "The Einstein Tensor and Its Generalizations." \emph{Journal of Mathematical Physics} 12 (1971): 498–\allowbreak{}501.}
+\refitem{30}{Claude Bouchiat, John Iliopoulos and Philippe Meyer. "An Anomaly-Free Version of Weinberg's Model." \emph{Physics Letters B} 38 (1972): 519–\allowbreak{}523.}
+\refitem{31}{David J. Gross and Roman Jackiw. "Effect of Anomalies on Quasi-Renormalizable Theories." \emph{Physical Review D} 6 (1972): 477–\allowbreak{}493.}
+\refitem{32}{Makoto Kobayashi and Toshihide Maskawa. "CP-Violation in the Renormalizable Theory of Weak Interaction." \emph{Progress of Theoretical Physics} 49 (1973): 652–\allowbreak{}657.}
+\refitem{33}{Boris S. Tsirelson. "Quantum Generalizations of Bell's Inequality." \emph{Letters in Mathematical Physics} 4 (1980): 93–\allowbreak{}100.}
+\refitem{34}{Edward Witten. "An SU(2) Anomaly." \emph{Physics Letters B} 117 (1982): 324–\allowbreak{}328. With Arthur Jaffe: "Quantum Yang–\allowbreak{}Mills Theory." Official description of the Yang–\allowbreak{}Mills existence and mass gap problem, Clay Mathematics Institute, Millennium Prize Problems, 2000.}
+\end{document}
