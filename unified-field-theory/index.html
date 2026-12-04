@@ -2,32 +2,31 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="author" content="Anthony Vito Coppa">
-<meta name="description" content="Two integer matrices give a common reference for Einstein–Maxwell fields, Dirac spin and the weak doublet. Follow the construction, its exact solutions and its 77 checks.">
+<meta name="description" content="Two integer matrices give a common reference for Einstein–Maxwell fields, Dirac spin and the weak doublet. Follow the construction, its exact solutions and its 83 checks.">
 <link rel="canonical" href="https://eulershiddenl.ink/unified-field-theory/">
-<title>Unified Field Theory v0.3.4 | Coppalini Architecture</title>
-<meta property="og:type" content="article"><meta property="og:site_name" content="Coppalini Architecture"><meta property="og:title" content="Unified Field Theory v0.3.4"><meta property="og:description" content="Two integer matrices give a common reference for Einstein–Maxwell fields, Dirac spin and the weak doublet. Follow the construction, its exact solutions and its 77 checks."><meta property="og:url" content="https://eulershiddenl.ink/unified-field-theory/">
+<title>Unified Field Theory</title>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Coppalini Architecture"><meta property="og:title" content="Unified Field Theory"><meta property="og:description" content="Two integer matrices give a common reference for Einstein–Maxwell fields, Dirac spin and the weak doublet. Follow the construction, its exact solutions and its 83 checks."><meta property="og:url" content="https://eulershiddenl.ink/unified-field-theory/">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/coppalini-seam-matrix-favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#f7f3eb">
 <link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/proof-led-r59.css"><link rel="stylesheet" href="/assets/capstone.css"><link rel="stylesheet" href="/assets/uft-v1.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://eulershiddenl.ink/unified-field-theory/#paper","name":"Unified Field Theory","author":{"@type":"Person","name":"Anthony Vito Coppa"},"datePublished":"2026-12-04","version":"0.3.4","url":"https://eulershiddenl.ink/unified-field-theory/","encoding":{"@type":"MediaObject","contentUrl":"https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf","encodingFormat":"application/pdf"},"identifier":"10.5281/zenodo.24842498","sameAs":"https://doi.org/10.5281/zenodo.24842498"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://eulershiddenl.ink/unified-field-theory/#paper","name":"Unified Field Theory","author":{"@type":"Person","name":"Anthony Vito Coppa"},"datePublished":"2026-12-04","version":"4.0","url":"https://eulershiddenl.ink/unified-field-theory/","encoding":{"@type":"MediaObject","contentUrl":"https://eulershiddenl.ink/papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.pdf","encodingFormat":"application/pdf"},"identifier":"10.5281/zenodo.24848425","sameAs":["https://doi.org/10.5281/zenodo.24848425","https://github.com/Coppalini-Architecture/coppalini-architecture/tree/e8e349e80fe983691e876860dbab4aae164bfc69/papers/unified-field-theory/v4.0"]}</script>
 </head><body class="r59 r60 disclosure-page uft-page"><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="header-inner"><a class="brand" href="/">Coppalini Architecture</a><nav class="primary-nav" aria-label="Primary"><a href="/">Home</a><a href="/unified-field-theory/" aria-current="page">Field Theory</a><a href="/roster/">Roster</a><a href="/proofs/uft-v1/START_HERE.html">Lean proof</a><a href="/verify">Verify</a><a href="/library">Library</a><a href="/notice/">Notice</a><a href="/about">About</a></nav></div></header>
 <main id="main">
 <section class="r59-hero" id="paper" aria-labelledby="paper-title">
   <div>
-    <p class="eyebrow">Current edition · v0.3.4 · 4 December 2026</p>
+    <p class="eyebrow">Current edition · v4.0 · 4 December 2026</p>
     <h1 id="paper-title">Unified Field Theory</h1>
     <p class="lead">Einstein’s metric determines the time a clock records along its path. Maxwell’s field determines the electromagnetic force on a moving charge. A Dirac spinor changes sign under a full turn. Two 2 × 2 integer matrices give these three descriptions of motion a common geometric reference.</p>
     <p class="sublead">One local frame turns the pair’s symmetric and alternating forms into a spacetime metric and an electromagnetic field. The same matrices supply the real algebra for Dirac spin and, through an exact change of basis, the generators that act on a weak doublet.</p>
     <div class="r59-actions">
-      <a href="/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf">Read the paper (PDF)</a>
-      <a class="secondary" href="https://doi.org/10.5281/zenodo.24842498">Published record on Zenodo</a>
+      <a href="/papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.pdf">Read the paper (PDF)</a>
       <a class="secondary" href="#release-files">Files and verification</a>
     </div>
   </div>
   <aside class="hero-side" aria-label="Release details">
     <p class="eyebrow">Release receipt</p>
-    <span class="mono">28-page paper</span>
-    <span class="mono">77 checks · 0 fail</span>
+    <span class="mono">29-page paper</span>
+    <span class="mono">83 checks · 0 fail</span>
     <span class="mono">Carried checkers · 44/0 and 26/0</span>
     <small>Anthony Vito Coppa · Coppalini Architecture</small>
   </aside>
@@ -53,34 +52,44 @@ g = Πᵀη̂Π       f = χ ΠᵀĈΠ</div>
     <div><h3>The Standard Model action</h3><p>The Higgs, Yukawa and Yang–Mills terms take their standard form on the same metric. The gauge algebra and representations are declared inputs. The paper counts the 19 independent Standard Model parameters in the minimal case, including 13 for flavor. Their numerical values enter as external inputs. It also identifies the common ℤ₆ symmetry that acts trivially on the declared fields (§§5–6, 8.1).</p></div>
     <div><h3>Bell correlations</h3><p>In the CHSH test of Bell correlations, one side uses two anticommuting reflections built from Q and Ω. The other uses their normalized sum and difference. For the Bell state specified in the paper, the CHSH expectation is exactly 2√2, Tsirelson’s quantum bound. The calculation fixes the operator and its value in that state. A laboratory test also specifies how to prepare the state and measure the outcomes (§7.2).</p></div>
   </div>
+  <h3>What survives a return?</h3>
+  <p>Consider zero, one, two, and then up to eleven turns. The root coframe returns the same metric and electromagnetic field at every step. Its endpoint has two possible signs. A full spatial turn acts separately on the spinor, where the sign also records odd or even parity. An ordered record with one entry per turn has twelve distinct lengths in this example. Even two identical entries keep different addresses, and later entries preserve both. The Maxwell stress is determined by the metric and field, so it too agrees across coframes with the same read (§9.3.1, <code>U2:A01–A06</code>).</p>
   <h3>Where the coupled problem remains open</h3>
-  <p>A charged Dirac field can be placed on the Einstein–Maxwell background as a test field. In the coupled equations its current sources the electromagnetic field and its stress curves the metric. Solving all three equations together with those sources is open (§8.3, O-14). The same ledger gives separate entries for root-frame stress, general rank-four electromagnetic fields, global data for charged spinors, neutrino mass and the remaining color generators.</p>
+  <p>A charged Dirac field can be placed on the Einstein–Maxwell background as a test field. In the coupled equations its current sources the electromagnetic field and its stress curves the metric. Section 9.3.1 assigns a separate record to successive sourcing steps. The paper marks that placement as declared. Solving all three equations together with those sources remains open (§8.3, O-14). The same ledger gives separate entries for root-frame stress, general rank-four electromagnetic fields, global data for charged spinors, neutrino mass and the remaining color generators.</p>
   <p>The follow-up paper <a href="/continuum-dynamics/"><i>Continuum Dynamics</i></a> uses the same integer pair to compare inertial and accelerated coframes. It calculates what clocks and reflected light record across a finite separation in a flat chart.</p>
 </section>
 
 <section class="r59-section" id="release-files" aria-labelledby="files-title">
-  <p class="eyebrow">Publication packet · v0.3.4</p>
+  <p class="eyebrow">Publication packet · v4.0</p>
   <h2 id="files-title">Files and verification</h2>
+  <p><a href="https://doi.org/10.5281/zenodo.24848425">Zenodo record (DOI)</a> · <a href="https://github.com/Coppalini-Architecture/coppalini-architecture/tree/e8e349e80fe983691e876860dbab4aae164bfc69/papers/unified-field-theory/v4.0">GitHub archive for this edition</a></p>
   <p class="uft-links">
-    <a href="/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf">Paper (PDF)</a>
-    <a href="/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.md">Markdown source</a>
-    <a href="/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.tex">TeX source</a>
-    <a href="/papers/unified-field-theory/v0.3.4/UFT_Receipt_Bundle_v0_3_4.zip">Receipt bundle (ZIP)</a>
-    <a href="/papers/unified-field-theory/v0.3.4/UFT_Publication_Manifest_v0_3_4.sha256">SHA-256 manifest</a>
+    <a href="/papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.pdf">Paper (PDF)</a>
+    <a href="/papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.md">Markdown source</a>
+    <a href="/papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.tex">TeX source</a>
+    <a href="/papers/unified-field-theory/v4.0/UFT_Receipt_Bundle_v4_0.zip">Receipt bundle (ZIP)</a>
+    <a href="/papers/unified-field-theory/v4.0/UFT_Publication_Manifest_v4_0.sha256">SHA-256 manifest</a>
   </p>
   <p>Download all five files into one directory. From that directory, check the four payloads against the outer manifest. Then unpack the receipts and check the five entries in the inner manifest.</p>
-  <pre class="uft-code"><code>sha256sum -c UFT_Publication_Manifest_v0_3_4.sha256
-unzip UFT_Receipt_Bundle_v0_3_4.zip -d uft-v0.3.4-receipts
-cd uft-v0.3.4-receipts
+  <pre class="uft-code"><code>sha256sum -c UFT_Publication_Manifest_v4_0.sha256
+unzip UFT_Receipt_Bundle_v4_0.zip -d uft-v4.0-receipts
+cd uft-v4.0-receipts
 sha256sum -c UFT2_SHA256SUMS</code></pre>
   <p>With SymPy, NumPy, and mpmath available to Python 3, replay the checker inside the unpacked directory.</p>
-  <pre class="uft-code"><code>python3 -I uft2_check.py</code></pre>
-  <p class="r59-quiet">The sealed run reported 77 checks and 0 failures. The carried checkers <code>einstein_dirac_minimum_check.py</code> and <code>edhy_check.py</code> replayed at 44/0 and 26/0, respectively.</p>
+  <pre class="uft-code"><code>python3 -X utf8 -I uft2_check.py</code></pre>
+  <p class="r59-quiet">The sealed run reported 83 checks and 0 failures. The carried checkers <code>einstein_dirac_minimum_check.py</code> and <code>edhy_check.py</code> replayed at 44/0 and 26/0, respectively.</p>
+</section>
+
+<section class="r59-section" aria-labelledby="prior-034-title">
+  <p class="eyebrow">Earlier edition · 4 December 2026</p>
+  <h2 id="prior-034-title">Version 0.3.4</h2>
+  <p>The 28-page edition records the two distinct returns on coframes and spinors. Its checker reports 77 checks and zero failures.</p>
+  <p class="uft-links"><a href="/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf">Paper (PDF)</a><a href="/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.md">Markdown source</a><a href="/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.tex">TeX source</a><a href="/papers/unified-field-theory/v0.3.4/UFT_Receipt_Bundle_v0_3_4.zip">Receipt bundle (ZIP)</a><a href="/papers/unified-field-theory/v0.3.4/UFT_Publication_Manifest_v0_3_4.sha256">SHA-256 manifest</a><a href="https://doi.org/10.5281/zenodo.24842498">v0.3.4 Zenodo record</a></p>
 </section>
 
 <section class="r59-section" id="earlier-edition" aria-labelledby="earlier-title">
   <p class="eyebrow">Earlier edition · 2 December 2026</p>
-  <h2 id="earlier-title">Unified Field Theory v1.0</h2>
+  <h2 id="earlier-title">Version 1.0</h2>
   <p class="section-lead">The 14-page edition carries its own 129-check field receipt and Lean kernel replay.</p>
   <p class="uft-links">
     <a href="/papers/unified-field-theory/v1/unified_field_theory.pdf">v1.0 paper</a>

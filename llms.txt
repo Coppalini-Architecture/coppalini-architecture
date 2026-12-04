@@ -5,7 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 Zero-trust formal bookkeeping, audits, results. Result-first reader for named mathematical and physical work. The full index links each route’s formal basis, source record or check, and boundary where separately addressable.
 Use this index to find the result page; use the full index and that page’s own linked records for the corresponding evidence.
-Unified Field Theory v0.3.4 uses one integer matrix pair to construct the reference forms for gravity and electromagnetism, a real Clifford algebra for Dirac spinors, and a local representation of weak isospin. Its coframe gives exact Einstein–Maxwell solutions in the paper’s rank-two electromagnetic sector. The earlier v1.0 edition carries its own Lean replay. The Theory of Everything v10 retains its own dated register verdict and source boundary.
+Unified Field Theory uses one integer matrix pair and a local coframe to construct the reference forms for gravity and electromagnetism, the real Clifford carrier for Dirac spinors and a local representation of weak isospin. Version 4.0 shows what survives a sequence of complete turns in the field read, the spin sign and an indexed occurrence record. The v1.0 edition carries its own Lean replay. The Theory of Everything v10 retains its dated register verdict and source boundary.
 
 ## Scope
 
@@ -17,13 +17,13 @@ Unified Field Theory v0.3.4 uses one integer matrix pair to construct the refere
 ## Start here
 
 <!-- topology:home -->
-- [Unified Field Theory v0.3.4 | Coppalini Architecture](https://eulershiddenl.ink/) — The 4 December 2026 Unified Field Theory release places Einstein–Maxwell geometry, Dirac spinors, and weak isospin on a common algebraic footing. The Formal Lineage Deck and the Back of the card roster follow the result.
+- [Unified Field Theory](https://eulershiddenl.ink/) — A single coframe reads the gravitational metric and electromagnetic two-form. Version 4.0 tracks what those fields, a spinor and an occurrence record retain after each complete turn. The Formal Lineage Deck and Back of the card roster follow the result.
 <!-- topology:orient -->
 - [Orient: where this starts](https://eulershiddenl.ink/orient/) — Orientation: a short note on where the record starts, with the main tables of the full essay (how a reading is oriented, return, the four laws of thermodynamics, the three jobs of entropy) and a map of where each claim can be checked.
 <!-- topology:capstone -->
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
 <!-- topology:unified-field-theory -->
-- [Unified Field Theory, v0.3.4](https://eulershiddenl.ink/unified-field-theory/) — One coframe reads a Lorentzian metric and a simple electromagnetic two-form. The same integer root supplies the real Clifford carrier for Dirac spinors and a local adapter to the weak doublet algebra.
+- [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) — One coframe reads both a Lorentzian metric and a simple electromagnetic two-form. Changes of coframe that preserve the two fields preserve their Maxwell stress. Spin parity and the indexed record retain different information about repeated turns.
 <!-- topology:continuum-dynamics -->
 - [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Unified Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
 <!-- topology:roster -->
