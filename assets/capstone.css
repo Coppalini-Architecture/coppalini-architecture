@@ -6,16 +6,9 @@
 .r60 .cap-verdict .cap-false { color:var(--red); }
 .r60 .cap-verdict .cap-refused { color:var(--green); }
 .r60 .cap-verdict small { color:var(--r59-muted); font-size:.8rem; line-height:1.6; display:block; }
-.r60.home-page .lqg-feature { order:2.5; }
 .r60.home-page .royal-road-epigraph { max-width:44rem; margin:0 0 clamp(2rem,4vw,3.8rem); padding:0 0 1.1rem; border-bottom:1px solid var(--r59-rule); }
 .r60.home-page .royal-road-epigraph p { margin:0 0 .45rem; font:500 clamp(1.2rem,2.1vw,1.7rem)/1.35 ui-serif,Georgia,serif; letter-spacing:-.015em; }
 .r60.home-page .royal-road-epigraph cite { color:var(--r59-muted); font:normal .76rem/1.65 ui-monospace,SFMono-Regular,Consolas,monospace; }
-.r60 .lqg-feature { border-top:1px solid var(--r59-rule); }
-.r60 .lqg-feature-equation { display:flex; flex-wrap:wrap; gap:.55rem 2rem; margin:1.3rem 0 1.1rem; font:500 clamp(1.35rem,3vw,2.25rem)/1.25 ui-serif,Georgia,serif; letter-spacing:-.03em; color:var(--ink); }
-.r60 .lqg-feature-equation span + span { padding-left:2rem; border-left:1px solid var(--r59-rule); }
-.r60 .lqg-feature-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin:1.3rem 0; border:1px solid var(--r59-rule); background:var(--r59-rule); }
-.r60 .lqg-feature-grid > div { padding:1rem 1.15rem; background:var(--surface); }
-.r60 .lqg-feature-grid p { margin:.45rem 0 0; color:var(--r59-muted); font-size:.88rem; line-height:1.65; }
 .r60 .uft-page .uft-test-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; margin:1.4rem 0; border:1px solid var(--r59-rule); background:var(--r59-rule); }
 .r60 .uft-page .uft-test-grid article { padding:1.1rem 1.2rem 1.25rem; background:var(--surface); }
 .r60 .uft-page .uft-test-grid h3 { margin:.32rem 0 .55rem; font:600 1.05rem/1.25 ui-serif,Georgia,serif; }
@@ -44,7 +37,7 @@
 .r60 .cap-support dd { margin:.15rem 0 0; color:var(--r59-muted); }
 @media (max-width:70rem) and (min-width:52.01rem) { .r60 .cap-door { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:52rem) {
-  .r60 .cap-verdict, .r60 .cap-door, .r60 .cap-two, .r60 .cap-support, .r60 .lqg-feature-grid, .r60 .uft-page .uft-test-grid { grid-template-columns:1fr; }
+  .r60 .cap-verdict, .r60 .cap-door, .r60 .cap-two, .r60 .cap-support, .r60 .uft-page .uft-test-grid { grid-template-columns:1fr; }
   .r60 .cap-chain li { grid-template-columns:2.4rem minmax(0,1fr); }
   .r60 .cap-chain .cap-links { grid-column:2; flex-direction:row; flex-wrap:wrap; gap:.3rem 1rem; }
 }
@@ -252,6 +245,7 @@
 
 /* R63 · landing hero: result first, scope in one line, detail on request */
 .r60 .page-title .hero-actions { margin-top:1.1rem; }
+.home-page .page-title-deck { max-width:90ch; }
 .r60 .page-title .hero-scope { max-width:45rem; margin:1.1rem 0 0; border-top:1px solid var(--r59-rule,var(--line)); padding-top:.7rem; }
 .r60 .page-title .hero-scope summary { cursor:pointer; font:650 .84rem/1.4 ui-sans-serif,system-ui,sans-serif; color:var(--ink); }
 .r60 .page-title .hero-scope[open] summary { margin-bottom:.6rem; }
@@ -260,9 +254,6 @@ html body.home-page .page-title h1 { max-width:22ch !important; }
 .r60 main code { overflow-wrap:anywhere; }
 
 /* Homepage: the result as one dependency line */
-.r60 .chain-path { margin-top:1.4rem; }
-.r60 .chain-path a { padding:.42rem .65rem; background:var(--surface); border:1px solid var(--r59-rule); font:700 .73rem/1.4 ui-monospace,Consolas,monospace; color:inherit; text-decoration:none; }
-.r60 .chain-path a:hover { border-color:var(--red); }
 .r60 .chain-steps { list-style:none; margin:1.6rem 0 0; padding:0; max-width:56rem; }
 .r60 .chain-step { position:relative; display:grid; grid-template-columns:2.6rem minmax(0,1fr); gap:0 1.2rem; padding:0 0 2rem; scroll-margin-top:5rem; }
 .r60 .chain-step::before { content:""; position:absolute; left:1.3rem; top:2.7rem; bottom:.35rem; width:1px; background:var(--r59-rule); }
@@ -342,13 +333,10 @@ html body.home-page .page-title h1 { max-width:22ch !important; }
   .r60 .roster-table td::before { content:attr(data-label); display:block; font:750 .62rem/1.4 ui-monospace,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--r59-muted); }
 }
 
-/* R63 Roster teaser on the landing: nine linked cards ahead of Step 0 */
-.r60 .roster-tease .home-entry-lead{max-width:46rem;margin:1.1rem 0 0;font:1.18rem/1.62 ui-serif,Georgia,Cambria,"Times New Roman",serif;}
-.r60 .roster-tease .roster-tease-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
-.r60 .roster-tease .cap-door-text{display:block;font-size:.9rem;line-height:1.55;color:var(--r59-muted,#4a5560);}
+/* Homepage roster excerpt. */
+.r60 .roster-tease .roster-table { min-width:0; }
+.r60 .roster-idea { display:block; margin-top:.25rem; font-size:.83rem; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--r59-muted); }
 .r60 .roster-tease .home-entry-links{display:flex;margin-top:1.1rem;font-weight:700;font-size:.84rem;}
-@media(max-width:56rem){.r60 .roster-tease .roster-tease-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
-@media(max-width:36rem){.r60 .roster-tease .roster-tease-grid{grid-template-columns:1fr;}}
 
 /* R63 Roster band: the Library cover palette (muted pastels on paper; ink and warm paper below) */
 .roster-page .eq-gradient{background:linear-gradient(90deg,#d9d09e 0%,#ded59e 1.67%,#e4da9d 3.33%,#e9df9d 5%,#e5d298 6.67%,#e2c592 8.33%,#e0bf93 10%,#e1bd97 11.67%,#e0bb9c 13.33%,#ddb39e 15%,#daaca1 16.67%,#d8a6a3 18.33%,#d8a6a3 20%,#d8a6a3 21.67%,#d8a6a3 23.33%,#d8a6a3 25%,#d8a6a3 26.67%,#d8a6a3 28.33%,#d8a6a3 30%,#d8a6a3 31.67%,#d8a6a4 33.33%,#d7a6a5 35%,#d6a6a7 36.67%,#d6a6a8 38.33%,#d5a6a9 40%,#d5a6aa 41.67%,#d4a6ab 43.33%,#d1a6b0 45%,#cca6b7 46.67%,#c7a6bd 48.33%,#c2a6c4 50%,#c2a6c4 51.67%,#c2a6c4 53.33%,#c2a6c4 55%,#c1a6c4 56.67%,#bfa7c6 58.33%,#bda7c7 60%,#bba8c8 61.67%,#b6a7c7 63.33%,#b0a6c6 65%,#aba5c6 66.67%,#a6a5c5 68.33%,#a6a8c6 70%,#a5abc7 71.67%,#a5aec8 73.33%,#a4b0ca 75%,#a2b3cd 76.67%,#a5b7cf 78.33%,#a8bbd1 80%,#abbfd3 81.67%,#a6bfc5 83.33%,#9ebeb4 85%,#9cbdaa 86.67%,#a0beac 88.33%,#a4bfae 90%,#acc2aa 91.67%,#b4c4a6 93.33%,#bcc7a2 95%,#c6caa1 96.67%,#cfcd9f 98.33%,#d9d09e 100%) 0 0/100% 50% no-repeat,linear-gradient(90deg,#262522 0.0%,#262522 1.1%,#262522 2.2%,#262522 3.3%,#262522 4.4%,#262522 5.6%,#262522 6.7%,#262522 7.8%,#262522 8.9%,#2d2c29 10.0%,#2f2e2b 11.1%,#302f2c 12.2%,#34332f 13.3%,#363531 14.4%,#3a3835 15.6%,#3c3b38 16.7%,#43423f 17.8%,#484743 18.9%,#504f4b 20.0%,#565551 21.1%,#5d5b58 22.2%,#62615d 23.3%,#686763 24.4%,#6d6c68 25.6%,#74726e 26.7%,#797774 27.8%,#807e7a 28.9%,#858480 30.0%,#8d8c88 31.1%,#94928e 32.2%,#9c9b97 33.3%,#a3a29e 34.4%,#aeaca8 35.6%,#b8b6b1 36.7%,#c4c2bd 37.8%,#cecdc8 38.9%,#dad8d3 40.0%,#e3e1dc 41.1%,#e9e7e3 42.2%,#f0eee9 43.3%,#f3f2ed 44.4%,#f7f5f0 45.6%,#f8f6f1 46.7%,#faf8f3 47.8%,#faf8f3 48.9%,#faf8f3 50.0%,#f8f6f1 51.1%,#f6f4ef 52.2%,#f3f2ed 53.3%,#f1efea 54.4%,#eceae6 55.6%,#e7e6e1 56.7%,#e2e0db 57.8%,#dcdad5 58.9%,#d5d3cf 60.0%,#cecdc8 61.1%,#c8c6c1 62.2%,#c0beba 63.3%,#b8b6b1 64.4%,#aeaca8 65.6%,#a6a5a0 66.7%,#9d9b97 67.8%,#94938f 68.9%,#8a8985 70.0%,#83817d 71.1%,#7a7875 72.2%,#72716d 73.3%,#696864 74.4%,#64625f 75.6%,#5c5b58 76.7%,#575653 77.8%,#514f4c 78.9%,#4d4c48 80.0%,#484743 81.1%,#454441 82.2%,#41403d 83.3%,#3f3e3a 84.4%,#3c3a37 85.6%,#3a3835 86.7%,#373633 87.8%,#363531 88.9%,#33322f 90.0%,#32312e 91.1%,#302f2c 92.2%,#262522 93.3%,#262522 94.4%,#262522 95.6%,#262522 96.7%,#262522 97.8%,#262522 98.9%,#262522 100.0%) 0 100%/100% 50% no-repeat;}
@@ -370,14 +358,5 @@ html body.home-page .page-title h1 { max-width:22ch !important; }
 .r60 .home-latest-build-others { margin-top: 1.2rem; }
 @media (max-width:48rem) { .r60 .home-latest-build { padding: 1.7rem 1.1rem 1.5rem; } }
 
-/* R64 · Homepage publication sequence */
+/* Homepage sections follow document order. */
 .r60.home-page .home-main { display:flex; flex-direction:column; }
-.r60.home-page .page-title { order:0; }
-.r60.home-page #roster-tease { order:1; }
-.r60.home-page #formal-lineage { order:2; }
-.r60.home-page #one-record { order:3; }
-.r60.home-page #chain { order:4; }
-.r60.home-page #lab-landing { order:5; }
-.r60.home-page #gauge-matter { order:6; }
-.r60.home-page #tools { order:7; }
-.r60.home-page #around { order:8; }

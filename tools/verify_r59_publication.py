@@ -70,14 +70,9 @@ CIVIC_NOTICE_MARKERS = (
  "1 + 1 = 2",
  "Keep 4. Turn 2. Fold 1. Return 0.",
 )
-# Homepage contract: lead with UFT, retain the earlier edition, add the
-# LQG continuum criterion beneath the lineage deck, and keep the supporting
-# structures and archive visible around it.
+# Keep the edition, replay links, lineage deck, and supporting releases reachable.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
  UFT_TITLE,
- "A 2&times;2 integer root",
- "One coframe",
- "a simple electromagnetic two-form",
  'href="/unified-field-theory/"',
  f'href="/{UFT_DIR}/{UFT_PAPER}.pdf"',
  f'href="/{UFT_DIR}/UFT_Receipt_Bundle_v0_3_4.zip"',
@@ -88,10 +83,7 @@ HOMEPAGE_RESULT_SCOPE_MARKERS = (
  'id="formal-lineage"',
  'data-source="/assets/lineage-1028/lineage-data.json"',
  'id="lineage-dialog"',
- "Continuum closure keeps the spin-two read.",
- "F<sub>comp</sub> = 0",
- "W<sub>2</sub>[G<sub>phys</sub>] ≠ 0",
- "POSI indexes Contact Recognition",
+ 'href="/roster/"',
  'id="gauge-matter"',
  'href="/models/view/clear-onyx-gauge-laboratory-v0.5.8"',
  'id="tools"',
@@ -164,6 +156,10 @@ class Reader(HTMLParser):
         self.links = []
         self.anchors = set()
         self.ids = []
+        self.top_sections = []
+        self.section_stack = []
+        self.table_sections = set()
+        self.classes = set()
         self.h1 = 0
         self.noindex = False
         self.base = None
@@ -171,6 +167,13 @@ class Reader(HTMLParser):
         self.canonical = False
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        self.classes.update((a.get("class") or "").split())
+        if tag == "section":
+            if not self.section_stack:
+                self.top_sections.append(a.get("id"))
+            self.section_stack.append(a.get("id"))
+        if tag == "table":
+            self.table_sections.update(self.section_stack)
         if tag == "h1": self.h1 += 1
         if tag == "base": self.base = a.get("href")
         if a.get("id"): self.ids.append(a["id"])
@@ -185,6 +188,10 @@ class Reader(HTMLParser):
             self.noindex = True
         if tag == "link" and a.get("rel") == "canonical":
             self.canonical = True
+
+    def handle_endtag(self, tag):
+        if tag == "section" and self.section_stack:
+            self.section_stack.pop()
 
 def redirects():
     entries = {}
@@ -580,6 +587,13 @@ def verify():
         parser=Reader()
         markup = p.read_text(encoding="utf-8")
         parser.feed(markup)
+        if page == "index.html":
+            if parser.top_sections[:3] != ["unified-field-theory", "formal-lineage", "roster-tease"]:
+                errors.append("homepage must open with Unified Field Theory, the Formal Lineage Deck, and the roster")
+            if "roster-tease" not in parser.table_sections:
+                errors.append("homepage roster is missing its table")
+            for retired in {"chain-path", "lqg-feature"}.intersection(parser.classes):
+                errors.append("homepage retains retired feature: " + retired)
         if page == "unified-field-theory/index.html":
             if UFT_TITLE not in markup:
                 errors.append("Field Theory landing title must identify UFT v0.3.4")

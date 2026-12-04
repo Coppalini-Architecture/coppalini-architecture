@@ -2,10 +2,10 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="author" content="Anthony Vito Coppa">
-<meta name="description" content="Unified Field Theory v0.3.4 reads a Lorentzian metric and a simple rank-two two-form from one local coframe. Read the paper, download the sources, and replay its 77 checks.">
+<meta name="description" content="Two integer matrices give a common reference for Einstein–Maxwell fields, Dirac spin and the weak doublet. Follow the construction, its exact solutions and its 77 checks.">
 <link rel="canonical" href="https://eulershiddenl.ink/unified-field-theory/">
 <title>Unified Field Theory v0.3.4 | Coppalini Architecture</title>
-<meta property="og:type" content="article"><meta property="og:site_name" content="Coppalini Architecture"><meta property="og:title" content="Unified Field Theory v0.3.4"><meta property="og:description" content="Unified Field Theory v0.3.4 reads a Lorentzian metric and a simple rank-two two-form from one local coframe. Read the paper, download the sources, and replay its 77 checks."><meta property="og:url" content="https://eulershiddenl.ink/unified-field-theory/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Coppalini Architecture"><meta property="og:title" content="Unified Field Theory v0.3.4"><meta property="og:description" content="Two integer matrices give a common reference for Einstein–Maxwell fields, Dirac spin and the weak doublet. Follow the construction, its exact solutions and its 77 checks."><meta property="og:url" content="https://eulershiddenl.ink/unified-field-theory/">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/coppalini-seam-matrix-favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#f7f3eb">
 <link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/proof-led-r59.css"><link rel="stylesheet" href="/assets/capstone.css"><link rel="stylesheet" href="/assets/uft-v1.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","@id":"https://eulershiddenl.ink/unified-field-theory/#paper","name":"Unified Field Theory","author":{"@type":"Person","name":"Anthony Vito Coppa"},"datePublished":"2026-12-04","version":"0.3.4","url":"https://eulershiddenl.ink/unified-field-theory/","encoding":{"@type":"MediaObject","contentUrl":"https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf","encodingFormat":"application/pdf"},"identifier":"10.5281/zenodo.24842498","sameAs":"https://doi.org/10.5281/zenodo.24842498"}</script>
@@ -16,8 +16,8 @@
   <div>
     <p class="eyebrow">Current edition · v0.3.4 · 4 December 2026</p>
     <h1 id="paper-title">Unified Field Theory</h1>
-    <p class="lead">One local coframe reads a Lorentzian metric and a simple rank-two two-form from a pair of 2 × 2 integer matrices.</p>
-    <p class="sublead">The paper works through three Einstein–Maxwell witnesses, constructs a real Clifford carrier, and gives the local adapter from the root’s su(2) to the weak doublet algebra.</p>
+    <p class="lead">Einstein’s metric determines the time a clock records along its path. Maxwell’s field determines the electromagnetic force on a moving charge. A Dirac spinor changes sign under a full turn. Two 2 × 2 integer matrices give these three descriptions of motion a common geometric reference.</p>
+    <p class="sublead">One local frame turns the pair’s symmetric and alternating forms into a spacetime metric and an electromagnetic field. The same matrices supply the real algebra for Dirac spin and, through an exact change of basis, the generators that act on a weak doublet.</p>
     <div class="r59-actions">
       <a href="/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf">Read the paper (PDF)</a>
       <a class="secondary" href="https://doi.org/10.5281/zenodo.24842498">Published record on Zenodo</a>
@@ -35,15 +35,26 @@
 
 <section class="r59-section" aria-labelledby="dual-read-title">
   <p class="eyebrow">Equation (R)</p>
-  <h2 id="dual-read-title">Two fields from the same coframe</h2>
-  <div class="uft-equation">η̂ = G ⊕ I₂       Ĉ = 0 ⊕ C₁
+  <h2 id="dual-read-title">What can the two fields tell us about the frame?</h2>
+  <p class="section-lead">A coframe Π expresses a displacement in four local components. The matrices Q and Ω fix the forms against which those components are read. Their commutator G = QΩ − ΩQ supplies the Lorentzian plane of the metric. The quarter-turn C₁ = −Ω supplies the oriented area on the complementary plane.</p>
+  <div class="uft-equation">Q = [[1, 1], [1, 0]]       Ω = [[0, 1], [−1, 0]]
+η̂ = G ⊕ I₂       Ĉ = 0 ⊕ C₁
 g = Πᵀη̂Π       f = χ ΠᵀĈΠ</div>
-  <p class="section-lead">The integer pair (Q, Ω) fixes G = [Q, Ω] and C₁ = −Ω. Applying the same invertible coframe Π to the two reference forms gives the metric g and, for nonzero χ, an electromagnetic two-form f of rank two with f ∧ f = 0. Two coframes give the same pair (g, f) exactly when they differ by an element of the common stabilizer O(1,1) × SO(2). This element is unique for each pair of such coframes, so the coframes over a read form a torsor for the stabilizer.</p>
+  <p>For a fixed nonzero field amplitude χ, this gives a metric g of signature (−,+,+,+) and a simple electromagnetic two-form f of rank two. The construction also answers the inverse question. Given one coframe for (g, f), every other coframe with those same fields is reached by a unique element of O(1,1) × SO(2). This group preserves the Lorentzian plane and rotates the complementary plane. It accounts for the entire freedom that the two fields leave in the choice of frame (§§1.2, 9.1).</p>
+</section>
+
+<section class="r59-section" aria-labelledby="field-results-title">
+  <h2 id="field-results-title">Gravity, spin and the gauge fields</h2>
   <div class="uft-frame">
-    <div><h3>What the receipts verify</h3><p>The named Einstein–Maxwell witnesses include the AdS₂ × S² family and a non-homogeneous null wave. The real Clifford carrier and the weak doublet adapter also carry receipts.</p></div>
-    <div><h3>What the action takes as input</h3><p>The standard gauge groups, representations, and measured parameters carry the declared or externally sourced status marked in the paper. Section 0.1 defines those marks.</p></div>
-    <div><h3>What remains open</h3><p>Section 8.3 gives each aperture its address, including Dirac and Higgs stress, self-sourced solutions, the neutrino carrier, native color, the global Spinᶜ packet, and the instrument, state update, and record channel.</p></div>
+    <div><h3>Einstein and Maxwell</h3><p>In the Bertotti–Robinson solution, the coframe gives both the metric and a magnetic field whose stress accounts for the curvature in Einstein’s equation. The field satisfies both source-free Maxwell equations. Varying the cosmological term in the product family gives five possible pairs of curvature signs, each with an explicit coframe. A separate non-homogeneous wave solves the same Einstein–Maxwell equations with a null electromagnetic field (§2).</p></div>
+    <div><h3>Dirac and spin</h3><p>Four real 4 × 4 matrices built from the root satisfy the Clifford relations for spacetime. In the coframe’s magnetic field, squaring the minimally coupled Dirac operator gives the tree-level gyromagnetic factor <i>g</i> = 2. Through the spin double cover, a 2π spatial rotation multiplies a spinor by −1 and a 4π rotation returns it to its initial value. There is also a half-turn −I₂ on the root plane. It changes the coframe while preserving both fields. Each sign has its own action (§§3.3–3.4, 9.3).</p></div>
+    <div><h3>The weak doublet</h3><p>A local change of basis carries the root’s three su(2) generators to the standard generators of the weak interaction on a doublet. Under that same transformation, the eigenline of Q with eigenvalue Φ = (1 + √5)/2 becomes the neutral Higgs vacuum direction. The measured vacuum scale enters separately (§4).</p></div>
+    <div><h3>Electric charge</h3><p>Given the quark, lepton and Higgs representations, Yukawa invariance and cancellation of gauge and mixed gravitational anomalies fix the relative hypercharges. In units where the electron has charge −1, the up and down quarks carry +2/3 and −1/3. Two up quarks and one down quark give the proton charge +1, exactly balancing the electron in hydrogen (§5.2).</p></div>
+    <div><h3>The Standard Model action</h3><p>The Higgs, Yukawa and Yang–Mills terms take their standard form on the same metric. The gauge algebra and representations are declared inputs. The paper counts the 19 independent Standard Model parameters in the minimal case, including 13 for flavor. Their numerical values enter as external inputs. It also identifies the common ℤ₆ symmetry that acts trivially on the declared fields (§§5–6, 8.1).</p></div>
+    <div><h3>Bell correlations</h3><p>In the CHSH test of Bell correlations, one side uses two anticommuting reflections built from Q and Ω. The other uses their normalized sum and difference. For the Bell state specified in the paper, the CHSH expectation is exactly 2√2, Tsirelson’s quantum bound. The calculation fixes the operator and its value in that state. A laboratory test also specifies how to prepare the state and measure the outcomes (§7.2).</p></div>
   </div>
+  <h3>Where the coupled problem remains open</h3>
+  <p>A charged Dirac field can be placed on the Einstein–Maxwell background as a test field. In the coupled equations its current sources the electromagnetic field and its stress curves the metric. Solving all three equations together with those sources is open (§8.3, O-14). The same ledger gives separate entries for root-frame stress, general rank-four electromagnetic fields, global data for charged spinors, neutrino mass and the remaining color generators.</p>
 </section>
 
 <section class="r59-section" id="release-files" aria-labelledby="files-title">

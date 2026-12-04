@@ -9,6 +9,7 @@
 .uft-page .uft-frame > div { min-width:0; padding:1.2rem 1.15rem; background:var(--surface); }
 .uft-page .uft-frame h3 { margin:.35rem 0 .5rem; font-size:1.1rem; }
 .uft-page .uft-frame p { margin:0; color:var(--r59-muted); font-size:.87rem; line-height:1.62; }
+.uft-page .uft-frame + h3 { margin-top:1.5rem; }
 .uft-page .uft-kicker { color:var(--red); font:750 .63rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.1em; text-transform:uppercase; }
 .uft-page .uft-receipts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; margin:1.45rem 0 0; border:1px solid var(--r59-rule); background:var(--r59-rule); }
 .uft-page .uft-receipt { min-width:0; padding:1.15rem 1.1rem 1.2rem; background:var(--surface); }
