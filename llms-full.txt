@@ -5,7 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 This is a result-first, source-indexed public reader. It distinguishes exact finite identities, field constructions, conditional formal theorems, local checks, and stated open adapters rather than collapsing them into one claim.
 Each entry below is a discovery annotation. The linked pages and their cited records remain the authority for mathematical statements, pins, DOIs, statuses, and scope.
-Unified Field Theory v1.0 carries a Lorentzian metric and an electromagnetic two-form through one declared four-dimensional coframe, with exact arithmetic readers, a Lean kernel replay, and SHA-256 manifests. Its empirical protocol has one clear test: calibrated clock-and-range data and electromagnetic phase or charged-particle data must admit the same invertible coframe within declared residual bounds; a data set for which every coframe exceeds either bound falsifies that realization at its carrier. The formal lineage also carries the covariant-LQG continuum criterion F_comp = 0 together with W2[G_phys] ≠ 0. The Theory of Everything v10 retains its own dated register verdict and source boundary.
+Unified Field Theory v0.3.4 (4 December 2026) reads a Lorentzian metric and a simple rank-two electromagnetic two-form through one coframe. Its receipt reports 77 checks and zero failures. The earlier v1.0 package retains its Lean replay and shared-frame empirical protocol. The formal lineage also carries the covariant-LQG continuum criterion F_comp = 0 together with W2[G_phys] ≠ 0. The Theory of Everything v10 retains its own dated register verdict and source boundary.
 
 ## Scope
 
@@ -17,19 +17,19 @@ Unified Field Theory v1.0 carries a Lorentzian metric and an electromagnetic two
 ## Start here
 
 <!-- topology:home -->
-### Unified Field Theory v1.0 | Coppalini Architecture
+### Unified Field Theory v0.3.4 | Coppalini Architecture
 
 URL: https://eulershiddenl.ink/
 
-Summary: The home page leads with Unified Field Theory v1.0, then its Formal Roster, Formal Lineage Deck, the featured covariant-LQG continuum criterion, Theory of Everything register, stepwise result, Gauge & Matter Laboratory, tools, and supporting structures. Every displayed release has its published or updated date.
+Summary: The home page leads with the 4 December 2026 edition of Unified Field Theory. The Field Theory page carries the five release files, the Zenodo record and the earlier v1.0 package. The Formal Roster, Formal Lineage Deck, covariant-LQG continuum criterion, Theory of Everything register, stepwise result, Gauge & Matter Laboratory and tools follow.
 
-Formal basis: [Unified Field Theory v1.0](https://eulershiddenl.ink/unified-field-theory/) · [UFT replay route](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
+Formal basis: [Unified Field Theory v0.3.4](https://eulershiddenl.ink/unified-field-theory/) · [UFT v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
-Source record: [UFT release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [Covariant LQG continuum closure](https://eulershiddenl.ink/papers/continuum-closure-covariant-lqg-v1.1.pdf) · [POSI index record](https://posi.panorama-sg.com/work/?id=10.5281/zenodo.23479630)
+Source record: [UFT v0.3.4 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf) · [Zenodo record for v0.3.4](https://doi.org/10.5281/zenodo.24842498) · [UFT v1.0 package (2 December 2026)](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [Covariant LQG continuum closure](https://eulershiddenl.ink/papers/continuum-closure-covariant-lqg-v1.1.pdf) · [POSI index record](https://posi.panorama-sg.com/work/?id=10.5281/zenodo.23479630)
 
-Check / record: [UFT SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v1/SHA256SUMS)
+Check / record: [UFT v0.3.4 publication manifest](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/UFT_Publication_Manifest_v0_3_4.sha256)
 
-Boundary: The shared-frame experiment binds one data set, its calibrations, fitted coframe, residual bounds, and result. Each formal result retains its declared carrier, source, receipt class, and continuing certificate path.
+Boundary: The v0.3.4 receipt checks the statements on their named carriers. Each formal result retains its declared carrier, source, receipt class, and continuing certificate path.
 
 <!-- topology:orient -->
 ### Orient: where this starts
@@ -58,19 +58,19 @@ Check / record: [Paper hash manifest](https://eulershiddenl.ink/papers/theory-of
 Boundary: Complete does not say a placed demand is met; Derived is refused. The Lean carriers place no entry on the register's ladder, and the 011 chain is not cited by the paper. Independent kernel replay and a root-usage report remain open.
 
 <!-- topology:unified-field-theory -->
-### Unified Field Theory, v1.0
+### Unified Field Theory, v0.3.4
 
 URL: https://eulershiddenl.ink/unified-field-theory/
 
-Summary: The release begins with Q and Omega, constructs the signed root form G and four-dimensional reference eta-hat, and reads the metric g and electromagnetic two-form f through one declared coframe. Its empirical protocol compares clock-and-range metric observations with charged-particle or interferometric electromagnetic observations in one local carrier. A calibrated data set for which every invertible coframe exceeds either declared residual bound falsifies the shared-frame realization at that carrier.
+Summary: The 2×2 integer root fixes two forms. One local coframe reads them as a Lorentzian metric and a simple rank-two electromagnetic two-form. The paper identifies the exact Einstein–Maxwell witnesses and the declared gauge and matter inputs. Its 77 checks include replays of the two earlier receipts, which report 44 and 26 checks with zero failures.
 
-Formal basis: [Canonical release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [UFT replay route](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
+Formal basis: [UFT v0.3.4 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.pdf) · [UFT v1.0 package (2 December 2026)](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [UFT v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
 
-Source record: [Release paper](https://eulershiddenl.ink/papers/unified-field-theory/v1/unified_field_theory.pdf) · [Verification record](https://eulershiddenl.ink/papers/unified-field-theory/v1/uft_verification_record.pdf)
+Source record: [Zenodo record for v0.3.4](https://doi.org/10.5281/zenodo.24842498) · [Markdown source](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.md) · [TeX source](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/Unified_Field_Theory_v0_3_4_2026-12-04.tex) · [UFT v1.0 paper](https://eulershiddenl.ink/papers/unified-field-theory/v1/unified_field_theory.pdf) · [UFT v1.0 verification record](https://eulershiddenl.ink/papers/unified-field-theory/v1/uft_verification_record.pdf)
 
-Check / record: [SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v1/SHA256SUMS) · [Replay guide](https://eulershiddenl.ink/papers/unified-field-theory/v1/REPLAY.md)
+Check / record: [UFT v0.3.4 receipt bundle](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/UFT_Receipt_Bundle_v0_3_4.zip) · [UFT v0.3.4 publication manifest](https://eulershiddenl.ink/papers/unified-field-theory/v0.3.4/UFT_Publication_Manifest_v0_3_4.sha256) · [UFT v1.0 SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v1/SHA256SUMS) · [UFT v1.0 replay guide](https://eulershiddenl.ink/papers/unified-field-theory/v1/REPLAY.md)
 
-Boundary: The empirical comparison becomes a physical receipt when its raw observations, calibration, fitted coframe, residual bounds, and outcome travel together.
+Boundary: The coframe construction covers the simple rank-two electromagnetic sector. Generic rank-four Maxwell fields require a wider carrier. The self-sourced Einstein–Maxwell–Dirac solution remains open.
 
 <!-- topology:roster -->
 ### Back of the card: where the recognizable theories fit and how

@@ -5,7 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 Zero-trust formal bookkeeping, audits, results. Result-first reader for named mathematical and physical work. The full index links each route’s formal basis, source record or check, and boundary where separately addressable.
 Use this index to find the result page; use the full index and that page’s own linked records for the corresponding evidence.
-Unified Field Theory v1.0 carries a Lorentzian metric and an electromagnetic two-form through one declared four-dimensional coframe, with exact arithmetic readers, a Lean kernel replay, and SHA-256 manifests. Its empirical protocol has one clear test: calibrated clock-and-range data and electromagnetic phase or charged-particle data must admit the same invertible coframe within declared residual bounds; a data set for which every coframe exceeds either bound falsifies that realization at its carrier. The formal lineage also carries the covariant-LQG continuum criterion F_comp = 0 together with W2[G_phys] ≠ 0. The Theory of Everything v10 retains its own dated register verdict and source boundary.
+Unified Field Theory v0.3.4 (4 December 2026) reads a Lorentzian metric and a simple rank-two electromagnetic two-form through one coframe. Its receipt reports 77 checks and zero failures. The earlier v1.0 package retains its Lean replay and shared-frame empirical protocol. The formal lineage also carries the covariant-LQG continuum criterion F_comp = 0 together with W2[G_phys] ≠ 0. The Theory of Everything v10 retains its own dated register verdict and source boundary.
 
 ## Scope
 
@@ -17,13 +17,13 @@ Unified Field Theory v1.0 carries a Lorentzian metric and an electromagnetic two
 ## Start here
 
 <!-- topology:home -->
-- [Unified Field Theory v1.0 | Coppalini Architecture](https://eulershiddenl.ink/) — Unified Field Theory v1.0 leads the public record: a 2×2 integer root and declared four-dimensional coframe give paired metric, electromagnetic-curvature, and charged-spinor reads, with a direct shared-frame empirical test and falsifier.
+- [Unified Field Theory v0.3.4 | Coppalini Architecture](https://eulershiddenl.ink/) — Unified Field Theory v0.3.4 gives a metric and a simple electromagnetic two-form from one coframe. Its paper, receipt bundle and SHA-256 manifest are available from the Field Theory page.
 <!-- topology:orient -->
 - [Orient: where this starts](https://eulershiddenl.ink/orient/) — Orientation: a short note on where the record starts, with the main tables of the full essay (how a reading is oriented, return, the four laws of thermodynamics, the three jobs of entropy) and a map of where each claim can be checked.
 <!-- topology:capstone -->
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
 <!-- topology:unified-field-theory -->
-- [Unified Field Theory, v1.0](https://eulershiddenl.ink/unified-field-theory/) — One exact four-dimensional coframe carries a Lorentzian metric and an electromagnetic two-form, with a direct calibrated shared-frame test, a stated falsifier, deterministic readers, a Lean replay receipt, and SHA-256 manifest.
+- [Unified Field Theory, v0.3.4](https://eulershiddenl.ink/unified-field-theory/) — The 4 December 2026 paper, source files, receipt bundle and publication manifest accompany the coframe construction. The edition reports 77 checks and zero failures.
 <!-- topology:roster -->
 - [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-six familiar theories and results (Einstein, Maxwell, Riemann, Hodge, Noether, Dirac, Yang–Mills, Bell, Boltzmann, Shannon and others), each with its familiar sentence, how it fits this record, its standard form and its mechanical minimum here.
 <!-- topology:lean-checker -->

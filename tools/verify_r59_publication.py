@@ -17,7 +17,7 @@ import zipfile
 
 ROOT = Path(".")
 STAGE_SENTINEL = ".coppalini-public-stage"
-CURRENT = ("index.html","theory-of-everything/index.html","roster/index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
+CURRENT = ("index.html","unified-field-theory/index.html","theory-of-everything/index.html","roster/index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
            "architecture.html","architecture/index.html","formalism.html",
            "language-mechanics.html","external-formalization/index.html",
            "archive/index.html","proofs/minimum-mechanics/index.html",
@@ -39,6 +39,17 @@ REQUIRED_PAPERS = (
  "papers/eternity-time-mirror-zeta.pdf",
 )
 PROOF_PIN = "b9e939d514a63fb021592f79a316f70cbc70ed8a"
+UFT_DIR = "papers/unified-field-theory/v0.3.4"
+UFT_TITLE = "<title>Unified Field Theory v0.3.4 | Coppalini Architecture</title>"
+UFT_PAPER = "Unified_Field_Theory_v0_3_4_2026-12-04"
+UFT_DOI_URL = "https://doi.org/10.5281/zenodo.24842498"
+UFT_FILES = {
+ f"{UFT_PAPER}.md": "f38f252c449e14b3b0b3aa1faac3106aa98998d083b8332083fc790514e3e2bf",
+ f"{UFT_PAPER}.tex": "1bf5dd07d8753c15a79607a2798431ee70a756372bb88a06c65d4580818dce75",
+ f"{UFT_PAPER}.pdf": "3821b42c9d7fd43d39f96a560f99cb8770edc4517137951af5ad13f395c8d9e1",
+ "UFT_Receipt_Bundle_v0_3_4.zip": "4ec5fcd5918e290905cac54bbfc2fb2f5f0abedfcc40085f7b7de2f4a28a5250",
+ "UFT_Publication_Manifest_v0_3_4.sha256": "c83f9a62eaaeed1e4ef1d1802cc31ab4147c1a8445edac606b667899ed9d409f",
+}
 SYMMETRIC_MINIMUM_VERSION = "1.7.16"
 SYMMETRIC_MINIMUM_FILES = {
  "papers/symmetric-minimum/symmetric_minimum_v1_7_16.pdf": "74af9c4df7221853594c6290df261950d5294b5e9f88c9be015ab72457ae22c1",
@@ -59,14 +70,19 @@ CIVIC_NOTICE_MARKERS = (
  "1 + 1 = 2",
  "Keep 4. Turn 2. Fold 1. Return 0.",
 )
-# Homepage contract: lead with UFT, retain its public replay path, add the
+# Homepage contract: lead with UFT, retain the earlier edition, add the
 # LQG continuum criterion beneath the lineage deck, and keep the supporting
 # structures and archive visible around it.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
- "Unified Field Theory v1.0 | Coppalini Architecture",
+ UFT_TITLE,
  "A 2&times;2 integer root",
- "two simultaneous algebraic reads",
+ "One coframe",
+ "a simple electromagnetic two-form",
  'href="/unified-field-theory/"',
+ f'href="/{UFT_DIR}/{UFT_PAPER}.pdf"',
+ f'href="/{UFT_DIR}/UFT_Receipt_Bundle_v0_3_4.zip"',
+ f'href="/{UFT_DIR}/UFT_Publication_Manifest_v0_3_4.sha256"',
+ f'href="{UFT_DOI_URL}"',
  'href="/papers/unified-field-theory/v1/unified_field_theory.pdf"',
  'href="/proofs/uft-v1/START_HERE.html"',
  'id="formal-lineage"',
@@ -146,6 +162,7 @@ class Reader(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links = []
+        self.anchors = set()
         self.ids = []
         self.h1 = 0
         self.noindex = False
@@ -159,6 +176,7 @@ class Reader(HTMLParser):
         if a.get("id"): self.ids.append(a["id"])
         if tag in ("a", "link") and a.get("href"):
             self.links.append(a["href"])
+            if tag == "a": self.anchors.add(a["href"])
         if tag in ("img", "script", "iframe") and a.get("src"):
             self.links.append(a["src"])
         if tag == "img" and not a.get("alt"):
@@ -208,6 +226,15 @@ def is_staged_subtree(path):
 
 def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def unified_field_theory_release(errors):
+    base = ROOT / UFT_DIR
+    if not base.is_dir() or {item.name for item in base.iterdir()} != set(UFT_FILES):
+        errors.append("UFT v0.3.4 release directory must contain exactly the five publication files")
+    for name, digest in UFT_FILES.items():
+        path = base / name
+        if not path.is_file() or sha256(path) != digest:
+            errors.append("UFT v0.3.4 file missing or hash mismatch: " + name)
 
 def symmetric_minimum_release(errors):
     manifest_path = ROOT / SYMMETRIC_MINIMUM_MANIFEST
@@ -551,7 +578,20 @@ def verify():
         p = ROOT/page
         if not p.is_file(): errors.append("missing page: "+page); continue
         parser=Reader()
-        parser.feed(p.read_text(encoding="utf-8"))
+        markup = p.read_text(encoding="utf-8")
+        parser.feed(markup)
+        if page == "unified-field-theory/index.html":
+            if UFT_TITLE not in markup:
+                errors.append("Field Theory landing title must identify UFT v0.3.4")
+            required_links = {f"/{UFT_DIR}/{name}" for name in UFT_FILES}
+            required_links.update((
+                UFT_DOI_URL,
+                "/papers/unified-field-theory/v1/",
+                "/papers/unified-field-theory/Unified_Field_Theory_v1.0.tar.gz",
+                "/proofs/uft-v1/START_HERE.html",
+            ))
+            for missing in sorted(required_links.difference(parser.anchors)):
+                errors.append("Field Theory landing missing release link: " + missing)
         if parser.h1 != 1: errors.append(f"{page}: expected one h1, found {parser.h1}")
         if len(set(parser.ids)) != len(parser.ids): errors.append(page+": duplicate IDs")
         if not parser.canonical: errors.append(page+": missing canonical")
@@ -723,6 +763,7 @@ def verify():
     ):
         if stale in landing:
             errors.append("landing page retains superseded process-first marker: "+stale)
+    unified_field_theory_release(errors)
     symmetric_minimum_release(errors)
     capstone_release(errors)
     smooth_completion_receipt(errors)
