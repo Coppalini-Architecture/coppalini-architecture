@@ -112,3 +112,7 @@ The six-paper physical-field addition is retained in three directories:
 
 Their package identity, executable receipts, and scope boundaries are recorded in [`RELEASES/2026-11-09-six-paper-addition.md`](RELEASES/2026-11-09-six-paper-addition.md).
 <!-- END NOVEMBER_2026_PUBLICATIONS -->
+
+## December 2026 field papers
+
+[*Continuum Dynamics*](papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.pdf) follows the boost of the Unified Field Theory root plane through clock ratios, photon energy and mirror echoes in a flat accelerated chart. The v0.5.5 [edition directory](papers/continuum-dynamics/v0.5.5/) carries the paper, its sources, the receipt bundle and the publication manifest.
