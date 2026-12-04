@@ -115,4 +115,6 @@ Their package identity, executable receipts, and scope boundaries are recorded i
 
 ## December 2026 field papers
 
+[*Unified Field Theory*](papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.pdf) adds an occurrence record to the coframe construction. Across twelve turn counts the metric and two-form give one read, the central endpoints retain parity, and the append-only history distinguishes every count. The [version 4.0 edition directory](papers/unified-field-theory/v4.0/) contains the paper, its sources, the receipt bundle and the publication manifest.
+
 [*Continuum Dynamics*](papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.pdf) follows the boost of the Unified Field Theory root plane through clock ratios, photon energy and mirror echoes in a flat accelerated chart. The v0.5.5 [edition directory](papers/continuum-dynamics/v0.5.5/) carries the paper, its sources, the receipt bundle and the publication manifest.
