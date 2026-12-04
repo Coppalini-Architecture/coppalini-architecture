@@ -27,7 +27,7 @@ Unified Field Theory uses one integer matrix pair and a local coframe to constru
 <!-- topology:continuum-dynamics -->
 - [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Unified Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
 <!-- topology:roster -->
-- [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-six familiar theories and results (Einstein, Maxwell, Riemann, Hodge, Noether, Dirac, Yang–Mills, Bell, Boltzmann, Shannon and others), each with its familiar sentence, how it fits this record, its standard form and its mechanical minimum here.
+- [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight entries place familiar equations beside the field constructions, adapters and open problems in the public papers.
 <!-- topology:lean-checker -->
 - [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:verify -->
@@ -46,7 +46,7 @@ Unified Field Theory uses one integer matrix pair and a local coframe to constru
 <!-- topology:riemann-hypothesis -->
 - [The Riemann hypothesis in this record](https://eulershiddenl.ink/riemann-hypothesis/) — Status of the Riemann hypothesis in this record: what is taken from the external certified proof, what is checked here, and the commands and hashes.
 <!-- topology:notice -->
-- [Notice](https://eulershiddenl.ink/notice/) — A civic and classical notice on conditions for readable shared life, including the return/lift relation used in The Displacement of the Origin.
+- [Notice](https://eulershiddenl.ink/notice/) — What comes back when a light pulse returns? A public notice on clocks, fields and the record of a journey.
 <!-- topology:proof-atlas -->
 - [Minimum Mechanics Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) — A source-indexed atlas of 45 Lean 4 modules over 010a–010u with stated theorem scopes, CI receipts, provenance, and formal boundaries.
 <!-- topology:lean-checker-statements -->
@@ -62,7 +62,7 @@ Unified Field Theory uses one integer matrix pair and a local coframe to constru
 <!-- topology:references -->
 - [Language Mechanics Reference Ledger](https://eulershiddenl.ink/references) — The complete reference ledger for Language Mechanics: Axiomatic Closure.
 <!-- topology:about -->
-- [About the Research](https://eulershiddenl.ink/about) — Field-investigation record for Coppalini Architecture: dated sources, exact constructions, Lean records, runnable checks, and stated boundaries.
+- [About the Research](https://eulershiddenl.ink/about) — The history of Coppalini Architecture, from early investigations of return to the December field and mirror papers.
 
 ## Exact readers and finite checks
 

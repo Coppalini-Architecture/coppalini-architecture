@@ -24,28 +24,34 @@ _recs = next(v for v in _topo.values() if isinstance(v, list) and v and isinstan
 LAB = next(r["route"] for r in _recs if r["id"] == "gauge-matter-lab")
 
 TITLE = "Back of the card: where the recognizable theories fit and how"
-DESC = ("Where the familiar theories fit in this record: Einstein, Maxwell, Riemann, Hodge, Noether, Dirac, "
-        "Yang–Mills, Bell, Boltzmann, Shannon and others, each with its familiar sentence, how it fits, "
-        "its standard form and its mechanical minimum here.")
+DESC = ("Einstein’s field equation, Maxwell’s two-form, Dirac spin, and the timing of a reflected light pulse. "
+        "Each roster entry gives the familiar equation and the precise result available here.")
 
-LEAD = ("Each row sets one familiar theory beside this record. The sentence column gives the idea in plain words. "
-        "The fit column states the actual relation: a shared construction, an exact representation, a specified "
-        "adapter, or a native theory retained with its conditions. The last two columns show the standard form "
-        "in modern notation, which is left as it is, and the same content as its mechanical minimum, the condition and constraint through which it runs here. Riemann and Dirac each have two rows, "
-        "because each name covers two separate pieces of work.")
+LEAD = ("A metric tells a clock how much time elapses along its path. An electromagnetic field tells a moving charge what force it feels. In [[Unified Field Theory|/unified-field-theory/]], "
+        "one local coframe supplies both the spacetime metric and a simple electromagnetic two-form. "
+        "[[Continuum Dynamics|/continuum-dynamics/]] follows a change of frame that preserves both. "
+        "Two mirrors at equal distances then give different echo times on one clock. "
+        "Read across a row for the familiar law, the construction that meets it, and the conditions under which the two agree.")
 
 # (id, reference, sentence, fit, original, here)
 S1 = ("gravity-fields", "1. Gravity, electromagnetism, geometry, and motion", [
- ("einstein", "Einstein — general relativity",
-  "Gravity relates the curvature of spacetime to the energy and momentum carried through it.",
-  "The coframe’s symmetric contraction supplies the metric used in the Einstein–Hilbert action. The [[Suture construction|/papers/suture-field/05_suture_field.pdf]] reduces locally to [[Einstein–Maxwell|/proofs/smooth-completion/]] on its regular branch.",
-  r"$\mathrm{Ein}_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{8\pi G_N}{c^4}T_{\mu\nu}$",
-  r"$g=\Pi^{T}\widehat\eta\Pi$, with $\widehat\eta=G_{\rm root}\oplus I_2\oplus I_2\oplus I_2$"),
- ("maxwell", "Maxwell — electromagnetism",
-  "Electric and magnetic fields are components of one field whose evolution carries light.",
-  "The same coframe supplies the alternating flux and the metric defining its dual. Calibration $\\chi$ and the Maxwell conditions fix its electromagnetic use.",
-  r"$dF_{\rm em}=0,\ d\star_gF_{\rm em}=\mu_0\star_gJ_{\rm em}$",
-  r"$F_{\rm sol}=\Pi^{T}\widehat C\Pi,\ F_{\rm em}=\chi F_{\rm sol}$"),
+ ("einstein",
+  "Einstein — general relativity",
+  "Energy and momentum enter the equation for spacetime curvature.",
+  "One coframe gives the metric and the field that supplies the Maxwell stress. In [[UFT §2|/unified-field-theory/]], both sides of Einstein’s equation agree for the Bertotti–Robinson family and a non-homogeneous null wave.",
+  "$\\mathrm{Ein}_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=\\kappa T_{\\mu\\nu}$",
+  "$g=\\Pi^T\\widehat\\eta\\Pi$, $\\widehat\\eta=G\\oplus I_2$, $G=[Q,\\Omega]$"),
+ ("maxwell",
+  "Maxwell — electromagnetism",
+  "Electric and magnetic fields are components of one electromagnetic field.",
+  "The alternating contraction of that same coframe gives a simple two-form of rank two. The named source-free fields satisfy Maxwell’s equations. The charged-matter equations enter through the declared coupling in [[UFT|/unified-field-theory/]].",
+  "$df=0,\\quad d\\star_g f=0$ in vacuum",
+  "$f=\\chi\\Pi^T\\widehat C\\Pi$, $\\chi\\ne0$, $f\\wedge f=0$"),
+ ("einstein-radar", "Einstein — accelerated clocks and radar",
+  "Send light to a fixed mirror and time its return on the clock that sent it.",
+  "The boost preserves both field reads. In the flat accelerated chart, an ideal mirror returns the emitted energy. At equal proper distance the echo arrives later toward the horizon and earlier away from it. [[Continuum Dynamics §2.4|/continuum-dynamics/]] gives both times.",
+  r"$ds^2=-\xi^2d\eta^2+d\xi^2$ in the radial plane, with $a=c^2/\xi$",
+  r"$x=ah/c^2$, $0<x<1$. Toward: $T=-(2c/a)\ln(1-x)$. Away: $T=(2c/a)\ln(1+x)$. Here $a$ is the sender’s proper acceleration and $h$ the mirror distance."),
  ("riemann-metric", "Riemann I — metric geometry",
   "A metric turns coordinate differences into measured intervals and determines how those intervals curve.",
   "The signed root supplies a Lorentzian two-plane normal form; its stated extension supplies the four-dimensional signature. The field metric retains its ordinary geometric connection and curvature.",
@@ -72,26 +78,32 @@ S1 = ("gravity-fields", "1. Gravity, electromagnetism, geometry, and motion", [
   r"Pure gravity: $\{H[N],H[M]\}=D[w]$",
   r"$\{H[N],H[M]\}=D[w]-G_{\rm EM}[w^iA_i]$, where $w^i=\gamma^{ij}(N\partial_jM-M\partial_jN)$"),
 ])
-S1_NOTE = ("For these field rows, regular branch has a specific meaning: $\\operatorname{rank}D\\mathcal S_\\Pi=16$ and $b(g,F)<|\\chi|$. "
-           "The current record certifies that regular $G,C$-to-Suture segment and retains the separate obligations for "
-           "whole-root action/flow and observable transport.")
+S1_NOTE = ("The four-dimensional UFT read above and the earlier [[Suture construction|/proofs/smooth-completion/]] have different domains. "
+           "Suture’s regular branch has $\\operatorname{rank}D\\mathcal S_\\Pi=16$ and $b(g,F)<|\\chi|$. "
+           "The canonical bracket row belongs to that branch. The radar row belongs to a flat accelerated chart.")
 
 S2 = ("quantum-gauge", "2. Quantum states, matter, and gauge fields", [
- ("dirac-spinor", "Dirac — relativistic spinors",
-  "Relativistic quantum motion carries spin through matrices whose multiplication retains the spacetime metric.",
-  "The [[laboratory|@LAB@?carrier=dirac]] implements a declared 2+1-dimensional Dirac carrier with exact spectral evolution, positive and negative energy branches, and norm checks.",
-  r"$(i\gamma^\mu D_\mu-m)\psi=0,\ \{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}I$, in natural units",
-  r"$H_D(k)=k_x\sigma_x+k_y\sigma_y+m\sigma_z$, $H_D^2=(k_x^2+k_y^2+m^2)I$"),
+ ("dirac-spinor",
+  "Dirac — relativistic spinors",
+  "A full spatial turn changes a spinor’s sign. A second turn returns the spinor to its starting value.",
+  "Four real matrices built from the root satisfy the spacetime Clifford relations. In the coframe’s magnetic field the minimally coupled Dirac operator gives the tree-level gyromagnetic factor 2. [[UFT §§3.3–3.4|/unified-field-theory/]] gives the matrices and spin lift. The [[2+1 laboratory|@LAB@?carrier=dirac]] illustrates spectral evolution on its own carrier.",
+  "$(i\\gamma^\\mu D_\\mu-m)\\psi=0$ in natural units",
+  "$\\{\\Gamma_a,\\Gamma_b\\}=2\\eta_{ab}I$, $\\eta=\\mathrm{diag}(-1,1,1,1)$; $R(2\\pi)=-I$, $R(4\\pi)=I$"),
  ("yang-mills", "Yang–Mills — non-Abelian gauge theory",
   "A gauge connection compares internal states across space, and its curvature records the dependence on the path.",
-  "Finite [[SU(3) link transport|@LAB@?carrier=su3]] realizes local gauge covariance and invariant loop traces. Continuum interacting dynamics and the spectral-gap obligation retain their stated scope.",
+  "[[UFT §8|/unified-field-theory/]] assembles the standard gauge kinetic terms on the coframe metric. The gauge groups, representations and couplings enter as declared inputs. The [[SU(3) laboratory|@LAB@?carrier=su3]] checks link covariance and loop traces. The continuum mass gap remains open here.",
   r"$F_A=dA+A\wedge A,\ D_A\star F_A=0$, in an anti-Hermitian convention",
   r"$U_{xy}\mapsto G_xU_{xy}G_y^\dagger$; $\operatorname{tr}\prod_{\ell}U_{xy}$ is unchanged around a closed loop"),
  ("higgs", "Brout–Englert–Higgs — electroweak mass",
   "The Higgs vacuum gives the weak bosons mass while retaining a massless photon direction.",
-  "The neutral mass matrix has an [[exactly checked|@LAB@?carrier=higgs]] rank-one form. Couplings and vacuum scale retain their supplied physical values.",
+  "A local algebra map identifies the root doublet with the weak doublet and sends the positive golden-ratio eigenline to the neutral Higgs vacuum direction. Yukawa invariance and anomaly cancellation fix the hypercharge ratios under the stated matter assignments. The vacuum scale and couplings are inputs. [[UFT §§4–7|/unified-field-theory/]] and the [[neutral mass matrix|@LAB@?carrier=higgs]] give the two calculations.",
   r"$m_W=g_2v/2,\ m_Z=v\sqrt{g_2^2+g_Y^2}/2$",
   r"$M_{\rm neutral}=\tfrac{v^2}{4}uu^T$, $u=(g_2,-g_Y)^T$; $\det M_{\rm neutral}=0$"),
+ ("coupled-emd", "Einstein–Maxwell–Dirac — coupled matter",
+  "The charged spinor contributes current and stress to the very fields that govern its motion.",
+  "Open in [[UFT §8.3, O-14|/unified-field-theory/]]. Section 9.3.1 specifies how successive steps would be recorded. A self-consistent solution with the spinor sourcing the fields remains to be constructed.",
+  r"$T=T_{\rm EM}+T_{\rm Dirac}$, with the Dirac current sourcing Maxwell’s equation",
+  "The exact Einstein–Maxwell solutions and the Dirac operator on the supplied background are established separately."),
  ("schrodinger", "Schrödinger — quantum evolution",
   "The Hamiltonian determines how a quantum state’s amplitudes and phases evolve.",
   "Native unitary evolution supplies a concrete distinction between the return of a ray and the return of its state vector. The harmonic-oscillator witness records that distinction exactly.",
@@ -167,7 +179,7 @@ S4 = ("structures", "4. The mathematical structures that make the references leg
   r"$Q(F_{n+1},F_n)^T=(F_{n+2},F_{n+1})^T$, $Q^2=Q+I$"),
  ("poincare", "Poincaré — winding and lifted return",
   "A closed loop returns its position while retaining an integer winding class.",
-  "The quotient records the returned phase; the [[lifted coordinate|/papers/central_lift_representation_difference_and_retained_occurrence_draft_0_1.pdf]] retains the completed cells. The loop class and the occurrence receipt keep their respective roles.",
+  "[[UFT §9.3.1|/unified-field-theory/]] counts turns zero through eleven. The fields give one read, each central endpoint gives two parities, and an indexed record distinguishes all twelve histories. In the earlier circle construction, the [[lifted coordinate|/papers/central_lift_representation_difference_and_retained_occurrence_draft_0_1.pdf]] retains the completed cells. The loop class and the occurrence receipt keep their respective roles.",
   r"$\pi_1(S^1)\cong\mathbb Z$",
   r"$\Lambda=kT+v$, $0\le v<T$, with $[\Lambda+T]=[\Lambda]$ and an advanced lift"),
  ("riemann-zeta", "Riemann II — zeta, the critical line, and the i-machine",
@@ -187,18 +199,18 @@ SECTIONS = [(S1, S1_NOTE), (S2, S2_NOTE), (S3, None), (S4, None)]
 KEPT_APART = [
  "The equation pairs keep their native types. $G_{\\rm root}$, the Einstein tensor, and the electromagnetic Gauss generator carry distinct labels. The mirror $H$ and a Hamiltonian $\\widehat H$ keep distinct offices.",
  "The two mechanics actions stay identifiable. The first-order $L_{\\rm ax}$ generates $z'=Sz$. The Noether row uses v10’s separately specified oscillator action and its equation $z''=z$. On the axial orbit, its additional identity is $J=E=-z^THz$.",
- "Riemann’s analytic row carries two different accomplishments. The phase-trace representation is an explicit construction in [[Metric Mirror Symmetry|/papers/metric-mirror-symmetry-riemanns-i-machine-2026-09-09.pdf]]. The current capstone records the external certification of the Riemann hypothesis and gives this record’s own statement of it the status Offered; the adapter entry that would join the two stays open. Those statuses stay attached to their respective claims.",
+ "Riemann’s analytic row carries two different accomplishments. The phase-trace representation is an explicit construction in [[Metric Mirror Symmetry|/papers/metric-mirror-symmetry-riemanns-i-machine-2026-09-09.pdf]]. The [[Riemann hypothesis register|/riemann-hypothesis/]] marks this record’s statement Offered. The adapter remains open.",
 ]
 
-NAV = ('<a href="/">Home</a><a href="/theory-of-everything/">Paper</a><a href="/roster/" aria-current="page">Roster</a>'
-       '<a href="/proofs/checker/START_HERE.html">Lean proof</a><a href="/verify">Verify</a><a href="/library">Library</a>'
+NAV = ('<a href="/">Home</a><a href="/unified-field-theory/">Field Theory</a><a href="/roster/" aria-current="page">Roster</a>'
+       '<a href="/proofs/uft-v1/START_HERE.html">Lean proof</a><a href="/verify">Verify</a><a href="/library">Library</a>'
        '<a href="/notice/">Notice</a><a href="/about">About</a>')
 
 
 def mathml(tex_list):
     env = dict(os.environ)
     p = subprocess.run(["node", str(ROOT / "tools" / "katex_mathml.cjs")], input=json.dumps(tex_list),
-                       capture_output=True, text=True, env=env)
+                       capture_output=True, encoding="utf-8", env=env)
     if p.returncode:
         sys.exit("katex failed: " + p.stderr[-600:])
     return json.loads(p.stdout)
@@ -259,7 +271,7 @@ def build():
 
     kept = "".join(f"<li>{R(k)}</li>" for k in KEPT_APART)
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "Back of the card", "url": "https://eulershiddenl.ink/roster/",
-                     "datePublished": DATE, "author": {"@type": "Person", "name": "Anthony Vito Coppa"},
+                     "datePublished": DATE, "dateModified": "2026-12-04", "author": {"@type": "Person", "name": "Anthony Vito Coppa"},
                      "isPartOf": {"@type": "WebSite", "name": "Coppalini Architecture", "url": "https://eulershiddenl.ink/"}},
                     ensure_ascii=False, separators=(",", ":"))
     page = f'''<!doctype html>
@@ -276,7 +288,7 @@ def build():
 <div class="eq-band" aria-hidden="true"><div class="eq-gradient"></div><div class="eq-ruler"></div></div>
 <main id="main">
 <section class="r59-section home-entry home-plain roster-top" aria-labelledby="roster-title"><p class="eyebrow">Roster</p><h1 id="roster-title">Back of the card</h1>
-<div class="home-entry-body"><p class="home-entry-lead">Where the recognizable theories fit, and how.</p><p>{html.escape(LEAD, quote=False)}</p>
+<div class="home-entry-body"><p class="home-entry-lead">Where the recognizable theories fit, and how.</p><p>{R(LEAD)}</p>
 <p class="home-entry-links">{"".join(toc)}<a href="#kept-apart">Kept apart</a></p></div></section>
 {"".join(sec_html)}
 <section class="r59-section roster-section" id="kept-apart" aria-labelledby="kept-apart-title"><h2 id="kept-apart-title">Kept apart</h2><ul class="roster-kept">{kept}</ul>
@@ -292,7 +304,7 @@ if __name__ == "__main__":
     page = build()
     if "--write" in sys.argv:
         OUT.parent.mkdir(exist_ok=True)
-        OUT.write_text(page, encoding="utf-8")
+        OUT.write_bytes(page.encode("utf-8"))
         print(f"wrote {OUT.relative_to(ROOT)} ({len(page):,} bytes)")
     elif "--check" in sys.argv:
         ok = OUT.exists() and OUT.read_text(encoding="utf-8") == page

@@ -92,9 +92,9 @@ Boundary: The accelerated chart is flat. Shapiro delay and solar deflection requ
 
 URL: https://eulershiddenl.ink/roster/
 
-Summary: Four tables: gravity, electromagnetism, geometry and motion; quantum states, matter and gauge fields; classical motion, entropy, information and horizons; and the mathematical structures that make the references legible. The fit column names the relation as a shared construction, an exact representation, a specified adapter, or a native theory retained with its conditions. Each row has a fixed address.
+Summary: The updated Einstein, Maxwell, Dirac and electroweak rows cite Unified Field Theory. The radar entry gives both mirror times in the flat accelerated chart. The coupled Einstein–Maxwell–Dirac problem is open at O-14.
 
-Formal basis: [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
+Formal basis: [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
 
 Source record: [Pinned CHSH proof](https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean)
 
@@ -192,9 +192,9 @@ Boundary: The set-level content is the external theorem's. The typing is this re
 
 URL: https://eulershiddenl.ink/notice/
 
-Summary: The notice gives the public language rule and a reader-oriented account of reference, return, carried occurrence, and the stated relation to the Displacement essay.
+Summary: The mirror calculation and the twelve turn counts give two ways to distinguish a returned reading from the history that produced it. The classical sources and definitions remain available alongside the examples.
 
-Formal basis: [The Displacement of the Origin](https://eulershiddenl.ink/papers/displacement-of-origin/) · [Language Mechanics](https://eulershiddenl.ink/language-mechanics)
+Formal basis: [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Displacement of the Origin](https://eulershiddenl.ink/papers/displacement-of-origin/) · [Language Mechanics](https://eulershiddenl.ink/language-mechanics)
 
 Boundary: The notice is an interpretive and civic reading layer; its cited formal pages remain authorities for their constructions.
 
@@ -284,9 +284,9 @@ Boundary: The reference ledger supplies citations; it does not extend the claims
 
 URL: https://eulershiddenl.ink/about
 
-Summary: About traces the public investigation from its author-provenance origin through named source editions, material provenance, formal constructions, proofs, and checks.
+Summary: A dated chronology connects Language Mechanics, the finite root, the proof ledger and the December editions. The original papers, executable checks and family source records are linked.
 
-Formal basis: [Research Library](https://eulershiddenl.ink/library) · [Proofs & Verification](https://eulershiddenl.ink/verify)
+Formal basis: [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [Research Library](https://eulershiddenl.ink/library) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 
 Boundary: The chronology and provenance identify sources and lineage; each result retains its own stated carrier, evidence, and boundary.
 
