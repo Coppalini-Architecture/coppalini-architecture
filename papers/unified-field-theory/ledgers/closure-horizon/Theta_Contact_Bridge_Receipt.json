@@ -1,0 +1,190 @@
+{
+  "receipt_type": "Theta central mirror contact bridge",
+  "sources": {
+    "uft_v4": {
+      "path": "C:\\Users\\Antho\\Documents\\Codex\\2026-12-04\\let-s-continue-on-this-line\\work\\uft4-archive\\papers\\unified-field-theory\\v4.0\\Unified_Field_Theory_v4_0_2026-12-04.md",
+      "sha256": "ee0f8615701f84aa16f0b4235c0ee0684a7a3b17d84f85b658324649a530901f"
+    },
+    "root_tt_read": {
+      "path": "C:\\Users\\Antho\\Documents\\Codex\\2026-12-04\\let-s-continue-on-this-line\\work\\root-tt-contact-adapter\\Root_TT_Contact_Adapter_Read_2026-12-05.md",
+      "sha256": "63ebed10ec26637246f68e41338de612420fd3e470181829d3a7d821f91239dc"
+    }
+  },
+  "checker": {
+    "path": "C:\\Users\\Antho\\Documents\\Codex\\2026-12-04\\let-s-continue-on-this-line\\work\\theta-contact-bridge\\theta_contact_bridge_check.py",
+    "sha256": "1937112fefc3ac49151f0a2384d1337f4ec57a0bff1ac496cba835f3ecead6d1",
+    "arithmetic": "exact finite integer arithmetic"
+  },
+  "carrier": {
+    "polarization_lift": "C18 = Z/18",
+    "time_address": "C548 = Z/548",
+    "bridge": "j([m]) = [274m]",
+    "image": [
+      0,
+      274
+    ],
+    "kernel": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ]
+  },
+  "scope": [
+    "central mirror fiber and inversion-compatible contact bridge",
+    "C18 nine-wheel position and C548 general time-address content retain separate carriers",
+    "coframe central return and spinor central lift retain separate operator addresses",
+    "the O-14 payload and physical state map remain future interface packets"
+  ],
+  "checks": [
+    {
+      "id": "CUSTODY-01",
+      "detail": "UFT v4.0 source SHA-256",
+      "status": "PASS"
+    },
+    {
+      "id": "CUSTODY-02",
+      "detail": "Root-TT read SHA-256",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIER-01",
+      "detail": "Fix(iota_18) = {0,9}",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIER-02",
+      "detail": "Fix(iota_548) = {0,274}",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIER-03",
+      "detail": "gcd(18,548) = 2",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIER-04",
+      "detail": "gcd(9,274) = 1",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-01",
+      "detail": "bridge is well-defined on C18",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-02",
+      "detail": "bridge is a group homomorphism",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-03",
+      "detail": "central fixed pair maps pointwise",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-04",
+      "detail": "image is the central C2",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-05",
+      "detail": "kernel is the order-nine even subgroup",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-06",
+      "detail": "bridge restricts to Fix(iota_18) ~= Fix(iota_548)",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-07",
+      "detail": "bridge intertwines inversion",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-08",
+      "detail": "the 274-quotient receives the central fiber as zero",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-09",
+      "detail": "bridge carries the finite sign character into the central time-address fiber",
+      "status": "PASS"
+    },
+    {
+      "id": "BRIDGE-10",
+      "detail": "the ninth oriented step flips the central time-address fiber",
+      "status": "PASS"
+    },
+    {
+      "id": "MUT-01",
+      "detail": "a changed bridge coefficient loses C18 descent",
+      "status": "PASS"
+    },
+    {
+      "id": "MUT-02",
+      "detail": "a changed central coefficient loses the fixed-pair image",
+      "status": "PASS"
+    },
+    {
+      "id": "CLASSIFY-01",
+      "detail": "Hom(C18,C548) has zero and central-image generator maps",
+      "status": "PASS"
+    },
+    {
+      "id": "CLASSIFY-02",
+      "detail": "bridge is the nonzero generator map",
+      "status": "PASS"
+    },
+    {
+      "id": "EXTENSION-01",
+      "detail": "C18 -> C9 has an explicit section",
+      "status": "PASS"
+    },
+    {
+      "id": "EXTENSION-02",
+      "detail": "the C18 section is a homomorphism",
+      "status": "PASS"
+    },
+    {
+      "id": "MUT-03",
+      "detail": "the raw one-lift fails the order-nine section relation",
+      "status": "PASS"
+    },
+    {
+      "id": "EXTENSION-03",
+      "detail": "C548 -> C274 has no group-homomorphic section",
+      "status": "PASS"
+    },
+    {
+      "id": "MUT-04",
+      "detail": "the raw one-lift fails the C274 section relation",
+      "status": "PASS"
+    },
+    {
+      "id": "THETA-01",
+      "detail": "central wheel shift changes the finite parity tag",
+      "status": "PASS"
+    },
+    {
+      "id": "THETA-02",
+      "detail": "every bridged value is a mirror-fixed time-address point",
+      "status": "PASS"
+    },
+    {
+      "id": "THETA-03",
+      "detail": "bridge has 18-periodic occurrence label input",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 28,
+    "fail": 0
+  }
+}

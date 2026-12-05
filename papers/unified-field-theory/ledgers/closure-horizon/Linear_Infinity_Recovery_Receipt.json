@@ -1,0 +1,248 @@
+{
+  "receipt_type": "new Linear Infinity v0.1 recovery replay",
+  "source": {
+    "path": "C:\\Users\\Antho\\Documents\\Codex\\2026-12-04\\let-s-continue-on-this-line\\work\\uft4-archive\\papers\\LINEAR_INFINITY_CANONICAL_v0_1.pdf",
+    "sha256": "16b6bd00db89619dc0212c41727b4dd535ec9f6c085ce4a86eaed6f66fa07825"
+  },
+  "checker": {
+    "path": "C:\\Users\\Antho\\Documents\\Codex\\2026-12-04\\let-s-continue-on-this-line\\work\\uft-closure-horizon\\linear_infinity_recovery_check.py",
+    "sha256": "8b4c6265280dff568d354bd73a7098cfffb755538526368c434b135948dc34a0",
+    "arithmetic": "Python standard library Fraction arithmetic in Q(sqrt(5))"
+  },
+  "scope": [
+    "root, weld, carriage, chart, quotient-lift, and finite-address identities printed in Linear Infinity v0.1",
+    "the physical seals retain their source-supplied packets and native equations",
+    "the prior source-named verifier scripts remain absent from the retained archive"
+  ],
+  "checks": [
+    {
+      "id": "CUSTODY-01",
+      "detail": "canonical source SHA-256",
+      "status": "PASS"
+    },
+    {
+      "id": "ROOT-01",
+      "detail": "C1^2 = -I",
+      "status": "PASS"
+    },
+    {
+      "id": "ROOT-02",
+      "detail": "C1^3 = -C1",
+      "status": "PASS"
+    },
+    {
+      "id": "ROOT-03",
+      "detail": "C1^4 = I",
+      "status": "PASS"
+    },
+    {
+      "id": "ROOT-04",
+      "detail": "Q^2 = Q + I",
+      "status": "PASS"
+    },
+    {
+      "id": "ROOT-05",
+      "detail": "det(Q) = -1",
+      "status": "PASS"
+    },
+    {
+      "id": "ROOT-06",
+      "detail": "G = [C1,Q]",
+      "status": "PASS"
+    },
+    {
+      "id": "ROOT-07",
+      "detail": "G^2 = 5I",
+      "status": "PASS"
+    },
+    {
+      "id": "ROOT-08",
+      "detail": "GC1 = 2Q - I",
+      "status": "PASS"
+    },
+    {
+      "id": "MUT-01",
+      "detail": "a changed Q entry trips the Fibonacci recurrence",
+      "status": "PASS"
+    },
+    {
+      "id": "WELD-01",
+      "detail": "H^2 = I",
+      "status": "PASS"
+    },
+    {
+      "id": "WELD-02",
+      "detail": "S^2 = I",
+      "status": "PASS"
+    },
+    {
+      "id": "WELD-03",
+      "detail": "S = HC1",
+      "status": "PASS"
+    },
+    {
+      "id": "WELD-04",
+      "detail": "HS = C1",
+      "status": "PASS"
+    },
+    {
+      "id": "WELD-05",
+      "detail": "SH = -C1",
+      "status": "PASS"
+    },
+    {
+      "id": "WELD-06",
+      "detail": "{H,S} = 0",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIAGE-01",
+      "detail": "det(Lax) = 1",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIAGE-02",
+      "detail": "Lax^2 = Q^2",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIAGE-03",
+      "detail": "Lax^T G Lax = G",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIAGE-04",
+      "detail": "H Lax H = Lax^-1",
+      "status": "PASS"
+    },
+    {
+      "id": "MUT-02",
+      "detail": "a changed carriage numerator trips the two-step lift",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIAGE-05",
+      "detail": "cosh(log Phi) = sqrt(5)/2",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIAGE-06",
+      "detail": "sinh(log Phi) = 1/2",
+      "status": "PASS"
+    },
+    {
+      "id": "CARRIAGE-07",
+      "detail": "exp((log Phi)S) = Lax",
+      "status": "PASS"
+    },
+    {
+      "id": "EIGEN-01",
+      "detail": "Q Phi-eigenline",
+      "status": "PASS"
+    },
+    {
+      "id": "EIGEN-02",
+      "detail": "Q Psi-eigenline",
+      "status": "PASS"
+    },
+    {
+      "id": "EIGEN-03",
+      "detail": "Lax Phi-scaling",
+      "status": "PASS"
+    },
+    {
+      "id": "EIGEN-04",
+      "detail": "Lax reciprocal scaling",
+      "status": "PASS"
+    },
+    {
+      "id": "CHART-01",
+      "detail": "xi_ax(Lax z) = Phi^-2 xi_ax(z)",
+      "status": "PASS"
+    },
+    {
+      "id": "MUT-03",
+      "detail": "a one-power dilation trips the chart covariance",
+      "status": "PASS"
+    },
+    {
+      "id": "CHART-02",
+      "detail": "xi_ax(i) = -i Phi",
+      "status": "PASS"
+    },
+    {
+      "id": "CHART-03",
+      "detail": "Phi^-2 is the projective dilation",
+      "status": "PASS"
+    },
+    {
+      "id": "CHART-04",
+      "detail": "Phi is positive and exceeds one",
+      "status": "PASS"
+    },
+    {
+      "id": "CHART-05",
+      "detail": "projective dilation is positive",
+      "status": "PASS"
+    },
+    {
+      "id": "LIFT-01",
+      "detail": "Lambda increment carries coefficient 2 log(Phi)",
+      "status": "PASS"
+    },
+    {
+      "id": "LIFT-02",
+      "detail": "translation increment lies in the deck group Z",
+      "status": "PASS"
+    },
+    {
+      "id": "LIFT-03",
+      "detail": "cover increment has positive period T = 2 log(Phi)",
+      "status": "PASS"
+    },
+    {
+      "id": "FINITE-01",
+      "detail": "4^34 = 1 mod 137",
+      "status": "PASS"
+    },
+    {
+      "id": "MUT-04",
+      "detail": "a shortened order trips the finite wheel",
+      "status": "PASS"
+    },
+    {
+      "id": "FINITE-02",
+      "detail": "order(4 mod 137) = 34",
+      "status": "PASS"
+    },
+    {
+      "id": "FINITE-03",
+      "detail": "4^34 = 56 mod 103",
+      "status": "PASS"
+    },
+    {
+      "id": "FINITE-04",
+      "detail": "137 is the first prime in its stated 34-class",
+      "status": "PASS"
+    },
+    {
+      "id": "FINITE-05",
+      "detail": "CRT address map Z/548 -> Z/4 x Z/137",
+      "status": "PASS"
+    },
+    {
+      "id": "FINITE-06",
+      "detail": "CRT reconstruction is exact",
+      "status": "PASS"
+    },
+    {
+      "id": "MUT-05",
+      "detail": "a changed CRT coefficient trips reconstruction",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "pass": 45,
+    "fail": 0
+  }
+}
