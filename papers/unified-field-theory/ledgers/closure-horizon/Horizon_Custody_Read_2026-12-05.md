@@ -22,6 +22,7 @@ Records read: `UFT_Closure_Horizon_2026-12-05.md` `4dae52f9…`; `linear_infinit
 |---|---|
 | Linear Infinity recovery `LIFT-01` and `LIFT-02`. | `LIFT-01` is the comparison `2 == 2`; `LIFT-02` is the membership `1 in set(range(-1,2))`. Neither reads the chart or the matrices. The quotient-lift content is carried by HC01 and HC03. The script is the Codex file and stays as pinned; the 45 count includes these two. |
 | Linear Infinity recovery `ROOT`, `WELD`, `CARRIAGE`. | Repeat identities already in the bundle (`U2:R01–R04`, `U2:R03`: $Q^2=Q+I=L_{2\log\Phi}$). New content of the replay: `CHART-01–03`, `LIFT`, `FINITE-01–06`. |
+| Byte custody of the two JSON receipts. | They carry CRLF line ends. The repo's `.gitattributes` (`* text=auto`) rewrites them to LF and changes their hashes (`92af044e…`, `2ebb88db…`). This folder's `.gitattributes` (`* -text`) stores them byte-exact, so `01ec94b8…` and `7aceecaa…` verify from a clone. |
 | Theta receipt custody. | Pinned to UFT v4.0 (`ee0f8615…`) and the Root-TT read (`63ebed10…`). This record binds the same facts to v4.1 (HZ04, HZ05). |
 | UFT v4.1 §1.6 mark on the chart relations. | `CHART` at 25 seeded points. HC01 and HC03 give them exactly; the mark can read `EXACT [HZ06–HZ10]` at the next version. |
 | The wheel-to-548 state map (v4.1 §9.3.2). | `APERTURE[new; searched: this edition §1.6 and §9.3.2]`, unchanged. HC05 fixes what it cannot be: not a group homomorphism that carries position. Its exit object names the preserved structure. |
