@@ -49,4 +49,34 @@ ok2=all(small(v(m+18)-v(m)) for m in range(0,18))
 ck("v_{m+9}=-v_m and v_{m+18}=v_m, m=0..17 (60-digit residual < 1e-50)", ok1 and ok2)
 ck("line of v_m (v v^T) returns at m=9, vector reverses", sp.simplify(v(9)*v(9).T-v(0)*v(0).T)==sp.zeros(2) and sp.simplify(v(9)+v(0))==sp.zeros(2,1))
 ck("v_m lifts U(2pi m/9) orbit: line of v_m = line of U(2pi m/9)v0", all(sp.simplify(v(m)*v(m).T-(U(2*sp.pi*m/9)*v0)*(U(2*sp.pi*m/9)*v0).T)==sp.zeros(2) for m in range(18)))
+
+# TT05: the operators named in UV s.8 (D_TT(alpha)=exp(-2 alpha C_TT), H_TT, Pi_{+-2}) realized on span{H,S}
+al=sp.symbols('alpha',real=True)
+def coords(X): return sp.Matrix([sp.simplify((H*X).trace()/2), sp.simplify((S*X).trace()/2)])   # X = a H + b S, tr(HS)=0, tr(H^2)=tr(S^2)=2
+Ual=sp.cos(al)*E+sp.sin(al)*C1
+cols=[]
+for B_ in (H,S):
+    cols.append(coords((Ual.T*B_*Ual).applyfunc(sp.simplify)).applyfunc(sp.simplify))
+R=sp.Matrix.hstack(*cols)
+CTT=sp.simplify(-sp.diff(R,al).subs(al,0)/2)          # R(alpha)=exp(-2 alpha C_TT)
+Mh=sp.Matrix.hstack(*[coords(H*B_*H) for B_ in (H,S)])  # X -> H X H in (a,b) coordinates
+Pp=(sp.eye(2)-sp.I*CTT)/2; Pm=(sp.eye(2)+sp.I*CTT)/2
+ck("TT05a: U(a)^T X U(a) on span{H,S} is R(a)=cos2a I - sin2a C_TT with C_TT^2=-I, R(pi)=I (D_TT(a)=exp(-2a C_TT))",
+   sp.simplify(CTT*CTT+sp.eye(2))==sp.zeros(2) and sp.simplify(R-(sp.cos(2*al)*sp.eye(2)-sp.sin(2*al)*CTT))==sp.zeros(2) and sp.simplify(R.subs(al,sp.pi)-sp.eye(2))==sp.zeros(2))
+ck("TT05b: H_TT: X->HXH is the reflection (a,b)->(a,-b); H_TT^2=I and H_TT C_TT H_TT=-C_TT",
+   Mh==sp.diag(1,-1) and Mh*Mh==sp.eye(2) and sp.simplify(Mh*CTT*Mh+CTT)==sp.zeros(2))
+ck("TT05c: Pi_{+2}=(I-iC_TT)/2, Pi_{-2}=(I+iC_TT)/2 are complementary rank-one projectors and H_TT exchanges them",
+   sp.simplify(Pp*Pp-Pp)==sp.zeros(2) and sp.simplify(Pm*Pm-Pm)==sp.zeros(2) and sp.simplify(Pp+Pm-sp.eye(2))==sp.zeros(2) and sp.simplify(Pp*Pm)==sp.zeros(2) and sp.simplify(Mh*Pp*Mh-Pm)==sp.zeros(2))
+ck("TT05d: C1 r = i r and C1 (Hr) = -i (Hr): r and Hr are the two C1-eigenvectors, exchanged by H",
+   sp.simplify(C1*r-I*r)==sp.zeros(2,1) and sp.simplify(C1*Hr+I*Hr)==sp.zeros(2,1))
+
+# TT06: M06 state (k,o) of the oriented return and the lift v_m = (-1)^m U(2 pi m/9) v0
+def Rstep(k,o): return ((k+1)%9,-o)
+kk,oo=0,1; okM=True
+for m in range(0,37):
+    okM &= small(v(m)-oo*U(2*sp.pi*kk/9)*v0)
+    if m==9: okM &= (kk,oo)==(0,-1)
+    kk,oo=Rstep(kk,oo)
+ck("TT06: along the M06 oriented return (k,o)->(k+1 mod 9,-o) from (0,+1), v_m = o_m U(2 pi k_m/9) v0 for m=0..36 (o_m=(-1)^m); at m=9 (k,o)=(0,-1)", okM)
+
 n=sum(1 for _,c in res if c); print(f"\n{n}/{len(res)} checks, {len(res)-n} fail")
