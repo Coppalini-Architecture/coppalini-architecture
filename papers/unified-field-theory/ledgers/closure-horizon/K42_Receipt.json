@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-05",
+ "source": "unified_field_theory_11.tex",
+ "source_sha256": "be884bf9c29e167875b434b9ddd3ccc6909fb021e495d04075265b690441cf82",
+ "carried_v1": {
+  "check_uft.py": "fa0872804c950c56175e05e69a33e6761d6a04d51d044f05a9c82193596b5cc7",
+  "RESULTS.txt": "b3c5374e6dda448e8e70934c3d23cf29289ad897a45f3b8014ca6b273475140a",
+  "replay": {
+   "pass": 129,
+   "fail": 0
+  }
+ },
+ "pass": 57,
+ "mutations_rejected": 33,
+ "fail": 0,
+ "results": [
+  {
+   "id": "K42:SRC01",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "unified_field_theory_11.tex sha256 be884bf9"
+  },
+  {
+   "id": "K42:SRC02:K1--K5",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries the line 'Receipt lines K1--K5.'"
+  },
+  {
+   "id": "K42:SRC02:K6--K9",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries the line 'Receipt lines K6--K9.'"
+  },
+  {
+   "id": "K42:SRC02:K10--K14",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries the line 'Receipt lines K10--K14.'"
+  },
+  {
+   "id": "K42:SRC02:K15--K20",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries the line 'Receipt lines K15--K20.'"
+  },
+  {
+   "id": "K42:SRC02:K21, K22",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries the line 'Receipt lines K21, K22.'"
+  },
+  {
+   "id": "K42:SRC02:K23--K26",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries the line 'Receipt lines K23--K26.'"
+  },
+  {
+   "id": "K42:SRC03:thm:stress",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries theorem label thm:stress"
+  },
+  {
+   "id": "K42:SRC03:thm:solution",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries theorem label thm:solution"
+  },
+  {
+   "id": "K42:SRC03:thm:motion",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries theorem label thm:motion"
+  },
+  {
+   "id": "K42:SRC03:thm:spin",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries theorem label thm:spin"
+  },
+  {
+   "id": "K42:SRC03:thm:reader",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries theorem label thm:reader"
+  },
+  {
+   "id": "K42:SRC03:thm:charged",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "tex carries theorem label thm:charged"
+  },
+  {
+   "id": "K42:SRC04",
+   "ok": true,
+   "kind": "CARRIED",
+   "desc": "UFT1: historical v1 pair carried by hash (check_uft.py fa087280..., RESULTS.txt b3c5374e...), replay 129 pass / 0 fail; bytes not replayed here"
+  },
+  {
+   "id": "K42:ROOT",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "root algebra: G=[Q,Omega], H^2=S^2=I, C1^2=-I, H,S,C1 pairwise anticommute, S=H C1, L^2=Q^2, det G=-5"
+  },
+  {
+   "id": "K42:K01",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K1: T = (chi^2/2) Pi^T(-G+I2)Pi on three coframes, traceless; frame mixed stress (chi^2/2)(-I2+I2)"
+  },
+  {
+   "id": "K42:K01m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: wrong sign of the trace term fails"
+  },
+  {
+   "id": "K42:K02",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K2: T^mu_alpha T^alpha_nu = (chi^4/4) delta on three coframes"
+  },
+  {
+   "id": "K42:K02m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: chi^4/2 fails"
+  },
+  {
+   "id": "K42:K03",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K3: *f = sqrt5 chi Pi^T(C1+0)Pi for det Pi>0 and **f = -f, on three coframes"
+  },
+  {
+   "id": "K42:K03m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: opposite orientation sign fails"
+  },
+  {
+   "id": "K42:K03b",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K3: ** = -1 on every 2-form of the frame metric (signature (3,1))"
+  },
+  {
+   "id": "K42:K04",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K4: T(cos a f + sin a *f) = T(f) for every a (mod s^2+c^2=1); at a = pi the field is -f and T is unchanged"
+  },
+  {
+   "id": "K42:K04m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: rescaled dual breaks the invariance"
+  },
+  {
+   "id": "K42:K05",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K5: 32 linear equations in 16 entries, solution space of dimension 2 = span of B=S+0 and J_Sigma=0+C1"
+  },
+  {
+   "id": "K42:K05m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: the metric condition alone leaves a space of dimension 6, not 2"
+  },
+  {
+   "id": "K42:K06",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K6: N^T G N = diag(-1,1); g = r^2(-cosh^2 rho dt^2 + drho^2) + r^2(dtheta^2 + sin^2 theta dphi^2); f = -chi r^2 sin theta dtheta^dphi; det Pi = r^4 cosh rho sin theta/sqrt5"
+  },
+  {
+   "id": "K42:K06m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: sphere without sin^2 theta fails"
+  },
+  {
+   "id": "K42:K07",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K7: R=0, G^mu_nu = diag(-1,-1,1,1)/r^2, T^mu_nu = (chi^2/2)diag(-1,-1,1,1); G = kappa T exactly when r^2 = 2/(kappa chi^2)"
+  },
+  {
+   "id": "K42:K07m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: r^2 = 1/(kappa chi^2) fails Einstein's equation"
+  },
+  {
+   "id": "K42:K08",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K8: df = 0; *f = -chi r^2 cosh rho dt^drho; d*f = 0"
+  },
+  {
+   "id": "K42:K08m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: f multiplied by rho is not closed"
+  },
+  {
+   "id": "K42:K09",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K9: in the frame Omega = -(1/r^2)(B vol_plane + J_Sigma vol_sphere), only along B and J_Sigma with equal weight; Omega_J = J_Sigma f/(chi r^2)"
+  },
+  {
+   "id": "K42:K09m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: doubled plane weight fails"
+  },
+  {
+   "id": "K42:K10",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K10: eta^-1 f = chi J_Sigma and eta^-1 *f = chi B in the frame"
+  },
+  {
+   "id": "K42:K10m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: dual read as J_Sigma fails"
+  },
+  {
+   "id": "K42:K11",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K11: u(tau) = e^{tau q chi J/m} u(0) solves m Du/dtau = q chi J u (d/dtau u = a J u, u(0) = u0), keeps eta(u,u); angular rate q chi/m"
+  },
+  {
+   "id": "K42:K11m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: rate 2 q chi/m fails"
+  },
+  {
+   "id": "K42:K12",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K12: the duality turn gives the force chi(cos a J + sin a B); [J_Sigma, B] = 0"
+  },
+  {
+   "id": "K42:K12b",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K12: e^{tau(qJ+gB)} = e^{tau qJ} e^{tau gB}: a turn times a boost"
+  },
+  {
+   "id": "K42:K12m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: boost rate 2g does not solve the equation"
+  },
+  {
+   "id": "K42:K13",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K13: rho=0, theta=theta0, dphi/dtau = q chi/(m cos theta0), dt/dtau = sqrt(1+r^2 sin^2 theta0 phidot^2)/r solves m(Du/dtau) = q f u with g(u,u) = -1"
+  },
+  {
+   "id": "K42:K13m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: doubled angular rate fails the theta equation"
+  },
+  {
+   "id": "K42:K14",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K14: R(phi) = e^{(phi/2)C1}, R^2 = e^{phi C1}, R(2 pi) = -I = U_pi, R(4 pi) = I"
+  },
+  {
+   "id": "K42:K14m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: R(2 pi) = +I fails"
+  },
+  {
+   "id": "K42:K15",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K15: chirality C1 H = -S; the symmetric forms kept by every e^{tS} (S^T M + M S = 0) form a line spanned by G; the two eigenlines of S are the light lines of G"
+  },
+  {
+   "id": "K42:K15m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: chirality +S fails"
+  },
+  {
+   "id": "K42:K16",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K16: cosh(2 log Phi) = 3/2, sinh = sqrt5/2; L C1 L^-1 = (3/2)C1 - (sqrt5/2)H and L H L^-1 = -(sqrt5/2)C1 + (3/2)H; -L gives the same boost; L^2 = Q^2"
+  },
+  {
+   "id": "K42:K16m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: sign of the sinh term fails"
+  },
+  {
+   "id": "K42:K17a",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K17: Gamma_a Gamma_b + Gamma_b Gamma_a = 2 eta_o,ab I"
+  },
+  {
+   "id": "K42:K17",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K17: hat Gamma_a = sum_b ((N+I2)^-1)_{ba} Gamma_b satisfy {hat Gamma_a, hat Gamma_b} = 2 hat eta_ab: the metric is the Clifford square of the root"
+  },
+  {
+   "id": "K42:K17m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: unhatted Gamma against hat eta fails"
+  },
+  {
+   "id": "K42:K18",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K18: Gamma0 Gamma1 = -S x I, Gamma2 Gamma3 = I x C1, w = -S x C1, w^2 = -I, duality relations; e^{(phi/2)Gamma2Gamma3} = I x R(phi); e^{-(log Phi)Gamma0Gamma1} = L x I"
+  },
+  {
+   "id": "K42:K18m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: w = +S x C1 fails"
+  },
+  {
+   "id": "K42:K19",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K19: real matrices commuting with all Gamma_a: 64 equations, solution space of dimension 1, the multiples of I"
+  },
+  {
+   "id": "K42:K19m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: dimension 2 fails"
+  },
+  {
+   "id": "K42:K20a",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K20: [rep X, Gamma_c] = Gamma_d X^d_c for generic X in so(1,3); rep(J_Sigma)^2 = -I/4 so e^{2 pi rep J_Sigma} = -I; Pauli term (1/2) f_ab Gamma^a Gamma^b = 2 rep(chi J_Sigma): g = 2"
+  },
+  {
+   "id": "K42:K20am",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: Pauli term = rep(chi J) (g = 1) fails"
+  },
+  {
+   "id": "K42:K20b",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K20: (Gamma^a D_a)^2 = eta^ab D_(a D_b) + (1/2) Gamma^a Gamma^b [D_a, D_b]"
+  },
+  {
+   "id": "K42:K20c",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K20: d(S.u)/dtau = (q/m)(1-g/2)(1+u.u)(S.Fu): zero at u.u = -1 for every g; at g = 2 the S equation is the Lorentz force equation"
+  },
+  {
+   "id": "K42:K20cm",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: g = 1 does not keep S.u at generic u.u"
+  },
+  {
+   "id": "K42:K20d",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K20: S and u turn by the same e^{tau q chi J/m} (g = 2) and eta(S,u) is kept"
+  },
+  {
+   "id": "K42:K21a",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K21: rho_t(lambda) = e^{(t lambda/2)C1} = R(t lambda); (1/2) tr rho_t(lambda) = cos(t lambda/2)"
+  },
+  {
+   "id": "K42:K21b",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K21: x = e^lambda carries Riemann's integrand 4 d/dx(x^{3/2} psi') x^{-1/4} dx to K(lambda) dlambda term by term (psi truncated at n=3, exact)"
+  },
+  {
+   "id": "K42:K21bm",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: factor 2 on the integrand fails"
+  },
+  {
+   "id": "K42:K21c",
+   "ok": true,
+   "kind": "NUMERIC",
+   "desc": "K21: Xi(t) = 4 int_1^inf d/dx(x^{3/2} psi') x^{-1/4} cos((t/2) log x) dx at t = 0, 5, 14 (mp.dps 30, difference < 1e-18)"
+  },
+  {
+   "id": "K42:K21cm",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: factor 2 on the integral fails"
+  },
+  {
+   "id": "K42:K21d",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K21: seam holonomy e^{2 kappa lambda C1} = rho_{t_Phi}(lambda), t_Phi = 4 pi/log Phi; H rho_t H = rho_{-t} = rho_t^T; H e^{lambda S} H = e^{-lambda S}; half-traces even"
+  },
+  {
+   "id": "K42:K21dm",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: H rho_t H = rho_t fails"
+  },
+  {
+   "id": "K42:K22a",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K22: u_pi = 2 u_Phi; e^{lambda S} = L, Q^2, L^3 at u_pi = 1,2,3 and Q^{2k} at u_Phi = k (k = 1..5); phase read (1/2) tr rho_{t_Phi} = cos 2 pi u_pi"
+  },
+  {
+   "id": "K42:K22b",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K22: on Riemann's cells lambda = v + kT, T = 2 log Phi, the phase read returns, rho_{t_Phi}(v+kT) = rho_{t_Phi}(v), while the axial read advances, e^{(v+kT)S} = e^{vS} Q^{2k}, Q^{2k} != I"
+  },
+  {
+   "id": "K42:K22bm",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: axial read returning to the cell fails"
+  },
+  {
+   "id": "K42:K22c",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K22: chi_ax(e^{lambda S} z) = e^{-2 lambda} chi_ax(z), chi_ax(z) = (Phi - z)/(z + Phi^-1) = (Phi - z)/(z - Psi): log(Phi/|chi_ax|) moves by 2 lambda"
+  },
+  {
+   "id": "K42:K22cm",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: e^{-lambda} in place of e^{-2 lambda} fails"
+  },
+  {
+   "id": "K42:K23",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K23: dA_pm = f; A_+ vanishes at theta=0, A_- at theta=pi; A_+ - A_- = -2 chi r^2 dphi; n = 2 q chi r^2 = 4q/(kappa chi); r^2 = kappa n^2/(8 q^2); flux of f = -4 pi chi r^2 = -2 pi n/q"
+  },
+  {
+   "id": "K42:K23m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: n = 2q/(kappa chi) fails"
+  },
+  {
+   "id": "K42:K23b",
+   "ok": true,
+   "kind": "NUMERIC",
+   "desc": "K23: n=1, kappa = 8 pi G, q^2 = 4 pi alpha: r^2 = G/(4 alpha), r = 5.8531 l_P at alpha^-1 = 137.035999177"
+  },
+  {
+   "id": "K42:K24a",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K24: orthonormal coframe diag(r cosh rho, r, r, r sin theta) gives g; omega_{mu ab} antisymmetric; Sigma_mu = (1/4) omega_{mu ab} Gamma^a Gamma^b satisfies [Sigma_mu, Gamma^c] = -omega_mu^c_d Gamma^d"
+  },
+  {
+   "id": "K42:K24am",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: opposite sign in the commutator fails"
+  },
+  {
+   "id": "K42:K24b",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K24: D = Gamma^a E_a^mu(d_mu + Sigma_mu - i q A_mu) = D_plane + (-S x I)(I x D_sphere), D_sphere = (1/r)[H(d_theta + (1/2)cot theta) + S(d_phi - i q A_phi)/sin theta], A = chi r^2 cos theta dphi"
+  },
+  {
+   "id": "K42:K24bm",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: dropping the (1/2)cot theta spin-connection term fails"
+  },
+  {
+   "id": "K42:K24c",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K24: D_plane anticommutes with -S x I; D^2 = D_plane^2 + I x D_sphere^2; (D_plane + i mu chi_p)^2 = D_plane^2 - mu^2: a sphere mode D_sphere^2 = -mu^2 gives a plane Dirac field of mass M^2 = m^2 + mu^2"
+  },
+  {
+   "id": "K42:K24cm",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: D_plane commuting with -S x I fails"
+  },
+  {
+   "id": "K42:K25a",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K25: -iC1 w_pm = pm w_pm; H w_pm = kappa_pm w_mp, kappa_+ kappa_- = 1; S w_pm = pm i H w_pm; D_sphere(F e^{i m phi} w_pm) = (1/r)(L_mp F) e^{i m phi} H w_pm with L_pm = d_th + (1/2)cot th pm (m - a cos th)/sin th"
+  },
+  {
+   "id": "K42:K25",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K25: for n = 1..8 the n spinors s^p c^{n-1-p} e^{i m phi} w_-, m = (n-1)/2 - p, are annihilated by D_sphere (L_+ F = 0 exactly); the kernel of L_- has exponents summing to -n-1 < 0, so no smooth w_+ solution; index n, one chirality"
+  },
+  {
+   "id": "K42:K25m",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: a wrong exponent pair is not a zero mode"
+  },
+  {
+   "id": "K42:K26a",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K26: on w_+ (D_sphere^2 = (1/r^2) L_+ L_-), the n+2 spinors of level k=1 and the n+4 of level k=2, n = 1..8, are smooth (nonnegative exponents) and L_+ L_- F = -k(k+n) F exactly"
+  },
+  {
+   "id": "K42:K26am",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: eigenvalue -3 in place of -k(k+n) = -2 (n=1, k=1) fails"
+  },
+  {
+   "id": "K42:K26b",
+   "ok": true,
+   "kind": "EXACT",
+   "desc": "K26: k(k+n)/r^2 = 2 k q chi + k^2/r^2 with n = 2 q chi r^2; the curvature term is k^2 kappa chi^2/2; ratio curvature : Landau = k/n"
+  },
+  {
+   "id": "K42:K26bm",
+   "ok": true,
+   "kind": "MUTATION",
+   "desc": "MUT: Landau term k q chi fails"
+  }
+ ]
+}
