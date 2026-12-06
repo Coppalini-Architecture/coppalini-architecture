@@ -548,13 +548,13 @@ Boundary: The laboratory is an interactive reader with its own declared model an
 <!-- topology:gauge-matter-lab -->
 ### Gauge & Matter Laboratory
 
-URL: https://eulershiddenl.ink/models/view/clear-onyx-gauge-laboratory-v0.5.8
+URL: https://eulershiddenl.ink/models/view/clear-onyx-gauge-laboratory-v0.5.9
 
 Summary: Gauge & Matter Laboratory is a declared 2D signal-language reader for its named gauge, matter, atomic, molecular, and Phi4 studies.
 
 Formal basis: [Laboratory & Constructions](https://eulershiddenl.ink/architecture)
 
-Boundary: Its visual and computational studies remain tied to the page’s declared input language and scope. A Netlify Link header supplies its stable canonical address without altering the pinned v0.5.8 artifact bytes or source package.
+Boundary: Its visual and computational studies remain tied to the page’s declared input language and scope. A Netlify Link header supplies its stable canonical address without altering the pinned v0.5.9 artifact bytes or source package.
 
 <!-- topology:nop-workbench -->
 ### NOP Return / Memory Workbench

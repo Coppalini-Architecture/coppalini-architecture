@@ -1,5 +1,5 @@
 (() => {
-  const FULL = '/models/view/clear-onyx-gauge-laboratory-v0.5.8#signal-frame';
+  const FULL = '/models/view/clear-onyx-gauge-laboratory-v0.5.9#signal-frame';
   // The embedded lab keeps only the Signal Frame heading; link it to the full Signal Frame.
   const linkSignalFrame = (frame) => {
     try {
