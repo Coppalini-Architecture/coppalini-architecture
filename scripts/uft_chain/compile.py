@@ -19,7 +19,8 @@ try:
  actual=subprocess.check_output(['git','rev-parse','HEAD'],cwd=mathlib,text=True).strip()
  if actual!=expected: raise ValueError('Mathlib pin mismatch')
  env=os.environ.copy();env['PATH']=str(lean.parent)+os.pathsep+env.get('PATH','')
- r=run([str(lean.parent/'lake'),'env','printenv','LEAN_PATH'],cwd=mathlib,env=env);r.check_returncode()
+ lake_context=ROOT if mathlib==(ROOT/'.lake/packages/mathlib').resolve() else mathlib
+ r=run([str(lean.parent/'lake'),'env','printenv','LEAN_PATH'],cwd=lake_context,env=env);r.check_returncode()
  env['LEAN_PATH']=str(build)+os.pathsep+r.stdout.strip()
  names=['Root','Yukawa','Minimum','Infinite','Xi','Record','Reader','Coframe','XiEmbedding','Manifest']
  mods=['proofs/ProjectiveReturn.lean','proofs/RootCarrier.lean']+[f'proofs/UFTChain/{n}.lean' for n in names]

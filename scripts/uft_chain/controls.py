@@ -5,7 +5,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 p=argparse.ArgumentParser();p.add_argument('--lean-bin',required=True);p.add_argument('--mathlib-root',required=True);a=p.parse_args()
 lean=Path(a.lean_bin).resolve();env=os.environ.copy();env['PATH']=str(lean.parent)+os.pathsep+env.get('PATH','')
-base=subprocess.check_output([str(lean.parent/'lake'),'env','printenv','LEAN_PATH'],cwd=a.mathlib_root,env=env,text=True).strip();env['LEAN_PATH']=str(ROOT/'build/uft-chain')+os.pathsep+base
+mathlib=Path(a.mathlib_root).resolve();lake_context=ROOT if mathlib==(ROOT/'.lake/packages/mathlib').resolve() else mathlib
+base=subprocess.check_output([str(lean.parent/'lake'),'env','printenv','LEAN_PATH'],cwd=lake_context,env=env,text=True).strip();env['LEAN_PATH']=str(ROOT/'build/uft-chain')+os.pathsep+base
 out=ROOT/'build/uft-chain/controls';out.mkdir(parents=True,exist_ok=True)
 cases={
  'wrong_incidence':'example : UFTChain.Yukawa.incidence = UFTChain.ident := by decide +kernel',

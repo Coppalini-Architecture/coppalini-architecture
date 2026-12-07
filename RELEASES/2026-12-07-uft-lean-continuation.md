@@ -13,3 +13,7 @@ The original proof source commit is a7ac852; the checked tranche and retained lo
 The new proofs cover Yukawa incidence and graph identification, the minimum and its eight infinite-order roots, Xi and its embedding, the population/coherence quotient, append-only occurrence, and forward coframe identities. The full coframe converse, full field/action adapter, orientation package and smooth dynamical proofs retain the explicit obligations listed in the proof index.
 
 This is a proof continuation alongside UFT R7. It does not revise the published paper. Recorded local kernel verification and subsequent GitHub CI verification are distinct events.
+
+## First hosted replay and driver correction
+
+GitHub run 47897060444 compiled the inherited modules and the new integer/finite modules, then stopped at Reader with a missing Batteries import. The runner had resolved package paths relative to a standalone Mathlib checkout rather than the parent project's `.lake/packages` layout. The compiler and control runner now choose the correct Lake context for either layout. The 87 Lean theorem sources and their recorded local kernel receipts remain unchanged.
