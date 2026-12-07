@@ -3,6 +3,12 @@
 **6 December 2026**  
 *Time keeps motion in order.*
 
+Published edition: [10.5281/zenodo.24912516](https://doi.org/10.5281/zenodo.24912516).
+The complete seven-file archival set is available from that record, including
+the [offline STIX cache](https://zenodo.org/records/24912516/files/UFT_v5_1_Canonical_Edition_R7_STIX_Offline_Cache.zip?download=1).
+The GitHub copy carries the paper, source, proof packet, and verification
+receipts. The archived release note on Zenodo retains its original published bytes.
+
 ## Release statement
 
 This edition derives structural correspondences on declared carriers. It keeps

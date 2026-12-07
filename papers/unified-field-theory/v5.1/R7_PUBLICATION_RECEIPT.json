@@ -1,0 +1,32 @@
+{
+  "edition": "5.1-R7",
+  "edition_date": "2026-12-06",
+  "title": "Unified Field Theory",
+  "zenodo": {
+    "status": "published",
+    "record_id": "24912516",
+    "doi": "10.5281/zenodo.24912516",
+    "concept_doi": "10.5281/zenodo.24771231",
+    "url": "https://zenodo.org/records/24912516",
+    "files": 7,
+    "default_preview": "Unified_Field_Theory_v5_1_Canonical_Edition_R7.pdf",
+    "verification": "The published UI shows the edition, PDF, version history and all seven files. Displayed upload MD5 checksums match the local frozen files."
+  },
+  "github": {
+    "repository": "Coppalini-Architecture/coppalini-architecture",
+    "directory": "papers/unified-field-theory/v5.1",
+    "initial_commit": "94842fe8ec6667b41cf72fb89d2c28e2622ee481",
+    "source_git_blob": "c4a69b40b043a920915844f4a69fd880a481c633",
+    "pdf_git_blob": "f7ec189de618bd797937c27178cdc1ebe8a9061c",
+    "corrected_packet_git_blob": "70205e4d144442ae0445e1ee5a81c3b94cca31ec",
+    "packet_transfer_correction": "The initial GitHub packet transfer was truncated. The follow-up publication commit replaces it with the exact local packet bytes, whose Git blob hash was independently calculated before upload. The Zenodo packet was uploaded directly and its MD5 matched the frozen local file.",
+    "offline_cache": "Archived on Zenodo and linked from the GitHub README."
+  },
+  "sha256": {
+    "source": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+    "pdf": "732ea55ab86c7bddb92bd4dbc0f04cb67c8ccfb0768d3b7f684524f62c1623ff",
+    "proof_packet": "b63225d89c95073f36d1cbd7d6aae87f720b65bb724944cc02535f356d80026f",
+    "offline_cache": "d3d35f8478b535237c90a876e6d0a16c6124507abc357705942c681bacdf4481"
+  },
+  "scope": "Publication and byte-integrity receipt. Mathematical results retain the scope recorded in the manuscript and its proof packet."
+}
