@@ -1,0 +1,42 @@
+{
+  "record": "RLR01",
+  "arithmetic": "exact polynomial arithmetic in Q[k,c,u,i]/(c^2+(k^2+4)u^2-1, i^2+1); Python standard library",
+  "scope": "fixed two-component Dirac block and declared finite ensembles; no instrument, Born-rule selection, conditional update or occurrence record",
+  "source_sha256": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+  "pass": 5,
+  "fail": 0,
+  "controls_rejected": 2,
+  "controls_attempted": 2,
+  "checks": [
+    {
+      "name": "unitary pair closes under the stated trigonometric relation",
+      "pass": true
+    },
+    {
+      "name": "full projector retains the odd coherence difference",
+      "pass": true
+    },
+    {
+      "name": "left population is the even sine-square term",
+      "pass": true
+    },
+    {
+      "name": "L/R quotient agrees at opposite block parameters and normalizes",
+      "pass": true
+    },
+    {
+      "name": "declared finite-ensemble push-forward is normalized",
+      "pass": true
+    }
+  ],
+  "controls": [
+    {
+      "name": "sign-reversed coherence fails the projector-difference identity",
+      "rejected": true
+    },
+    {
+      "name": "orientation-sensitive population mutation fails quotient equality",
+      "rejected": true
+    }
+  ]
+}

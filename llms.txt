@@ -5,7 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 Zero-trust formal bookkeeping, audits, results. Result-first reader for named mathematical and physical work. The full index links each route’s formal basis, source record or check, and boundary where separately addressable.
 Use this index to find the result page; use the full index and that page’s own linked records for the corresponding evidence.
-Unified Field Theory uses one integer matrix pair and a local coframe to construct the reference forms for gravity and electromagnetism, the real Clifford carrier for Dirac spinors and a local representation of weak isospin. Version 4.0 shows what survives a sequence of complete turns in the field read, the spin sign and an indexed occurrence record. The v1.0 edition carries its own Lean replay. The Theory of Everything v10 retains its dated register verdict and source boundary.
+Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record.
 
 ## Scope
 
@@ -17,13 +17,13 @@ Unified Field Theory uses one integer matrix pair and a local coframe to constru
 ## Start here
 
 <!-- topology:home -->
-- [Unified Field Theory](https://eulershiddenl.ink/) — A single coframe reads the gravitational metric and electromagnetic two-form. Version 4.0 tracks what those fields, a spinor and an occurrence record retain after each complete turn. The Formal Lineage Deck and Back of the card roster follow the result.
+- [Unified Field Theory](https://eulershiddenl.ink/) — The current Unified Field Theory paper, its physical constructions and the records used to check them. Continue to the Formal Lineage Deck and the roster of equations.
 <!-- topology:orient -->
 - [Orient: where this starts](https://eulershiddenl.ink/orient/) — Orientation: a short note on where the record starts, with the main tables of the full essay (how a reading is oriented, return, the four laws of thermodynamics, the three jobs of entropy) and a map of where each claim can be checked.
 <!-- topology:capstone -->
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
 <!-- topology:unified-field-theory -->
-- [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) — One coframe reads both a Lorentzian metric and a simple electromagnetic two-form. Changes of coframe that preserve the two fields preserve their Maxwell stress. Spin parity and the indexed record retain different information about repeated turns.
+- [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Unified Field Theory v5.1, Canonical Edition R7. The integer minimum is 5 in the specified matrix class. A local coframe reads both fields exactly when the electromagnetic two-form satisfies the simplicity and fixed-amplitude conditions.
 <!-- topology:continuum-dynamics -->
 - [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Unified Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
 <!-- topology:roster -->
@@ -31,9 +31,9 @@ Unified Field Theory uses one integer matrix pair and a local coframe to constru
 <!-- topology:lean-checker -->
 - [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:verify -->
-- [Proofs & Verification](https://eulershiddenl.ink/verify) — Source and compiler receipts for Minimum Mechanics, source-indexed audit packages, and a reader for a public external formalization record.
+- [Proofs & Verification](https://eulershiddenl.ink/verify) — Replay the current Unified Field Theory proof packet, inspect its three verification records, or follow the earlier Lean and Minimum Mechanics proof chains.
 <!-- topology:library -->
-- [Research Library](https://eulershiddenl.ink/library) — A source-linked research library for foundational works, field interfaces, Metric Minimum, and the Proof Atlas.
+- [Research Library](https://eulershiddenl.ink/library) — Read Unified Field Theory v5.1 R7, then follow the source-linked shelves for the field constructions, foundational works and proof atlas.
 <!-- topology:metric-minimum -->
 - [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/) — An exactly typed coframe-to-metric-and-flux map, its regular Einstein–Maxwell reduction, and a signed 2×2 coordinate reader inside the field carrier.
 <!-- topology:smooth-completion -->
@@ -109,7 +109,7 @@ Unified Field Theory uses one integer matrix pair and a local coframe to constru
 <!-- topology:physical-reality -->
 - [Physical Reality Inside Constraint](https://eulershiddenl.ink/physical-reality-inside-constraint/) — Paper, source, exact verifier, finite K8 gate witness, receipts, and checksum ledger for Physical Reality Inside Constraint.
 <!-- topology:publication-records -->
-- [Publication Records](https://eulershiddenl.ink/publication-records) — A citation register connecting fourteen current Zenodo releases to their Coppalini Architecture reading forms.
+- [Publication Records](https://eulershiddenl.ink/publication-records) — The edition DOI for Unified Field Theory v5.1 R7 and the November Zenodo inventory, with identifiers for citation and links to the papers.
 
 ## Laboratories and models
 

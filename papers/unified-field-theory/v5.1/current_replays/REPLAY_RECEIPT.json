@@ -1,0 +1,167 @@
+{
+  "edition": "R7",
+  "source_sha256": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+  "manuscript": "outputs/canonical_r7/Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "scope": "eight inherited construction checkers; xi endpoint text read is bound to R7",
+  "exact": {
+    "pass": 176,
+    "total": 176
+  },
+  "mutation_controls": {
+    "rejected": 71,
+    "attempted": 71
+  },
+  "all_archived_stdout_matches": true,
+  "results": [
+    {
+      "script": "cartan_comparison_check.py",
+      "script_sha256": "fc6a516b35783cfc70cdecddef446fa6e7df8d08567a66d5583a2bfcada52411",
+      "arguments": [],
+      "scope": "declared algebraic construction",
+      "exit_code": 0,
+      "exact": [
+        29,
+        29
+      ],
+      "mutation_controls": null,
+      "archived_stdout_matches": true,
+      "stderr": ""
+    },
+    {
+      "script": "charged_curvature_check.py",
+      "script_sha256": "bd45e5c743a85a22f124f2ae8f8799f2b7adaf7c2f33548b5a57827c4713f3a8",
+      "arguments": [
+        "--mutations"
+      ],
+      "scope": "declared algebraic construction",
+      "exit_code": 0,
+      "exact": [
+        21,
+        21
+      ],
+      "mutation_controls": [
+        9,
+        9
+      ],
+      "archived_stdout_matches": true,
+      "stderr": ""
+    },
+    {
+      "script": "continuum_return_check.py",
+      "script_sha256": "c8f30425e133bd23822f512e65b073cae25ab7e53d613f808e702320be0a1c09",
+      "arguments": [
+        "--mutations"
+      ],
+      "scope": "declared algebraic construction",
+      "exit_code": 0,
+      "exact": [
+        40,
+        40
+      ],
+      "mutation_controls": [
+        20,
+        20
+      ],
+      "archived_stdout_matches": true,
+      "stderr": ""
+    },
+    {
+      "script": "cr02_check.py",
+      "script_sha256": "9b47762a24cdc297eaf46a3ff907918cc261ad3886158ff66d7eb69ec346bb64",
+      "arguments": [
+        "--mutations"
+      ],
+      "scope": "declared algebraic construction",
+      "exit_code": 0,
+      "exact": [
+        31,
+        31
+      ],
+      "mutation_controls": [
+        14,
+        14
+      ],
+      "archived_stdout_matches": true,
+      "stderr": ""
+    },
+    {
+      "script": "dirac_optical_match_check.py",
+      "script_sha256": "343efc38591126d40d98d6050d2a4156a11be34ed37653cf5628b9c564007636",
+      "arguments": [
+        "--mutations"
+      ],
+      "scope": "declared algebraic construction",
+      "exit_code": 0,
+      "exact": [
+        18,
+        18
+      ],
+      "mutation_controls": [
+        9,
+        9
+      ],
+      "archived_stdout_matches": true,
+      "stderr": ""
+    },
+    {
+      "script": "root_incidence_check.py",
+      "script_sha256": "45d191992cdb5002e70a37069b280638d957112937d4f89024711caacd85ecd7",
+      "arguments": [
+        "--mutations"
+      ],
+      "scope": "declared algebraic construction",
+      "exit_code": 0,
+      "exact": [
+        18,
+        18
+      ],
+      "mutation_controls": [
+        9,
+        9
+      ],
+      "archived_stdout_matches": true,
+      "stderr": ""
+    },
+    {
+      "script": "weak_channels_check.py",
+      "script_sha256": "96b1eac2405b3faf0bdbcb87f054faa4bab5e79c93c3f410f27ce03c7d6021bc",
+      "arguments": [
+        "--mutations"
+      ],
+      "scope": "declared algebraic construction",
+      "exit_code": 0,
+      "exact": [
+        15,
+        15
+      ],
+      "mutation_controls": [
+        7,
+        7
+      ],
+      "archived_stdout_matches": true,
+      "stderr": ""
+    },
+    {
+      "script": "xi_endpoint_check.py",
+      "script_sha256": "bc36db76b7f31a10ef248145f01373bb82c68798015ef9e9e864f6443d434cea",
+      "arguments": [
+        "outputs/canonical_r7/Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex",
+        "--mutations"
+      ],
+      "scope": "printed R7 xi formula and endpoints",
+      "exit_code": 0,
+      "exact": [
+        4,
+        4
+      ],
+      "mutation_controls": [
+        3,
+        3
+      ],
+      "archived_stdout_matches": true,
+      "stderr": ""
+    }
+  ]
+}

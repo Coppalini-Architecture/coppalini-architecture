@@ -1,0 +1,2 @@
+# Preserve the published bytes, including line endings and TeX whitespace.
+v5.1/** -text -whitespace

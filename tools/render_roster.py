@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "roster" / "index.html"
 DATE = "2026-11-30"
+UFT_PDF = "/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.pdf"
 
 # The laboratory link follows the active release in the topology register, so a new
 # release only needs the register updated; --check then flags a stale roster page.
@@ -38,7 +39,7 @@ S1 = ("gravity-fields", "1. Gravity, electromagnetism, geometry, and motion", [
  ("einstein",
   "Einstein — general relativity",
   "Energy and momentum enter the equation for spacetime curvature.",
-  "One coframe gives the metric and the field that supplies the Maxwell stress. In [[UFT §2|/unified-field-theory/]], both sides of Einstein’s equation agree for the Bertotti–Robinson family and a non-homogeneous null wave.",
+  "For the Bertotti–Robinson family, one coframe gives the metric and the field that supplies its Maxwell stress. [[UFT R7 §2|@UFT_PDF@#page=9]] also verifies the Einstein–Maxwell equations for a non-homogeneous null wave.",
   "$\\mathrm{Ein}_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=\\kappa T_{\\mu\\nu}$",
   "$g=\\Pi^T\\widehat\\eta\\Pi$, $\\widehat\\eta=G\\oplus I_2$, $G=[Q,\\Omega]$"),
  ("maxwell",
@@ -86,24 +87,24 @@ S2 = ("quantum-gauge", "2. Quantum states, matter, and gauge fields", [
  ("dirac-spinor",
   "Dirac — relativistic spinors",
   "A full spatial turn changes a spinor’s sign. A second turn returns the spinor to its starting value.",
-  "Four real matrices built from the root satisfy the spacetime Clifford relations. In the coframe’s magnetic field the minimally coupled Dirac operator gives the tree-level gyromagnetic factor 2. [[UFT §§3.3–3.4|/unified-field-theory/]] gives the matrices and spin lift. The [[2+1 laboratory|@LAB@?carrier=dirac]] illustrates spectral evolution on its own carrier.",
+  "Four real matrices built from the root satisfy the spacetime Clifford relations. In the coframe’s magnetic field the minimally coupled Dirac operator gives the tree-level gyromagnetic factor 2. [[UFT R7 §§3.2–3.5|@UFT_PDF@#page=12]] gives the matrices, spin lift and charged operator. The [[2+1 laboratory|@LAB@?carrier=dirac]] illustrates spectral evolution on its own carrier.",
   "$(i\\gamma^\\mu D_\\mu-m)\\psi=0$ in natural units",
   "$\\{\\Gamma_a,\\Gamma_b\\}=2\\eta_{ab}I$, $\\eta=\\mathrm{diag}(-1,1,1,1)$; $R(2\\pi)=-I$, $R(4\\pi)=I$"),
  ("yang-mills", "Yang–Mills — non-Abelian gauge theory",
   "A gauge connection compares internal states across space, and its curvature records the dependence on the path.",
-  "[[UFT §8|/unified-field-theory/]] assembles the standard gauge kinetic terms on the coframe metric. The gauge groups, representations and couplings enter as declared inputs. The [[SU(3) laboratory|@LAB@?carrier=su3]] checks link covariance and loop traces. The continuum mass gap remains open here.",
+  "[[UFT R7 §§6.3, 7.1|@UFT_PDF@#page=24]] assembles the standard gauge kinetic terms on the coframe metric. The gauge groups, representations and couplings enter as declared inputs. The [[SU(3) laboratory|@LAB@?carrier=su3]] checks link covariance and loop traces. The continuum mass gap remains open here.",
   r"$F_A=dA+A\wedge A,\ D_A\star F_A=0$, in an anti-Hermitian convention",
   r"$U_{xy}\mapsto G_xU_{xy}G_y^\dagger$; $\operatorname{tr}\prod_{\ell}U_{xy}$ is unchanged around a closed loop"),
  ("higgs", "Brout–Englert–Higgs — electroweak mass",
   "The Higgs vacuum gives the weak bosons mass while retaining a massless photon direction.",
-  "A local algebra map identifies the root doublet with the weak doublet and sends the positive golden-ratio eigenline to the neutral Higgs vacuum direction. Yukawa invariance and anomaly cancellation fix the hypercharge ratios under the stated matter assignments. The vacuum scale and couplings are inputs. [[UFT §§4–7|/unified-field-theory/]] and the [[neutral mass matrix|@LAB@?carrier=higgs]] give the two calculations.",
+  "A local algebra map identifies the root doublet with the weak doublet and sends the positive golden-ratio eigenline to the neutral Higgs vacuum direction. Yukawa invariance and anomaly cancellation fix the hypercharge ratios under the stated matter assignments. The vacuum scale and couplings are inputs. [[UFT R7 §§4–5|@UFT_PDF@#page=15]] and the [[neutral mass matrix|@LAB@?carrier=higgs]] give the two calculations.",
   r"$m_W=g_2v/2,\ m_Z=v\sqrt{g_2^2+g_Y^2}/2$",
   r"$M_{\rm neutral}=\tfrac{v^2}{4}uu^T$, $u=(g_2,-g_Y)^T$; $\det M_{\rm neutral}=0$"),
  ("coupled-emd", "Einstein–Maxwell–Dirac — coupled matter",
   "The charged spinor contributes current and stress to the very fields that govern its motion.",
-  "Open in [[UFT §8.3, O-14|/unified-field-theory/]]. Section 9.3.1 specifies how successive steps would be recorded. A self-consistent solution with the spinor sourcing the fields remains to be constructed.",
+  "[[UFT R7 §9.3.1|@UFT_PDF@#page=32]] constructs a massless null wave that solves all three coupled equations. Sampling the wave in the displayed gauge gives a record of its steps. A law for deriving the next coupled source from a previous record remains open (O-14).",
   r"$T=T_{\rm EM}+T_{\rm Dirac}$, with the Dirac current sourcing Maxwell’s equation",
-  "The exact Einstein–Maxwell solutions and the Dirac operator on the supplied background are established separately."),
+  "The spinor current supplies Maxwell’s source, $j^v=-1$. The electromagnetic and spinor stresses together supply Einstein’s source."),
  ("schrodinger", "Schrödinger — quantum evolution",
   "The Hamiltonian determines how a quantum state’s amplitudes and phases evolve.",
   "Native unitary evolution supplies a concrete distinction between the return of a ray and the return of its state vector. The harmonic-oscillator witness records that distinction exactly.",
@@ -179,7 +180,7 @@ S4 = ("structures", "4. The mathematical structures that make the references leg
   r"$Q(F_{n+1},F_n)^T=(F_{n+2},F_{n+1})^T$, $Q^2=Q+I$"),
  ("poincare", "Poincaré — winding and lifted return",
   "A closed loop returns its position while retaining an integer winding class.",
-  "[[UFT §9.3.1|/unified-field-theory/]] counts turns zero through eleven. The fields give one read, each central endpoint gives two parities, and an indexed record distinguishes all twelve histories. In the earlier circle construction, the [[lifted coordinate|/papers/central_lift_representation_difference_and_retained_occurrence_draft_0_1.pdf]] retains the completed cells. The loop class and the occurrence receipt keep their respective roles.",
+  "[[UFT R7 §9.3.1|@UFT_PDF@#page=31]] counts turns zero through eleven. The fields give one read, each central endpoint gives two parities, and an indexed record distinguishes all twelve histories. In the earlier circle construction, the [[lifted coordinate|/papers/central_lift_representation_difference_and_retained_occurrence_draft_0_1.pdf]] retains the completed cells. The loop class and the occurrence receipt keep their respective roles.",
   r"$\pi_1(S^1)\cong\mathbb Z$",
   r"$\Lambda=kT+v$, $0\le v<T$, with $[\Lambda+T]=[\Lambda]$ and an advanced lift"),
  ("riemann-zeta", "Riemann II — zeta, the critical line, and the i-machine",
@@ -225,7 +226,7 @@ def collect(strings):
 
 
 def render_text(s, cache):
-    s = s.replace("@LAB@", LAB)
+    s = s.replace("@LAB@", LAB).replace("@UFT_PDF@", UFT_PDF)
     parts = s.split("$")
     out = []
     for i, part in enumerate(parts):
@@ -271,7 +272,7 @@ def build():
 
     kept = "".join(f"<li>{R(k)}</li>" for k in KEPT_APART)
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "Back of the card", "url": "https://eulershiddenl.ink/roster/",
-                     "datePublished": DATE, "dateModified": "2026-12-04", "author": {"@type": "Person", "name": "Anthony Vito Coppa"},
+                     "datePublished": DATE, "dateModified": "2026-12-06", "author": {"@type": "Person", "name": "Anthony Vito Coppa"},
                      "isPartOf": {"@type": "WebSite", "name": "Coppalini Architecture", "url": "https://eulershiddenl.ink/"}},
                     ensure_ascii=False, separators=(",", ":"))
     page = f'''<!doctype html>

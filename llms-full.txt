@@ -5,7 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 This is a result-first, source-indexed public reader. It distinguishes exact finite identities, field constructions, conditional formal theorems, local checks, and stated open adapters rather than collapsing them into one claim.
 Each entry below is a discovery annotation. The linked pages and their cited records remain the authority for mathematical statements, pins, DOIs, statuses, and scope.
-Unified Field Theory uses one integer matrix pair and a local coframe to construct the reference forms for gravity and electromagnetism, the real Clifford carrier for Dirac spinors and a local representation of weak isospin. Version 4.0 shows what survives a sequence of complete turns in the field read, the spin sign and an indexed occurrence record. The v1.0 edition carries its own Lean replay. The Theory of Everything v10 retains its dated register verdict and source boundary.
+Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record.
 
 ## Scope
 
@@ -21,15 +21,15 @@ Unified Field Theory uses one integer matrix pair and a local coframe to constru
 
 URL: https://eulershiddenl.ink/
 
-Summary: The homepage introduces the common field construction and its spin and weak structures. The field read and its Maxwell stress are invariant under changes of coframe in the common stabilizer. A spinor retains the parity of complete turns, and an append-only record retains their indexed occurrences.
+Summary: The v5.1 R7 paper reads Q from the Yukawa sign table and pairs it with the axial turn Ω, identifies the local coframe image, and distinguishes a fixed-block population reading from the phase information retained by the full state.
 
 Formal basis: [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [UFT v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
-Source record: [Version 4.0 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.pdf) · [Archived v0.3.4 Zenodo record](https://doi.org/10.5281/zenodo.24842498) · [UFT v1.0 package (2 December 2026)](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/)
+Source record: [v5.1 R7 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.pdf) · [Edition DOI](https://doi.org/10.5281/zenodo.24912516)
 
-Check / record: [Version 4.0 publication manifest](https://eulershiddenl.ink/papers/unified-field-theory/v4.0/UFT_Publication_Manifest_v4_0.sha256)
+Check / record: [R7 checks and replay](https://eulershiddenl.ink/unified-field-theory/#release-files)
 
-Boundary: The version 4.0 checker covers the stated algebraic constructions, field witnesses and occurrence-record identities. The paper specifies the inputs for their physical interpretation.
+Boundary: The construction takes the Standard Model representations, measured parameters and specified field equations as inputs.
 
 <!-- topology:orient -->
 ### Orient: where this starts
@@ -62,15 +62,15 @@ Boundary: Complete does not say a placed demand is met; Derived is refused. The 
 
 URL: https://eulershiddenl.ink/unified-field-theory/
 
-Summary: The paper identifies exactly which changes of coframe preserve both fields. It constructs Einstein–Maxwell witnesses, realizes the spin double cover, and maps the root’s compact algebra to the weak doublet algebra, aligning a root eigenline with the neutral Higgs direction. The electroweak Higgs, Yukawa, and Yang–Mills terms enter the action on that metric with their stated inputs. The root-pair CHSH operator attains the Tsirelson bound. Version 4.0 follows repeated complete turns through three resolutions: the common field read, the central spin sign and the append-only occurrence record (§9.3.1).
+Summary: The paper constructs Einstein–Maxwell examples and composes the stated Dirac, weak, Higgs, Yukawa and Yang–Mills carriers. In §8.2.1 reversing the block parameter preserves each of the two populations. The full projector retains the coherence difference.
 
-Formal basis: [Version 4.0 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.pdf) · [UFT v1.0 package (2 December 2026)](https://eulershiddenl.ink/papers/unified-field-theory/v1/) · [UFT v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
+Formal basis: [v5.1 R7 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.pdf) · [v5.1 R7 TeX source](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex)
 
-Source record: [Archived v0.3.4 Zenodo record](https://doi.org/10.5281/zenodo.24842498) · [Markdown source](https://eulershiddenl.ink/papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.md) · [TeX source](https://eulershiddenl.ink/papers/unified-field-theory/v4.0/Unified_Field_Theory_v4_0_2026-12-04.tex) · [UFT v1.0 paper](https://eulershiddenl.ink/papers/unified-field-theory/v1/unified_field_theory.pdf) · [UFT v1.0 verification record](https://eulershiddenl.ink/papers/unified-field-theory/v1/uft_verification_record.pdf) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/)
+Source record: [Edition DOI](https://doi.org/10.5281/zenodo.24912516) · [Release notes](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R7_RELEASE.md) · [Version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
 
-Check / record: [Version 4.0 receipt bundle](https://eulershiddenl.ink/papers/unified-field-theory/v4.0/UFT_Receipt_Bundle_v4_0.zip) · [Version 4.0 publication manifest](https://eulershiddenl.ink/papers/unified-field-theory/v4.0/UFT_Publication_Manifest_v4_0.sha256) · [UFT v1.0 SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v1/SHA256SUMS) · [UFT v1.0 replay guide](https://eulershiddenl.ink/papers/unified-field-theory/v1/REPLAY.md)
+Check / record: [R7 proof packet](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R7_Proof_Packet.zip) · [Eight inherited checkers (176 passed, 71 controls rejected)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/current_replays/REPLAY_RECEIPT.json) · [Fixed-block reader quotient (5 passed, 2 controls rejected)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/RLR01_READER_QUOTIENT.json) · [Final edition verification (36 passed, 3 controls rejected)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R7_FINAL_VERIFICATION.json) · [Publication SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R7_Publication_SHA256SUMS)
 
-Boundary: The coframe construction covers the simple rank-two electromagnetic sector. Generic rank-four Maxwell fields require a wider carrier. The self-sourced Einstein–Maxwell–Dirac solution remains open.
+Boundary: The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations.
 
 <!-- topology:continuum-dynamics -->
 ### Continuum Dynamics
@@ -121,6 +121,8 @@ URL: https://eulershiddenl.ink/verify
 Summary: Verification routes readers to Lean source, compiler receipts, finite check materials, and an explicitly scoped external-record reader.
 
 Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [External Formalization Reader](https://eulershiddenl.ink/external-formalization/)
+
+Check / record: [R7 replay instructions](https://eulershiddenl.ink/unified-field-theory/#release-files) · [R7 final verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R7_FINAL_VERIFICATION.json)
 
 Boundary: Reported checks and runnable finite verifiers establish only their named carrier and scope; the current closure record separates certified regular segments from the retained whole-root and observable tail.
 
@@ -518,6 +520,8 @@ URL: https://eulershiddenl.ink/publication-records
 Summary: Publication Records registers fourteen current Zenodo releases with their corresponding reader-facing site forms.
 
 Formal basis: [Research Library](https://eulershiddenl.ink/library) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
+
+Source record: [UFT v5.1 R7 DOI](https://doi.org/10.5281/zenodo.24912516)
 
 Boundary: A publication listing records the release and reading form; each release retains its own version, DOI, and claims.
 

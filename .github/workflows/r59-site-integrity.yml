@@ -169,5 +169,18 @@ jobs:
           python3 -I tools/build_public_stage.py --output public
           test ! -e public/verification/external-anchor-receipt
           test ! -e public/proofs/ExternalAnchorReceipt.lean
+      - name: Replay the published UFT v5.1 R7 checks
+        run: |
+          set -euo pipefail
+          cd public/papers/unified-field-theory/v5.1
+          sha256sum -c UFT_v5_1_Canonical_Edition_R7_Publication_SHA256SUMS
+          sha256sum -c UFT_v5_1_Canonical_Edition_R7_Packet_SHA256SUMS
+          replay_dir=$(mktemp -d)
+          python3 -I -m zipfile -e UFT_v5_1_Canonical_Edition_R7_Proof_Packet.zip "$replay_dir"
+          cd "$replay_dir"
+          python3 -I -X utf8 work/verify_packet_r7.py
+          python3 -I -X utf8 work/check_rlr01.py
+          python3 -I -X utf8 work/replay_r7_native.py
+          python3 -I -X utf8 work/verify_final_r7.py
       - name: Show source commit
         run: git rev-parse HEAD

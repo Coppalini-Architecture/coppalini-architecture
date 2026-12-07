@@ -1,0 +1,170 @@
+{
+  "edition": "R7",
+  "source_sha256": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+  "r6_source_sha256": "dfe1ddf18e9304d084afb549218cb089700c5de114f08c056516fc48f33bf608",
+  "pass": 36,
+  "fail": 0,
+  "controls_rejected": 3,
+  "controls_attempted": 3,
+  "scope": "R7 abstract, fixed-block reader quotient, index bookkeeping, receipt linkage and retained R6 provenance",
+  "checks": [
+    {
+      "name": "R6 source is preserved byte-for-byte",
+      "pass": true
+    },
+    {
+      "name": "R7 has one document terminator",
+      "pass": true
+    },
+    {
+      "name": "R7 source contains no control characters",
+      "pass": true
+    },
+    {
+      "name": "R7 revision label is present",
+      "pass": true
+    },
+    {
+      "name": "R7 source selects STIX Two",
+      "pass": true
+    },
+    {
+      "name": "abstract begins with the representation notice",
+      "pass": true
+    },
+    {
+      "name": "abstract keeps structure in plain prose",
+      "pass": true
+    },
+    {
+      "name": "abstract orders Yukawa before the integer coordinate",
+      "pass": true
+    },
+    {
+      "name": "abstract names the exact coframe criterion",
+      "pass": true
+    },
+    {
+      "name": "abstract keeps reader quotient and occurrence records distinct",
+      "pass": true
+    },
+    {
+      "name": "statement begins from the declared Standard Model carrier",
+      "pass": true
+    },
+    {
+      "name": "statement retains the non-causal incidence wording",
+      "pass": true
+    },
+    {
+      "name": "statement keeps the handedness assignment as input I4",
+      "pass": true
+    },
+    {
+      "name": "reader quotient section is present",
+      "pass": true
+    },
+    {
+      "name": "reader quotient defines both projectors",
+      "pass": true
+    },
+    {
+      "name": "reader quotient carries the exact even population read",
+      "pass": true
+    },
+    {
+      "name": "reader quotient retains the odd lifted coherence",
+      "pass": true
+    },
+    {
+      "name": "reader quotient types the ensemble as a probability ensemble",
+      "pass": true
+    },
+    {
+      "name": "reader quotient leaves INST-01 with the physical channel",
+      "pass": true
+    },
+    {
+      "name": "C.1 has 25 addressed field entries",
+      "pass": true
+    },
+    {
+      "name": "C.2 has nine lineage entries",
+      "pass": true
+    },
+    {
+      "name": "register count is internally stated as 35",
+      "pass": true
+    },
+    {
+      "name": "R-00 is exact and R-01 remains open",
+      "pass": true
+    },
+    {
+      "name": "RLR receipt identifier is uniform",
+      "pass": true
+    },
+    {
+      "name": "demonstrated-results index runs E1 through E29",
+      "pass": true
+    },
+    {
+      "name": "E29 has the fixed-block reader scope",
+      "pass": true
+    },
+    {
+      "name": "D.5 retains eight inherited checkers and names RLR01 separately",
+      "pass": true
+    },
+    {
+      "name": "all R6 equation tags remain",
+      "pass": true
+    },
+    {
+      "name": "R7 adds the two reader-quotient display tags",
+      "pass": true
+    },
+    {
+      "name": "external bibliography remains consecutive",
+      "pass": true
+    },
+    {
+      "name": "external bibliography has no in-house entries",
+      "pass": true
+    },
+    {
+      "name": "RLR01 receipt matches this source",
+      "pass": true
+    },
+    {
+      "name": "RLR01 exact checks pass",
+      "pass": true
+    },
+    {
+      "name": "RLR01 mutation controls reject",
+      "pass": true
+    },
+    {
+      "name": "native typesetting receipt matches this source",
+      "pass": true
+    },
+    {
+      "name": "native typesetting receipt records matched STIX Two families",
+      "pass": true
+    }
+  ],
+  "controls": [
+    {
+      "name": "reversed coherence is printed as the reader identity",
+      "rejected": true
+    },
+    {
+      "name": "the reader quotient silently closes the physical instrument",
+      "rejected": true
+    },
+    {
+      "name": "the occurrence record is collapsed into the quotient",
+      "rejected": true
+    }
+  ]
+}

@@ -39,13 +39,35 @@ REQUIRED_PAPERS = (
  "papers/eternity-time-mirror-zeta.pdf",
 )
 PROOF_PIN = "b9e939d514a63fb021592f79a316f70cbc70ed8a"
-UFT_DIR = "papers/unified-field-theory/v4.0"
+UFT_DIR = "papers/unified-field-theory/v5.1"
 UFT_TITLE = "<title>Unified Field Theory</title>"
-UFT_PAPER = "Unified_Field_Theory_v4_0_2026-12-04"
+UFT_PAPER = "Unified_Field_Theory_v5_1_Canonical_Edition_R7"
+UFT_PACKET = "UFT_v5_1_Canonical_Edition_R7"
+UFT_DOI_URL = "https://doi.org/10.5281/zenodo.24912516"
+# Seven published Zenodo files, then the separately served Git and proof-packet receipts.
 UFT_FILES = {
- f"{UFT_PAPER}.md": "ee0f8615701f84aa16f0b4235c0ee0684a7a3b17d84f85b658324649a530901f",
- f"{UFT_PAPER}.tex": "b99b1cb5ed1d8330e25b82ed32dd466bfb6c62ddb2ef65ebe0d7302a0e768744",
- f"{UFT_PAPER}.pdf": "e6e58dc4a75966c534724e1a6f05a34030d9039efdfad42c866e407db33d6130",
+ f"{UFT_PAPER}.pdf": "732ea55ab86c7bddb92bd4dbc0f04cb67c8ccfb0768d3b7f684524f62c1623ff",
+ f"{UFT_PAPER}.tex": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+ f"{UFT_PACKET}_Proof_Packet.zip": "b63225d89c95073f36d1cbd7d6aae87f720b65bb724944cc02535f356d80026f",
+ f"{UFT_PACKET}_STIX_Offline_Cache.zip": "d3d35f8478b535237c90a876e6d0a16c6124507abc357705942c681bacdf4481",
+ f"{UFT_PACKET}_RELEASE.md": "5e9ac94e7ea2b11b2734d786547ba3a869df0cdb1c641e326c0d9f4c84e1df06",
+ f"{UFT_PACKET}_Packet_SHA256SUMS": "70c03233c81ba9a3d119877be3222b0f81e603986c3d4c51bd4f7d371aa93020",
+ f"{UFT_PACKET}_Publication_SHA256SUMS": "09abdfcdd3f4e711d0a03ffbce43acd233556453bfae6fc49d007a2a8647ec16",
+}
+UFT_RECEIPTS = {
+ "R7_FINAL_VERIFICATION.json": "45eca5e593913d6bad3badcc870ee17af75587da8f9754d9c1345f3bfad30da0",
+ "R7_PUBLICATION_RECEIPT.json": "5ceeaa3e9aad52cafe78327386389d578eb8a98dddba66db8375b078a9d3f31a",
+ "R7_READING_GUIDE_RECEIPT.json": "c730823a794cace0b96b64a1515cb96115e5b664d5cbadcdaf1b79b8d52546b0",
+ "TYPESETTING_RECEIPT.json": "5307a99e2acd8813a855cbb13eb5b7a68cbab994a59693745067c2d1688ebdfc",
+ "RLR01_READER_QUOTIENT.json": "db41bcb74987b47ec988cd2e680381e7fefb2e9065faa903c7d322c3f0bc7ba4",
+ "current_replays/REPLAY_RECEIPT.json": "955d078c27f4a4ae2e90f5fa5c913d455bbb79995e3d512c8bc24c3ddd7b5a2f",
+}
+UFT_40_DIR = "papers/unified-field-theory/v4.0"
+UFT_40_PAPER = "Unified_Field_Theory_v4_0_2026-12-04"
+UFT_40_FILES = {
+ f"{UFT_40_PAPER}.md": "ee0f8615701f84aa16f0b4235c0ee0684a7a3b17d84f85b658324649a530901f",
+ f"{UFT_40_PAPER}.tex": "b99b1cb5ed1d8330e25b82ed32dd466bfb6c62ddb2ef65ebe0d7302a0e768744",
+ f"{UFT_40_PAPER}.pdf": "e6e58dc4a75966c534724e1a6f05a34030d9039efdfad42c866e407db33d6130",
  "UFT_Receipt_Bundle_v4_0.zip": "0b773787ecd04aa2b4b4bca7a6083b28d9b548fa381b2c66e2f6c542cc45b352",
  "UFT_Publication_Manifest_v4_0.sha256": "5d8367e07537bb8d829e23b7b2224f690533d03b7692d3372d66d555fcbb43d5",
 }
@@ -94,8 +116,9 @@ HOMEPAGE_RESULT_SCOPE_MARKERS = (
  'href="/unified-field-theory/"',
  'href="/continuum-dynamics/"',
  f'href="/{UFT_DIR}/{UFT_PAPER}.pdf"',
- f'href="/{UFT_DIR}/UFT_Receipt_Bundle_v4_0.zip"',
- f'href="/{UFT_DIR}/UFT_Publication_Manifest_v4_0.sha256"',
+ f'href="/{UFT_DIR}/{UFT_PACKET}_Proof_Packet.zip"',
+ f'href="/{UFT_DIR}/{UFT_PACKET}_Publication_SHA256SUMS"',
+ f'href="{UFT_DOI_URL}"',
  'href="/papers/unified-field-theory/v1/unified_field_theory.pdf"',
  'href="/proofs/uft-v1/START_HERE.html"',
  'id="formal-lineage"',
@@ -254,7 +277,8 @@ def sha256(path):
 
 def verify_publication_files(errors, directory, files):
     base = ROOT / directory
-    if not base.is_dir() or {item.name for item in base.iterdir()} != set(files):
+    actual_files = {item.relative_to(base).as_posix() for item in base.rglob("*") if item.is_file()}
+    if actual_files != set(files):
         errors.append(directory + " must contain exactly the sealed publication files")
     for name, digest in files.items():
         path = base / name
@@ -615,8 +639,10 @@ def verify():
         if page == "unified-field-theory/index.html":
             if UFT_TITLE not in markup:
                 errors.append("Field Theory landing must use the paper title")
-            required_links = {f"/{UFT_DIR}/{name}" for name in UFT_FILES}
+            required_links = {f"/{UFT_DIR}/{name}" for name in UFT_FILES | UFT_RECEIPTS}
             required_links.update((
+                UFT_DOI_URL,
+                f"/{UFT_40_DIR}/{UFT_40_PAPER}.pdf",
                 UFT_034_DOI_URL,
                 "/continuum-dynamics/",
                 "/papers/unified-field-theory/v1/",
@@ -801,7 +827,8 @@ def verify():
     ):
         if stale in landing:
             errors.append("landing page retains superseded process-first marker: "+stale)
-    verify_publication_files(errors, UFT_DIR, UFT_FILES)
+    verify_publication_files(errors, UFT_DIR, UFT_FILES | UFT_RECEIPTS)
+    verify_publication_files(errors, UFT_40_DIR, UFT_40_FILES)
     verify_publication_files(errors, UFT_034_DIR, UFT_034_FILES)
     verify_publication_files(errors, CD_DIR, CD_FILES)
     symmetric_minimum_release(errors)

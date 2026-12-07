@@ -32,9 +32,19 @@
       ]
     },
     {
-      "id": "unified-field-theory-v1",
+      "id": "unified-field-theory-r7",
       "area": "locked",
       "route": "/unified-field-theory/",
+      "source_records": [
+        "/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.pdf",
+        "/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R7_Publication_SHA256SUMS",
+        "/papers/unified-field-theory/v5.1/R7_FINAL_VERIFICATION.json"
+      ]
+    },
+    {
+      "id": "unified-field-theory-v1",
+      "area": "locked",
+      "route": "/papers/unified-field-theory/v1/",
       "source_records": [
         "/papers/unified-field-theory/v1/unified_field_theory.pdf",
         "/papers/unified-field-theory/v1/uft_verification_record.pdf",
