@@ -17,7 +17,9 @@ Unified Field Theory v5.1, Canonical Edition R8, derives the integer coordinate 
 ## Start here
 
 <!-- topology:home -->
-- [Unified Field Theory](https://eulershiddenl.ink/) — The current Unified Field Theory paper, its physical constructions and the records used to check them. Continue to the Formal Lineage Deck and the roster of equations.
+- [Unified Field Theory](https://eulershiddenl.ink/) — Begin with Realistic Unification, a standalone reader orientation; continue to the current Unified Field Theory paper, Formal Lineage Deck, and roster of equations.
+<!-- topology:realistic-unification -->
+- [Realistic Unification · Law, Field, and Record](https://eulershiddenl.ink/orientation/) — A standalone orientation to Unified Field Theory: realistic unification, field formalism, and the relation of law, field, and record.
 <!-- topology:orient -->
 - [Orient: where this starts](https://eulershiddenl.ink/orient/) — Orientation: a short note on where the record starts, with the main tables of the full essay (how a reading is oriented, return, the four laws of thermodynamics, the three jobs of entropy) and a map of where each claim can be checked.
 <!-- topology:capstone -->

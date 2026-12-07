@@ -31,6 +31,21 @@ Check / record: [R8 checks and replay](https://eulershiddenl.ink/unified-field-t
 
 Boundary: The construction takes the Standard Model representations, measured parameters and specified field equations as inputs.
 
+<!-- topology:realistic-unification -->
+### Realistic Unification · Law, Field, and Record
+
+URL: https://eulershiddenl.ink/orientation/
+
+Summary: The preface introduces the Yukawa sign reference, the coframe construction, measured inputs, occurrence records, and the scope of the published R8 edition.
+
+Formal basis: [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/)
+
+Source record: [Preface PDF](https://eulershiddenl.ink/papers/unified-field-theory/orientation/UFT_Preface_Realistic_Unification.pdf) · [Editable text](https://eulershiddenl.ink/papers/unified-field-theory/orientation/UFT_Preface_Realistic_Unification.md) · [Edition DOI](https://doi.org/10.5281/zenodo.24954049)
+
+Check / record: [Preface checksums](https://eulershiddenl.ink/papers/unified-field-theory/orientation/UFT_Preface_SHA256SUMS)
+
+Boundary: Reader orientation to the published construction. Each mathematical claim retains the hypotheses and verification scope of its cited source.
+
 <!-- topology:orient -->
 ### Orient: where this starts
 
