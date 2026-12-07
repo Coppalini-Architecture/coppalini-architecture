@@ -1,0 +1,33 @@
+{
+  "edition": "R7",
+  "source_sha256": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+  "pdf_sha256": "732ea55ab86c7bddb92bd4dbc0f04cb67c8ccfb0768d3b7f684524f62c1623ff",
+  "renderer": "Tectonic native LaTeX/XeTeX PDF",
+  "renderer_version": "Tectonic 0.17.0+20260731",
+  "command": [
+    "--only-cached",
+    "--reruns",
+    "2",
+    "--keep-logs",
+    "--outdir",
+    "outputs/canonical_r7",
+    "outputs/canonical_r7/Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex"
+  ],
+  "cache_mode": "workspace cache; --only-cached",
+  "source_date_epoch": "1796515200",
+  "font": "STIX Two via stix2.sty: matched text and mathematics",
+  "warnings": {
+    "overfull_hbox_unique": 1,
+    "underfull_hbox_unique": 5,
+    "hyperref_pdf_string_unique": 0
+  },
+  "warning_details": [
+    "warning: Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex:1720: Underfull \\hbox (badness 1400) in paragraph at lines 1720--1720",
+    "warning: Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex:1802: Underfull \\hbox (badness 1728) in paragraph at lines 1802--1802",
+    "warning: Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex:1805: Underfull \\hbox (badness 1783) in paragraph at lines 1805--1805",
+    "warning: Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex:1805: Underfull \\hbox (badness 4531) in paragraph at lines 1805--1805",
+    "warning: Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex:398: Overfull \\hbox (0.4566pt too wide) detected at line 398",
+    "warning: Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex:893: Underfull \\hbox (badness 1205) in paragraph at lines 892--893"
+  ]
+}
+
