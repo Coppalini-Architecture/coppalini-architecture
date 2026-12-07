@@ -1,0 +1,191 @@
+{
+  "record": "UFT v5.1 Canonical Edition R8 publication receipt",
+  "publication_date": "2026-12-07",
+  "release_source": {
+    "repository": "Coppalini-Architecture/coppalini-architecture",
+    "branch": "main",
+    "commit": "4c6dbe106d48bf5a6ddca672e7dd6acaca9edc06",
+    "tree": "7790fc56f52db87ed45a6a3be37a3ea7e32d1cfc"
+  },
+  "zenodo": {
+    "state": "published",
+    "record_id": 24954049,
+    "doi": "10.5281/zenodo.24954049",
+    "url": "https://zenodo.org/records/24954049",
+    "version": "5.1-R8",
+    "download_verification": {
+      "pass": true,
+      "record_id": 24954049,
+      "files": [
+        {
+          "name": "Unified_Field_Theory_v5_1_Canonical_Edition_R8.pdf",
+          "bytes": 369111,
+          "sha256": "02d9d3972902b59bcb6cd765dcdac19785ce7b25e01f094b810ffc1150eb6f3c",
+          "pass": true
+        },
+        {
+          "name": "Unified_Field_Theory_v5_1_Canonical_Edition_R8.tex",
+          "bytes": 219220,
+          "sha256": "5230f08bc01a5954c22115ee209d71205416dd10afbc3a85b4dd2f409261aa25",
+          "pass": true
+        },
+        {
+          "name": "UFT_v5_1_Canonical_Edition_R8_RELEASE.md",
+          "bytes": 2965,
+          "sha256": "5971ed53909b52a5c46a0d2c5e81441f620f57a898276b6a52fa5f4148c0341d",
+          "pass": true
+        },
+        {
+          "name": "UFT_v5_1_Canonical_Edition_R8_Proof_Packet.zip",
+          "bytes": 2199228,
+          "sha256": "a7e3a9f723334fb43eb6ada573004a2701448bfa5616c37f41cfe2963783e384",
+          "pass": true
+        },
+        {
+          "name": "UFT_v5_1_Canonical_Edition_R8_Packet_SHA256SUMS",
+          "bytes": 113,
+          "sha256": "29771997eca98ea375ec567da52de4fb15d65c0d2b66d2fd6fed615fa5e72720",
+          "pass": true
+        },
+        {
+          "name": "R8_VERIFICATION.json",
+          "bytes": 1862,
+          "sha256": "2d2d8a582e7f9c4f17bbd5ce5809a8d03811f71b3eb6a2572af2e03658890428",
+          "pass": true
+        },
+        {
+          "name": "R8_Publication_SHA256SUMS",
+          "bytes": 655,
+          "sha256": "f534c6b5782b82fda2daa6875a4b917e64543b0dfb34d6b9d42995dead5ca2c0",
+          "pass": true
+        }
+      ]
+    }
+  },
+  "website": {
+    "url": "https://eulershiddenl.ink",
+    "branch": "site-r57",
+    "commit": "8a471031e5616ca42443a14cf923d95d2076e880",
+    "netlify_deploy_id": "6b1726120d2a1cab942c0a3a",
+    "deploy_state": "ready",
+    "download_verification": {
+      "pass": true,
+      "files": [
+        {
+          "name": "Unified_Field_Theory_v5_1_Canonical_Edition_R8.pdf",
+          "sha256": "02d9d3972902b59bcb6cd765dcdac19785ce7b25e01f094b810ffc1150eb6f3c",
+          "bytes": 369111,
+          "pass": true
+        },
+        {
+          "name": "UFT_v5_1_Canonical_Edition_R8_Proof_Packet.zip",
+          "sha256": "a7e3a9f723334fb43eb6ada573004a2701448bfa5616c37f41cfe2963783e384",
+          "bytes": 2199228,
+          "pass": true
+        },
+        {
+          "name": "R8_Publication_SHA256SUMS",
+          "sha256": "f534c6b5782b82fda2daa6875a4b917e64543b0dfb34d6b9d42995dead5ca2c0",
+          "bytes": 655,
+          "pass": true
+        },
+        {
+          "name": "R8_VERIFICATION.json",
+          "sha256": "2d2d8a582e7f9c4f17bbd5ce5809a8d03811f71b3eb6a2572af2e03658890428",
+          "bytes": 1862,
+          "pass": true
+        }
+      ],
+      "field_theory_current_R8": true,
+      "homepage_current_R8": true
+    },
+    "update_receipt": {
+      "homepage_prose_unchanged": true,
+      "archive_commit": "4c6dbe106d48bf5a6ddca672e7dd6acaca9edc06",
+      "doi": "10.5281/zenodo.24954049",
+      "copied_publication_files": [
+        "Unified_Field_Theory_v5_1_Canonical_Edition_R8.pdf",
+        "Unified_Field_Theory_v5_1_Canonical_Edition_R8.tex",
+        "UFT_v5_1_Canonical_Edition_R8_Proof_Packet.zip",
+        "UFT_v5_1_Canonical_Edition_R8_RELEASE.md",
+        "R8_VERIFICATION.json",
+        "R8_Publication_SHA256SUMS",
+        "UFT_v5_1_Canonical_Edition_R8_Packet_SHA256SUMS"
+      ],
+      "named_theorem_statements": 100,
+      "scope": "Minimal current-edition routing, source and verification updates; homepage explanatory prose preserved.",
+      "homepage_approved_prose_sha256": "5ff4ea0b6a770e483e06f04825b8aaa3b33ed8a86dc5d706a7e5d2abb39209cc",
+      "changed_entry_pages_local_links": "PASS",
+      "new_edition_file_hashes": "PASS",
+      "homepage_roster_stamp_preserved": true,
+      "github_ci": {
+        "run_id": 47922970962,
+        "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/47922970962",
+        "verification_event": "Separate hosted R8 aggregate replay"
+      }
+    },
+    "browser_review": [
+      "https://eulershiddenl.ink/unified-field-theory/",
+      "https://eulershiddenl.ink/proofs/uft-continuation/"
+    ]
+  },
+  "hosted_verification": {
+    "head_commit": "4c6dbe106d48bf5a6ddca672e7dd6acaca9edc06",
+    "all_six_workflows_succeeded": true,
+    "runs": [
+      {
+        "id": 47922971525,
+        "name": "Lean root projective adapters",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/47922971525"
+      },
+      {
+        "id": 47922971236,
+        "name": "Lean projective return",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/47922971236"
+      },
+      {
+        "id": 47922970933,
+        "name": "Lean Pi_0 local certificates",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/47922970933"
+      },
+      {
+        "id": 47922971325,
+        "name": "Archive integrity",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/47922971325"
+      },
+      {
+        "id": 47922970962,
+        "name": "UFT algebraic continuation",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/47922970962"
+      },
+      {
+        "id": 47922971568,
+        "name": "Lean root-to-physics 011",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/47922971568"
+      }
+    ]
+  },
+  "paper": {
+    "pages": 59,
+    "indexed_results": 31,
+    "named_lean_algebraic_statements": 100,
+    "statement_breakdown": {
+      "existing": 87,
+      "structural_seams": 7,
+      "charged_higgs_phase": 6
+    }
+  },
+  "scope": "Publication and public-byte verification. The sealed R8 files and preceding R7 edition remain unchanged; theorem and analytic scopes retain their recorded hypotheses."
+}
