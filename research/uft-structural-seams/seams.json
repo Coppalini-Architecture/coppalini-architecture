@@ -1,0 +1,120 @@
+{
+  "schema": "UFT.StructuralSeams/1",
+  "date": "2026-12-07",
+  "reference": "Published R7 and 87-theorem continuation",
+  "seams": [
+    {
+      "id": "SEAM-01",
+      "owner": "L-07a; R7 1.4.1, 3.2, 9.3 and D.7",
+      "derived": [
+        "K=(-I2) direct-sum I2 preserves both coframe reads",
+        "b=Gamma0 Gamma1 projects to K; central z=-I4 projects to I4",
+        "E transports the root antipode to the active Xi plane",
+        "identification preserving the same Clifford/vector projection is obstructed"
+      ],
+      "input": [
+        "T0 future cone",
+        "retained embedding E",
+        "an additional central-mark comparison requires a declared preservation law"
+      ],
+      "open": [
+        "central-mark adapter with its named preservation law"
+      ],
+      "lean": [
+        "projection_obstruction (general projection lemma)"
+      ]
+    },
+    {
+      "id": "SEAM-02",
+      "owner": "H-05 / EM4-01; R7 1.3 and 9.1",
+      "derived": [
+        "Original image iff F wedge F=0 and invariant=chi^2 with chi nonzero",
+        "C(a,b)=(a C1) direct-sum (b C1): invariant=b^2-a^2/5, Pfaffian=ab",
+        "ab nonzero has rank four",
+        "nonzero null form has a separate reference sector"
+      ],
+      "input": [
+        "two new amplitudes a,b for the extended block family",
+        "null amplitude and adapted frame",
+        "Maxwell closure and sourced equations remain differential hypotheses"
+      ],
+      "open": [
+        "extended action and Hodge/duality convention",
+        "smooth/global construction and physical field selection"
+      ],
+      "lean": [
+        "electromagnetic_pfaffian",
+        "electromagnetic_invariant",
+        "original_electromagnetic_slot"
+      ]
+    },
+    {
+      "id": "SEAM-03",
+      "owner": "I4-I5; R7 4.2 and 5.1",
+      "derived": [
+        "Stated Yukawa and anomaly system has hypercharge ratio line c(1,4,-2,-3,-6;3)",
+        "Color and cubic anomalies vanish on that line",
+        "relative kinetic coefficient is independent of the hypercharge-ratio closure"
+      ],
+      "input": [
+        "stated representations without right-handed neutrino",
+        "Yukawa and anomaly equations",
+        "electric-charge normalization",
+        "g1,g2"
+      ],
+      "open": [
+        "selection of g1/g2 from additional structure, if pursued"
+      ],
+      "lean": [
+        "hypercharge_ratio_line",
+        "hypercharge_cubic_vanishes"
+      ]
+    },
+    {
+      "id": "SEAM-04",
+      "owner": "COLOR-01; R7 6.2, A and C.1 M-02",
+      "derived": [
+        "Root su2 Lie closure stays inside its three-dimensional image",
+        "Existing full su3 basis has 3+4+1 decomposition",
+        "Given Z4, brackets with the root triple generate all eight directions; this conditional generation is already stated in C.1 M-02"
+      ],
+      "input": [
+        "extension seed and carrier adapter",
+        "color connection",
+        "matter representation"
+      ],
+      "open": [
+        "physical selection, quantization and gauge-invariant observables"
+      ],
+      "lean": []
+    },
+    {
+      "id": "SEAM-05",
+      "owner": "O-14, O-22, O-25; R7 3.6, 9.2, 9.3.1 and C.1 H-01 to H-03",
+      "derived": [
+        "Metric-sector differential has explicit coframe right inverse for symmetric h",
+        "Metric variational tensor transfers to coframe by chain rule under stated boundary/matter-lift hypotheses",
+        "Displayed massless null wave solves coupled Einstein-Maxwell-Dirac equations; symbolic replay includes the spin connection and stresses"
+      ],
+      "input": [
+        "Dirac Hamiltonian basis for printed spinor column",
+        "independent null Maxwell field",
+        "action hypotheses, metric and spin connection",
+        "sampling gauge and interval"
+      ],
+      "open": [
+        "general record-to-source update",
+        "full curved root-frame stress descent and nonconstant-field stress package",
+        "Lean formalization of the coupled witness"
+      ],
+      "lean": [
+        "metric_variation_surjective"
+      ]
+    }
+  ],
+  "receipt_scopes": {
+    "symbolic": "61 exact symbolic checks, six rejected false closures",
+    "lean": "Seven additive theorems with separate kernel replay; absent full physical construction proofs retain their named obligations"
+  },
+  "publication": "Working candidate only; no public release mutation"
+}

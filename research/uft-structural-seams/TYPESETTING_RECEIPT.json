@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "pages": 58,
+  "source_sha256": "ed5a68c1060e052b7ad2c78ad3453b64706677fe48d045ff6d4d9823d6e4c73f",
+  "pdf_sha256": "f1de4a98a4c333ee7c7dbf2796136345ae1d809d6fce87d50e20d837344a274e",
+  "font": "STIX Two matched text and mathematics",
+  "compiler": "Tectonic --only-cached --reruns 2",
+  "status": "Working candidate; inherited 113 displayed blocks unchanged; one comparison embedding display added",
+  "selected_pages": [
+    6,
+    28,
+    32,
+    33,
+    51
+  ],
+  "warnings": [
+    "warning: Unified_Field_Theory_v5_1_R8_Seams_WORKING.tex:1117: Underfull \\hbox (badness 2181) in paragraph at lines 1116--1117",
+    "warning: Unified_Field_Theory_v5_1_R8_Seams_WORKING.tex:1735: Underfull \\hbox (badness 1400) in paragraph at lines 1735--1735",
+    "warning: Unified_Field_Theory_v5_1_R8_Seams_WORKING.tex:1817: Underfull \\hbox (badness 1728) in paragraph at lines 1817--1817",
+    "warning: Unified_Field_Theory_v5_1_R8_Seams_WORKING.tex:1820: Underfull \\hbox (badness 1783) in paragraph at lines 1820--1820",
+    "warning: Unified_Field_Theory_v5_1_R8_Seams_WORKING.tex:1820: Underfull \\hbox (badness 4531) in paragraph at lines 1820--1820",
+    "warning: Unified_Field_Theory_v5_1_R8_Seams_WORKING.tex:400: Overfull \\hbox (0.4566pt too wide) detected at line 400",
+    "warning: Unified_Field_Theory_v5_1_R8_Seams_WORKING.tex:895: Underfull \\hbox (badness 1205) in paragraph at lines 894--895"
+  ],
+  "visual_review": "Inspected rendered pages 6,28,32,33,51; no clipping or overlapping text seen. One inherited display has a 0.4566pt overfull warning."
+}

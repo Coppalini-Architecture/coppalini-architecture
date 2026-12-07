@@ -1,0 +1,3 @@
+/workspace/scratch/82a09b8bbb6d/uft-structural-seams/build/uft-chain/controls/stronger_minimum.lean:2:45: error: Tactic `decide` proved that the proposition
+  UFTChain.size UFTChain.Q = 6
+is false

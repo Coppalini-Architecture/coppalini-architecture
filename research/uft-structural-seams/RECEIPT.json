@@ -1,0 +1,343 @@
+{
+  "id": "SEAM-01",
+  "date": "2026-12-07",
+  "engine": "SymPy 1.14.0",
+  "checks": [
+    {
+      "id": "S001",
+      "claim": "Xi active projection is idempotent",
+      "pass": true
+    },
+    {
+      "id": "S002",
+      "claim": "Xi anticommutes with the phase complex structure",
+      "pass": true
+    },
+    {
+      "id": "S003",
+      "claim": "phase complex structure preserves both Xi planes",
+      "pass": true
+    },
+    {
+      "id": "S004",
+      "claim": "Xi active and kernel planes have two real dimensions each",
+      "pass": true
+    },
+    {
+      "id": "S005",
+      "claim": "retained embedding pulls Xi back to G",
+      "pass": true
+    },
+    {
+      "id": "S006",
+      "claim": "embedding is active",
+      "pass": true
+    },
+    {
+      "id": "S007",
+      "claim": "root antipode transports to active-plane antipode",
+      "pass": true
+    },
+    {
+      "id": "S008",
+      "claim": "active-plane antipode preserves Xi",
+      "pass": true
+    },
+    {
+      "id": "S009",
+      "claim": "Clifford relation 00",
+      "pass": true
+    },
+    {
+      "id": "S010",
+      "claim": "Clifford relation 01",
+      "pass": true
+    },
+    {
+      "id": "S011",
+      "claim": "Clifford relation 02",
+      "pass": true
+    },
+    {
+      "id": "S012",
+      "claim": "Clifford relation 03",
+      "pass": true
+    },
+    {
+      "id": "S013",
+      "claim": "Clifford relation 11",
+      "pass": true
+    },
+    {
+      "id": "S014",
+      "claim": "Clifford relation 12",
+      "pass": true
+    },
+    {
+      "id": "S015",
+      "claim": "Clifford relation 13",
+      "pass": true
+    },
+    {
+      "id": "S016",
+      "claim": "Clifford relation 22",
+      "pass": true
+    },
+    {
+      "id": "S017",
+      "claim": "Clifford relation 23",
+      "pass": true
+    },
+    {
+      "id": "S018",
+      "claim": "Clifford relation 33",
+      "pass": true
+    },
+    {
+      "id": "S019",
+      "claim": "coframe antipode preserves eta",
+      "pass": true
+    },
+    {
+      "id": "S020",
+      "claim": "coframe antipode preserves axial form",
+      "pass": true
+    },
+    {
+      "id": "S021",
+      "claim": "disconnected Pin lift squares to identity",
+      "pass": true
+    },
+    {
+      "id": "S022",
+      "claim": "Pin lift projects to root-plane antipode on vector 0",
+      "pass": true
+    },
+    {
+      "id": "S023",
+      "claim": "spin central sign projects to vector identity 0",
+      "pass": true
+    },
+    {
+      "id": "S024",
+      "claim": "Pin lift projects to root-plane antipode on vector 1",
+      "pass": true
+    },
+    {
+      "id": "S025",
+      "claim": "spin central sign projects to vector identity 1",
+      "pass": true
+    },
+    {
+      "id": "S026",
+      "claim": "Pin lift projects to root-plane antipode on vector 2",
+      "pass": true
+    },
+    {
+      "id": "S027",
+      "claim": "spin central sign projects to vector identity 2",
+      "pass": true
+    },
+    {
+      "id": "S028",
+      "claim": "Pin lift projects to root-plane antipode on vector 3",
+      "pass": true
+    },
+    {
+      "id": "S029",
+      "claim": "spin central sign projects to vector identity 3",
+      "pass": true
+    },
+    {
+      "id": "S030",
+      "claim": "Pin lift commutes with spin central sign",
+      "pass": true
+    },
+    {
+      "id": "S031",
+      "claim": "spatial rotor generator squares to minus identity",
+      "pass": true
+    },
+    {
+      "id": "S032",
+      "claim": "root quadratic sign is invisible on comparison tensor",
+      "pass": true
+    },
+    {
+      "id": "S033",
+      "claim": "two-amplitude electromagnetic invariant",
+      "pass": true
+    },
+    {
+      "id": "S034",
+      "claim": "two-amplitude Pfaffian",
+      "pass": true
+    },
+    {
+      "id": "S035",
+      "claim": "two-amplitude determinant",
+      "pass": true
+    },
+    {
+      "id": "S036",
+      "claim": "original reference field is a=0 b=chi",
+      "pass": true
+    },
+    {
+      "id": "S037",
+      "claim": "null Maxwell reference is simple",
+      "pass": true
+    },
+    {
+      "id": "S038",
+      "claim": "null Maxwell reference has zero invariant",
+      "pass": true
+    },
+    {
+      "id": "S039",
+      "claim": "null Maxwell reference has rank two",
+      "pass": true
+    },
+    {
+      "id": "S040",
+      "claim": "hypercharge constraints have exactly the stated one-dimensional kernel",
+      "pass": true
+    },
+    {
+      "id": "S041",
+      "claim": "remaining color-hypercharge anomaly vanishes",
+      "pass": true
+    },
+    {
+      "id": "S042",
+      "claim": "cubic hypercharge anomaly vanishes",
+      "pass": true
+    },
+    {
+      "id": "S043",
+      "claim": "color complement seed recovers Z5",
+      "pass": true
+    },
+    {
+      "id": "S044",
+      "claim": "color complement seed recovers Z7",
+      "pass": true
+    },
+    {
+      "id": "S045",
+      "claim": "color complement seed recovers Z6",
+      "pass": true
+    },
+    {
+      "id": "S046",
+      "claim": "color complement seed recovers Z8",
+      "pass": true
+    },
+    {
+      "id": "S047",
+      "claim": "color singlet commutes with root su2 direction 1",
+      "pass": true
+    },
+    {
+      "id": "S048",
+      "claim": "color singlet commutes with root su2 direction 2",
+      "pass": true
+    },
+    {
+      "id": "S049",
+      "claim": "color singlet commutes with root su2 direction 3",
+      "pass": true
+    },
+    {
+      "id": "S050",
+      "claim": "color basis has eight real-linearly independent directions",
+      "pass": true
+    },
+    {
+      "id": "S051",
+      "claim": "coframe metric differential has a right inverse",
+      "pass": true
+    },
+    {
+      "id": "S052",
+      "claim": "coframe right inverse agrees with inverse-transpose formula",
+      "pass": true
+    },
+    {
+      "id": "S053",
+      "claim": "R7 null-wave Ricci tensor",
+      "pass": true
+    },
+    {
+      "id": "S054",
+      "claim": "R7 null-wave Maxwell source",
+      "pass": true
+    },
+    {
+      "id": "S055",
+      "claim": "R7 wave is null",
+      "pass": true
+    },
+    {
+      "id": "S056",
+      "claim": "R7 null-wave electromagnetic stress",
+      "pass": true
+    },
+    {
+      "id": "S057",
+      "claim": "R7 witness tetrad reads its metric",
+      "pass": true
+    },
+    {
+      "id": "S058",
+      "claim": "R7 coupled wave solves massless curved Dirac equation",
+      "pass": true
+    },
+    {
+      "id": "S059",
+      "claim": "R7 charged spinor supplies exactly the Maxwell source",
+      "pass": true
+    },
+    {
+      "id": "S060",
+      "claim": "R7 spinor stress with the stated sign convention",
+      "pass": true
+    },
+    {
+      "id": "S061",
+      "claim": "R7 witness solves the coupled Einstein equation",
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "check_count": 61,
+  "mutation_controls": [
+    {
+      "claim": "identify Pin frame lift with central spin sign",
+      "rejected": true
+    },
+    {
+      "claim": "allow rank-four field in original image",
+      "rejected": true
+    },
+    {
+      "claim": "force null field to fixed unit invariant",
+      "rejected": true
+    },
+    {
+      "claim": "erase the hypercharge family",
+      "rejected": true
+    },
+    {
+      "claim": "root-only brackets produce a complement seed",
+      "rejected": true
+    },
+    {
+      "claim": "remove spinor stress from sourced witness",
+      "rejected": true
+    }
+  ],
+  "source_sha256": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+  "checker_sha256": "a2a8b59c5694a6cd198292dcf5bd06e3d136c37d1c6a58821a4624319a4a641a",
+  "scope": "Exact symbolic algebra and direct replay of the R7 coupled witness. This receipt is separate from the Lean proof receipt; physical selection and general source-update law retain their stated obligations."
+}

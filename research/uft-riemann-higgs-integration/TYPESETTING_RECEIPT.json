@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "pages": 59,
+  "source_sha256": "abc46b97226069fc0633c5cf45177130447ef78fe5fef0654e8742442b276551",
+  "pdf_sha256": "5ad2132b989b6b21a0162704e0fdf034063a2701fbf2307f2fe4b7cd13c11ef3",
+  "renderer": "Tectonic native XeTeX, --only-cached --reruns 2",
+  "font": "STIX Two text and mathematics",
+  "review_pages": [
+    28,
+    30,
+    31,
+    53
+  ],
+  "warnings": [
+    "warning: Unified_Field_Theory_v5_1_R8_Integrated_WORKING.tex:1165: Underfull \\hbox (badness 2181) in paragraph at lines 1164--1165",
+    "warning: Unified_Field_Theory_v5_1_R8_Integrated_WORKING.tex:1784: Underfull \\hbox (badness 1400) in paragraph at lines 1784--1784",
+    "warning: Unified_Field_Theory_v5_1_R8_Integrated_WORKING.tex:1866: Underfull \\hbox (badness 1728) in paragraph at lines 1866--1866",
+    "warning: Unified_Field_Theory_v5_1_R8_Integrated_WORKING.tex:1869: Underfull \\hbox (badness 1783) in paragraph at lines 1869--1869",
+    "warning: Unified_Field_Theory_v5_1_R8_Integrated_WORKING.tex:1869: Underfull \\hbox (badness 4531) in paragraph at lines 1869--1869",
+    "warning: Unified_Field_Theory_v5_1_R8_Integrated_WORKING.tex:400: Overfull \\hbox (0.4566pt too wide) detected at line 400",
+    "warning: Unified_Field_Theory_v5_1_R8_Integrated_WORKING.tex:895: Underfull \\hbox (badness 1205) in paragraph at lines 894--895"
+  ],
+  "visual_review": "Rendered pages 28,30,31,53 inspected; no clipping or overlapping text seen. New result-index overfull boxes were fixed. The inherited display retains its 0.4566pt warning."
+}

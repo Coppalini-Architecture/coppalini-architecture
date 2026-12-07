@@ -1,0 +1,9 @@
+/workspace/scratch/82a09b8bbb6d/uft-structural-seams/proofs/UFTChain/HiggsWinding.lean:15:83: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'UFTChain.HiggsWinding.charged_intertwiner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.neutral_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.modulus_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.weighted_charged_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.weighted_neutral_read' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,6 +1,8 @@
 import proofs.UFTChain.Manifest
+import proofs.UFTChain.Seams
+import proofs.UFTChain.HiggsWinding
 
--- Generated complete theorem-axiom inventory.
+-- Generated complete theorem-axiom inventory: 87 retained + 7 seam + 6 phase statements.
 #print axioms UFTChain.mat_ext
 #print axioms UFTChain.root_polynomial
 #print axioms UFTChain.axial_square
@@ -88,3 +90,16 @@ import proofs.UFTChain.Manifest
 #print axioms UFTChain.Manifest.integer_minimum_manifest
 #print axioms UFTChain.Manifest.inherited_block_binding
 #print axioms UFTChain.Manifest.new_algebraic_chain
+#print axioms UFTChain.Seams.hypercharge_ratio_line
+#print axioms UFTChain.Seams.hypercharge_cubic_vanishes
+#print axioms UFTChain.Seams.electromagnetic_pfaffian
+#print axioms UFTChain.Seams.electromagnetic_invariant
+#print axioms UFTChain.Seams.original_electromagnetic_slot
+#print axioms UFTChain.Seams.metric_variation_surjective
+#print axioms UFTChain.Seams.projection_obstruction
+#print axioms UFTChain.HiggsWinding.charged_intertwiner
+#print axioms UFTChain.HiggsWinding.neutral_fixed
+#print axioms UFTChain.HiggsWinding.composition
+#print axioms UFTChain.HiggsWinding.modulus_preserved
+#print axioms UFTChain.HiggsWinding.weighted_charged_read
+#print axioms UFTChain.HiggsWinding.weighted_neutral_read

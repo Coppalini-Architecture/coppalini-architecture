@@ -1,0 +1,96 @@
+--- Unified_Field_Theory_v5_1_R8_Seams_WORKING.tex
++++ Unified_Field_Theory_v5_1_R8_Integrated_WORKING.tex
+@@ -21,7 +21,7 @@
+ \newcommand{\subsubsect}[1]{\Needspace{4\baselineskip}\phantomsection\addcontentsline{toc}{subsubsection}{#1}\par\vspace{0.65em}{\normalsize\bfseries #1}\par\vspace{0.1em}}
+ \title{\textbf{Unified Field Theory}\\[0.3em]\large\itshape Time keeps motion in order.}
+ \author{Anthony Vito Coppa\\Coppalini Architecture}
+-\date{Version 5.1, revision 8 working draft\\Structural-seam clarifications, 7 December 2026}
++\date{Version 5.1, revision 8 working draft\\Integrated comparison and Riemann reader, 7 December 2026}
+ \newcommand{\refitem}[2]{\par\noindent\hangindent=2.1em\hangafter=1\makebox[2.1em][l]{#1.}#2\par}
+ \usepackage{enumitem}
+ \setlist[itemize]{leftmargin=1.6em,itemsep=0.15em,topsep=0.2em}
+@@ -810,7 +810,7 @@
+ \rho_{\rm ph}(e^{\theta C_1}q)=e^{i\theta}\rho_{\rm ph}(q).
+ \end{equation*}
+ The two compact actions have the same algebraic law. Their passage between the adjoined reference plane and the charged Higgs-coordinate plane is the stated coordinate adapter. No hypercharge assignment to $J_\Sigma$ enters this adapter.
+-The real turn $C_1$ winds the charged Higgs coordinate, fixes the neutral vacuum and the Higgs modulus, and rotates the degenerate charged-$W$ plane while commuting with the mass matrix. A physical Bohm–\allowbreak{}Aharonov holonomy is \emph{conditional: connection, loop, representation, comparison}.
++The real turn $C_1$ winds the charged Higgs coordinate, fixes the neutral vacuum and the Higgs modulus, and rotates the degenerate charged-$W$ plane while commuting with the mass matrix. Its composition with the Riemann-weighted phase reader is §8.5.1. A physical Bohm–\allowbreak{}Aharonov holonomy is \emph{conditional: connection, loop, representation, comparison}.
+ 
+ \subsect{5.6 Flavor census}
+ 
+@@ -1008,11 +1008,13 @@
+ 
+ Write $D=\Omega G=2Q-I$ and use column vectorization of real $2\times2$ matrices. Then $\Xi\operatorname{vec}M=\operatorname{vec}(GMG^{\mathsf T}+DMD^{\mathsf T})$. The active plane is $W=\operatorname{vec}\operatorname{span}\{I,C_1\}$; the kernel is the traceless symmetric plane. On $W$, $\Xi\operatorname{vec}(uI+vC_1)=10\operatorname{vec}(uI-vC_1)$, so $\Xi/10$ is complex conjugation in that declared complex coordinate. For the eight minimizing roots use $D_A=2A-(\operatorname{tr}A)I=\Omega G_A$; all eight give the same $\Xi=G_A\otimes G_A+D_A\otimes D_A$.
+ 
++For $\lambda\in\{\Psi,\Phi\}$ put $u_\lambda=(\lambda,1)^{\mathsf T}/\sqrt{\lambda^2+1}$ and $B_{\rm eig}=(u_\Psi,u_\Phi)$. Then $B_{\rm eig}^{\mathsf T}GB_{\rm eig}=\sqrt5\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$. Each golden eigenline is null; their cross-pairing carries the metric. The identities $\Psi\Phi=-1$ and $Q^{\mathsf T}GQ=-G$ give the one-step reversal and two-step preservation of that pairing.
++
+ The retained real embedding is
+ \[
+ E(x,y)=\operatorname{vec}\!\left(\frac{x+2y}{2\sqrt{10}}I-\frac{x}{2\sqrt2}C_1\right),\qquad E^{\mathsf T}\Xi E=G.
+ \]
+-It identifies the root metric with the restriction to its active comparison plane. Replacing $E$ by $EL$, $L^{\mathsf T}GL=G$, preserves that Gram read; the embedding retains a frame datum. The antipode obeys $E(-v)=-E(v)$. Its comparison-carrier action and the scalar spinor sign keep their separate vector projections (§9.3). A centered complex coordinate $\tau(s)=(\operatorname{Re}s-\tfrac12)I+\operatorname{Im}s\,C_1$ obeys $\tau(1-\bar s)=-(\Xi/10)\tau(s)$ under vectorization. This represents the reflection of §8.5; root-to-zeta zero data remain R-04.
++For $v_\lambda=(\lambda,1)^{\mathsf T}$ it obeys $Ev_\Phi=\Phi\operatorname{vec}(I-C_1)/(2\sqrt2)$ and $Ev_\Psi=-\Psi\operatorname{vec}(I+C_1)/(2\sqrt2)$. These are the two null directions of the active comparison plane; the centered critical line below is its $C_1$ eigenline. The embedding identifies the root metric with the restriction to its active comparison plane. Replacing $E$ by $EL$, $L^{\mathsf T}GL=G$, preserves that Gram read; the embedding retains a frame datum. The antipode obeys $E(-v)=-E(v)$. Its comparison-carrier action and the scalar spinor sign keep their separate vector projections (§9.3). A centered complex coordinate $\tau(s)=(\operatorname{Re}s-\tfrac12)I+\operatorname{Im}s\,C_1$ obeys $\tau(1-\bar s)=-(\Xi/10)\tau(s)$ under vectorization. This represents the reflection of §8.5; root-to-zeta zero data remain R-04.
+ 
+ \subsect{8.3 Carriers beyond the field action}
+ 
+@@ -1062,6 +1064,52 @@
+ \emph{Alpöge 2026}. The global assertion $\operatorname{Re}\rho=1/2$ for every zero $\rho$ is precisely $J(\rho)=\rho$. Its source is the machine-checked Lean proof [42]. The Lean FRO and Mathlib Initiative certified the statement and proof on 21 November 2026. The cited public verification record supplies the evidence for this external theorem.
+ 
+ $J$ restricted to $\mathbb R$ is $p\mapsto1-p$ with the one real fixed value $\tfrac12$: the involution of the overlap weights (§1.8) and the involution $x\mapsto1-x$ of the spectrum of $Q$ (§1.7). The inclusion $\mathbb R\subset\mathbb C$ intertwines the two involutions. This is a statement about the form of the law, an involution with fixed value $\tfrac12$ on each carrier; the construction of a map from the overlap weights, or from the spectrum $\{\Phi,\Psi\}$, to the zeros of $\xi$ is a row of Appendix C.1.
++
++\subsect{8.5.1 Riemann weight and the charged Higgs-phase read}
++
++The analytic reader already present in the earlier root construction composes directly with (5.6). Keep the normalization of §8.5: $\xi$ is twice the standard completed function. With $\psi(x)=\sum_{n\ge1}e^{-\pi n^2x}$, set
++\[
++\begin{aligned}
++K_R(\lambda)
++&=8e^{-\lambda/4}\frac{d}{d\lambda}
++ \left(e^{3\lambda/2}\psi'(e^\lambda)\right),\\
++\rho_t(\lambda)&=e^{t\lambda C_1/2},\qquad
++\mathcal Z(t)=\int_0^\infty K_R(\lambda)\rho_t(\lambda)\,d\lambda
++=A(t)I+B(t)C_1.
++\end{aligned}
++\]
++Riemann's theta--Mellin representation, with $\lambda=\log x$, gives
++\[
++A(t)=\tfrac12\operatorname{tr}\mathcal Z(t)
++=\xi\!\left(\tfrac12+it\right),\qquad
++B(t)=\int_0^\infty K_R(\lambda)\sin(t\lambda/2)\,d\lambda.
++\]
++The theta terms and their polynomially weighted integrals converge superexponentially at $+\infty$, so the finite-dimensional linear maps below commute with integration. This is the attributed analytic kernel, with its normalization fixed; the root supplies the phase representation and golden carriage. Its terms are positive for $\lambda\ge0$, so $M_0=A(0)>0$ and $d\mu=K_R(\lambda)d\lambda/M_0$ is a specified probability weight. The normalized $\mathcal Z(t)/M_0$ is its represented phase average.
++
++Write $\mathsf P=\Xi^2/100$, $\mathsf C=\Xi/10$ and $\mathsf P_{\rm e,o}=(\mathsf P\pm\mathsf C)/2$. On the active comparison plane,
++\[
++\mathsf P_{\rm e}\operatorname{vec}\mathcal Z(t)=A(t)\operatorname{vec}I,
++\qquad
++\mathsf P_{\rm o}\operatorname{vec}\mathcal Z(t)=B(t)\operatorname{vec}C_1.
++\]
++Thus $A$ is even and $B$ is odd; the scalar read at one $t$ omits the oriented sine component. At a zero of $A$, the full weighted phase is $B C_1$ and vanishes exactly when $B=0$ as well. The weighted operator is an integral of phase transports; its membership in a unitary group is not assumed.
++
++The charged-coordinate adapter of §5.5 is $\rho_{\rm ph}(x,y)=x+iy$, $\iota_+(z)=(z,0)^{\mathsf T}$ and $U^H_\theta=\operatorname{diag}(e^{i\theta},1)$. Composing its exact intertwining law with the same kernel gives, for every $v\in\mathbb R^2$,
++\[
++\iota_+\rho_{\rm ph}(\mathcal Z(t)v)
++=\int_0^\infty K_R(\lambda)\,
++U^H_{t\lambda/2}\,\iota_+\rho_{\rm ph}(v)\,d\lambda.
++\]
++At $v=(1,0)^{\mathsf T}$, the first complex component on either side is $A(t)+iB(t)$. The completed-zeta function is therefore the real read of this specified theta-weighted charged-Higgs-coordinate winding. Each $U^H_\theta$ fixes the neutral vacuum; this charged-coordinate phase is distinct from the weak $SU(2)$ rotation of the full doublet. Its optical or electromagnetic holonomy realization retains the connection, loop, representation and comparison data of §5.5. The integral identity is a representation-level composition, with $t$ a spectral coordinate and $\lambda$ a logarithmic integration coordinate.
++
++The root fixes $L_{\log\Phi}$ and its carriage period $T=2\log\Phi$. For $\lambda=kT+v$, $0\le v<T$, $k\in\mathbb Z_{\ge0}$, put $\mathcal H_t=e^{tTC_1/2}$. Then exactly
++\[
++\mathcal Z(t)=\sum_{k\ge0}\int_0^T K_R(v+kT)
++\rho_t(v)\mathcal H_t^k\,dv.
++\]
++The cell coordinate, phase transport, integer cell address and occurrence record keep their separate roles. The increment $\mathcal D_t=\rho_t-I$ obeys $\mathcal D_t(\lambda+\mu)=\mathcal D_t(\lambda)+\mathcal D_t(\mu)+\mathcal D_t(\lambda)\mathcal D_t(\mu)$, the inherited composition law. The Euler dial $W(\Lambda)=e^{2\pi i\Lambda/T}$ returns under $\Lambda\mapsto\Lambda+T$ while the lifted address advances. On the axial quotient, the descended form $\bar\alpha_{\rm ret}$, with $p^*\bar\alpha_{\rm ret}=d\Lambda$, has core period $T$. The spectral phase separately accumulates $\mathcal H_t$ per cell.
++
++The prime-number address is supplied by the same analytic function: for $\operatorname{Re}s>1$, $\zeta(s)=\sum_{n\ge1}n^{-s}=\prod_p(1-p^{-s})^{-1}$. The Gaussian integer sum supplies its theta kernel, and the Euler product supplies its prime factorization. The root-to-theta/zero-data selection remains R-04; the displayed composition uses the canonical analytic input without requiring a new derivation of it. The color bracket and its selected adapter retain §6.2 and Appendix A; the twenty-eight pair coordinates are not being identified with prime factors.
+ 
+ \subsect{8.6 Covariant loop quantum gravity on the root}
+ 
+@@ -1593,6 +1641,7 @@
+ E28 & T0 and the recurrence/evolution direction convention (\mk{DECLARED}); four component actions, real-module lift, companion-vacuum line and sign ownership (\mk{EXACT} on their stated carriers) & §§1.2a, 1.4.1, 3.3, 5.1 and D.7; \mk{ORIENTATION-\allowbreak{}SIGN}: 136 exact checks, 12 rejected mutation controls; CHI-01 in C.4. \\[0.15em]
+ E29 & Fixed-block $L/R$ reader quotient: even population read, orientation-bearing odd coherence and push-forward of a declared ensemble & §8.2.1; \mk{RLR01}: 5 exact checks, 2 rejected mutation controls. \\[0.15em]
+ E30 & Structural-seam readback: distinct Pin projections; wider electromagnetic reference; hypercharge ratio line; color seed generation; metric-sector variation and basis-explicit coupled witness & \mk{SEAM-01}: 61 exact symbolic checks and 6 rejected false closures; \mk{SEAM-LEAN01}: 7 additive Lean theorems, separate from the published 87. \\[0.15em]
++E31 & Root carriage, comparison projections and the Riemann-weighted charged-Higgs-coordinate read; explicit theta kernel and golden cell decomposition & §8.5.1; \mk{HIGGS-\allowbreak{}RIEMANN-01}: 21 exact checks and 5 rejected compositions; \mk{HIGGS-\allowbreak{}PHASE-\allowbreak{}LEAN01}: 6 finite phase/read lemmas. Integral identity carried from Riemann; numerical replay separate. \\[0.15em]
+ \end{longtable}
+ }
+ 

@@ -1,0 +1,4 @@
+/workspace/scratch/82a09b8bbb6d/uft-structural-seams/build/uft-chain/controls/lost_trace_sign.lean:2:137: error: Tactic `decide` proved that the proposition
+  UFTChain.centeredOf (UFTChain.neg UFTChain.Q) =
+    UFTChain.sub (UFTChain.scale 2 (UFTChain.neg UFTChain.Q)) UFTChain.ident
+is false

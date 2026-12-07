@@ -1,0 +1,26 @@
+{
+  "source_sha256": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+  "candidate_sha256": "ed5a68c1060e052b7ad2c78ad3453b64706677fe48d045ff6d4d9823d6e4c73f",
+  "edits": [
+    "working-edition-label",
+    "pin-projection-owner",
+    "electromagnetic-extension",
+    "hypercharge-owner",
+    "color-generation-address",
+    "comparison-tensor-frame",
+    "metric-variation",
+    "stale-noether-witness",
+    "stale-source-scope",
+    "witness-component-basis",
+    "pin-exit-object",
+    "em4-remainder",
+    "E30-index"
+  ],
+  "inherited_display_blocks": 113,
+  "inherited_display_blocks_unchanged": true,
+  "added_display_blocks": 1,
+  "published_source_unchanged": true,
+  "compiled_pdf": true,
+  "scope": "Working source; 113 inherited display blocks preserved and one comparison-embedding display added. No publication/deployment or closing of full EM4/physical-color/general-source obligations.",
+  "pdf_sha256": "f1de4a98a4c333ee7c7dbf2796136345ae1d809d6fce87d50e20d837344a274e"
+}

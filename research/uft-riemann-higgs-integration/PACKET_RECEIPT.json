@@ -1,0 +1,7 @@
+{
+  "packet": "RELEASES/UFT_v5_1_R8_Integrated_Working_Packet_2026-12-07.zip",
+  "sha256": "6b0ba42f156ce2e2039a65ad9a3c37d493ce3f8ddcec6292a2b69c15b682946a",
+  "bytes": 955729,
+  "entries": 42,
+  "scope": "Integrated R8 working PDF, sources, exact patches, source ledger, inherited and new checkers, thirteen additive Lean statements across the seam and phase modules, and separately scoped receipts."
+}

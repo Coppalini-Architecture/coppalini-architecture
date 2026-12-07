@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "parent_commit": "ac60df9532f52fdd70e8534fbb744c9cedda38bd",
+  "inherited_proof_files_byte_identical": 87,
+  "published_R7_tex_sha256": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+  "paper_and_existing_proof_files_modified": []
+}

@@ -1,0 +1,71 @@
+{
+  "pass": true,
+  "prior_theorem_count": 87,
+  "aggregate_theorem_count": 100,
+  "prior_names_preserved_in_order": true,
+  "prior_receipt_sha256": "5b10d0b9703e61f3482633e825e154540b639711e9fba93bc7853e39d7a4267a",
+  "preserved_compilation_inputs": [
+    {
+      "source": "proofs/ProjectiveReturn.lean",
+      "sha256": "c26e6948eb26e0f3081ab37b35732f029c33a37acc4eb02090cfcf6203f320b2",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/RootCarrier.lean",
+      "sha256": "9a73b710327f166734179b25867ddfbb796b8b5c1595c6c6f60a9d3eda1723bb",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/Root.lean",
+      "sha256": "058a3e44e4362bd48c206fe5182b24f902804847cbfb2e0f1f7dff6cbb6362d7",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/Yukawa.lean",
+      "sha256": "e7773ee47fd843813d2e4484209d2232f7806462ab7f01a607df665abce1965a",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/Minimum.lean",
+      "sha256": "261ef0f3b10dcd35c47583da4671c33484348134701927f94cfd704d24fafda4",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/Infinite.lean",
+      "sha256": "591a1f357ab749c6b89f72745481b650572c463561c4f1fdf0435c1390297de4",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/Xi.lean",
+      "sha256": "c4ebdac752d2a9a5685a702ecb6f47966995dcf23fbf7774d7d2c156753a6e61",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/Record.lean",
+      "sha256": "e268520c8c8bb135aa01d032e46f70e8ac513ed6df365bf367ca0459e5b133e3",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/Reader.lean",
+      "sha256": "c11ce6830eabadaaf2426cced06e0c6903121aab15a624383358373883772d87",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/Coframe.lean",
+      "sha256": "60cf35f020cca5fccb2d999376135581c61804f0f19f99aaac5325daa043c13d",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/XiEmbedding.lean",
+      "sha256": "41c1468af8b725b225fee2455c2a6872359e2316d42321590251760ab59a176c",
+      "unchanged": true
+    },
+    {
+      "source": "proofs/UFTChain/Manifest.lean",
+      "sha256": "ebeebbfcba6db4476ba0ce1525ea932fd77f69a79ded19212a0262e4a3a68fd7",
+      "unchanged": true
+    }
+  ],
+  "generated_inventory": "proofs/UFTChain/Audit.lean expanded to import the two additive modules and report all 100 names",
+  "existing_theorem_definitions_changed": false
+}

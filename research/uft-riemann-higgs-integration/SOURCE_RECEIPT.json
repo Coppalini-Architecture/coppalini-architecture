@@ -1,0 +1,17 @@
+{
+  "base_sha256": "ed5a68c1060e052b7ad2c78ad3453b64706677fe48d045ff6d4d9823d6e4c73f",
+  "integrated_source_sha256": "abc46b97226069fc0633c5cf45177130447ef78fe5fef0654e8742442b276551",
+  "base_displays_preserved": 114,
+  "added_displays": 5,
+  "edits": [
+    "working-label",
+    "golden-null-frame",
+    "embedded-null-rays",
+    "inherited-kernel-and-Higgs-composition",
+    "phase-port-forward-address",
+    "E31-index"
+  ],
+  "compiled_pdf": true,
+  "status": "Working source; original published R7 and its proof tranche preserved.",
+  "pdf_sha256": "5ad2132b989b6b21a0162704e0fdf034063a2701fbf2307f2fe4b7cd13c11ef3"
+}

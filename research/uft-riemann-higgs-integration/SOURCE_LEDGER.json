@@ -1,0 +1,128 @@
+{
+  "id": "UFT-R8-INTEGRATION-SOURCES",
+  "date": "2026-12-07",
+  "repository_base": "2089c96d4c253975c60f92f537ab0ed48077ab38",
+  "sources": [
+    {
+      "id": "AUG-01",
+      "repository_path": "papers/Clear_Onyx_Computational_Kernel_Briefing_AVC_2026-08-05.pdf",
+      "sha256": "1b7fb1ed7f6738964035ce531c31f5fd3409e7656bd0c2370a0487d570e12046",
+      "sections": "Purpose and scope; exact kernel; unique normal form",
+      "scope": "Matrix algebra and implementation grammar; separates certified, derived and declared data."
+    },
+    {
+      "id": "AUG-02",
+      "repository_path": "papers/LINEAR_INFINITY_CANONICAL_v0_1.pdf",
+      "sha256": "16b6bd00db89619dc0212c41727b4dd535ec9f6c085ce4a86eaed6f66fa07825",
+      "sections": "Root carriage, rectification, solder and finite-address appendix",
+      "scope": "Golden period and dual metric reads; finite 137 closure has its own hypotheses."
+    },
+    {
+      "id": "MMS-PUBLIC",
+      "repository_path": "papers/metric-mirror-symmetry-riemanns-i-machine/metric-mirror-symmetry-riemanns-i-machine-2026-09-09.pdf",
+      "sha256": "8674225e327176ee194aae1bf48af084f7e8a9cc2731083bdb0c1fb2be56dbdc",
+      "sections": "\u00a712 Higgs Scope; \u00a7\u00a722\u201325 Riemann phase reader and golden cells",
+      "scope": "Public canonical PDF includes explicit complex-doublet/custodial geometry and the attributed Riemann kernel."
+    },
+    {
+      "id": "MIRROR-PUBLIC",
+      "repository_path": "papers/mirror-recognition/mirror-recognition-v1.0.md",
+      "sha256": "640edadb4bf1596baaa68a309a3c035891b115514bf7127c935b20fed70f5481",
+      "sections": "\u00a712 Riemann i Machine and human eye; \u00a715 arithmetic mirror",
+      "scope": "Contains normalized cosine kernel, golden cells, arithmetic mirror and separately typed optical/retinal interface."
+    },
+    {
+      "id": "UFT-R7",
+      "repository_path": "papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex",
+      "sha256": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+      "sections": "\u00a7\u00a71.2a,1.3,5.1,5.5 (5.6),6.2,8.5,9.6 and Appendix A",
+      "scope": "Exact charged-Higgs-coordinate intertwiner, root/Higgs eigenline adapter, coframe and color maps."
+    },
+    {
+      "id": "HIGGS-CODE",
+      "repository_path": "programs/gauge-matter-laboratory-v0.5.6/src/carriers/electroweak-higgs.js",
+      "sha256": "693a489fc11f7b06bfbd430ebcc7e2f95d128c9455a744e0cfff3a459e4787d1",
+      "sections": "Finite Higgs-doublet update and gauge link representation",
+      "scope": "Declared finite 2+1D Higgs-sector realization with fixed background gauge links; no theta-weight law in this implementation."
+    },
+    {
+      "id": "HIGGS-PROOF",
+      "repository_path": "proofs/HiggsMass.lean",
+      "sha256": "168eea9a2c00b24946a819acc05ad87187971471b80bfe756392a80654d0247e",
+      "sections": "Higgs mass Gram matrix, photon kernel and massive modes",
+      "scope": "Earlier finite mass-spectrum proof statements preserved."
+    },
+    {
+      "id": "ROOT-CONSOLIDATION",
+      "repository_path": "papers/02 MINIMUM_ROOT_ALGEBRA_Source_Consolidation_Map_v0_1 (1).md",
+      "sha256": "b505ceb41585fba8c4ae9622a93ed05d41edbb75177d556ea6f642fc6e2b4f84",
+      "sections": "Golden/null correspondence and scope locks",
+      "scope": "Consolidated exact root statements and their declared extension boundaries."
+    },
+    {
+      "id": "MRA-SAVED",
+      "library_file_id": "libfile_fde3_f-efc57c58a0488191b4265f82d9f49fe5_025d7c8b39008191b27ea8d29729c11a",
+      "name": "Minimum_Root_Algebra_v2.tex",
+      "read_lines": [
+        1,
+        339
+      ],
+      "date_in_source": "Revised 18 August 2026",
+      "scope": "Complete M2(R), golden eigenframe, fold/orientation factorization and finite/infinite dihedral actions."
+    },
+    {
+      "id": "MMS-SAVED",
+      "library_file_id": "libfile_a638613c248c81919d15d9186522cd29",
+      "name": "Metric_Mirror_Symmetry_Riemanns_i_Machine(7).tex",
+      "read_lines": [
+        1,
+        1180
+      ],
+      "scope": "Root, dual coframe reads, golden carriage, Scope office, explicit theta-weighted phase integral and cell decomposition. This saved TeX version differs from the public canonical PDF in its Higgs subsection."
+    },
+    {
+      "id": "MIRROR-SAVED",
+      "library_file_id": "libfile_fde3_f-3c948fd6fed48191a3ffa551c7c9fddb_025d7c8b39008191b27ea8d29729c11a",
+      "name": "Mirror_Recognition_Final_Form_v1_0.tex",
+      "read_line_windows": [
+        [
+          2528,
+          2627
+        ],
+        [
+          2940,
+          3149
+        ]
+      ],
+      "scope": "Normalized Riemann cosine kernel, phase reader, prime Euler product, completed function and golden cells."
+    },
+    {
+      "id": "ESCAPEMENT-SAVED",
+      "library_file_id": "libfile_fde3_f-8c48a64fd7dc8191bc4b9dda38f531f9_025d7c8b39008191b27ea8d29729c11a",
+      "name": "Mirror_Escapement_Time_Lift.pdf",
+      "read_lines": [
+        1,
+        464
+      ],
+      "date_in_source": "22 August 2026",
+      "scope": "Four-phase carry theorem, axial quotient, SU(2) central-square theorem, separate clock/address/record data."
+    },
+    {
+      "id": "ETMZ-SAVED",
+      "library_file_id": "libfile_fde3_f-4690fabd3e08819194b3ba84d208235a_025d7c8b39008191b27ea8d29729c11a",
+      "name": "Eternity_Time_Mirror_Zeta.pdf",
+      "scope": "Read entire nine-page document; axial direction chart to fixed critical seam, analytic reflection, and explicit open zero-selection condition."
+    },
+    {
+      "id": "RIEMANN-1859",
+      "url": "https://web.williams.edu/Mathematics/sjmiller/public_html/372Fa13/addcomments/RiemannPaper_1859_EZeta.pdf",
+      "scope": "Primary 1859 paper in translation: integer Gaussian theta sum, completed function and cosine integral."
+    },
+    {
+      "id": "DLMF-25.4",
+      "url": "https://dlmf.nist.gov/25.4",
+      "scope": "Equations 25.4.3\u201325.4.4, classical reflection and standard completed-function normalization."
+    }
+  ],
+  "retrieval_note": "Repository source bytes and named saved-file reads were inspected. Prior conversation retrieval supplied source names only; its assertions were not substituted for source verification. Saved text extracts and public canonical versions retain separate identities."
+}

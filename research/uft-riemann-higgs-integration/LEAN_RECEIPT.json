@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "theorem_count": 6,
+  "theorems": [
+    "charged_intertwiner",
+    "neutral_fixed",
+    "composition",
+    "modulus_preserved",
+    "weighted_charged_read",
+    "weighted_neutral_read"
+  ],
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "source_sha256": "7c784013acefef5df98cfdd120c35048eb866be648c0a9c1040fbe76376922b3",
+  "audit_log_sha256": "32e467b851c5d447f1701328584693806fe88846ca490042d5d0901543750ce2",
+  "olean_sha256": "27212e02d5709ccdf5b8ee9ae936dab0c80429d39abbe22175ec4762e84cbcc9",
+  "scope": "Six finite realified charged-Higgs phase and weighted-read lemmas. The Riemann integral identity and physical calibration have separate scopes.",
+  "kernel_replay": {
+    "pass": true,
+    "log_sha256": "0269572673be1358b87d8c7a8a6bc570366288079dd70f37fd51a0e6105f1c95"
+  }
+}

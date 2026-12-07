@@ -1,0 +1,63 @@
+{
+  "pass": true,
+  "attempted": 8,
+  "rejected": 8,
+  "controls": [
+    {
+      "name": "wrong_incidence",
+      "rejected": true,
+      "exit_code": 1,
+      "source_sha256": "2d48f544dcf4d0a8feeaa9e9db2a5518990bd20323807c2bb99f5109225e1804",
+      "log_sha256": "b739c040edf4aaccaa951c0ae352996ff501a9e81afe89e275464aebe1a512e4"
+    },
+    {
+      "name": "wrong_metric_scale",
+      "rejected": true,
+      "exit_code": 1,
+      "source_sha256": "0c5cfcb6b035d5cd7dc27ea2a194361bb34aac7e5f69782bae363050a9b8a2b3",
+      "log_sha256": "87d84862ec93ad1c6fc7e2b3a40f3d316f05a81593c47c5963f7154072f05285"
+    },
+    {
+      "name": "stronger_minimum",
+      "rejected": true,
+      "exit_code": 1,
+      "source_sha256": "74601ece250286afe97ac20940717a5445abecc5e9e43fa8e81e1f832feac842",
+      "log_sha256": "75628cccf6d5fd4d40d992381f61e7230c34746ec141604ce34773bc95e61d66"
+    },
+    {
+      "name": "lost_trace_sign",
+      "rejected": true,
+      "exit_code": 1,
+      "source_sha256": "47433fb8ae54639d4a0c88c2d052bab0ed0b8aa4b7312b3b31c891f17cbe56f6",
+      "log_sha256": "38adf5af2c0010dd8818a458bca800253bdf0f0c44a0d9d694f19d4409115af9"
+    },
+    {
+      "name": "wrong_xi_eigenvalue",
+      "rejected": true,
+      "exit_code": 1,
+      "source_sha256": "4e57212c7eb01297d8ad1e50aea2313626a17fe4ded5a3a2074782fb5501ea52",
+      "log_sha256": "977ee3a5df9d27738a43ebddd10f066e3ff420948a52f1677b36e7050fcaf84e"
+    },
+    {
+      "name": "erased_occurrence",
+      "rejected": true,
+      "exit_code": 1,
+      "source_sha256": "29bc931c6c6e9d690cfabfd0850a36c1a5dbbd84aabd423670727836a18abcdb",
+      "log_sha256": "89a45e7793604e7cc82ea9764c0bae0e01b5ac05e81e859cf3a0942cf3222bd6"
+    },
+    {
+      "name": "erased_coherence",
+      "rejected": true,
+      "exit_code": 1,
+      "source_sha256": "95abb917837ada0190372f4a5b933508f8041b1fcc478efb658ff16a95d58c65",
+      "log_sha256": "2edf99d18e6210393ee21ff0abc0f59d1bfbebca87c1f6392f98df7963fe0d8e"
+    },
+    {
+      "name": "wrong_embedding",
+      "rejected": true,
+      "exit_code": 1,
+      "source_sha256": "b5d2e6492a997ca57f795907d39ab306aac684e9837930659826e9f0da18dd46",
+      "log_sha256": "c8df676cd7f0c1bfa5306dff5a629a8a5a31c6366cebddc45305cf5b4986125d"
+    }
+  ]
+}

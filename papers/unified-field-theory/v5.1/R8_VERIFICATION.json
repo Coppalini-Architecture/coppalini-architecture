@@ -1,0 +1,49 @@
+{
+  "edition": "5.1-R8",
+  "date": "2026-12-07",
+  "pass": true,
+  "pages": 59,
+  "indexed_results": 31,
+  "font": "STIX Two text and mathematics",
+  "source_sha256": "5230f08bc01a5954c22115ee209d71205416dd10afbc3a85b4dd2f409261aa25",
+  "pdf_sha256": "02d9d3972902b59bcb6cd765dcdac19785ce7b25e01f094b810ffc1150eb6f3c",
+  "r7_displays_preserved": 113,
+  "display_blocks_total": 119,
+  "working_to_canonical_change": "Title-page edition/date label only",
+  "lean": {
+    "version": "4.33.0",
+    "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "named_theorems": 100,
+    "published_base_theorems": 87,
+    "seam_additions": 7,
+    "phase_additions": 6,
+    "axiom_audit": "PASS",
+    "fresh_kernel_replay": "PASS",
+    "base_mutation_controls_rejected": 8,
+    "aggregate_receipt": "verification/uft-r8-aggregate/COMPILATION_RECEIPT.json",
+    "theorem_preservation": "Original87 theorem names retained; theorem definitions unchanged; generated audit inventory expanded."
+  },
+  "symbolic": {
+    "seams": {
+      "checks": 61,
+      "false_closures_rejected": 6
+    },
+    "integration": {
+      "checks": 21,
+      "false_compositions_rejected": 5
+    },
+    "inherited_reader": {
+      "checks": 24,
+      "operation_mutations_rejected": 6,
+      "quadrature_probes": 4,
+      "cell_and_moment_probes": "PASS",
+      "numerical_scope": "45-digit non-interval numerical witnesses; analytic identity carried from the attributed classical representation."
+    }
+  },
+  "scope": "Finite algebraic correspondence and composed analytic reader on specified carriers. Full instruments, root-only theta/zero selection, physical calibration and general coupled source evolution retain their named obligations.",
+  "zenodo": {
+    "reserved_record_id": "24954049",
+    "doi": "10.5281/zenodo.24954049",
+    "concept_doi": "10.5281/zenodo.24771231"
+  }
+}

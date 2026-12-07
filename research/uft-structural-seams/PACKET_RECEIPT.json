@@ -1,0 +1,6 @@
+{
+  "sha256": "5c7978dc0c2909ffd2750239d96cdcc603a27048b5f7e57016001e2de8a22241",
+  "bytes": 468306,
+  "entries": 18,
+  "scope": "Working candidate PDF/source, exact patch, seven additive Lean theorems, two separate verification records and reproduction scripts; apply atop published continuation commit 2089c96d4c253975c60f92f537ab0ed48077ab38."
+}

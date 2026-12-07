@@ -22,17 +22,18 @@ try:
  lake_context=ROOT if mathlib==(ROOT/'.lake/packages/mathlib').resolve() else mathlib
  r=run([str(lean.parent/'lake'),'env','printenv','LEAN_PATH'],cwd=lake_context,env=env);r.check_returncode()
  env['LEAN_PATH']=str(build)+os.pathsep+r.stdout.strip()
- names=['Root','Yukawa','Minimum','Infinite','Xi','Record','Reader','Coframe','XiEmbedding','Manifest']
+ names=['Root','Yukawa','Minimum','Infinite','Xi','Record','Reader','Coframe','XiEmbedding','Manifest','Seams','HiggsWinding']
  mods=['proofs/ProjectiveReturn.lean','proofs/RootCarrier.lean']+[f'proofs/UFTChain/{n}.lean' for n in names]
  theorem_names=[]
  for name in mods[2:]:
   text=(ROOT/name).read_text();namespace=re.search(r'^namespace (\S+)',text,re.M).group(1)
   theorem_names += [namespace+'.'+n for n in re.findall(r'^theorem (\w+)',text,re.M)]
  audit=ROOT/'proofs/UFTChain/Audit.lean'
- audit.write_text('import proofs.UFTChain.Manifest\n\n-- Generated complete theorem-axiom inventory.\n'+''.join('#print axioms '+n+'\n' for n in theorem_names))
+ audit.write_text('import proofs.UFTChain.Manifest\nimport proofs.UFTChain.Seams\nimport proofs.UFTChain.HiggsWinding\n\n-- Generated complete theorem-axiom inventory: 87 retained + 7 seam + 6 phase statements.\n'+''.join('#print axioms '+n+'\n' for n in theorem_names))
+ if len(theorem_names)!=100 or len(set(theorem_names))!=100: raise ValueError('Expected 100 distinct named theorem statements')
  mods.append('proofs/UFTChain/Audit.lean')
  before={n:sha(ROOT/n) for n in mods}
- receipt.update(lean_version=version,mathlib_commit=actual,toolchain_sha256=sha(ROOT/'lean-toolchain'),manifest_sha256=sha(ROOT/'lake-manifest.json'),theorem_count=len(theorem_names),theorems=theorem_names,modules=[],phase='compilation',scope='Named algebraic theorems only. Full coframe converse, smooth/global completion and physical instruments remain unformalized here.')
+ receipt.update(lean_version=version,mathlib_commit=actual,toolchain_sha256=sha(ROOT/'lean-toolchain'),manifest_sha256=sha(ROOT/'lake-manifest.json'),theorem_count=len(theorem_names),theorems=theorem_names,modules=[],phase='compilation',scope='100 named algebraic theorem statements: 87 retained, 7 seam and 6 phase. Full coframe converse, smooth/global completion, the classical analytic integral and physical instruments retain their separate proof scopes.')
  save()
  allowed={'propext','Classical.choice','Quot.sound'}
  for name in mods:
@@ -58,6 +59,6 @@ try:
  for name in mods:
   if sha(ROOT/name)!=before[name]:raise ValueError('Source changed during check: '+name)
  receipt['pass']=True;receipt['phase']='complete';save()
- print(f"PASS: {len(theorem_names)} new theorem axiom reports",flush=True)
+ print(f"PASS: {len(theorem_names)} named theorem axiom reports",flush=True)
 except Exception as e:
  receipt['error']=str(e);receipt['pass']=False;save();print(str(e),flush=True);sys.exit(1)
