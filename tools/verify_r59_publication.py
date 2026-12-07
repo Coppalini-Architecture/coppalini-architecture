@@ -17,7 +17,7 @@ import zipfile
 
 ROOT = Path(".")
 STAGE_SENTINEL = ".coppalini-public-stage"
-CURRENT = ("index.html","unified-field-theory/index.html","continuum-dynamics/index.html","theory-of-everything/index.html","roster/index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
+CURRENT = ("index.html","orientation/index.html","unified-field-theory/index.html","continuum-dynamics/index.html","theory-of-everything/index.html","roster/index.html","notice/index.html","about.html","library.html","publication-records.html","verify.html",
            "architecture.html","architecture/index.html","formalism.html",
            "language-mechanics.html","external-formalization/index.html",
            "archive/index.html","proofs/minimum-mechanics/index.html",
@@ -61,6 +61,26 @@ UFT_RECEIPTS = {
  "TYPESETTING_RECEIPT.json": "5307a99e2acd8813a855cbb13eb5b7a68cbab994a59693745067c2d1688ebdfc",
  "RLR01_READER_QUOTIENT.json": "db41bcb74987b47ec988cd2e680381e7fefb2e9065faa903c7d322c3f0bc7ba4",
  "current_replays/REPLAY_RECEIPT.json": "955d078c27f4a4ae2e90f5fa5c913d455bbb79995e3d512c8bc24c3ddd7b5a2f",
+}
+
+# Current R8 release pins, alongside the retained R7 publication and receipts.
+UFT_CURRENT_PAPER = "Unified_Field_Theory_v5_1_Canonical_Edition_R8"
+UFT_CURRENT_PACKET = "UFT_v5_1_Canonical_Edition_R8"
+UFT_CURRENT_DOI_URL = "https://doi.org/10.5281/zenodo.24954049"
+UFT_CURRENT_FILES = {
+ "Unified_Field_Theory_v5_1_Canonical_Edition_R8.tex": "5230f08bc01a5954c22115ee209d71205416dd10afbc3a85b4dd2f409261aa25",
+ "Unified_Field_Theory_v5_1_Canonical_Edition_R8.pdf": "02d9d3972902b59bcb6cd765dcdac19785ce7b25e01f094b810ffc1150eb6f3c",
+ "UFT_v5_1_Canonical_Edition_R8_RELEASE.md": "5971ed53909b52a5c46a0d2c5e81441f620f57a898276b6a52fa5f4148c0341d",
+ "R8_VERIFICATION.json": "2d2d8a582e7f9c4f17bbd5ce5809a8d03811f71b3eb6a2572af2e03658890428",
+ "UFT_v5_1_Canonical_Edition_R8_Proof_Packet.zip": "a7e3a9f723334fb43eb6ada573004a2701448bfa5616c37f41cfe2963783e384",
+ "UFT_v5_1_Canonical_Edition_R8_Packet_SHA256SUMS": "29771997eca98ea375ec567da52de4fb15d65c0d2b66d2fd6fed615fa5e72720",
+ "R8_Publication_SHA256SUMS": "f534c6b5782b82fda2daa6875a4b917e64543b0dfb34d6b9d42995dead5ca2c0"
+}
+UFT_ORIENTATION_DIR = "papers/unified-field-theory/orientation"
+UFT_ORIENTATION_FILES = {
+ "UFT_Preface_Realistic_Unification.md": "0b97176abdf0154a97fa51d17b6e8218d3d63ce80256dce9fd0212272dda028d",
+ "UFT_Preface_Realistic_Unification.pdf": "6baee3de2b04dc494e77a4f44d65967479699ad4f62f24c544fa26f496c86bc5",
+ "UFT_Preface_SHA256SUMS": "87722b0fd5ddcb44dbbf44d423d68d648c755cc8f61a71d468dd9035692ebd21"
 }
 UFT_40_DIR = "papers/unified-field-theory/v4.0"
 UFT_40_PAPER = "Unified_Field_Theory_v4_0_2026-12-04"
@@ -113,12 +133,15 @@ CIVIC_NOTICE_MARKERS = (
 # Keep the edition, replay links, lineage deck, and supporting releases reachable.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
  UFT_TITLE,
+ 'id="realistic-unification"',
+ 'href="/orientation/"',
+ 'href="/papers/unified-field-theory/orientation/UFT_Preface_Realistic_Unification.pdf"',
  'href="/unified-field-theory/"',
  'href="/continuum-dynamics/"',
- f'href="/{UFT_DIR}/{UFT_PAPER}.pdf"',
- f'href="/{UFT_DIR}/{UFT_PACKET}_Proof_Packet.zip"',
- f'href="/{UFT_DIR}/{UFT_PACKET}_Publication_SHA256SUMS"',
- f'href="{UFT_DOI_URL}"',
+ f'href="/{UFT_DIR}/{UFT_CURRENT_PAPER}.pdf"',
+ f'href="/{UFT_DIR}/{UFT_CURRENT_PACKET}_Proof_Packet.zip"',
+ 'href="/papers/unified-field-theory/v5.1/R8_Publication_SHA256SUMS"',
+ f'href="{UFT_CURRENT_DOI_URL}"',
  'href="/papers/unified-field-theory/v1/unified_field_theory.pdf"',
  'href="/proofs/uft-v1/START_HERE.html"',
  'id="formal-lineage"',
@@ -630,8 +653,8 @@ def verify():
         markup = p.read_text(encoding="utf-8")
         parser.feed(markup)
         if page == "index.html":
-            if parser.top_sections[:3] != ["unified-field-theory", "formal-lineage", "roster-tease"]:
-                errors.append("homepage must open with Unified Field Theory, the Formal Lineage Deck, and the roster")
+            if parser.top_sections[:4] != ["realistic-unification", "unified-field-theory", "formal-lineage", "roster-tease"]:
+                errors.append("homepage must open with the orientation, Unified Field Theory, the Formal Lineage Deck, and the roster")
             if "roster-tease" not in parser.table_sections:
                 errors.append("homepage roster is missing its table")
             for retired in {"chain-path", "lqg-feature"}.intersection(parser.classes):
@@ -639,9 +662,10 @@ def verify():
         if page == "unified-field-theory/index.html":
             if UFT_TITLE not in markup:
                 errors.append("Field Theory landing must use the paper title")
-            required_links = {f"/{UFT_DIR}/{name}" for name in UFT_FILES | UFT_RECEIPTS}
+            required_links = {f"/{UFT_DIR}/{name}" for name in UFT_FILES | UFT_RECEIPTS | UFT_CURRENT_FILES}
             required_links.update((
                 UFT_DOI_URL,
+                UFT_CURRENT_DOI_URL,
                 f"/{UFT_40_DIR}/{UFT_40_PAPER}.pdf",
                 UFT_034_DOI_URL,
                 "/continuum-dynamics/",
@@ -827,7 +851,8 @@ def verify():
     ):
         if stale in landing:
             errors.append("landing page retains superseded process-first marker: "+stale)
-    verify_publication_files(errors, UFT_DIR, UFT_FILES | UFT_RECEIPTS)
+    verify_publication_files(errors, UFT_DIR, UFT_FILES | UFT_RECEIPTS | UFT_CURRENT_FILES)
+    verify_publication_files(errors, UFT_ORIENTATION_DIR, UFT_ORIENTATION_FILES)
     verify_publication_files(errors, UFT_40_DIR, UFT_40_FILES)
     verify_publication_files(errors, UFT_034_DIR, UFT_034_FILES)
     verify_publication_files(errors, CD_DIR, CD_FILES)
@@ -994,3 +1019,4 @@ def verify():
     return 0
 
 if __name__ == "__main__": raise SystemExit(verify())
+
