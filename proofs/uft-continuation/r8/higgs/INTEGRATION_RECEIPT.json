@@ -1,0 +1,137 @@
+{
+  "id": "HIGGS-RIEMANN-01",
+  "pass": true,
+  "exact_checks": [
+    {
+      "id": "HI01",
+      "claim": "Golden cross-pairing in orthonormal eigenbasis",
+      "pass": true
+    },
+    {
+      "id": "HI02",
+      "claim": "Phi eigenline maps to negative-slope active null ray",
+      "pass": true
+    },
+    {
+      "id": "HI03",
+      "claim": "Psi eigenline maps to positive-slope active null ray",
+      "pass": true
+    },
+    {
+      "id": "HI04",
+      "claim": "Xi active null form, ray sign -1",
+      "pass": true
+    },
+    {
+      "id": "HI05",
+      "claim": "Xi active null form, ray sign 1",
+      "pass": true
+    },
+    {
+      "id": "HI06",
+      "claim": "One root step reverses the metric sign",
+      "pass": true
+    },
+    {
+      "id": "HI07",
+      "claim": "Two root steps preserve the metric",
+      "pass": true
+    },
+    {
+      "id": "HI08",
+      "claim": "R7 charged-Higgs coordinate intertwiner",
+      "pass": true
+    },
+    {
+      "id": "HI09",
+      "claim": "R7 unitary Higgs adapter",
+      "pass": true
+    },
+    {
+      "id": "HI10",
+      "claim": "Golden line maps to neutral vacuum direction",
+      "pass": true
+    },
+    {
+      "id": "HI11",
+      "claim": "Root phase maps to named weak-axis rotation",
+      "pass": true
+    },
+    {
+      "id": "HI12",
+      "claim": "Charged coordinate phase action",
+      "pass": true
+    },
+    {
+      "id": "HI13",
+      "claim": "Neutral vacuum is fixed by every charged-coordinate phase",
+      "pass": true
+    },
+    {
+      "id": "HI14",
+      "claim": "Xi reads cosine coefficient of weighted phase",
+      "pass": true
+    },
+    {
+      "id": "HI15",
+      "claim": "Xi separates oriented sine coefficient",
+      "pass": true
+    },
+    {
+      "id": "HI16",
+      "claim": "Completed-zeta real read of charged seed",
+      "pass": true
+    },
+    {
+      "id": "HI17",
+      "claim": "Oriented weighted phase conjugation",
+      "pass": true
+    },
+    {
+      "id": "HI18",
+      "claim": "Inherited theta derivative expansion",
+      "pass": true
+    },
+    {
+      "id": "HI19",
+      "claim": "R7 normalization doubles every kernel term",
+      "pass": true
+    },
+    {
+      "id": "HI20",
+      "claim": "Earlier reflection-only ambiguity keeps an arbitrary Gaussian multiplier",
+      "pass": true
+    },
+    {
+      "id": "HI21",
+      "claim": "Gaussian Mellin term derivative",
+      "pass": true
+    }
+  ],
+  "exact_check_count": 21,
+  "rejected_controls": [
+    {
+      "claim": "replace charged phase by vacuum identity",
+      "rejected": true
+    },
+    {
+      "claim": "drop oriented sine coefficient",
+      "rejected": true
+    },
+    {
+      "claim": "confuse neutral Higgs phase with charged phase",
+      "rejected": true
+    },
+    {
+      "claim": "halve the inherited R7 kernel",
+      "rejected": true
+    },
+    {
+      "claim": "make golden null cross pairing diagonal",
+      "rejected": true
+    }
+  ],
+  "source_sha256": "301f53ae3216ab7f18240c0a45e83918c52e6e630b3661b4a10de6d2528c4a55",
+  "source_R7_sha256": "5b7ea40a61a2107e1f14a3c07f812da9a7898021756ccf9a6fba7b061fbbc209",
+  "scope": "Finite algebraic compositions of R7 5.6 with the inherited Riemann theta reader. Classical integral identity is carried; analytic probes are separately numerical. Kernel selection from root-only premises and physical optical/field calibration retain their own obligations."
+}

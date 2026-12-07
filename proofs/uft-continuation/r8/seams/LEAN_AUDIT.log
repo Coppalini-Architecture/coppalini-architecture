@@ -1,0 +1,14 @@
+/workspace/scratch/82a09b8bbb6d/uft-structural-seams/proofs/UFTChain/Seams.lean:54:12: warning: This simp argument is unused:
+  Matrix.transpose_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.transpose_mul, hR, hh, Matrix.smul_mul, Matrix.mul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'UFTChain.Seams.hypercharge_ratio_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.hypercharge_cubic_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.electromagnetic_pfaffian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.electromagnetic_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.original_electromagnetic_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.metric_variation_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.projection_obstruction' does not depend on any axioms

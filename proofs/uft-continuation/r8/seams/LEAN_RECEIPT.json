@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "theorem_count": 7,
+  "theorems": [
+    "hypercharge_ratio_line",
+    "hypercharge_cubic_vanishes",
+    "electromagnetic_pfaffian",
+    "electromagnetic_invariant",
+    "original_electromagnetic_slot",
+    "metric_variation_surjective",
+    "projection_obstruction"
+  ],
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "source_sha256": "e7a1b3881fffd199b96af74c3e4df31be3395fc0c3c527586df1b15160dc2272",
+  "audit_log_sha256": "7195d34ecebfec60fab307da6330f48c74031eabf0fca7fdf2e0a15c91e5a432",
+  "olean_sha256": "2b2dc2767d90e13ba81f5c3a56fb467ad3727fc348356fa227b5a921496a20dd",
+  "scope": "The seven named additive seam lemmas; physical source-update, Pin central-mark identification and physical color/coupling selection retain their stated obligations.",
+  "kernel_replay": {
+    "pass": true,
+    "log_sha256": "bd6c52f4175df1a75fcdf545d878eb4bf8e8bbacf3141202e9428f794e45033a"
+  }
+}

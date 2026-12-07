@@ -1,0 +1,25 @@
+{
+  "homepage_prose_unchanged": true,
+  "archive_commit": "4c6dbe106d48bf5a6ddca672e7dd6acaca9edc06",
+  "doi": "10.5281/zenodo.24954049",
+  "copied_publication_files": [
+    "Unified_Field_Theory_v5_1_Canonical_Edition_R8.pdf",
+    "Unified_Field_Theory_v5_1_Canonical_Edition_R8.tex",
+    "UFT_v5_1_Canonical_Edition_R8_Proof_Packet.zip",
+    "UFT_v5_1_Canonical_Edition_R8_RELEASE.md",
+    "R8_VERIFICATION.json",
+    "R8_Publication_SHA256SUMS",
+    "UFT_v5_1_Canonical_Edition_R8_Packet_SHA256SUMS"
+  ],
+  "named_theorem_statements": 100,
+  "scope": "Minimal current-edition routing, source and verification updates; homepage explanatory prose preserved.",
+  "homepage_approved_prose_sha256": "5ff4ea0b6a770e483e06f04825b8aaa3b33ed8a86dc5d706a7e5d2abb39209cc",
+  "changed_entry_pages_local_links": "PASS",
+  "new_edition_file_hashes": "PASS",
+  "homepage_roster_stamp_preserved": true,
+  "github_ci": {
+    "run_id": 47922970962,
+    "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/47922970962",
+    "verification_event": "Separate hosted R8 aggregate replay"
+  }
+}

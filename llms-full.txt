@@ -5,7 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 This is a result-first, source-indexed public reader. It distinguishes exact finite identities, field constructions, conditional formal theorems, local checks, and stated open adapters rather than collapsing them into one claim.
 Each entry below is a discovery annotation. The linked pages and their cited records remain the authority for mathematical statements, pins, DOIs, statuses, and scope.
-Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record.
+Unified Field Theory v5.1, Canonical Edition R8, derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record.
 
 ## Scope
 
@@ -21,13 +21,13 @@ Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate 
 
 URL: https://eulershiddenl.ink/
 
-Summary: The v5.1 R7 paper reads Q from the Yukawa sign table and pairs it with the axial turn Ω, identifies the local coframe image, and distinguishes a fixed-block population reading from the phase information retained by the full state.
+Summary: The v5.1 R8 paper reads Q from the Yukawa sign table and pairs it with the axial turn Ω, identifies the local coframe image, and distinguishes a fixed-block population reading from the phase information retained by the full state.
 
 Formal basis: [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [UFT v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
-Source record: [v5.1 R7 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.pdf) · [Edition DOI](https://doi.org/10.5281/zenodo.24912516)
+Source record: [v5.1 R8 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R8.pdf) · [Edition DOI](https://doi.org/10.5281/zenodo.24954049)
 
-Check / record: [R7 checks and replay](https://eulershiddenl.ink/unified-field-theory/#release-files)
+Check / record: [R8 checks and replay](https://eulershiddenl.ink/unified-field-theory/#release-files)
 
 Boundary: The construction takes the Standard Model representations, measured parameters and specified field equations as inputs.
 
@@ -62,13 +62,13 @@ Boundary: Complete does not say a placed demand is met; Derived is refused. The 
 
 URL: https://eulershiddenl.ink/unified-field-theory/
 
-Summary: The paper constructs Einstein–Maxwell examples and composes the stated Dirac, weak, Higgs, Yukawa and Yang–Mills carriers. In §8.2.1 reversing the block parameter preserves each of the two populations. The full projector retains the coherence difference.
+Summary: The 59-page edition preserves the established construction and makes the five structural seams explicit. The Riemann theta kernel composes with the phase-Higgs adapter; finite Lean lemmas and numerical probes retain separate receipts.
 
-Formal basis: [v5.1 R7 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.pdf) · [v5.1 R7 TeX source](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.tex)
+Formal basis: [v5.1 R8 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R8.pdf) · [v5.1 R8 TeX source](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R8.tex)
 
-Source record: [Edition DOI](https://doi.org/10.5281/zenodo.24912516) · [Release notes](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R7_RELEASE.md) · [Version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
+Source record: [Edition DOI](https://doi.org/10.5281/zenodo.24954049) · [Release notes](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R8_RELEASE.md) · [Version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
 
-Check / record: [R7 proof packet](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R7_Proof_Packet.zip) · [Eight inherited checkers (176 passed, 71 controls rejected)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/current_replays/REPLAY_RECEIPT.json) · [Fixed-block reader quotient (5 passed, 2 controls rejected)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/RLR01_READER_QUOTIENT.json) · [Final edition verification (36 passed, 3 controls rejected)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R7_FINAL_VERIFICATION.json) · [Publication SHA-256 manifest](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R7_Publication_SHA256SUMS)
+Check / record: [R8 proof packet](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R8_Proof_Packet.zip) · [Edition verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R8_VERIFICATION.json) · [Publication hashes](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R8_Publication_SHA256SUMS)
 
 Boundary: The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations.
 
@@ -103,11 +103,11 @@ Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
 Boundary: A fit is a statement about this record's relation to a theory, and each theory keeps its own domain and sources. Continuum interacting dynamics, the spectral-gap obligation, whole-root action and flow, and observable transport remain separate obligations; the Riemann adapter entry is open.
 
 <!-- topology:uft-lean-continuation -->
-### UFT Lean continuation: 87 new theorems
+### Lean proofs and UFT R8 continuation
 
 URL: https://eulershiddenl.ink/proofs/uft-continuation/
 
-Summary: Lean 4.33.0 certifies the 87 named algebraic theorems. The record retains all 72 inherited Lean sources and lists remaining smooth, orientation and field-adapter obligations.
+Summary: Exact sources, separate theorem axiom audits and fresh kernel replay receipts. Classical analytic input and numerical integral probes keep their own scopes.
 
 Source record: [Publication receipt](https://eulershiddenl.ink/proofs/uft-continuation/publication.json) · [Compilation receipt](https://eulershiddenl.ink/proofs/uft-continuation/COMPILATION_RECEIPT.json)
 
@@ -135,7 +135,7 @@ Summary: Verification routes readers to Lean source, compiler receipts, finite c
 
 Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [External Formalization Reader](https://eulershiddenl.ink/external-formalization/)
 
-Check / record: [R7 replay instructions](https://eulershiddenl.ink/unified-field-theory/#release-files) · [R7 final verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R7_FINAL_VERIFICATION.json)
+Check / record: [R8 files and replay](https://eulershiddenl.ink/unified-field-theory/#release-files) · [R8 verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R8_VERIFICATION.json)
 
 Boundary: Reported checks and runnable finite verifiers establish only their named carrier and scope; the current closure record separates certified regular segments from the retained whole-root and observable tail.
 
@@ -236,11 +236,11 @@ Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/)
 Boundary: Origin tags appear only where a Certified term carries them; other theorems are kernel-checked statements about their stated carriers.
 
 <!-- topology:uft-v1-replay -->
-### Lean proofs and UFT continuation
+### Lean proofs and UFT R8 continuation
 
 URL: https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html
 
-Summary: The current continuation covers Yukawa incidence, the integer minimum, Xi, reader records and forward coframe identities. Eight altered claims are rejected and all 72 inherited Lean files remain byte-identical.
+Summary: Exact sources, separate theorem axiom audits and fresh kernel replay receipts. Classical analytic input and numerical integral probes keep their own scopes.
 
 Formal basis: [UFT release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/)
 
@@ -534,7 +534,7 @@ Summary: Publication Records registers fourteen current Zenodo releases with the
 
 Formal basis: [Research Library](https://eulershiddenl.ink/library) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
 
-Source record: [UFT v5.1 R7 DOI](https://doi.org/10.5281/zenodo.24912516)
+Source record: [UFT v5.1 R8 DOI](https://doi.org/10.5281/zenodo.24954049)
 
 Boundary: A publication listing records the release and reading form; each release retains its own version, DOI, and claims.
 

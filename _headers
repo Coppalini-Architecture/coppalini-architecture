@@ -157,3 +157,11 @@
   Content-Type: text/plain; charset=utf-8
 /proofs/uft-continuation/*.log
   Content-Type: text/plain; charset=utf-8
+
+# R8 finite proof replay logs.
+/proofs/uft-continuation/r8/seams/*.log
+  Content-Type: text/plain; charset=utf-8
+/proofs/uft-continuation/r8/higgs/*.log
+  Content-Type: text/plain; charset=utf-8
+/proofs/uft-continuation/r8/aggregate/*.log
+  Content-Type: text/plain; charset=utf-8

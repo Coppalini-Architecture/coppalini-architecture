@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-07",
+  "archive_commit": "2089c96d4c253975c60f92f537ab0ed48077ab38",
+  "archive_tree": "1df005efb2a974791292f82ed4cbf0c2cbb456c8",
+  "source_theorems": 87,
+  "local_verification": {
+    "compilation": "PASS",
+    "axiom_audit": "PASS",
+    "fresh_kernel_replay": "PASS",
+    "mutation_controls": {
+      "attempted": 8,
+      "rejected": 8
+    },
+    "inherited_sources_unchanged": 72
+  },
+  "github_ci": {
+    "run_id": 47897796644,
+    "url": "https://github.com/Coppalini-Architecture/coppalini-architecture/actions/runs/47897796644",
+    "status": "Consult the run for its independently recorded result."
+  },
+  "artifacts": [
+    {
+      "url": "/downloads/UFT_Lean_Continuation_2026-12-07.zip",
+      "bytes": 219653,
+      "sha256": "e1a1dbfd418c88b1edd39ae845bd9f0506f0755af044bc96094bca1314336f1b"
+    },
+    {
+      "url": "/downloads/UFT_Lean_Continuation_2026-12-07.bundle",
+      "bytes": 36892,
+      "sha256": "f3becfdc4d01042d6fd8ca8fae538c9ffcd71400fb0f934424091942ba8057ce"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+'UFTChain.mat_ext' depends on axioms: [propext]
+'UFTChain.root_polynomial' does not depend on any axioms
+'UFTChain.axial_square' does not depend on any axioms
+'UFTChain.commutator_value' does not depend on any axioms
+'UFTChain.metric_square' does not depend on any axioms
+'UFTChain.centered_root' does not depend on any axioms
+'UFTChain.centered_square' does not depend on any axioms
+'UFTChain.metric_center_anticommute' does not depend on any axioms
+'UFTChain.root_reverses_metric' does not depend on any axioms
+'UFTChain.double_step_preserves_metric' does not depend on any axioms
+'UFTChain.inherited_metric_binding' does not depend on any axioms
+'UFTChain.inherited_turn_binding' does not depend on any axioms
+'UFTChain.metric_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.determinant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.zero_trace_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.infinite_trace_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.inverse_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.symmetric_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Yukawa.spatial_invariance' does not depend on any axioms
+'UFTChain.Yukawa.weak_invariance' does not depend on any axioms
+'UFTChain.Yukawa.integer_incidence' does not depend on any axioms
+'UFTChain.Yukawa.higgs_turn' does not depend on any axioms
+'UFTChain.Yukawa.incidence_gram' does not depend on any axioms
+'UFTChain.Yukawa.relabel_turn' does not depend on any axioms
+'UFTChain.Yukawa.exactly_two_path_automorphisms' depends on axioms: [propext]
+'UFTChain.Yukawa.unique_side_exchange' depends on axioms: [propext, Quot.sound]
+'UFTChain.Yukawa.degree_pairing_unique' depends on axioms: [propext]
+'UFTChain.square_bound_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.minimizer_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.classify_minimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.infinite_minimizer_classified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.eight_distinct' does not depend on any axioms
+'UFTChain.listed_values' depends on axioms: [propext]
+'UFTChain.power_zero' does not depend on any axioms
+'UFTChain.power_succ' does not depend on any axioms
+'UFTChain.fib_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.fib_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.fibonacci_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.positive_root_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.negative_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.negative_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.all_eight_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.exact_eight_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Xi.all_minima_same_tensor' depends on axioms: [propext]
+'UFTChain.Xi.xi_table' depends on axioms: [propext]
+'UFTChain.Xi.active_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Xi.kernel_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Xi.plane_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Xi.characteristic_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Xi.centered_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Xi.conjugate_is_xi_tenth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Record.record_advances' depends on axioms: [propext]
+'UFTChain.Record.distinct_occurrence_addresses' depends on axioms: [propext, Quot.sound]
+'UFTChain.Record.record_never_overwrites' depends on axioms: [propext, Quot.sound]
+'UFTChain.Record.append_is_injective' depends on axioms: [propext, Quot.sound]
+'UFTChain.Record.read_fiber_obstruction' does not depend on any axioms
+'UFTChain.Record.finite_ensemble_count' depends on axioms: [propext]
+'UFTChain.Reader.even_population' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Reader.odd_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Reader.trace_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Reader.projector_diagonal_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Reader.projectors_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Reader.population_cannot_recover_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Reader.evolved_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.integer_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.reference_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.coframe_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.electromagnetic_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.field_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.field_simple_pfaffian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.metric_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.metric_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.raised_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.reference_field_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Coframe.field_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.XiEmbedding.tensor_binding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.XiEmbedding.embedding_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.XiEmbedding.comparison_basis_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.XiEmbedding.centered_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.XiEmbedding.reflection_is_negative_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Manifest.yukawa_metric_composition' does not depend on any axioms
+'UFTChain.Manifest.yukawa_metric_square' does not depend on any axioms
+'UFTChain.Manifest.integer_minimum_manifest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Manifest.inherited_block_binding' does not depend on any axioms
+'UFTChain.Manifest.new_algebraic_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.hypercharge_ratio_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.hypercharge_cubic_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.electromagnetic_pfaffian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.electromagnetic_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.original_electromagnetic_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.metric_variation_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.Seams.projection_obstruction' does not depend on any axioms
+'UFTChain.HiggsWinding.charged_intertwiner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.neutral_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.modulus_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.weighted_charged_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UFTChain.HiggsWinding.weighted_neutral_read' depends on axioms: [propext, Classical.choice, Quot.sound]

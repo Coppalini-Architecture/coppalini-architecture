@@ -1,0 +1,3 @@
+/workspace/scratch/82a09b8bbb6d/uft-structural-seams/build/uft-chain/controls/erased_occurrence.lean:2:75: error: Tactic `decide` proved that the proposition
+  UFTChain.Record.appendEvent [] 3 = []
+is false

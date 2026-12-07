@@ -5,7 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 Zero-trust formal bookkeeping, audits, results. Result-first reader for named mathematical and physical work. The full index links each route’s formal basis, source record or check, and boundary where separately addressable.
 Use this index to find the result page; use the full index and that page’s own linked records for the corresponding evidence.
-Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record.
+Unified Field Theory v5.1, Canonical Edition R8, derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record.
 
 ## Scope
 
@@ -23,19 +23,19 @@ Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate 
 <!-- topology:capstone -->
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
 <!-- topology:unified-field-theory -->
-- [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Unified Field Theory v5.1, Canonical Edition R7. The integer minimum is 5 in the specified matrix class. A local coframe reads both fields exactly when the electromagnetic two-form satisfies the simplicity and fixed-amplitude conditions.
+- [Unified Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Unified Field Theory v5.1, Canonical Edition R8. The coframe criterion, comparison embedding and weighted charged-Higgs phase read have explicit sources and verification records.
 <!-- topology:continuum-dynamics -->
 - [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Unified Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
 <!-- topology:roster -->
 - [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight entries place familiar equations beside the field constructions, adapters and open problems in the public papers.
 <!-- topology:uft-lean-continuation -->
-- [UFT Lean continuation: 87 new theorems](https://eulershiddenl.ink/proofs/uft-continuation/) — Exact theorem sources, source hashes, fresh kernel replay and eight rejected mutation controls for the UFT algebraic continuation.
+- [Lean proofs and UFT R8 continuation](https://eulershiddenl.ink/proofs/uft-continuation/) — 100 named algebraic Lean statements across the preserved 87-theorem continuation, seven seam lemmas and six charged-phase lemmas.
 <!-- topology:lean-checker -->
 - [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:verify -->
 - [Proofs & Verification](https://eulershiddenl.ink/verify) — Replay the current Unified Field Theory proof packet, inspect its three verification records, or follow the earlier Lean and Minimum Mechanics proof chains.
 <!-- topology:library -->
-- [Research Library](https://eulershiddenl.ink/library) — Read Unified Field Theory v5.1 R7, then follow the source-linked shelves for the field constructions, foundational works and proof atlas.
+- [Research Library](https://eulershiddenl.ink/library) — Read Unified Field Theory v5.1 R8, then follow the source-linked shelves for the field constructions, foundational works and proof atlas.
 <!-- topology:metric-minimum -->
 - [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/) — An exactly typed coframe-to-metric-and-flux map, its regular Einstein–Maxwell reduction, and a signed 2×2 coordinate reader inside the field carrier.
 <!-- topology:smooth-completion -->
@@ -54,7 +54,7 @@ Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate 
 <!-- topology:lean-checker-statements -->
 - [Lean Checker Claims and Statements](https://eulershiddenl.ink/proofs/checker/statements.html) — Twenty typed claims with Lean declarations, carriers, origin tags, hypotheses, scope, and explicit non-claims.
 <!-- topology:uft-v1-replay -->
-- [Lean proofs and UFT continuation](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) — 87 new Lean 4.33.0 theorems, exact sources and fresh kernel replay, followed by the preserved UFT v1.0 replay route.
+- [Lean proofs and UFT R8 continuation](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) — 100 named algebraic Lean statements across the preserved 87-theorem continuation, seven seam lemmas and six charged-phase lemmas.
 <!-- topology:formalism -->
 - [Basis & Scope](https://eulershiddenl.ink/formalism) — The stated formal basis for jurisdiction, reference, typed difference, Gate, Survival, readable evidence, and future horizon F.
 <!-- topology:language-mechanics -->
@@ -111,7 +111,7 @@ Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate 
 <!-- topology:physical-reality -->
 - [Physical Reality Inside Constraint](https://eulershiddenl.ink/physical-reality-inside-constraint/) — Paper, source, exact verifier, finite K8 gate witness, receipts, and checksum ledger for Physical Reality Inside Constraint.
 <!-- topology:publication-records -->
-- [Publication Records](https://eulershiddenl.ink/publication-records) — The edition DOI for Unified Field Theory v5.1 R7 and the November Zenodo inventory, with identifiers for citation and links to the papers.
+- [Publication Records](https://eulershiddenl.ink/publication-records) — The edition DOI for Unified Field Theory v5.1 R8 and the November Zenodo inventory, with identifiers for citation and links to the papers.
 
 ## Laboratories and models
 
