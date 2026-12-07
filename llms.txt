@@ -28,6 +28,8 @@ Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate 
 - [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Unified Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
 <!-- topology:roster -->
 - [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight entries place familiar equations beside the field constructions, adapters and open problems in the public papers.
+<!-- topology:uft-lean-continuation -->
+- [UFT Lean continuation: 87 new theorems](https://eulershiddenl.ink/proofs/uft-continuation/) — Exact theorem sources, source hashes, fresh kernel replay and eight rejected mutation controls for the UFT algebraic continuation.
 <!-- topology:lean-checker -->
 - [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:verify -->
@@ -52,7 +54,7 @@ Unified Field Theory v5.1, Canonical Edition R7, derives the integer coordinate 
 <!-- topology:lean-checker-statements -->
 - [Lean Checker Claims and Statements](https://eulershiddenl.ink/proofs/checker/statements.html) — Twenty typed claims with Lean declarations, carriers, origin tags, hypotheses, scope, and explicit non-claims.
 <!-- topology:uft-v1-replay -->
-- [Unified Field Theory v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) — Replay route for the UFT v1.0 exact readers, pinned source bundle, Lean 4.33.0 toolchain, fresh leanchecker command, and retained CI artifact.
+- [Lean proofs and UFT continuation](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) — 87 new Lean 4.33.0 theorems, exact sources and fresh kernel replay, followed by the preserved UFT v1.0 replay route.
 <!-- topology:formalism -->
 - [Basis & Scope](https://eulershiddenl.ink/formalism) — The stated formal basis for jurisdiction, reference, typed difference, Gate, Survival, readable evidence, and future horizon F.
 <!-- topology:language-mechanics -->

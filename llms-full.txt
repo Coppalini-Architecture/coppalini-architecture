@@ -102,6 +102,19 @@ Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
 
 Boundary: A fit is a statement about this record's relation to a theory, and each theory keeps its own domain and sources. Continuum interacting dynamics, the spectral-gap obligation, whole-root action and flow, and observable transport remain separate obligations; the Riemann adapter entry is open.
 
+<!-- topology:uft-lean-continuation -->
+### UFT Lean continuation: 87 new theorems
+
+URL: https://eulershiddenl.ink/proofs/uft-continuation/
+
+Summary: Lean 4.33.0 certifies the 87 named algebraic theorems. The record retains all 72 inherited Lean sources and lists remaining smooth, orientation and field-adapter obligations.
+
+Source record: [Publication receipt](https://eulershiddenl.ink/proofs/uft-continuation/publication.json) · [Compilation receipt](https://eulershiddenl.ink/proofs/uft-continuation/COMPILATION_RECEIPT.json)
+
+Check / record: [Theorem axiom audit](https://eulershiddenl.ink/proofs/uft-continuation/Audit.log)
+
+Boundary: The coframe converse, complete field/action adapter and smooth dynamical proofs retain explicit obligations. Instrument and root-to-zeta zero data retain their open scopes.
+
 <!-- topology:lean-checker -->
 ### Lean Checker Release v9
 
@@ -223,11 +236,11 @@ Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/)
 Boundary: Origin tags appear only where a Certified term carries them; other theorems are kernel-checked statements about their stated carriers.
 
 <!-- topology:uft-v1-replay -->
-### Unified Field Theory v1.0 replay
+### Lean proofs and UFT continuation
 
 URL: https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html
 
-Summary: The route gives the release manifest, local exact-reader commands, clean source checkout at 312aedb, and the Lean replay path recorded by CI run 46299956623.
+Summary: The current continuation covers Yukawa incidence, the integer minimum, Xi, reader records and forward coframe identities. Eight altered claims are rejected and all 72 inherited Lean files remain byte-identical.
 
 Formal basis: [UFT release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/)
 

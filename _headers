@@ -151,3 +151,9 @@
 /papers/theory-of-everything/v10/SHA256SUMS
   Content-Type: text/plain; charset=utf-8
   X-Content-Type-Options: nosniff
+
+# Exact-read source and verification text for the UFT continuation.
+/proofs/uft-continuation/sources/*.lean
+  Content-Type: text/plain; charset=utf-8
+/proofs/uft-continuation/*.log
+  Content-Type: text/plain; charset=utf-8
