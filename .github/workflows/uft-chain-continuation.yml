@@ -1,0 +1,37 @@
+name: UFT algebraic continuation
+on:
+  workflow_dispatch:
+  push:
+    paths: ['proofs/UFTChain/**', 'scripts/uft_chain/**', '.github/workflows/uft-chain-continuation.yml']
+  pull_request:
+    paths: ['proofs/UFTChain/**', 'scripts/uft_chain/**', '.github/workflows/uft-chain-continuation.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.33.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Restore pinned Mathlib
+        run: |
+          MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
+          lake exe cache get Mathlib.Analysis.Real.Sqrt Mathlib.Tactic.NormNum Mathlib.Tactic.FinCases Mathlib.Tactic.Ring Mathlib.LinearAlgebra.Matrix.Notation Mathlib.LinearAlgebra.Matrix.Determinant.Basic Mathlib.LinearAlgebra.Matrix.Trace Mathlib.Data.Complex.Basic
+          git checkout -- lake-manifest.json
+      - name: Compile and replay every new theorem
+        run: python3 scripts/uft_chain/compile.py --lean-bin "$(elan which lean)" --mathlib-root .lake/packages/mathlib --replay
+      - name: Reject altered claims
+        run: python3 scripts/uft_chain/controls.py --lean-bin "$(elan which lean)" --mathlib-root .lake/packages/mathlib
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: uft-algebraic-continuation
+          path: |
+            build/uft-chain/*.json
+            build/uft-chain/*.log
+            build/uft-chain/controls/

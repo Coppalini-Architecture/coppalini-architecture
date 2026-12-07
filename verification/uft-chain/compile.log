@@ -1,0 +1,15 @@
+PASS: proofs/ProjectiveReturn.lean
+PASS: proofs/RootCarrier.lean
+PASS: proofs/UFTChain/Root.lean
+PASS: proofs/UFTChain/Yukawa.lean
+PASS: proofs/UFTChain/Minimum.lean
+PASS: proofs/UFTChain/Infinite.lean
+PASS: proofs/UFTChain/Xi.lean
+PASS: proofs/UFTChain/Record.lean
+PASS: proofs/UFTChain/Reader.lean
+PASS: proofs/UFTChain/Coframe.lean
+PASS: proofs/UFTChain/XiEmbedding.lean
+PASS: proofs/UFTChain/Manifest.lean
+PASS: proofs/UFTChain/Audit.lean
+PASS: fresh kernel replay
+PASS: 87 new theorem axiom reports

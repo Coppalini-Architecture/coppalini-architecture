@@ -1,0 +1,13 @@
+{
+  "source_commit": "a7ac8528a7e3759a51997422a8acb9a9aeeb0b0f",
+  "base_commit": "6fc926c3583b237de4f8b2c2b8051c5f79e9619a",
+  "pass": true,
+  "new_theorems": 87,
+  "compiled_modules": 13,
+  "mutations_rejected": 8,
+  "inherited_lean_files_unchanged": 72,
+  "lean": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "kernel_replay_sha256": "6abea40551e2698e706ecead49511bd0265e39af0fe4da7a2817564493a75cad",
+  "scope": "Additive algebraic continuation. Whole smooth physical chain remains open at the explicit README obligations."
+}

@@ -1,0 +1,3 @@
+/workspace/scratch/82a09b8bbb6d/uft-chain-lock/build/uft-chain/controls/wrong_metric_scale.lean:2:85: error: Tactic `decide` proved that the proposition
+  UFTChain.mul UFTChain.G UFTChain.G = UFTChain.scale 4 UFTChain.ident
+is false

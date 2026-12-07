@@ -1,0 +1,3 @@
+/workspace/scratch/82a09b8bbb6d/uft-chain-lock/build/uft-chain/controls/wrong_incidence.lean:2:59: error: Tactic `decide` proved that the proposition
+  UFTChain.Yukawa.incidence = UFTChain.ident
+is false
