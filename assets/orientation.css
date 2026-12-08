@@ -1,9 +1,9 @@
 /* Standalone reader orientation; shared site layout remains in its native styles. */
-.orientation-entry { padding:clamp(2.2rem,4vw,3.5rem) 0 2.2rem; border-bottom:1px solid var(--ink); }
-.orientation-entry h2 { font-size:clamp(2rem,4vw,3rem); font-weight:530; margin:.4rem 0 1.1rem; letter-spacing:-.035em; }
+.orientation-entry { padding:clamp(1.2rem,2.5vw,2rem) 0 1.4rem; border-bottom:1px solid var(--ink); }
+.orientation-entry h2 { font-size:clamp(1.05rem,1.3vw,1.2rem); font-weight:530; margin:.35rem 0 .65rem; letter-spacing:-.015em; }
 .orientation-entry h2 a { text-decoration:none; }
 .orientation-entry p { max-width:76ch; }
-.orientation-entry .orientation-lead { font:clamp(1.15rem,1.6vw,1.35rem)/1.5 ui-serif,Georgia,Cambria,serif; max-width:65ch; }
+.orientation-entry .orientation-lead { font:1.05rem/1.6 ui-serif,Georgia,Cambria,serif; max-width:76ch; }
 .orientation-entry .orientation-motto { margin:1.1rem 0; color:var(--muted); }
 .orientation-entry .hero-actions { margin-top:1.1rem; }
 .orientation-page .orientation-reader { max-width:49rem; padding:clamp(2.5rem,6vw,5rem) 0 2rem; }
