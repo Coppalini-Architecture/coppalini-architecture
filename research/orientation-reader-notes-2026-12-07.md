@@ -34,3 +34,13 @@ Mirror Reality 🩸
 Wheel Inverse ❤️‍🔥
 System Structure 🦴
 Scope 👁️ Recognition 🪬
+
+## Maternal reference correction
+
+At the author’s request, the “What we carry” reflection restores the named maternal reference: “Before we could carry ourselves, a woman carried us.” The author’s rupture, forgiveness, mercy, food, blood, bodily generosity, and separation passages are carried back into the public text. “The pain of rupture endured” and “the mercy of return” are retained from the present correction. The recovered text’s “breath” is corrected to “breathe.”
+
+Original author passage recovered from the 7 December 2026 orientation discussion:
+
+> You received it out of love and were carried first by another. A woman who held you as a difference in your form. That you are here by her grace, and the forgiveness of return, the mercy of her presence to hold you after rupture. To breath for you and entrain the rhythm of your heart, and hope to see your face one day.
+>
+> And over the unknowable horizon she lifted your form upward and onward through time. Giving you her food, her blood, her relaxation under conditions of annihilation pressure, constrained only by the goodness of her heart. The generosity of her body, and when you first felt her absence, it was cold. You were alone, and severed from her at an angle unique to only your form.
