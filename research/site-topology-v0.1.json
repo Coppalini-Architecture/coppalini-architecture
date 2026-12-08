@@ -5,12 +5,12 @@
     "short_intro": [
       "Zero-trust formal bookkeeping, audits, results. Result-first reader for named mathematical and physical work. The full index links each route’s formal basis, source record or check, and boundary where separately addressable.",
       "Use this index to find the result page; use the full index and that page’s own linked records for the corresponding evidence.",
-      "Unified Field Theory v5.1, Canonical Edition R8, derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record."
+      "Exact-Read Physical Field Theory derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record."
     ],
     "full_intro": [
       "This is a result-first, source-indexed public reader. It distinguishes exact finite identities, field constructions, conditional formal theorems, local checks, and stated open adapters rather than collapsing them into one claim.",
       "Each entry below is a discovery annotation. The linked pages and their cited records remain the authority for mathematical statements, pins, DOIs, statuses, and scope.",
-      "Unified Field Theory v5.1, Canonical Edition R8, derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record."
+      "Exact-Read Physical Field Theory derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record."
     ],
     "disclosures": [
       "A finite identity, field construction, conditional theorem, and measurement are distinct kinds of result.",
@@ -299,19 +299,19 @@
       "source_files": [
         "index.html"
       ],
-      "title": "Unified Field Theory",
+      "title": "Exact-Read Physical Field Theory",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "home",
       "group": "start",
-      "summary": "Begin with Realistic Unification, a standalone reader orientation; continue to the current Unified Field Theory paper, Formal Lineage Deck, and roster of equations.",
+      "summary": "Begin with Realistic Unification, a standalone reader orientation; continue to the current Exact-Read Physical Field Theory paper, Formal Lineage Deck, and roster of equations.",
       "detail": "The v5.1 R8 paper reads Q from the Yukawa sign table and pairs it with the axial turn Ω, identifies the local coframe image, and distinguishes a fixed-block population reading from the phase information retained by the full state.",
       "formal_basis": [
         {
-          "label": "Unified Field Theory",
+          "label": "Exact-Read Physical Field Theory",
           "route": "/unified-field-theory/"
         },
         {
@@ -350,16 +350,16 @@
       "title": "Realistic Unification · Law, Field, and Record",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": null,
       "group": "start",
-      "summary": "A standalone orientation to Unified Field Theory: realistic unification, field formalism, and the relation of law, field, and record.",
+      "summary": "A standalone orientation to Exact-Read Physical Field Theory: realistic unification, field formalism, and the relation of law, field, and record.",
       "detail": "The preface introduces the Yukawa sign reference, the coframe construction, measured inputs, occurrence records, and the scope of the published R8 edition.",
       "formal_basis": [
         {
-          "label": "Unified Field Theory",
+          "label": "Exact-Read Physical Field Theory",
           "route": "/unified-field-theory/"
         }
       ],
@@ -439,37 +439,37 @@
       "source_files": [
         "unified-field-theory/index.html"
       ],
-      "title": "Unified Field Theory",
+      "title": "Exact-Read Physical Field Theory",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "paper",
       "group": "start",
-      "summary": "Unified Field Theory v5.1, Canonical Edition R8. The coframe criterion, comparison embedding and weighted charged-Higgs phase read have explicit sources and verification records.",
-      "detail": "The 59-page edition preserves the established construction and makes the five structural seams explicit. The Riemann theta kernel composes with the phase-Higgs adapter; finite Lean lemmas and numerical probes retain separate receipts.",
+      "summary": "Exact-Read Physical Field Theory. The coframe criterion, comparison embedding and weighted charged-Higgs phase read have explicit sources and verification records.",
+      "detail": "The paper gives the coframe construction, prepared phase clock and explicit return, difference and receipt data. Exact finite identities, field constructions, numerical probes and historical Lean proofs retain separate scopes.",
       "formal_basis": [
         {
-          "label": "v5.1 R8 paper (PDF)",
-          "route": "/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R8.pdf"
+          "label": "Paper PDF",
+          "route": "/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf"
         },
         {
-          "label": "v5.1 R8 TeX source",
-          "route": "/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R8.tex"
+          "label": "TeX source",
+          "route": "/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.tex"
         }
       ],
       "source_records": [
         {
-          "label": "Edition DOI",
+          "label": "Latest edition DOI",
+          "route": "https://doi.org/10.5281/zenodo.24771231"
+        },
+        {
+          "label": "Earlier R8 DOI",
           "route": "https://doi.org/10.5281/zenodo.24954049"
         },
         {
-          "label": "Release notes",
-          "route": "/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R8_RELEASE.md"
-        },
-        {
-          "label": "Version 4.0 record",
+          "label": "Earlier version 4.0 record",
           "route": "https://doi.org/10.5281/zenodo.24848425"
         },
         {
@@ -479,16 +479,12 @@
       ],
       "check": [
         {
-          "label": "R8 proof packet",
-          "route": "/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R8_Proof_Packet.zip"
+          "label": "Source and proof packet",
+          "route": "/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip"
         },
         {
-          "label": "Edition verification",
-          "route": "/papers/unified-field-theory/v5.1/R8_VERIFICATION.json"
-        },
-        {
-          "label": "Publication hashes",
-          "route": "/papers/unified-field-theory/v5.1/R8_Publication_SHA256SUMS"
+          "label": "Publication SHA-256 manifest",
+          "route": "/papers/exact-read-physical-field-theory/SHA256SUMS"
         }
       ],
       "boundary": "The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations."
@@ -507,7 +503,7 @@
       "nav_profile": "primary",
       "nav_active": null,
       "group": "start",
-      "summary": "Apply the Unified Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.",
+      "summary": "Apply the Exact-Read Physical Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.",
       "detail": "The boost relating inertial and accelerated coframes preserves their metric and field read. In the accelerated chart the paper computes proper clock rates, local photon energy, the round-trip echo time, and the logarithmic null coordinate that advances at twice the rapidity rate. The edition checker reports 91 checks with zero failures.",
       "formal_basis": [
         {
@@ -559,7 +555,7 @@
       "detail": "The package serves every release file directly and also as a deterministic archive. START_HERE and REPLAY state the local command path from bytes to result.",
       "formal_basis": [
         {
-          "label": "Unified Field Theory landing",
+          "label": "Exact-Read Physical Field Theory landing",
           "route": "/unified-field-theory/"
         }
       ],
@@ -670,10 +666,10 @@
       "nav_active": "roster",
       "group": "start",
       "summary": "Twenty-eight entries place familiar equations beside the field constructions, adapters and open problems in the public papers.",
-      "detail": "The updated Einstein, Maxwell, Dirac and electroweak rows cite Unified Field Theory. The radar entry gives both mirror times in the flat accelerated chart. The coupled Einstein–Maxwell–Dirac problem is open at O-14.",
+      "detail": "The updated Einstein, Maxwell, Dirac and electroweak rows cite Exact-Read Physical Field Theory. The radar entry gives both mirror times in the flat accelerated chart. The coupled Einstein–Maxwell–Dirac problem is open at O-14.",
       "formal_basis": [
         {
-          "label": "Unified Field Theory",
+          "label": "Exact-Read Physical Field Theory",
           "route": "/unified-field-theory/"
         },
         {
@@ -790,12 +786,12 @@
       "title": "Proofs & Verification",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "verify",
       "group": "start",
-      "summary": "Replay the current Unified Field Theory proof packet, inspect its three verification records, or follow the earlier Lean and Minimum Mechanics proof chains.",
+      "summary": "Replay the current Exact-Read Physical Field Theory proof packet, inspect its three verification records, or follow the earlier Lean and Minimum Mechanics proof chains.",
       "detail": "Verification routes readers to Lean source, compiler receipts, finite check materials, and an explicitly scoped external-record reader.",
       "formal_basis": [
         {
@@ -828,12 +824,12 @@
       "title": "Research Library",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
       "group": "start",
-      "summary": "Read Unified Field Theory v5.1 R8, then follow the source-linked shelves for the field constructions, foundational works and proof atlas.",
+      "summary": "Read Exact-Read Physical Field Theory, then follow the source-linked shelves for the field constructions, foundational works and proof atlas.",
       "detail": "The library is the public reading index for selected sources and published work, retaining the historical catalog while linking active source paths.",
       "formal_basis": [
         {
@@ -893,7 +889,7 @@
       "detail": "The mirror calculation and the twelve turn counts give two ways to distinguish a returned reading from the history that produced it. The classical sources and definitions remain available alongside the examples.",
       "formal_basis": [
         {
-          "label": "Unified Field Theory",
+          "label": "Exact-Read Physical Field Theory",
           "route": "/unified-field-theory/"
         },
         {
@@ -1153,7 +1149,7 @@
       "detail": "A dated chronology connects Language Mechanics, the finite root, the proof ledger and the December editions. The original papers, executable checks and family source records are linked.",
       "formal_basis": [
         {
-          "label": "Unified Field Theory",
+          "label": "Exact-Read Physical Field Theory",
           "route": "/unified-field-theory/"
         },
         {
@@ -1745,12 +1741,12 @@
       "title": "Publication Records",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
       "group": "papers",
-      "summary": "The edition DOI for Unified Field Theory v5.1 R8 and the November Zenodo inventory, with identifiers for citation and links to the papers.",
+      "summary": "The latest Exact-Read Physical Field Theory edition and earlier records and the November Zenodo inventory, with identifiers for citation and links to the papers.",
       "detail": "Publication Records registers fourteen current Zenodo releases with their corresponding reader-facing site forms.",
       "formal_basis": [
         {
@@ -1764,6 +1760,10 @@
       ],
       "boundary": "A publication listing records the release and reading form; each release retains its own version, DOI, and claims.",
       "source_records": [
+        {
+          "label": "Latest field-theory edition",
+          "route": "https://doi.org/10.5281/zenodo.24771231"
+        },
         {
           "label": "UFT v5.1 R8 DOI",
           "route": "https://doi.org/10.5281/zenodo.24954049"
