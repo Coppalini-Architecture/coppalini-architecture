@@ -100,3 +100,13 @@ opening order:
 
 Every display receives a local key before use. Every paragraph ends at a direct
 source route. A historic name enters public copy only with its source row.
+
+## Permanent homepage orientation
+
+The site description has its own place immediately below the homepage banner and before the main entries:
+
+> ZERO-TRUST FORMAL BOOKKEEPING, EXACT-READ AUDITING & RESULTS
+
+The `site-description` paragraph is a direct child of the page body, outside the publication entries. Its text and position persist across homepage updates. The “Realistic Unification” entry begins with its heading; its publication date follows the heading. The site description supplies the orientation above it.
+
+`tools/verify_r59_publication.py` checks this boundary during every publication audit.

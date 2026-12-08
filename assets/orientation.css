@@ -20,3 +20,7 @@
 .orientation-reader .orientation-downloads { border-top:1px solid var(--line); padding-top:1.4rem; margin-top:2rem; }
 .orientation-reader .orientation-continue { margin-top:2rem; font:1.4rem/1.4 ui-serif,Georgia,Cambria,serif; }
 @media(max-width:40rem) { .orientation-reader table { min-width:32rem; } .orientation-entry p { font-size:1rem; } }
+
+/* Permanent site description, outside the homepage entries. */
+.home-page .site-description { width:min(73rem,calc(100% - 2rem)); margin:1.2rem auto 0; }
+.orientation-reader .orientation-reflection-subtitle { margin:-.35rem 0 1.6rem; color:var(--muted); font:italic 1.05rem/1.5 ui-serif,Georgia,Cambria,serif; }

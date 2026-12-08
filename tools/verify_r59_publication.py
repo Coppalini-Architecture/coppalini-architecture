@@ -257,6 +257,66 @@ class Reader(HTMLParser):
         if tag == "section" and self.section_stack:
             self.section_stack.pop()
 
+class HomepageOpening(HTMLParser):
+    """Read the permanent banner/description/entry boundary."""
+    VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
+    def __init__(self):
+        super().__init__()
+        self.in_body = False
+        self.depth = 0
+        self.children = []
+        self.descriptions = []
+        self.description_depth = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "body":
+            self.in_body = True
+            return
+        if not self.in_body:
+            return
+        attributes = dict(attrs)
+        if self.depth == 0:
+            self.children.append((tag, attributes))
+        if attributes.get("id") == "site-description":
+            self.descriptions.append([])
+            self.description_depth = self.depth
+        if tag not in self.VOID_TAGS:
+            self.depth += 1
+
+    def handle_endtag(self, tag):
+        if tag == "body":
+            self.in_body = False
+        elif self.in_body and tag not in self.VOID_TAGS:
+            self.depth -= 1
+            if self.description_depth == self.depth:
+                self.description_depth = None
+
+    def handle_data(self, data):
+        if self.description_depth is not None:
+            self.descriptions[-1].append(data)
+
+
+def homepage_opening_errors(markup):
+    opening = HomepageOpening()
+    opening.feed(markup)
+    errors = []
+    banners = [i for i, (_, a) in enumerate(opening.children) if "eq-band" in a.get("class", "").split()]
+    descriptions = [i for i, (_, a) in enumerate(opening.children) if a.get("id") == "site-description"]
+    main = [i for i, (tag, a) in enumerate(opening.children) if tag == "main" and a.get("id") == "main"]
+    if len(banners) != 1 or len(descriptions) != 1 or len(main) != 1:
+        errors.append("homepage needs one permanent site description between its banner and main entries")
+    elif descriptions[0] != banners[0] + 1 or main[0] != descriptions[0] + 1:
+        errors.append("homepage site description must remain directly below the banner and before the main entries")
+    expected = "ZERO-TRUST FORMAL BOOKKEEPING, EXACT-READ AUDITING & RESULTS"
+    if len(opening.descriptions) != 1 or " ".join("".join(opening.descriptions[0]).split()) != expected:
+        errors.append("homepage permanent site description text differs from its declared reference")
+    entry = re.search(r'<section\b[^>]*\bid="realistic-unification"[^>]*>(.*?)<h2\b', markup, re.DOTALL)
+    if entry is None or entry.group(1).strip():
+        errors.append("homepage orientation entry must begin with its heading, with its publication date below")
+    return errors
+
+
 def redirects():
     entries = {}
     for line in (ROOT/"_redirects").read_text().splitlines():
@@ -653,6 +713,7 @@ def verify():
         markup = p.read_text(encoding="utf-8")
         parser.feed(markup)
         if page == "index.html":
+            errors.extend(homepage_opening_errors(markup))
             if parser.top_sections[:4] != ["realistic-unification", "unified-field-theory", "formal-lineage", "roster-tease"]:
                 errors.append("homepage must open with the orientation, Unified Field Theory, the Formal Lineage Deck, and the roster")
             if "roster-tease" not in parser.table_sections:
@@ -1019,4 +1080,5 @@ def verify():
     return 0
 
 if __name__ == "__main__": raise SystemExit(verify())
+
 
