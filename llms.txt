@@ -50,7 +50,7 @@ Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa si
 <!-- topology:riemann-hypothesis -->
 - [The Riemann hypothesis in this record](https://eulershiddenl.ink/riemann-hypothesis/) — Riemann-hypothesis status in the 29 November 2026 v10 register: the external theorem reference, the local checks, source hashes and retained adapter obligation.
 <!-- topology:notice -->
-- [Notice](https://eulershiddenl.ink/notice/) — What comes back when a light pulse returns? A public notice on clocks, fields and the record of a journey.
+- [Notice](https://eulershiddenl.ink/notice/) — The things we know we can trust: spacetime, light, inheritance, memory and the living reader carried through change.
 <!-- topology:proof-atlas -->
 - [Minimum Mechanics Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) — A source-indexed atlas of 45 Lean 4 modules over 010a–010u with stated theorem scopes, CI receipts, provenance, and formal boundaries.
 <!-- topology:lean-checker-statements -->
@@ -66,7 +66,7 @@ Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa si
 <!-- topology:references -->
 - [Language Mechanics Reference Ledger](https://eulershiddenl.ink/references) — The complete reference ledger for Language Mechanics: Axiomatic Closure.
 <!-- topology:about -->
-- [About the Research](https://eulershiddenl.ink/about) — The history of Coppalini Architecture, from early investigations of return to the December field and mirror papers.
+- [About the Research](https://eulershiddenl.ink/about) — The question of enduring pattern: condition and constraint, form, fit and function, family lineage, and two papers within Einstein’s spacetime architecture.
 
 ## Exact readers and finite checks
 

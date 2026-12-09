@@ -122,17 +122,17 @@ SYMMETRIC_MINIMUM_MANIFEST = "verification/symmetric-minimum-v1.7.16/SHA256SUMS"
 SYMMETRIC_MINIMUM_BUNDLE = "downloads/symmetric-minimum-v1.7.16-source-and-verification.zip"
 SYMMETRIC_MINIMUM_BUNDLE_SHA256 = "3960f7a78edc21805f31672ec126d26c9e474702b6b0d641c0ba5aa2a8e5b4e2"
 CIVIC_NOTICE_MARKERS = (
- "Notice:",
+ "The things we know we can trust.",
  "We operate inside a readable condition called reality.",
-    "Public declaration / local language rule",
-    "In this notice, each term is used as a declared reference.",
- "A frame admits a reference. A reference admits a center coordinate.",
+ "The pattern returns. The occasion advances.",
+ "The eye belongs in the picture.",
+ "The developmental connection remains an open, testable part of the map.",
  "1 + 1 = 2",
  "Keep 4. Turn 2. Fold 1. Return 0.",
 )
 # Keep the edition, replay links, lineage deck, and supporting releases reachable.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
- UFT_TITLE,
+ '<title>Zero-Trust Audit - Exact Formal Read</title>',
  'id="minimum-trust-protocol"',
  'id="realistic-unification"',
  'href="/orientation/"',
@@ -1009,12 +1009,12 @@ def verify():
     about = (ROOT/"about.html").read_text(encoding="utf-8")
     for marker in (
         "Field investigations, read from their records.",
-        "The record has two sources.",
-        "material-source records for constrained structural response",
-        "not derivational premises for the later finite root or its theorems",
-        "What is closed in the stated record.",
-        "An exact inverse, with its quartic boundary visible.",
-        "Reality, imagination, and form keep distinct offices.",
+        "One physical architecture. Two papers.",
+        "What are the things we know we can trust?",
+        "Coppa’s mechanical fold adapter",
+        "Fields, clocks, and a reader who can return.",
+        "three-body inverse and its local boundary",
+        "The puzzle comes back to the reader.",
     ):
         if marker not in about:
             errors.append("About page missing stated scope marker: " + marker)

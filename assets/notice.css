@@ -9,10 +9,10 @@
   border-bottom: 1px solid var(--ink);
 }
 .notice-hero h1 {
-  max-width: 12ch;
+  max-width: 20ch;
   margin: .35rem 0 0;
-  font: 650 clamp(2rem, 4vw, 3.3rem)/.95 ui-sans-serif, system-ui, sans-serif;
-  letter-spacing: -.065em;
+  font: 650 clamp(2.1rem, 4vw, 3.5rem)/1.02 ui-serif, Georgia, Cambria, serif;
+  letter-spacing: -.045em;
 }
 .notice-hero .notice-deck {
   max-width: 37rem;
@@ -76,7 +76,7 @@
 .notice-closing .notice-closing-line { margin-top: 1.35rem; color: var(--ink); font: 700 .78rem/1.55 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .06em; text-transform: uppercase; }
 @media (max-width: 44rem) {
   .notice-hero { display: block; padding-block: 2.25rem; }
-  .notice-hero h1 { max-width: 9ch; font-size: clamp(2.1rem, 10.5vw, 2.75rem); }
+  .notice-hero h1 { max-width: 20ch; font-size: clamp(2.1rem, 10.5vw, 2.75rem); }
   .notice-hero .notice-deck { font-size: 1.14rem; }
   .notice-hero .notice-summary { font-size: .94rem; }
   .notice-signal { display: block; margin-top: 1.5rem; padding: 1rem 0 0; border-top: 1px solid var(--red); border-left: 0; }
@@ -85,3 +85,16 @@
   .notice-section p { font-size: .95rem; }
   .notice-contrast { grid-template-columns: 1fr; }
 }
+
+.notice-hero .eyebrow { margin-bottom: .9rem; }
+.notice-use, .notice-rhythm { max-width: 52rem; }
+.notice-use div, .notice-rhythm div { border-top: 2px solid var(--red); }
+.notice-rhythm div:nth-child(1) { border-top-color: #698a76; }
+.notice-rhythm div:nth-child(2) { border-top-color: #b8944f; }
+.notice-rhythm div:nth-child(3) { border-top-color: #7189a0; }
+.notice-reading-links { display:flex; flex-wrap:wrap; gap:.65rem 1.25rem; margin-top:1.5rem; font-size:.85rem; }
+.notice-source a { text-underline-offset: .2em; }
+.notice-section { scroll-margin-top: 2rem; }
+.notice-definitions { margin-top:1.4rem; max-width:52rem; padding:.9rem 1rem; border:1px solid var(--r59-rule); background:var(--surface); }
+.notice-definitions summary { cursor:pointer; font:600 .83rem/1.5 ui-serif, Georgia, serif; }
+.notice-definitions .notice-contrast { margin-bottom:.8rem; }
