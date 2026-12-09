@@ -25,7 +25,7 @@ Exact-Read Physical Field Theory derives the integer coordinate Q from the elect
 <!-- topology:capstone -->
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
 <!-- topology:unified-field-theory -->
-- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Exact-Read Physical Field Theory. The coframe criterion, comparison embedding and weighted charged-Higgs phase read have explicit sources and verification records.
+- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Exact-Read Physical Field Theory, version 6. The coframe criterion, comparison embedding and weighted charged-Higgs phase read have explicit sources and verification records.
 <!-- topology:continuum-dynamics -->
 - [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Exact-Read Physical Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
 <!-- topology:roster -->

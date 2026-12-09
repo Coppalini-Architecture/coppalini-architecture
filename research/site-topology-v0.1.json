@@ -447,7 +447,7 @@
       "nav_profile": "primary",
       "nav_active": "paper",
       "group": "start",
-      "summary": "Exact-Read Physical Field Theory. The coframe criterion, comparison embedding and weighted charged-Higgs phase read have explicit sources and verification records.",
+      "summary": "Exact-Read Physical Field Theory, version 6. The coframe criterion, comparison embedding and weighted charged-Higgs phase read have explicit sources and verification records.",
       "detail": "The paper gives the coframe construction, prepared phase clock and explicit return, difference and receipt data. Exact finite identities, field constructions, numerical probes and historical Lean proofs retain separate scopes.",
       "formal_basis": [
         {
@@ -461,7 +461,19 @@
       ],
       "source_records": [
         {
-          "label": "Latest edition DOI",
+          "label": "Version 6 DOI",
+          "route": "https://doi.org/10.5281/zenodo.24992022"
+        },
+        {
+          "label": "Version 6 release note",
+          "route": "/papers/exact-read-physical-field-theory/VERSION_6_RELEASE.md"
+        },
+        {
+          "label": "Preceding 8 December edition",
+          "route": "https://doi.org/10.5281/zenodo.24988470"
+        },
+        {
+          "label": "All versions DOI",
           "route": "https://doi.org/10.5281/zenodo.24771231"
         },
         {
@@ -485,6 +497,10 @@
         {
           "label": "Publication SHA-256 manifest",
           "route": "/papers/exact-read-physical-field-theory/SHA256SUMS"
+        },
+        {
+          "label": "Version 6 verification receipt",
+          "route": "/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json"
         }
       ],
       "boundary": "The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations."

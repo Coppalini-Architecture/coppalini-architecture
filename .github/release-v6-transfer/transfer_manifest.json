@@ -1,0 +1,141 @@
+{
+  "schema": "coppalini/version-6-transfer/v1",
+  "repository": "Coppalini-Architecture/coppalini-architecture",
+  "staging_branch": "release-v6-transfer",
+  "staging_directory": ".github/release-v6-transfer",
+  "base_commit": "c01466419b767314e9781a92e8ff3e9374fea4e4",
+  "expected_final_tree": "44979e2cf05d2b0ebc0376d5a0eaa9fb58003c67",
+  "chunk_size": 7500000,
+  "chunks": [
+    {
+      "order": 0,
+      "filename": "zip.part000",
+      "path": ".github/release-v6-transfer/zip.part000",
+      "bytes": 7500000,
+      "sha256": "23856efc92cca5fd3b69b72c9730e4241942518bcec2b9c648688e289c7c35ad",
+      "git_blob_sha": "417f233b7dc4d7d310b891898b3f81c3655909fe"
+    },
+    {
+      "order": 1,
+      "filename": "zip.part001",
+      "path": ".github/release-v6-transfer/zip.part001",
+      "bytes": 7500000,
+      "sha256": "9e04e0ead6e15a7e028bd1fcd1831a0c8ba16d375fd11ca5ab6060db97b4e7b9",
+      "git_blob_sha": "cdb0c0cb5befcbd2312ab51d38cda970447e919f"
+    },
+    {
+      "order": 2,
+      "filename": "zip.part002",
+      "path": ".github/release-v6-transfer/zip.part002",
+      "bytes": 7500000,
+      "sha256": "9b442ea0f7e40ed6848650b2c4666b6b85ddd1b7065f2de1a70b0dcedd91420c",
+      "git_blob_sha": "504de40e2017d8cc28a33e71401bb8889cb96560"
+    },
+    {
+      "order": 3,
+      "filename": "zip.part003",
+      "path": ".github/release-v6-transfer/zip.part003",
+      "bytes": 7500000,
+      "sha256": "2ef0d4ed6d2010f4bb471b971652261f7d4732c2ad2aeb272ada03ea7100c031",
+      "git_blob_sha": "b3757aba1d2f64e001b346ad5f71384a8b1372c8"
+    },
+    {
+      "order": 4,
+      "filename": "zip.part004",
+      "path": ".github/release-v6-transfer/zip.part004",
+      "bytes": 4196440,
+      "sha256": "1bbca2dc11ece1e3caf415069ff54421fde59ba45c090b6df028ef7768e81d5c",
+      "git_blob_sha": "071fcd765b9b9880daaca438dfb235b155789d5b"
+    }
+  ],
+  "payload": {
+    "path": "papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip",
+    "bytes": 34196440,
+    "git_blob_sha": "002a2c8565d909115986bcb4fac9ce038ad4db54",
+    "sha256": "16a8d50dad8322a81c6063de949a60a6e12633886052f84f5a7e422d4de7f644",
+    "encoding": "base64",
+    "mode": "100644"
+  },
+  "other_final_files": [
+    {
+      "path": "index.html",
+      "bytes": 44647,
+      "git_blob_sha": "2d7d7b9ee19e7e7e4c1a9c969f87797bcf1faf6c",
+      "sha256": "f21ca07330ac9c682516ef442859bc490ac4039fdf0b06c3034a6b323a036913",
+      "encoding": "utf-8",
+      "mode": "100644"
+    },
+    {
+      "path": "llms-full.txt",
+      "bytes": 37049,
+      "git_blob_sha": "ca369714aa3e946475dc6c55be7600f751cdcf3a",
+      "sha256": "39d02ba3876bf43600597e9b860556259f0fcb593e1845c5cf7c6b09b49b2dae",
+      "encoding": "utf-8",
+      "mode": "100644"
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 13819,
+      "git_blob_sha": "8bab9e419e2a886d7de840f8e24557af6cf6220e",
+      "sha256": "e23898e0afd7eb7c9dce707886da308c0cce50ae0502993b6b6dac30283f04b2",
+      "encoding": "utf-8",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf",
+      "bytes": 438727,
+      "git_blob_sha": "47a5d8138a17cc167f53d305d22cb8dab9cec653",
+      "sha256": "6fb505175be83094f7e87bcd58955388fc753e0507d33c4710760e0d8d8fe012",
+      "encoding": "base64",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.tex",
+      "bytes": 269667,
+      "git_blob_sha": "25db61c2ca95dac60cdf6dc7f6ec8ad4b2e93425",
+      "sha256": "c6aa2fce48a5f79865538b702fe56498e90064ec67dfc17da9070a9b5b64f620",
+      "encoding": "utf-8",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/exact-read-physical-field-theory/SHA256SUMS",
+      "bytes": 327,
+      "git_blob_sha": "40e3ee2dffaeee5dc755d5e6efc5582ff7c33130",
+      "sha256": "e21ccb7a92a2e4df7becf1439ac919958bc60beb68ad2eb236608adedb8c0b87",
+      "encoding": "utf-8",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/exact-read-physical-field-theory/VERSION_6_RELEASE.md",
+      "bytes": 3208,
+      "git_blob_sha": "0093cf87da6ab65b4663a0e767ac25ead41f8bf0",
+      "sha256": "fe99db8f70bb3595b02bc6e390bed561b693169fd2ab27159987a8154b913db1",
+      "encoding": "utf-8",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json",
+      "bytes": 3559,
+      "git_blob_sha": "11b398281e25d59c697b68c5787b81eb8630dd93",
+      "sha256": "5bf23dd92dd0a54dc4582f11ddebd3b96f6b5b963ee36803841f5d6d42c96a93",
+      "encoding": "utf-8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/site-topology-v0.1.json",
+      "bytes": 98682,
+      "git_blob_sha": "7e75840a5b38a32627e569fb2fb22baf740c317b",
+      "sha256": "7a622cf30a8537c58381beaf0676b808ef710a802091a0bb21237242d13fa6a4",
+      "encoding": "utf-8",
+      "mode": "100644"
+    },
+    {
+      "path": "unified-field-theory/index.html",
+      "bytes": 29031,
+      "git_blob_sha": "ba5913b6e00d3d60d2539af9f7569e74da207f7a",
+      "sha256": "d70c079dddf5cdd4fd5667e05bb888cd6b205c1f2c4c3bcf24dadb27c28a5094",
+      "encoding": "utf-8",
+      "mode": "100644"
+    }
+  ]
+}
