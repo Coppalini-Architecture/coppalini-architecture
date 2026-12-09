@@ -7,10 +7,9 @@
   "review_month": "December 2025, as recalled by the author; handwriting is undated",
   "january_and_may_year": "2026, from the author’s chronology; screenshots show month and day",
   "pdf": {
-    "original_filename": "EOM draft 1 UNick markup.pdf",
     "original_sha256": "9e29072eb8fb53d776bd377cd73b5d9607eedfa8eb13ae20ba652c08d1cc1168",
-    "public_file": "papers/provenance/endurance-of-motion-nicholas-coppa-markup.pdf",
-    "public_sha256": "8da1b76d02e2ff1a8c75fdd75409fa7f7ee45a812cc8f362e2459fae2b472add",
+    "public_file": "papers/provenance/endurance-of-motion-nvc-markup.pdf",
+    "public_sha256": "05385dbec83836b8d651aa5176cfcc17899548c355c6ddf680929f1d14854d78",
     "pages": 9,
     "contents": "Six paper pages followed by three handwritten discussion pages",
     "redactions": [
@@ -38,14 +37,16 @@
       }
     ],
     "original_export_timestamp_utc": "2026-01-28T22:54:23Z",
-    "export_timestamp_scope": "Dates the PDF export, not the manuscript or review"
+    "export_timestamp_scope": "Dates the PDF export, not the manuscript or review",
+    "original_source_label": "Privately retained annotated draft supplied by the author",
+    "metadata": "Reviewer identified as NVC; prior identifying metadata removed. All nine page renders retained exactly."
   },
   "correspondence": [
     {
       "original_filename": "IMG_5066.png",
       "original_sha256": "ab9549833befb0e2a0999d788ee16f0ac3217c3c511ee80d64d16487d19c363c",
       "public_file": "assets/provenance/endurance-of-motion/2025-11-25-first-letter.png",
-      "public_sha256": "c6f715362d537d87a228f36db37e31e14030e1be4dcef1b6b61ce35919aee9fa",
+      "public_sha256": "18929c80a1c799f2d43dc14f6692f508099172d184c7f40ea054f498c151ecda",
       "crop_pixels_ltrb": [
         24,
         472,
@@ -57,13 +58,34 @@
         2004
       ],
       "date": "25 November 2025",
-      "description": "Initial request for critical reading"
+      "description": "Initial request for critical reading",
+      "privacy_regions_pixels_ltrb": [
+        {
+          "scope": "recipient display name",
+          "rect": [
+            253,
+            111,
+            416,
+            171
+          ]
+        },
+        {
+          "scope": "name in salutation",
+          "rect": [
+            156,
+            260,
+            401,
+            334
+          ]
+        }
+      ],
+      "outside_privacy_regions": "Original crop pixels retained exactly"
     },
     {
       "original_filename": "IMG_5067.png",
       "original_sha256": "2220f0099ada4d890172ce065212ef970c0fbcc950f03b5741be08944568ff42",
       "public_file": "assets/provenance/endurance-of-motion/2025-11-27-reply.png",
-      "public_sha256": "6c9d364afa73dfeaa2740d8c5ab3b3586048513a86242caf70489b15137c4b13",
+      "public_sha256": "42023729a53a2221d21e7eb866f55408ea4d4c4b1366e9c38201173ca82f02a7",
       "crop_pixels_ltrb": [
         24,
         446,
@@ -75,7 +97,37 @@
         964
       ],
       "date": "27 November 2025",
-      "description": "Offer to read, comment and suggest submissions"
+      "description": "Offer to read, comment and suggest submissions",
+      "privacy_regions_pixels_ltrb": [
+        {
+          "scope": "portrait",
+          "rect": [
+            34,
+            34,
+            181,
+            181
+          ]
+        },
+        {
+          "scope": "sender display name",
+          "rect": [
+            204,
+            45,
+            567,
+            110
+          ]
+        },
+        {
+          "scope": "signature",
+          "rect": [
+            35,
+            861,
+            222,
+            937
+          ]
+        }
+      ],
+      "outside_privacy_regions": "Original crop pixels retained exactly"
     },
     {
       "original_filename": "IMG_5065.jpeg",
@@ -117,7 +169,7 @@
       "original_filename": "IMG_5068.png",
       "original_sha256": "c3c94d7d913ae3c28d31ab245cb6fb93995cbfa0a91e2cfe26b869f2373c59c5",
       "public_file": "assets/provenance/endurance-of-motion/2026-01-15-encouragement.png",
-      "public_sha256": "5376a6adf44c6a57a66c1c6ebd6dfa907d8aeed0d3f5ebec69d2df474a40de55",
+      "public_sha256": "6d3cfed43f916ddcc848bce6dc60791ed76780af378c35d0dda58fe39c8ef16c",
       "crop_pixels_ltrb": [
         25,
         292,
@@ -129,13 +181,43 @@
         2218
       ],
       "date": "15 January 2026",
-      "description": "Encouragement, clear introduction and application; contact strip excluded"
+      "description": "Encouragement, clear introduction and application; contact strip excluded",
+      "privacy_regions_pixels_ltrb": [
+        {
+          "scope": "portrait",
+          "rect": [
+            31,
+            34,
+            183,
+            187
+          ]
+        },
+        {
+          "scope": "sender username",
+          "rect": [
+            202,
+            53,
+            391,
+            113
+          ]
+        },
+        {
+          "scope": "signature",
+          "rect": [
+            33,
+            2034,
+            204,
+            2111
+          ]
+        }
+      ],
+      "outside_privacy_regions": "Original crop pixels retained exactly"
     },
     {
       "original_filename": "IMG_5069.png",
       "original_sha256": "4fce0b21be06ecea1faa2f614fc2a2dc02ee1bcd772eaab6c2deaca67825ac9a",
       "public_file": "assets/provenance/endurance-of-motion/2026-05-05-correspondence.png",
-      "public_sha256": "3dcd86a0f536a3a6cbd6aad7098869ff140b84b030c25ca0a4d9d985c23eb0bd",
+      "public_sha256": "d61755c15abf3ceca6751561a108c9af3114fb6a376a2c4221e7fdb764754303",
       "crop_pixels_ltrb": [
         25,
         510,
@@ -147,8 +229,57 @@
         1890
       ],
       "date": "5 May 2026",
-      "description": "Continued correspondence and a draft offered in return"
+      "description": "Continued correspondence and a draft offered in return",
+      "privacy_regions_pixels_ltrb": [
+        {
+          "scope": "recipient username",
+          "rect": [
+            253,
+            120,
+            411,
+            175
+          ]
+        },
+        {
+          "scope": "greeting name",
+          "rect": [
+            37,
+            216,
+            335,
+            287
+          ]
+        },
+        {
+          "scope": "portrait",
+          "rect": [
+            32,
+            788,
+            184,
+            940
+          ]
+        },
+        {
+          "scope": "sender username",
+          "rect": [
+            203,
+            804,
+            390,
+            869
+          ]
+        },
+        {
+          "scope": "unpublished attachment title",
+          "rect": [
+            70,
+            1620,
+            423,
+            1762
+          ]
+        }
+      ],
+      "outside_privacy_regions": "Original crop pixels retained exactly"
     }
   ],
-  "method": "PDF redactions remove underlying image pixels; full-save garbage collection removes discarded objects. Screenshot excerpts are lossless crops with metadata omitted. Originals remain unchanged."
+  "method": "PDF redactions remove underlying image pixels; full-save garbage collection removes discarded objects. Screenshot display copies retain original crop pixels outside declared privacy regions. Heavy-blur patches obscure names, usernames, signatures, portraits and an identifying attachment title; image metadata is omitted. Uploaded originals remain unchanged.",
+  "reviewer": "NVC, the author’s uncle"
 }
