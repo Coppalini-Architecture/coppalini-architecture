@@ -123,12 +123,14 @@ SYMMETRIC_MINIMUM_BUNDLE = "downloads/symmetric-minimum-v1.7.16-source-and-verif
 SYMMETRIC_MINIMUM_BUNDLE_SHA256 = "3960f7a78edc21805f31672ec126d26c9e474702b6b0d641c0ba5aa2a8e5b4e2"
 CIVIC_NOTICE_MARKERS = (
  "The things we know we can trust.",
- "We operate inside a readable condition called reality.",
- "The pattern returns. The occasion advances.",
- "The eye belongs in the picture.",
- "The developmental connection remains an open, testable part of the map.",
+ "Every life has a way here.",
+ "The reader belongs in the picture.",
+ "Recognition carries a difference.",
+ "Precision gives attention back.",
+ "Common reference.",
+ "Let closure carry the next turn.",
  "1 + 1 = 2",
- "Keep 4. Turn 2. Fold 1. Return 0.",
+ 'id="mathematical-pins"',
 )
 # Keep the edition, replay links, lineage deck, and supporting releases reachable.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
@@ -1038,7 +1040,7 @@ def verify():
         if page.startswith("archive/"): continue
         if page=="proofs/minimum-mechanics/index.html": continue
         body=(ROOT/page).read_text()
-        if "proofs/minimum-mechanics" not in body and "proofs/checker/" not in body and "proofs/uft-v1/" not in body:
+        if "proofs/minimum-mechanics" not in body and "proofs/checker/" not in body and "proofs/uft-v1/" not in body and "proofs/uft-continuation/" not in body:
             errors.append(page+": missing proof route (atlas or Lean checker)")
     for page in ("archive/r59-home.html","archive/r59-library.html","archive/r58-home.html","archive/r58-library.html","archive/r58-verify.html",
                  "archive/r58-constructions.html","archive/r58-basis.html"):

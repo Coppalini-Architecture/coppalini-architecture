@@ -50,7 +50,7 @@ Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa si
 <!-- topology:riemann-hypothesis -->
 - [The Riemann hypothesis in this record](https://eulershiddenl.ink/riemann-hypothesis/) — Riemann-hypothesis status in the 29 November 2026 v10 register: the external theorem reference, the local checks, source hashes and retained adapter obligation.
 <!-- topology:notice -->
-- [Notice](https://eulershiddenl.ink/notice/) — The things we know we can trust: spacetime, light, inheritance, memory and the living reader carried through change.
+- [Notice](https://eulershiddenl.ink/notice/) — The things we know we can trust: a reader with a history, a world held in common, and the precision that gives attention back to life.
 <!-- topology:proof-atlas -->
 - [Minimum Mechanics Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) — A source-indexed atlas of 45 Lean 4 modules over 010a–010u with stated theorem scopes, CI receipts, provenance, and formal boundaries.
 <!-- topology:lean-checker-statements -->
