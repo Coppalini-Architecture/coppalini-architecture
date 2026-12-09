@@ -715,8 +715,8 @@ def verify():
         parser.feed(markup)
         if page == "index.html":
             errors.extend(homepage_opening_errors(markup))
-            if parser.top_sections[:4] != ["minimum-trust-protocol", "unified-field-theory", "formal-lineage", "roster-tease"]:
-                errors.append("homepage must open with the reader utility, Unified Field Theory, the Formal Lineage Deck, and the roster")
+            if parser.top_sections[:5] != ["minimum-trust-protocol", "unified-field-theory", "formal-lineage", "gauge-matter", "roster-tease"]:
+                errors.append("homepage must open with the reader utility, Unified Field Theory, the Formal Lineage Deck, Gauge & Matter Laboratory, and the roster")
             if "roster-tease" not in parser.table_sections:
                 errors.append("homepage roster is missing its table")
             for retired in {"chain-path", "lqg-feature"}.intersection(parser.classes):
