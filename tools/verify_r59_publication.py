@@ -133,16 +133,17 @@ CIVIC_NOTICE_MARKERS = (
 # Keep the edition, replay links, lineage deck, and supporting releases reachable.
 HOMEPAGE_RESULT_SCOPE_MARKERS = (
  UFT_TITLE,
+ 'id="minimum-trust-protocol"',
  'id="realistic-unification"',
  'href="/orientation/"',
- 'href="/papers/unified-field-theory/orientation/UFT_Preface_Realistic_Unification.pdf"',
+ 'href="/exact/condition-of-trust-001/"',
+ 'href="/papers/ca_01_tool_and_technique_the_condition_of_enough_final.pdf"',
  'href="/unified-field-theory/"',
  'href="/continuum-dynamics/"',
  'href="/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf"',
  'href="/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip"',
  'href="/papers/exact-read-physical-field-theory/SHA256SUMS"',
  'href="https://doi.org/10.5281/zenodo.24771231"',
- 'href="/papers/unified-field-theory/v1/unified_field_theory.pdf"',
  'href="/proofs/uft-v1/START_HERE.html"',
  'id="formal-lineage"',
  'data-source="/assets/lineage-1028/lineage-data.json"',
@@ -311,9 +312,9 @@ def homepage_opening_errors(markup):
     expected = "ZERO-TRUST FORMAL BOOKKEEPING, EXACT-READ AUDITING & RESULTS"
     if len(opening.descriptions) != 1 or " ".join("".join(opening.descriptions[0]).split()) != expected:
         errors.append("homepage permanent site description text differs from its declared reference")
-    entry = re.search(r'<section\b[^>]*\bid="realistic-unification"[^>]*>(.*?)<h2\b', markup, re.DOTALL)
+    entry = re.search(r'<section\b[^>]*\bid="minimum-trust-protocol"[^>]*>(.*?)<h2\b', markup, re.DOTALL)
     if entry is None or entry.group(1).strip():
-        errors.append("homepage orientation entry must begin with its heading, with its publication date below")
+        errors.append("homepage reader utility must begin with its heading")
     return errors
 
 
@@ -714,8 +715,8 @@ def verify():
         parser.feed(markup)
         if page == "index.html":
             errors.extend(homepage_opening_errors(markup))
-            if parser.top_sections[:4] != ["realistic-unification", "unified-field-theory", "formal-lineage", "roster-tease"]:
-                errors.append("homepage must open with the orientation, Unified Field Theory, the Formal Lineage Deck, and the roster")
+            if parser.top_sections[:4] != ["minimum-trust-protocol", "unified-field-theory", "formal-lineage", "roster-tease"]:
+                errors.append("homepage must open with the reader utility, Unified Field Theory, the Formal Lineage Deck, and the roster")
             if "roster-tease" not in parser.table_sections:
                 errors.append("homepage roster is missing its table")
             for retired in {"chain-path", "lqg-feature"}.intersection(parser.classes):
