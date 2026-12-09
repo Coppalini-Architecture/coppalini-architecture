@@ -44,6 +44,12 @@
         "route": "/roster/"
       },
       {
+        "id": "library",
+        "label": "Library",
+        "route": "/library",
+        "lastmod": "2026-12-09"
+      },
+      {
         "id": "proofs",
         "label": "Lean sources",
         "route": "/proofs/uft-continuation/"
@@ -63,12 +69,6 @@
             "route": "/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json"
           }
         ]
-      },
-      {
-        "id": "library",
-        "label": "Library",
-        "route": "/library",
-        "lastmod": "2026-12-09"
       },
       {
         "id": "notice",
