@@ -103,7 +103,7 @@ def main() -> int:
         fail("source bundle does not verify at the pinned commit")
 
     for page, marker in (
-        (ROOT / "unified-field-theory/index.html", "Unified Field Theory"),
+        (ROOT / "unified-field-theory/index.html", "Exact-Read Physical Field Theory"),
         (PACKAGE / "index.html", "Canonical release package"),
         (ROOT / "proofs/uft-v1/START_HERE.html", "leanchecker --fresh"),
     ):

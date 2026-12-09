@@ -30,10 +30,10 @@
 \maketitle
 
 \begin{abstract}
-The Standard Model electron Yukawa interaction couples the left-chiral lepton doublet $L_L$ to the right-chiral electron field $e_R$ through the complex scalar Higgs field doublet $\Phi$. The two-fermion central-sign matrix is the bipartite adjacency matrix of a four-vertex path. Its unique degree-preserving identification fixes $Q$; the separately marked Higgs field sign and commutator order fix the signed axial turn $\Omega$ and Lorentzian form $G=[Q,\Omega]$. The electron mass coefficient at the neutral Higgs vacuum enters the prepared unitary Dirac evolution, whose marked projector has reference-phase responses $P_R'(0)=i\Omega$ and $P_R''(0)=-G$.
+The Standard Model electron Yukawa interaction couples the left-chiral lepton doublet $L_L$ to the right-chiral electron field $e_R$ through the complex scalar Higgs field doublet $\Phi$. The two-fermion central-sign matrix is the bipartite adjacency matrix of a four-vertex path. Its unique degree-preserving identification fixes $Q$; the separately marked Higgs field sign and commutator order fix the signed axial turn $\Omega$ and Lorentzian form $G=[Q,\Omega]$. At observer-frame momentum $p=mc/2$ and helicity $h=-1$, the electron mass coefficient at the neutral Higgs vacuum enters the prepared unitary Dirac evolution, whose marked projector has reference-phase responses $P_R'(0)=i\Omega$ and $P_R''(0)=-G$. The mean-and-phase decoder intertwines the two-state unitary evolution. The momentum preparation retains PREP-01; T0 fixes forward recurrence and the future cone.
 
 Two transverse Euclidean directions complete the signed plane. Four frame derivatives carry spin and gauge connection components; their Clifford contraction is the curved Dirac operator. The same coframe calculates spacetime intervals and magnetic flux through oriented transverse area. An $SU(3)$ subgroup lift carries the root's $SU(2)$ phase with exact doublet recovery. The Einstein--Maxwell--Dirac equations and the Standard Model gauge, Higgs and Yukawa action share this coframe architecture. The coframe's magnetic sector has fixed invariant $\chi^2$.
-The clock has a moving phase, a stationary reference and a retained address that distinguishes completed cycles. Its display returns while its lifted passage advances. The coframe, spin and gauge connections, field action and record constructions give these components one explicit architecture. Section 10 names the mechanical meaning of each result and states the governing field equation.
+The clock has a moving phase, a stationary reference and a retained address that distinguishes completed cycles. Its display returns while its lifted passage advances. On constant-proper-acceleration orbits, an explicit boost calibration relates completed register cycles to elapsed proper time, reciprocal clock-rate and photon-energy ratios, and radial light echoes. The coframe, spin and gauge connections, field action and record constructions give these components one explicit architecture. Section 10 names the mechanical meaning of each result and states the governing field equation.
 \end{abstract}
 
 \sect{Statement}
@@ -123,17 +123,24 @@ e_R\;-\;s\;-\;\bar L_L\;-\;w.
 \]
 An endpoint's image determines the automorphism, since all four vertex distances from it differ. Identity fixes the endpoints; reversal exchanges them. This unique side-exchanging automorphism gives the equal-degree pairing $s\leftrightarrow\bar L_L$, $w\leftrightarrow e_R$, fixing the label identification and displayed basis with degree two first.
 
+\textbf{The defining sign map.}
+Let $V_{\rm op}$ and $V_{\rm f}$ carry the operation and fermion counting bases. The central-sign map is $A:V_{\rm f}\to V_{\rm op}$. Let $\alpha_*:V_{\rm op}\to V_{\rm f}$ send each operation basis vector to its equal-degree fermion basis vector under the path's unique side-exchanging automorphism. The degree-matched endomorphism is
+\[
+Q_{\rm Y}=A\alpha_*.
+\]
+In the displayed degree-ordered bases $\alpha_*=I$, so its matrix is $Q_{\rm Y}=A=Q$.
+
 The degree-preserving condition is the hypothesis of this uniqueness statement. Let $J=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ exchange the two indices. A one-sided re-identification instead gives $QJ=\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)$: it pairs the degree-two spatial operation with the degree-one right-fermion vertex and sends the middle edge to a missing edge. It fails this stated path condition. Passive relabeling of the fixed endomorphism transports both indices as $JQJ$, as displayed below.
 
-The operation-space matrix $K-I$ also makes column-order independence explicit. For every fermion-column permutation matrix $P_{\rm col}$,
+The shared-sign count $K=AA^{\mathsf T}$ acts on operation coordinates; $K_{gg'}$ counts fermion factors reversed by both operations. For every fermion-column permutation matrix $P_{\rm col}$,
 \[
 (AP_{\rm col})(AP_{\rm col})^{\mathsf T}=AA^{\mathsf T}=K,
 \qquad
 (AP_{\rm col})(AP_{\rm col})^{\mathsf T}-I=K-I=Q.
 \]
-Thus the overlap-count operator is computed directly on the operation labels. The degree-matched central-sign matrix equals this operator.
+The equality $K-I=Q_{\rm Y}$ follows by calculation from the fixed sign map and its degree-matched identification. It supplies a column-order-independent check of that operator. Since $\mathrm{tr}\,K=3$ and $\det K=1$, Cayley--Hamilton gives $(K-I)^2=K$, hence $Q_{\rm Y}^2=K$. Substitution of $A_2=\left(\begin{smallmatrix}2&1\\1&0\end{smallmatrix}\right)$ changes the binary sign data and the trace; it cannot describe the same marked sign table.
 
-The matched indices give $Q_{\rm Y}=A=K-I$; $K_{gg'}$ counts factors reversed by both operations. Since $\mathrm{tr}\,K=3$ and $\det K=1$, Cayley--Hamilton gives $Q_{\rm Y}^2=K$. The column entries $2j\bmod2$ and $2T\bmod2$ encode spin $j$ and weak isospin $T$. The table applies to all three minimal Yukawa terms (5.5): spinors reverse under $2\pi$, weak doublets under the weak center, and weak singlets are fixed. The Higgs field doublet and its conjugate share their central sign.
+The column entries $2j\bmod2$ and $2T\bmod2$ encode spin $j$ and weak isospin $T$. The table applies to all three minimal Yukawa terms (5.5): spinors reverse under $2\pi$, weak doublets under the weak center, and weak singlets are fixed. The Higgs field doublet and its conjugate share their central sign.
 
 On the operation labels $P_{\rm H,sign}=\mathrm{diag}(0,1)$ marks the operation reversing the Higgs field. With $[X,Y]=XY-YX$,
 \[
@@ -163,6 +170,7 @@ These exhaust the nonzero characters, each fixed by central invariance from the 
 $\bar\Omega$ swaps $\epsilon_r,\epsilon_\Phi$ and fixes $\epsilon_\ell$; these permutations exhaust $GL(2,\mathbb F_2)\cong S_3$ on character addresses. In the integer lift $Q^3=I+2Q$, three steps return the character and advance the recurrence while reversing $G$; six return character and form. This finite action reads sign coordinates; physical fields retain their statistics and full representations.
 
 
+\Needspace{4\baselineskip}
 \textbf{The least order dependence.}
 
 For every $2\times2$ matrix $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ the commutator $[A,\Omega]=\begin{pmatrix}-(b+c)&a-d\\a-d&b+c\end{pmatrix}$ is traceless and symmetric, with
@@ -288,7 +296,13 @@ Thus $-Q$ is conjugate by $H$ to the reversed recurrence. With $v_\Phi=(\Phi,1)^
 
 \textbf{T0 (declared orientation).} Increasing $n$ in $Q^n$ is forward root recurrence. Its attracting null line is $v_\Phi$. Choose as future the timelike cone component $C^+$ containing $e_1$; its future null boundary rays are $v_\Phi$ and $-v_\Psi$. T0 fixes this local cone choice together with the recurrence arrow. I7 carries compatible orientation, time-orientation and lift data on spacetime. The recurrence arrow and future-cone choice remain separate: individual $Q$ steps alternate causal type, whereas the even step $Q^2=L_{2\log\Phi}$ preserves the chosen cone.
 
-T0 matches increasing $n$ and increasing $s$ as forward choices on their recurrence and evolution carriers, compared through rapidity. The multiplier $Q$ gives recurrence growth; §5.3.1's Hermitian generator $A_1$ gives unitary evolution $e^{-isA_1}$. The shared rapidity satisfies $\sinh\eta=p/(mc)$, the eigenvalues of $A_k$ are $e^{-h\eta}$ and $-e^{h\eta}$, and $\eta=\log\Phi$ at $k=1$. Recurrence reversal uses $Q^{-1}$. For an antiunitary $\mathcal T$, evolution transforms as $\mathcal T e^{-isA}\mathcal T^{-1}=e^{+is(\mathcal T A\mathcal T^{-1})}$. In the displayed real Dirac block, entrywise conjugation $\mathcal K$ satisfies $\mathcal K A_k\mathcal K^{-1}=A_k$ and $\mathcal K e^{-isA_k}\mathcal K^{-1}=e^{+isA_k}$. This specifies reversal of the block evolution parameter; physical time reversal also acts on momentum and spin.
+T0 declares that increasing $n$ and increasing $s$ name the forward choices on their recurrence and evolution carriers, compared through rapidity. The multiplier $Q$ gives recurrence growth; §5.3.1's Hermitian generator $A_1$ gives unitary evolution $e^{-isA_1}$. The shared rapidity satisfies $\sinh\eta=p/(mc)$, the eigenvalues of $A_k$ are $e^{-h\eta}$ and $-e^{h\eta}$, and $\eta=\log\Phi$ at $k=1$. Recurrence reversal uses $Q^{-1}$. For every two-state operator $P$ and real dimensionless parameter $\zeta$, the scalar-shift identity $Q^{-1}=Q-I$ gives
+\[
+e^{i\zeta Q^{-1}}Pe^{-i\zeta Q^{-1}}
+=e^{i\zeta Q}Pe^{-i\zeta Q},\qquad
+[Q^{-1},P]=[Q,P].
+\]
+Thus replacement of the Hermitian generator $Q$ by $Q^{-1}$ preserves the same projector orbit at the same parameter. Reversing the evolution parameter $s\mapsto-s$ changes the sign of the full projector's odd coherence and oriented phase (§8.2.1), while its population is even. For an antiunitary $\mathcal T$, evolution transforms as $\mathcal T e^{-isA}\mathcal T^{-1}=e^{+is(\mathcal T A\mathcal T^{-1})}$. In the displayed real Dirac block, entrywise conjugation $\mathcal K$ satisfies $\mathcal K A_k\mathcal K^{-1}=A_k$ and $\mathcal K e^{-isA_k}\mathcal K^{-1}=e^{+isA_k}$. This specifies reversal of the block evolution parameter; physical time reversal also acts on momentum and spin.
 
 
 \subsect{1.3 Simultaneous metric and two-form representation}
@@ -397,6 +411,18 @@ df=0,\qquad d{\star}_g f=0.
 \end{equation*}
 These are the source-free Maxwell equations under the stated connection hypothesis; $F_{\rm em}=f$ remains the declared physical adapter.
 
+The same hypothesis fixes a local product geometry. Put $\mathsf F^\mu{}_{\nu}=g^{\mu\alpha}f_{\alpha\nu}$ and define
+\[
+\mathsf P_{\rm mag}=-\frac{\mathsf F^2}{\chi^2},\qquad
+\mathsf P_{\rm ker}=I-\mathsf P_{\rm mag}.
+\]
+In an adapted orthonormal coframe these are $0_2\oplus I_2$ and $I_2\oplus0_2$. They are complementary, orthogonal, nondegenerate rank-two projectors. Since $\nabla\mathsf F=0$ and $\chi$ is constant, both are parallel. Torsion freedom makes their distributions integrable and totally geodesic. In adapted product coordinates the mixed coordinate fields commute; their mixed covariant derivatives lie in both complementary distributions and vanish. Metric compatibility removes cross-coordinate dependence, giving locally
+\[
+g=g_{\rm ker}(u^0,u^1)\oplus g_{\rm mag}(y^2,y^3),\qquad
+f=-\chi\,\operatorname{vol}_{g_{\rm mag}},
+\]
+with $g_{\rm ker}$ Lorentzian and $g_{\rm mag}$ Riemannian, using the transverse orientation of §1.3. A global product requires additional global hypotheses. If $F_{\rm em}=f$ also obeys the standard sourced Maxwell equation, its total electromagnetic current vanishes. Section 7.1.1 varies full coframes and independent gauge fields over a broader domain; the product and zero-current conclusions belong to the parallel-form branch stated here.
+
 \subsect{1.7 The null lines, the mirror and the fixed sets}
 
 Put $\Psi=1-\Phi=-\Phi^{-1}$, $v_\Phi=(\Phi,1)^{\mathsf T}$ and $v_\Psi=(\Psi,1)^{\mathsf T}$.
@@ -499,8 +525,8 @@ dF=0,\qquad d{\star}F=0.
 dF=0,\qquad d{\star}F=-{\star}j^\flat,\qquad \nabla_\mu F^{\mu\nu}=j^\nu,\quad j^\nu=iq\,\bar\psi\gamma^\nu\psi.
 \tag{2.2b}
 \end{equation*}
-Here $\alpha\wedge{\star}\beta=\langle\alpha,\beta\rangle\,\mathrm{vol}_g$ in signature $(-,+,+,+)$ and $j^\flat=g(j,\cdot)$. This convention fixes the same component and form current in either orientation.
-Hermiticity of $i\beta\gamma^\nu$ makes $j$ real; $j^0=-q\psi^\dagger\psi$. Variation of $-\tfrac14F^2+\bar\psi(\gamma^\mu(\partial_\mu-iqA_\mu)-m)\psi$ in $A_\nu$ gives $\partial_\mu F^{\mu\nu}=j^\nu$; with $E^i=F^{0i}$, Gauss reads $\nabla\!\cdot\!E=q\psi^\dagger\psi$. The identity $\nabla_\mu\nabla_\nu F^{\mu\nu}=0$ conserves $j$. Equation (2.2a) applies at $j=0$; charged matter uses (2.2b).
+Here $\alpha\wedge{\star}\beta=\langle\alpha,\beta\rangle\,\mathrm{vol}_g$ in signature $(-,+,+,+)$ and $j^\flat=g(j,\cdot)$. Reversing orientation multiplies both Hodge stars in (2.2b) by $-1$, preserving their relative sign.
+Hermiticity of $i\beta\gamma^\nu$ makes $j$ real; $j^0=-q\psi^\dagger\psi$. Variation of $-\tfrac14F^2+\bar\psi(\gamma^\mu(\partial_\mu-iqA_\mu)-m)\psi$ in $A_\nu$ gives $\partial_\mu F^{\mu\nu}=j^\nu$; with $E^i=F^{0i}$, the $\nu=0$ component gives $-\nabla\!\cdot\!E=j^0=-q\psi^\dagger\psi$, hence $\nabla\!\cdot\!E=q\psi^\dagger\psi$. The identity $\nabla_\mu\nabla_\nu F^{\mu\nu}=0$ conserves $j$. Equation (2.2a) applies at $j=0$; charged matter uses (2.2b).
 
 $-\tfrac14F^2$ and topological $F\wedge F$ are the only gauge- and Lorentz-invariant quadratic terms in $F$ without further derivatives (\emph{standard}).
 
@@ -687,7 +713,12 @@ with sector connections from §4.1; weak $SU(2)_L$ acts on the left sector only.
 
 \textbf{Conjugation and intertwiner.} Conjugation $\Omega\sigma^{\mu*}\Omega^{-1}=-\bar\sigma^\mu$ exchanges the blocks. The intertwiner space $\{T:\Gamma_aT=T\gamma^a\}$ with §3.2's real $\Gamma_a$ is one-dimensional and $T$ invertible; both displays are one module: $T\gamma_5T^{-1}=iw$ with $w=-S\otimes C_1$: chirality in the root frame is $iw=-iS\otimes C_1$. 
 
-\textbf{Boost and turn signs.} With $S$ of eigenvalue $s=\pm1$ and $C_1$ of eigenvalue $it$, $t=\pm1$, its eigenvalue is $\chi=st$: opposite signs give the left sector $st=-1$, matching signs the right sector $st=+1$, and reversing $s$ or $t$ flips the chirality. On each sector $K_{01}=i\chi J_{23}$, with $K_{01}=\tfrac12\Gamma_0\Gamma_1=-\tfrac12S\otimes I$ and $J_{23}=\tfrac12\Gamma_2\Gamma_3=\tfrac12I\otimes C_1$. 
+\textbf{Boost and turn signs.} Let $s=\pm1$ be the eigenlabel of $S$ and $t=\pm1$ the transverse-turn eigenlabel, so $Su_s=su_s$ and $C_1v_t=itv_t$. On $u_s\otimes v_t$, chirality has eigenvalue $\chi=st$. Writing the boost and turn labels as $s_b=s$, $t_r=t$ gives $\chi=s_bt_r$: opposite signs give the left sector $st=-1$, matching signs the right sector $st=+1$. Exchanging either eigenlabel while holding the other fixed flips chirality. On each sector $K_{01}=i\chi J_{23}$, with $K_{01}=\tfrac12\Gamma_0\Gamma_1=-\tfrac12S\otimes I$ and $J_{23}=\tfrac12\Gamma_2\Gamma_3=\tfrac12I\otimes C_1$. Since $[K_{01},\gamma_5]=0$,
+\[
+e^{\lambda K_{01}}(u_s\otimes v_t)
+=e^{-\lambda s/2}(u_s\otimes v_t).
+\]
+Changing $\lambda$ to $-\lambda$ changes this multiplier and preserves the eigenlabels and chirality. T0 supplies the recurrence and future-cone conventions; I4 supplies the weak-doublet assignment.
 
 \textbf{Frame orientation and mirror.} The names left and right are fixed by $\gamma_5=i\gamma^0\gamma^1\gamma^2\gamma^3$ and the orientation of the frame: exchanging $\Gamma_2$ and $\Gamma_3$ sends $w\to-w$. The map $X=\Gamma_0\Gamma_1\Gamma_3$ is orthogonal, fixes $\Gamma_0,\Gamma_1,\Gamma_3$, negates $\Gamma_2$, and sends $\gamma_5\to-\gamma_5$ and $P_L\to P_R$, so the mirror assignment is the unitarily equivalent image. 
 
@@ -950,7 +981,7 @@ For $\sinh\eta=p/(mc)$, opposite light rays of equal reference frequency have me
 \det A_k=-1,\qquad D_+D_-=1,\qquad
 k=-h(D_+-D_-),\qquad \Delta E/M=D_++D_-.
 \]
-At negative helicity, $A_k=Q$, $D_+-D_-=1$ and $\eta=\log\Phi$ are equivalent. Then $(D_+,D_-)=(\Phi,\Phi^{-1})$ and $v/c=1/\sqrt5$. Weak handedness, coordinate/phase choices and momentum preparation retain separate owners.
+At negative helicity, $A_k=Q$, $D_+-D_-=1$ and $\eta=\log\Phi$ are equivalent. Then $(D_+,D_-)=(\Phi,\Phi^{-1})$ and $v/c=1/\sqrt5$. Weak handedness, coordinate/phase choices and momentum preparation retain separate owners. Here the particle rapidity and $p$ are measured in the chosen inertial observer frame: $e^\eta=(E+pc)/(mc^2)=\Phi$ at this preparation. A physical law selecting this observer-relative momentum is PREP-01. The accelerated observer rapidity in §9.6.4a varies along its orbit.
 
 \textbf{The Q register.}
 In the specified bases and Dirac preparation $k=1$, five carriers display $Q$: three occupied cells, determinant $-1$, $[Q,\Omega]=G$.
@@ -1210,9 +1241,7 @@ Here $B^{\mu\nu}$ is antisymmetric and $\lambda^{\mu\nu}$ symmetric. Their equat
 
 \subsect{7.2 Scope and empirical requirements}
 
-Completion is assessed against the declared equations, their mathematical consistency and the stated observable predictions. An additional construction becomes a completion requirement when it supplies a step required by a stated result, repairs an exhibited inconsistency, or is necessary for an identified empirical comparison. An empirical claim specifies its observable, conditions and comparison rule.
-
-Requests to realize additional mathematical constructions without such a connection are refused as completion requirements. Mathematical validity carries its stated hypotheses; physical interpretation requires a specified relation to observation. This criterion also governs the extensions proposed in this paper. General source evolution, physical record formation, independent coupling selection, measurement instruments and biological transport retain the partial constructions and obligations indexed in Appendix C.
+Completion is assessed against the declared equations, their mathematical consistency and their specified observational comparisons. An extension enters that scope through a required proof step, an exhibited inconsistency or an identified measurement. An empirical claim specifies its observable, conditions and comparison rule; a mathematical result retains its hypotheses. The same criterion governs the extensions proposed here. General source evolution, physical record formation, independent coupling selection and measurement instruments retain the partial constructions and obligations indexed in Appendix C. Proposed developmental uses of the DNA seam retain their separate downstream adapters.
 
 \sect{8. Phase, comparison and address}
 
@@ -1236,7 +1265,7 @@ Noether & Symmetry to current and stress: $\nabla_\mu G^\mu{}_\nu=0$, $\nabla_\m
 
 For $U_\theta=\cos\theta\,I+\sin\theta\,C_1$, $U_\theta^{\mathsf T}GU_\theta-G=GM_\theta$, where $M_\theta=(\cos2\theta-1)I+\sin2\theta\,C_1$ and $\det M_\theta=4\sin^2\theta$. Invertible $G$ makes this vanish exactly at $\sin\theta=0$, or $\theta\in\pi\mathbb Z$. The step $U_\pi=-I$ keeps $G$ and every line with difference $\Delta_v=-2v$: the root-plane/coframe return of §9.3. The spinorial central lift retains §3.4.
 
-$137$ is prime, $137\equiv1\pmod 4$, and $(\iota,s)\mapsto137\iota+4s$ bijects $\mathbb Z/4\oplus\mathbb Z/137\to\mathbb Z/548$ with $\iota\equiv n\pmod4$. Section 9.6 gives the complete phase-register iteration, lifted count and occurrence record.
+$137$ is prime, $137\equiv1\pmod 4$, and $(\iota,s)\mapsto137\iota+4s$ bijects $\mathbb Z/4\oplus\mathbb Z/137\to\mathbb Z/548$ with $\iota\equiv n\pmod4$. Section 9.6 gives the complete phase-register iteration, lifted count and occurrence record. For the address phase $p\in\mathbb Z/4$ and scope index $s\in\mathbb Z/137$, the inverse is $p=[n]_4$, $s=[103n]_{137}$, since $4\cdot103\equiv1\pmod{137}$. These are register coordinates; the letter chart $\iota$ in §8.3 retains its own alphabet. The $137/548$ connection is the invertible arithmetic of this declared address, with physical calibration retaining its stated owner.
 
 \subsect{8.2 Quantum measurement interface}
 
@@ -1303,11 +1332,11 @@ The quotient and ensemble statistics are exact on the fixed block. Ensemble sele
 
 \subsect{8.2.2 Root-pair CHSH construction}
 
-On the root plane $\mathsf A_0=H$ and $\mathsf A_1=S$ are dichotomic with $HS=C_1=-SH$; with $\mathsf B_0=(H+S)/\sqrt2$ and $\mathsf B_1=(H-S)/\sqrt2$ the CHSH operator (\emph{Clauser, Horne, Shimony and Holt 1969}) is
+In the real root basis of §1.2, $\mathsf A_0=H$ and $\mathsf A_1=S$ are dichotomic with $HS=C_1=-SH$; with $\mathsf B_0=(H+S)/\sqrt2$ and $\mathsf B_1=(H-S)/\sqrt2$ the CHSH operator (\emph{Clauser, Horne, Shimony and Holt 1969}) is
 \begin{equation*}
 \mathcal X=\mathsf A_0\otimes\mathsf B_0+\mathsf A_0\otimes\mathsf B_1+\mathsf A_1\otimes\mathsf B_0-\mathsf A_1\otimes\mathsf B_1=\sqrt2\,(H\otimes H+S\otimes S)=\tfrac{\sqrt2}{5}\Xi,\qquad \Xi=G\otimes G+(2Q-I)\otimes(2Q-I),
 \end{equation*}
-an integer matrix over $\sqrt2/5$. Its identities are $\Xi^2=50(I+C_1\otimes C_1)$, $\mathcal X^2=4(I+C_1\otimes C_1)$, $\mathcal X^4=8\mathcal X^2$ and $\operatorname{spec}\mathcal X=\{-2\sqrt2,0,0,2\sqrt2\}$. Since $8I-\mathcal X^2=4(I-C_1\otimes C_1)\ge0$, $\|\mathcal X\|\le2\sqrt2$; on $(1,0,0,1)/\sqrt2$ the expectation $2\sqrt2$ attains the orthogonal-setting Tsirelson value (\emph{Tsirelson 1980}). The two-setting, two-dimensional algebra retains the state, instrument and Born-rule conditions above.
+an integer matrix over $\sqrt2/5$. Its identities are $\Xi^2=50(I+C_1\otimes C_1)$, $\mathcal X^2=4(I+C_1\otimes C_1)$, $\mathcal X^4=8\mathcal X^2$ and $\operatorname{spec}\mathcal X=\{-2\sqrt2,0,0,2\sqrt2\}$. Since $8I-\mathcal X^2=4(I-C_1\otimes C_1)\ge0$, $\|\mathcal X\|\le2\sqrt2$; on $(1,0,0,1)/\sqrt2$ the expectation $2\sqrt2$ attains the orthogonal-setting Tsirelson value (\emph{Tsirelson 1980}). The two-setting, two-dimensional algebra retains the state, instrument and Born-rule conditions above. Under a unitary basis change $V\in U(4)$ on $\mathbb C^2\otimes\mathbb C^2$, operator and state coordinates transform together as $\mathcal X_V=V^\dagger\mathcal X V$ and $\psi_V=V^\dagger\psi$, preserving $\psi_V^\dagger\mathcal X_V\psi_V=\psi^\dagger\mathcal X\psi$.
 
 \subsect{8.2.3 Comparison operator and its active plane}
 
@@ -1342,27 +1371,34 @@ Consequently, for $Z\in\operatorname{span}_{\mathbb R}\{I,C_1\}$,
 The comparison reversal is the conjugation induced by this order-four lift on $W$. Appendix A.4 proves the forced central square. Its action on a state also exchanges the mean $q_\varrho$ with $1-q_\varrho$ (§9.5), retaining the two prepared references.
 For $v_\lambda=(\lambda,1)^{\mathsf T}$ it obeys $Ev_\Phi=\Phi\operatorname{vec}(I-C_1)/(2\sqrt2)$ and $Ev_\Psi=-\Psi\operatorname{vec}(I+C_1)/(2\sqrt2)$. These are the two null directions of the active comparison plane; the centered critical line below is its $C_1$ eigenline. Replacing $E$ by $EL$, $L^{\mathsf T}GL=G$, preserves the Gram read and conjugates the root-side action to $L^{-1}C_{\rm Gal}L$; the intertwiner retains its frame datum. The antipode obeys $E(-v)=-E(v)$. Its comparison-carrier action and the scalar spinor sign keep their separate vector projections (§9.3). A centered complex coordinate $\tau(s)=(\operatorname{Re}s-\tfrac12)I+\operatorname{Im}s\,C_1$ obeys $\tau(1-\bar s)=-(\Xi/10)\tau(s)$ under vectorization. This represents the reflection of §8.5; root-to-zeta zero data remain R-04.
 
-\subsect{8.3 Thermodynamic and biological extensions}
+\subsect{8.3 Thermodynamic reference and sequence substrates}
 
 A physical measurement interface for \S8.2.1's $L/R$ quotient requires declared state, settings, outcome algebra, instruments and update law.
 
-Thermodynamics adds ensemble and measure on coarse-read fibers; biological transport adds molecular and developmental carriers (Appendix C). Section 9.6 constructs the optical record's geometric comparison.
+Thermodynamics adds ensemble and measure on coarse-read fibers. The DNA chart below encodes sequence symbols; §9.6.5 specifies the position-counting register. Separately proposed developmental applications retain Appendix C. Section 9.6 constructs the optical record's geometric comparison.
 
 Its declared four-letter chart is
 \[
 \iota(A)=1,\qquad\iota(C)=i,\qquad\iota(T)=-1,\qquad\iota(G)=-i.
 \]
-Complementation is the half-turn. Letter and position count retain separate coordinates in §9.6's four-step register and complete iteration law.
+The chemical complement $c$ exchanges $A\leftrightarrow T$ and $C\leftrightarrow G$ [71]. The chosen phase chart gives the exact intertwining law
+\[
+\iota(c(b))=-\iota(b),\qquad c^2=\mathrm{id},\qquad
+\operatorname{RC}(b_1\cdots b_N)=c(b_N)\cdots c(b_1),\quad
+\operatorname{RC}^2=\mathrm{id}.
+\]
+Thus complement is the half-turn in the letter chart; reverse-complement additionally reverses strand order. The ordered word remains the sequence payload. Letter identity and position count retain separate coordinates in §9.6's four-step register and complete iteration law.
 
 \subsect{8.4 The finite helicity reader}
 
-In the complexified root plane, $r=(1,-\mathrm i)^{\mathsf T}/\sqrt2$ gives the orthonormal basis $(r,Hr)$, with
+In the complexified root plane, $r=(1,-\mathrm i)^{\mathsf T}/\sqrt2$ gives the orthonormal basis matrix $U_b=(r,Hr)$. In these coordinates,
 \begin{equation*}
-H=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad S=\begin{pmatrix}0&-\mathrm i\\ \mathrm i&0\end{pmatrix}.
+H_b:=U_b^\dagger H U_b=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+S_b:=U_b^\dagger S U_b=\begin{pmatrix}0&-\mathrm i\\ \mathrm i&0\end{pmatrix}.
 \end{equation*}
 For spin-1 $L_x,L_y$, $Q_+=L_x^2-L_y^2$ and $Q_\times=L_xL_y+L_yL_x$ send $\lvert1,1\rangle$ to $\lvert1,-1\rangle$ and $\mathrm i\lvert1,-1\rangle$, with these matrices on $(\lvert1,1\rangle,\lvert1,-1\rangle)$. Thus $\langle H\rangle_r=\langle S\rangle_r=0$, $\langle HS\rangle_r=+\mathrm i$ and $\langle SH\rangle_r=-\mathrm i$. On $\lvert1,1\rangle$, $\langle Q_+\rangle=\langle Q_\times\rangle=0$, the symmetrized covariance is $\delta_{AB}$ and $\langle Q_AQ_B\rangle_c=\delta_{AB}+\mathrm i\varepsilon_{AB}$. Moreover $HS=C_1$, $[H,S]=2C_1$, $C_1r=\mathrm i\,r$ and $C_1Hr=-\mathrm i\,Hr$: $H$ exchanges the $C_1$ eigenvectors $r$ and $Hr$.
 
-For real unit $u$ at angle $t$, $2uu^{\mathsf T}-I=\cos2t\,\operatorname{diag}(1,-1)+\sin2t\begin{pmatrix}0&1\\1&0\end{pmatrix}$. Turning $u$ through $\pi$ reverses $u$ and returns this tensor. Real symmetric, traceless, independent $H$ and $S$ span the traceless symmetric $2\times2$ matrices.
+Return to the real root basis of §1.2. For real unit $u$ at angle $t$, $2uu^{\mathsf T}-I=\cos2t\,\operatorname{diag}(1,-1)+\sin2t\begin{pmatrix}0&1\\1&0\end{pmatrix}$. Turning $u$ through $\pi$ reverses $u$ and returns this tensor. Real symmetric, traceless, independent $H$ and $S$ span the traceless symmetric $2\times2$ matrices.
 
 For $X=aH+bS$, $X\mapsto U(\alpha)^{\mathsf T}XU(\alpha)$ acts on $(a,b)$ by $R(\alpha)=\cos2\alpha\,I-\sin2\alpha\,C_{\rm TT}$; $R(\alpha)=e^{-2\alpha C_{\rm TT}}=D_{\rm TT}(\alpha)$, with $C_{\rm TT}^2=-I$ and $R(\pi)=I$. The reflection $X\mapsto HXH$ gives $(a,b)\mapsto(a,-b)$, $H_{\rm TT}^2=I$ and $H_{\rm TT}C_{\rm TT}H_{\rm TT}=-C_{\rm TT}$. The complementary rank-one helicity projectors $\Pi_{\pm2}=\tfrac12(I\mp\mathrm iC_{\rm TT})$ are exchanged by $H_{\rm TT}$.
 
@@ -1738,7 +1774,18 @@ D_{\rm esc}(F_{\rm esc}^{4m}(j,z))&=D_{\rm esc}(j,z),\\
 \Lambda_{\rm ax}(L_{\rm ax}^m z)-\Lambda_{\rm ax}(z)&=mT.
 \end{aligned}
 \]
-Each completed cycle returns the display and advances the lift. One append per cycle retains $m$ injectively, including equal payloads. Two dial steps return a line; four, its oriented vector. The dimensionless axial increment requires clock calibration for elapsed proper time.
+Each completed cycle returns the display and advances the lift. One append per cycle retains $m$ injectively, including equal payloads. Two dial steps return a line; four, its oriented vector. Section 9.6.4a supplies the constant-acceleration proper-time calibration.
+
+Retaining the contact phase $j$ gives an exact conjugacy to uniform quarter-step transport. Put
+\[
+\begin{aligned}
+\mathcal T_{\rm esc}(j,z)&=(j,L_{j\log\Phi/4}z),&
+\mathcal T_{\rm esc}^{-1}(j,\bar z)&=(j,L_{-j\log\Phi/4}\bar z),\\
+F_{\rm res}(j,\bar z)&=([j+1]_4,L_{\log\Phi/4}\bar z),&
+\mathcal T_{\rm esc}F_{\rm esc}&=F_{\rm res}\mathcal T_{\rm esc}.
+\end{aligned}
+\]
+For $j<3$, adding one quarter-step gives $L_{(j+1)\log\Phi/4}z$; at $j=3$, both sides give $(0,L_{\rm ax}z)$. The displayed inverse recovers the complete register. Dropping $j$ gives a four-to-one map to axial position alone.
 
 The invariant $L_{\rm ax}^*d\Lambda_{\rm ax}=d\Lambda_{\rm ax}$ descends to a closed one-form of core period $T$. Holomorphic nonzero $\xi_{\rm ax}$ gives harmonic $\log|\xi_{\rm ax}|$; two-dimensional conformal invariance makes the descended form harmonic for the quotient Poincaré metric. The circle read $w_{\rm circ}=\exp(2\pi i\Lambda_{\rm ax}/T)$ returns after a deck step and obeys $w_{\rm circ}(L_tz)=e^{2\pi it}w_{\rm circ}(z)$ for $L_t=e^{t(\log\Phi)S}$. Phase and retained integral resolve the same passage.
 
@@ -1759,11 +1806,78 @@ At quarter samples $s_n=n\pi/(2\sqrt5)$, write $n=4c+j$, $0\le j<4$. Then
 W_{\rm D}(P_R(s_n))=i^j,\qquad
 F_{\rm esc}^{n}(0,z)=(j,L_{\rm ax}^{c}z).
 \]
-Circle read retains $j$; declared escapement retains $c$ through axial carry; the record retains occurrence. This equality transports phase between the parameterized flows; proper-time calibration retains its clock input.
+Circle read retains $j$; declared escapement retains $c$ through axial carry; the record retains occurrence. This equality transports phase between the parameterized flows; §9.6.4a specifies the proper-time rate adapter.
+
+\subsubsect{9.6.4a Proper-time clock closure and light return}
+
+Put $\lambda_\Phi=\log\Phi$. The positive step is $L_{\rm ax}=|Q|=(Q+2I)/\sqrt5$, where $|Q|$ is the Euclidean positive part, with $Q=SL_{\rm ax}$ and $L_{\rm ax}^2=Q^2$ [60,61]. Four contacts apply $L_{\rm ax}$; eight apply $Q^2$. The following calibration connects this register to the flat accelerated chart of Continuum Dynamics [69].
+
+Fix the right wedge of a flat signed plane, increasing rapidity $\eta$ as future, and one static orbit $\xi>0$. With physical $c$ restored,
+\[
+g_R=d\xi^2-\xi^2d\eta^2,\qquad
+a=\frac{c^2}{\xi},\qquad
+d\tau=\frac{\xi}{c}d\eta.
+\]
+Here $\xi$ is a length, $a$ the constant proper acceleration, and $\tau$ proper time. Along this chosen future-oriented orbit, $d\Lambda_{\rm ax}=(2a/c)\,d\tau$ and $d\tau>0$. Spatial velocity can pass through zero and reverse while this calibrated advance stays positive: in a fixed inertial frame $\eta=a(\tau-\tau_*)/c$ and $v=c\tanh\eta$, with $d\eta/d\tau=a/c>0$. The acceleration direction fixes this sign. The fixed particle rapidity of §5.3.1 and this evolving observer rapidity have their respective frame data. The axial and physical flows have the explicit pointed comparison
+\[
+\begin{aligned}
+v_+&=(\Phi,1)^{\mathsf T},&v_-&=(\Psi,1)^{\mathsf T},\\
+x&=\frac{\xi}{\sqrt{10}}(e^\eta v_++e^{-\eta}v_-),&
+\mathcal B(x)&=W^{-1}\!\left(\frac{i e^{2\eta}}{\Phi}\right)
+=L_\eta\cdot i,\\
+\Lambda_{\rm ax}(\mathcal B(x))&=2\eta,&
+g_R&=d\xi^2-\frac{\xi^2}{4}d\Lambda_{\rm ax}^{\,2}.
+\end{aligned}
+\]
+The map $W$ is §1.7's null-line ratio. Its multiplier under $L_\lambda$ is $e^{2\lambda}$, the ratio of the two eigenvalue multipliers. This proves the axial factor of two. The map $\mathcal B$ compares flows; the pair $(\xi,\mathcal B(x))$ retains the complete wedge point. The positive quotient metric and §2.3's curved signed metric keep their stated geometries.
+
+Choose $\eta(\tau_0)=0$ and count complete four-contact cycles by $m\in\mathbb Z_{\ge0}$. Composition of the proper-time differential with the register carry gives
+\begin{equation*}
+\boxed{\frac{a\Delta\tau_m}{c}
+=\Delta\eta_m
+=\frac{\Delta\Lambda_{{\rm ax},m}}2
+=m\log\Phi},\qquad
+\mathcal T_a=\frac{c\log\Phi}{a}.
+\tag{MC}
+\end{equation*}
+All four terms in the boxed equality are dimensionless; $\mathcal T_a$ is one cycle's proper duration. The acceleration radius fixes its time scale. The physical axial coordinate stays unwrapped. For uniform quarter-contact timing, declare $n=4k+j$, $0\le j<4$, $\bar z_n=L_{n\lambda_\Phi/4}\cdot i$ and $\tau_n-\tau_0=nc\lambda_\Phi/(4a)$. This interpolation supplies intermediate motion while the source register holds its axial state between carries. The circle reads $i^j$; the record retains each completed occurrence.
+
+For two static radii $\xi_s,\xi_r>0$, set $R=\xi_r/\xi_s$. Proper-time ratios compare equal chart intervals $\Delta\eta$. Photon energies compare emission and reception on one directed radial null leg. Stationarity conserves $K=\xi E$, of units energy times length. An ideal static mirror preserves local photon energy on reflection. The resulting relations are
+\begin{equation*}
+\begin{aligned}
+R&=\frac{\Delta\tau_r}{\Delta\tau_s}
+=\frac{a_s}{a_r}
+=\frac{E_s}{E_r}
+=\frac{\nu_s}{\nu_r},\\
+\frac{a_s\mathcal T_{\rm echo}}c
+&=\frac{\Delta\Lambda_{{\rm ax},{\rm echo}}}{2}
+=2|\log R|,& E_{\rm return}&=E_{\rm emit}.
+\end{aligned}
+\tag{ER}
+\end{equation*}
+Indeed $d\eta=\pm d\log\xi$ along a radial null ray; each leg takes $|\log R|$ in rapidity. A whole echo spans $m\ge1$ complete cycles exactly at $R=\Phi^{\pm m/2}$. A selected ratio $R=\Phi^k$, $k\in\mathbb Z$, gives $2|k|$ echo cycles. The mirror's radius retains the direction omitted by the absolute duration.
+
+The prepared projector admits the specified rate adapter
+\[
+\begin{aligned}
+s(\tau)&=\frac{2\pi a}{\sqrt5\,c\log\Phi}(\tau-\tau_0),&
+\mathsf P_a(\tau)&=P_R(s(\tau)),\\
+\ddot{\mathsf P}_a+\omega_a^2(\mathsf P_a-P_c)&=0,&
+\omega_a&=\frac{2\pi a}{c\log\Phi},\\
+W_{\rm D}(\mathsf P_a(\tau))&=e^{i\omega_a(\tau-\tau_0)}.
+\end{aligned}
+\]
+Dots are proper-time derivatives; the oscillator follows from (C) by the chain rule. This defines a constant-rate reparameterized matrix path. The original inertial preparation, with particle mass $\mu$, uses $s_I=\mu c^2t_I/\hbar$. On this accelerated orbit $t_I-t_{I0}=(c/a)\sinh\eta$ and $ds_I/d\tau=(\mu c^2/\hbar)\cosh\eta$. Its direct proper-time sampling retains that varying rate. An optional equality of the register's proper period and the prepared mode's inertial period would impose
+\[
+\mathcal T_a=\frac{2\pi\hbar}{\sqrt5\,\mu c^2}
+\quad\Longleftrightarrow\quad
+a=\frac{\sqrt5\log\Phi}{2\pi}\frac{\mu c^3}{\hbar}.
+\]
+This is an additional rate-matching condition. Under it, the register-retimed clock and the inertial prepared clock agree in instantaneous proper-time phase rate at $\eta=0$; the latter's $\cosh\eta$ factor prevents agreement over a nontrivial accelerated interval. Equation (MC) uses its stated rate adapter for every $a>0$. The accompanying supplement [70] gives the complete map, proofs and unit checks.
 
 \subsubsect{9.6.5 A sequence length as an input to the register}
 
-A published sequence length compares dial, lifted count and full register address. Its proposed developmental/sensory use retains the following subsection.
+DNA supplies an ordered four-letter sequence with strand direction and complementary pairing. The declared reader advances one register step per sequence position, retaining the ordered letters separately from their count. The same ordered input and update rule give the same register transitions for biological, synthesized or mechanically encoded sequences. A published reference length gives one input below.
 
 The human mitochondrial reference sequence NC\_012920.1 has $16{,}569$ positions [48]. Start the register at phase zero and count one step per reference position. Euclidean division and the address law of §8.1 give
 \[
@@ -1777,10 +1891,23 @@ Since $137\equiv1\bmod4$ and $4$ is invertible modulo $137$, the residue $129$ h
 
 The declared letter chart of §8.3 places $(A,C,T,G)$ at $(1,i,-1,-i)$, so complementation acts by the half-turn in that letter chart. The counter advances by \emph{position}. The letter chart reads \emph{which base} occupies it. Changing a base while preserving the length leaves the count unchanged.
 
-\subsubsect{9.6.6 Development and the proposed biological read}
+\textbf{Coppa's mechanical fold adapter.}
+Anthony P. Coppa's T-chain carries an ordered $r/w$ fold recipe, read back by unfolding, subject to the source's non-interference condition [72, PDF pp.\ 12--13]. Fix two-recipe-letter blocks and declare
+\[
+\kappa(A)=rr,\qquad\kappa(C)=rw,\qquad
+\kappa(T)=ww,\qquad\kappa(G)=wr.
+\]
+Each fixed two-instruction block encodes one base; the position register counts one step per base. This bijection preserves the ordered word; chemical complement exchanges $r\leftrightarrow w$ in both positions of each block. The T-chain supplies the recipe's conditional mechanical realization. Its hinge angles retain their own geometry. Coppa's separate DNA fold model uses supplied helical coordinates [72, PDF pp.\ 26--28].
+
+
+\subsubsect{9.6.6 Downstream developmental adapter}
+The stated correspondence closes at the DNA alphabet, complement, directed order and specified register. A transport from this seam to body development requires the separate downstream adapters L-01, L-03 and L-06.
+
 An egg carries inherited nuclear and mitochondrial material into development. In semiconservative replication, each daughter duplex retains one template strand. Sequence identity can return while material history advances [49]. The specific proposed connection to the eye is testable: it requires an identified developmental process that carries a register coordinate into a calibrated sensory response (L-01, L-03, L-06). A length difference of four leaves the dial at the same phase and moves the $137$-coordinate by one. A bodily reader of that second coordinate would have to discriminate those cases under stated biological and optical conditions. The arithmetic specifies the difference. The measurements that would establish its bodily use remain open.
 
 \subsubsect{9.6.7 From the optical screen to a retained response}
+This calibrated optical interface is specified independently of the DNA register.
+
 For a paraxial thin lens, specify object and image distances $s_o,s_i$ and focal length $f_{\rm lens}$ with $f_{\rm lens}^{-1}=s_o^{-1}+s_i^{-1}$. Its transverse image map is $(x,y)\mapsto-(s_i/s_o)(x,y)$ [54]. A calibrated optical and retinal model is
 \[
 \begin{aligned}
@@ -1841,7 +1968,13 @@ A silent read has zero residual relative to its specified reference. For the sta
 W_{\rm D}(P_c)=0,\qquad
 \operatorname{Var}_{P_c}(Q)=1.
 \]
-The first equality follows from §1.2's exact stationary projection. It gives zero required correction in that reader while the full projector carries its moving phase. The last two quantities specify phase contrast and fluctuation variance separately. Temperature, entropy and electromagnetic vacuum stress keep their defined state and field quantities.
+The first equality uses $\mathcal A_Q(P_R(s))=P_c$ for every $s$: this orbit's exact period average is $P_c$. On $M_2(\mathbb C)$, $\mathcal A_Q(X)=(X+SXS)/2$. Idempotence preserves each stationary output; the chosen orbit fixes which output occurs. For $P_+=(I+S)/2$,
+\[
+\mathcal A_Q(P_+)=P_+,\qquad
+\|\mathcal A_Q(P_+)-P_c\|_{\rm HS}^2
+=\frac35+\frac1{\sqrt5}>0.
+\]
+The orbit's zero residual gives zero required correction in that reader while the full projector carries its moving phase. The last two quantities in the preceding display specify phase contrast and fluctuation variance separately. Temperature, entropy and electromagnetic vacuum stress keep their defined state and field quantities. Physical recording and instrument noise retain their empirical calibration and INST-01.
 
 \subsect{10.3 Equations and operational definitions}
 
@@ -1853,7 +1986,7 @@ Each row names an operation, the quantity it carries and the equation that fixes
 \textbf{Result} & \textbf{Mechanical meaning} & \textbf{Equation and domain} \\ \midrule \endhead
 \bottomrule \endlastfoot
 Yukawa central-sign algebra &
-The sign-overlap operator fixes the degree-matched integer step. The ordered Higgs-sign mark fixes its axial turn. &
+The degree-matched central-sign map fixes the integer step. The ordered Higgs-sign mark fixes its axial turn. &
 $Q=AA^{\mathsf T}-I$; $\Omega=[Q,P_{\rm H,sign}]$. The two-fermion path, degree criterion and operation order are specified in §1.1. \\[0.3em]
 Axial Hamiltonian flow &
 The real address moves through the carriage with conserved signed quadratic. &
@@ -1864,6 +1997,9 @@ $P_R''+5(P_R-P_c)=0$; $W_{\rm D}(P_R(s))=e^{i\sqrt5s}$, for the stated Dirac pre
 Proper time and calibration &
 A future-directed worldline has an elapsed metric interval. The clock converts its specified parameter into a phase reading. &
 $c\,d\tau=\sqrt{-g(dx,dx)}$; $s=mc^2t/\hbar$ in the prepared frame. Coordinates transform; elapsed interval keeps its worldline (§10.1). \\[0.3em]
+Calibrated clock closure &
+Four contacts advance one positive step. Proper time, axial advance and the light echo have the stated common boost calibration. &
+$a\Delta\tau_m/c=\Delta\Lambda_{{\rm ax},m}/2=m\log\Phi$; $a_s\mathcal T_{\rm echo}/c=2|\log R|$ on §9.6.4a's flat static orbits, with its specified mirror and rate adapter. \\[0.3em]
 Einstein equation and weight &
 The coframe calculates interval. Curvature balances total stress; a support scale reads the force on its specified test body. &
 $g=\Pi^{\mathsf T}\widehat\eta\Pi$; $G_{\mu\nu}+\Lambda g_{\mu\nu}=\kappa T_{\mu\nu}$; $W=m\sqrt{g(a,a)}$ under §10.1's support assumptions. \\[0.3em]
@@ -1919,7 +2055,7 @@ Write $\mathcal X=(\Pi,A,\psi,\Phi)$ for the fields of (7.1), with each complex 
 \end{equation*}
 Every component is varied in the same supplied action. Its coframe component is (7.2), with the gravity--matter balance (7.3) on the matter equations; its gauge components balance curvature against current; its matter components govern spinor transport, Higgs motion and Yukawa mixing. In (U), gauge connections remain independent. The condition $F=f$ selects configurations satisfying §1.3; enforcing it during variation uses the separate constrained route of §7.1.1.
 
-Equation (C) is the prepared massive-mode phase closure. The harmonic period and injective record retain passage through completed cycles. These relations specify how the physical field motion, the clock reading and the retained comparison fit together. A source term computed from a memory record keeps O-14's physical feedback requirement. The governing equation uses the field sources already specified in (7.1).
+Equation (MC) calibrates complete register cycles against proper time; (ER) connects that count to a radial light return. Equation (C) is the prepared massive-mode phase closure. The harmonic period and injective record retain passage through completed cycles. These relations specify how the physical field motion, the clock reading and the retained comparison fit together. A source term computed from a memory record keeps O-14's physical feedback requirement. The governing equation uses the field sources already specified in (7.1).
 
 \sect{Appendix A. Finite color adapter and central lift}
 
@@ -2024,7 +2160,9 @@ The coframes giving one $(g,f)$ form the $\operatorname{Stab}$-torsor of (9.1). 
 
 \subsect{C.1 Construction obligations}
 
-Each source relation has one present lane, one named owner and one exit object. A \mk{HORIZON\allowbreak{}} row moves to closed when its exit object carries a replayable receipt; a \mk{FIXED\allowbreak{}} row carries a sourced external input or a declared boundary; a \mk{GATE\allowbreak{}} row carries a finite convention or global-data packet; a \mk{RECOVERY\allowbreak{}} row carries retained source bytes and an executable receipt. A row that carries an O-number is addressed by it: O-14, O-22, O-25 and O-27. The 25 field entries here, nine lineage entries in C.2 and the CHI-01 readback in C.4 give 35 addressed entries; L-07 retains two exit objects.
+The printed mark and lane fix each row's status. An \mk{OPEN} exit belongs to its named claim or proposed extension. A dependency identifies the result, the step it requires and the owning row or source passage.
+
+Each source relation has one present lane, one named owner and one exit object. A \mk{HORIZON\allowbreak{}} row moves to closed when its exit object carries a replayable receipt; a \mk{FIXED\allowbreak{}} row carries a sourced external input or a declared boundary; a \mk{GATE\allowbreak{}} row carries a finite convention or global-data packet; a \mk{RECOVERY\allowbreak{}} row carries retained source bytes and an executable receipt. A row that carries an O-number is addressed by it: O-14, O-22, O-25 and O-27. The 26 field entries here, nine lineage entries in C.2 and the CHI-01 readback in C.4 give 36 addressed entries; L-07 retains two exit objects.
 
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
@@ -2050,19 +2188,22 @@ Each source relation has one present lane, one named owner and one exit object. 
 \mk{G-04\allowbreak{}} & Two-component Weyl display & \mk{EXACT\allowbreak{}} (\mk{FP:WY01\textrm{–}\allowbreak{}WY15\allowbreak{}}) & Finite adapter; closed & \mk{WEYL-01\allowbreak{}}: the declared $\sigma^\mu,\bar\sigma^\mu$ convention, the chiral-block map and the Clifford-block check of §3.3. \\[0.15em]
 \mk{F-05\allowbreak{}} & Yang–\allowbreak{}Mills mass gap & \mk{Jaffe and Witten, Clay Millennium problem} & Fixed external & \mk{YM-\allowbreak{}GAP-01\allowbreak{}}: an external-problem entry with source, current status and interface boundary. Not a closure target of this paper. \\[0.15em]
 \mk{F-06\allowbreak{}} & Strong-CP origin & \mk{measured bound} & Fixed external & \mk{SCP-01\allowbreak{}}: a measured-bound receipt and a separately typed candidate-mechanism register. \\[0.15em]
+\mk{PREP-\allowbreak{}01\allowbreak{}} & Physical selection of the $k=1$ Dirac preparation & Selection \mk{OPEN}; conditional $A_1=Q$ \mk{EXACT} (\S5.3.1) & Horizon preparation & A specified reference observer, state or boundary condition selecting $p=mc/2$, $h=-1$, with the stated phase convention and its observable consequences. The Lorentz-invariant free equation retains the observer-relative momentum as a preparation input. \\[0.15em]
 \mk{R-00\allowbreak{}} & Fixed-block $L/R$ population quotient & \mk{EXACT}: even population read, odd coherence retained by the lifted projector and push-forward of a declared ensemble & Finite reader relation; closed & \mk{RLR01\allowbreak{}}: the quotient receipt of §8.2.1. The instrument, conditional update and append-only record retain \mk{INST-01\allowbreak{}}. \\[0.15em]
 \mk{R-01\allowbreak{}} & Instrument, state update and record channel downstream of the reader & \mk{OPEN} & Horizon interface & \mk{INST-01\allowbreak{}}: a declared state, instrument, Born rule, update map and append-only record. $H$ and $S$ of the root pair are the two settings, their eigenbases overlap in $\tfrac12$, and the turn $U(\theta)$ doubles angles on the circle (§1.8, §1.9, §8.2); the measurement construction remains the stated obligation. \\[0.15em]
 \mk{R-02\allowbreak{}} & TT boundary overlap $\beta_\pm$ & \mk{OPEN} & Physical response & \mk{TTB-01\allowbreak{}}: a concrete $\mathfrak P_{\rm TT}$, $\mathcal B_2(0)$, quotient, response map and explicit evaluation. The finite algebra of the reader is checked in §8.4 and §8.6. \\[0.15em]
-\mk{R-03\allowbreak{}} & Overlap weight $\tfrac12$ of §1.8 read as a physical ratio & \mk{OPEN} & Horizon map & \mk{HALF-01\allowbreak{}}: a declared map from the overlap weights, including $p=\tfrac12$, to one input or observable of I5; $m_h/v=\sqrt{2\lambda}$ equals $\tfrac12$ exactly when $\lambda=\tfrac18$ (§1.8). \\[0.15em]
+\mk{R-03\allowbreak{}} & Overlap weight $\tfrac12$ of §1.8 read as a physical ratio & \mk{OPEN} & Horizon map & \mk{HALF-01\allowbreak{}}: a specified map from the overlap weights, including $p=\tfrac12$, to one input or observable of I5; the tree-level relation $m_h/v=\sqrt{2\lambda}$ equals $\tfrac12$ exactly when $\lambda=\tfrac18$ (§1.8). \\[0.15em]
 \mk{R-04\allowbreak{}} & A map from the overlap weights, or from the spectrum $\{\Phi,\Psi\}$, to the zeros of $\xi$ & The reciprocal chart is \mk{EXACT\allowbreak{}} (§1.7); the map to the zeros: \mk{OPEN} & Horizon spectral map & \mk{XI-01\allowbreak{}}: a carrier map carrying $p\mapsto1-p$ or $x\mapsto1-x$ to $s\mapsto1-s$, the spectral data and the map to the zero set, with replay. The contact geodesic through $\Psi$ and $\Phi$, the upper-half-plane semicircle with its apex, is free of zeros of $\xi$, with $\operatorname{Re}[(s-1)\zeta(s)]\ge11/96$ on its critical-strip portion (\mk{EXACT\allowbreak{}}, proof in §8.5). \mk{XI-01\allowbreak{}} begins at spectral transport; root, carriage and chart are closed. \\[0.15em]
 \mk{Q-01\allowbreak{}} & Linear Infinity verifier scripts & \mk{EXACT\allowbreak{}} replay (\mk{HZ02\allowbreak{}}, 45 checks, five mutation controls); source retained & Recovery replay complete & \mk{linear\_\allowbreak{}infinity\_\allowbreak{}recovery\_\allowbreak{}check.\allowbreak{}py\allowbreak{}} and its receipt: root, weld, carriage, projective chart, quotient lift and the $137/548$ companion arithmetic. The August verifier sources and the canonical PDF are in the Open Forms archive. Its lineage check replays both originals and distinguishes the displayed golden settings from the historical companion formula (the retained lineage receipt; current CHSH construction in \S8.2.2). \\[0.15em]
 \mk{Q-02\allowbreak{}} & Closure checker of version 1.0, K1–\allowbreak{}K26 & \mk{EXACT\allowbreak{}} (\mk{K42:K01\textrm{–}\allowbreak{}K26\allowbreak{}}, 57 checks, 33 mutation controls); historical pair retained (\mk{UFT1:\allowbreak{}}) & Recovery / revision split; v4.2 receipt closed & \mk{uft\_\allowbreak{}k\_\allowbreak{}check.\allowbreak{}py\allowbreak{}}: the v4.2 K index, bound to the SHA-256 of unified\_field\_theory\_11.tex, with its dated receipt \mk{K42\_\allowbreak{}Receipt.\allowbreak{}json\allowbreak{}}. The Open Forms lineage check replays the historical revision and compares its normalized output to the pinned results. \\[0.15em]
 \end{longtable}
 }
 
+For R-03, the \href{https://pdg.lbl.gov/2026/listings/rpp2026-list-higgs-boson.pdf}{2026 Particle Data Group listing} gives $m_h=125.13\pm0.11\,\mathrm{GeV}$ in units $c=1$. Using the nominal muon-decay value $v\simeq246.2\,\mathrm{GeV}$ gives the dimensionless mass-to-vacuum-value ratio $m_h/v\simeq0.508$. The \href{https://pdg.lbl.gov/2026/reviews/rpp2026-rev-higgs-boson.pdf}{Particle Data Group Higgs review} supplies the scalar-potential convention. Comparing $\lambda$ with a physical mass requires a specified renormalization scheme, scale and radiative matching; HALF-01 retains that empirical comparison.
+
 \subsect{C.2 Lineage and placement register}
 
-The following nine rows continue the register of \S7.2 and are counted apart from its 25 field entries. They locate a carrier or a source passage; none is an identification of a biological object with a root operator.
+The following nine rows continue the register of \S7.2 and are counted apart from its 26 field entries. They locate a carrier or a source passage; none is an identification of a biological object with a root operator. L-01--L-03 and L-06 retain separate cellular, developmental and body-geometry proposals; they are not prerequisites of the sequence/register calculation.
 
 {\small
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.11\linewidth}>{\raggedright\arraybackslash}p{0.44\linewidth}>{\raggedright\arraybackslash}p{0.37\linewidth}@{}}
@@ -2194,14 +2335,15 @@ E24 & Dirac stress: the Belinfante stress on the flat background, its balance la
 E25 & The monopole packet on $\mathrm{AdS}_2\times S^2$: the charge line $c_1=n$ and the determinant line $c_1(\det)=2n$ kept apart, orientation and time orientation, the spectrum $k(k+n)$ and the $n$ zero modes & \mk{FP:SC01\textrm{–}\allowbreak{}SC13\allowbreak{}}, \mk{K42:K23\textrm{–}\allowbreak{}K26\allowbreak{}} \\[0.15em]
 E26 & The closure entries K1–\allowbreak{}K26 of version 1.0, replayed against the source with mutation controls & \mk{K42:K01\textrm{–}\allowbreak{}K26\allowbreak{}} \\[0.15em]
 E27 & The turn commutator $[Q,U_\theta]=-\sin\theta\,G$; its return set $\theta\in\pi\mathbb Z$; and the least size $-\det[Q,U_\theta]=5\sin^2\theta$ over the stated integer class & \mk{UT01\allowbreak{}} \\[0.15em]
-E28 & T0 and the recurrence/evolution direction convention (\mk{DECLARED}); four component actions, real-module lift, companion-vacuum line and sign ownership (\mk{EXACT} on their stated carriers) & §§1.2a, 1.4.1, 3.3, 5.1 and D.7; \mk{ORIENTATION-\allowbreak{}SIGN}: 136 exact checks, 12 rejected mutation controls; CHI-01 in C.4. \\[0.15em]
+E28 & T0 and the recurrence/evolution direction convention (\mk{DECLARED}); four component actions, real-module lift, companion-vacuum line and sign ownership (\mk{EXACT} on their stated carriers) & §§1.2a, 1.4.1, 3.3, 5.1 and D.7; Historical \mk{ORIENTATION-\allowbreak{}SIGN} report: 136 exact checks, 12 rejected mutation controls; original checker and execution receipt currently unlocated in the checked materials; CHI-01 in C.4. \\[0.15em]
 E29 & Fixed-block $L/R$ reader quotient: even population read, orientation-bearing odd coherence and push-forward of a declared ensemble & §8.2.1; \mk{RLR01}: 5 exact checks, 2 rejected mutation controls. \\[0.15em]
-E30 & Structural-seam readback: distinct Pin projections; wider electromagnetic reference; hypercharge ratio line; color seed generation; metric-sector variation and basis-explicit coupled witness & \mk{SEAM-01}: 61 exact symbolic checks and 6 rejected false closures; \mk{SEAM-LEAN01}: 7 additive Lean theorems, separate from the published 87. \\[0.15em]
+E30 & Structural-seam readback: distinct Pin projections; wider electromagnetic reference; hypercharge ratio line; color seed generation; metric-sector variation and basis-explicit coupled witness & \mk{SEAM-01}: 61 exact symbolic checks and 6 rejected false closures; \mk{SEAM-LEAN01}: 7 additive Lean theorems, additive to the 87 named baseline algebraic statements inventoried in D.5. \\[0.15em]
 E31 & Root carriage, comparison projections and the Riemann-weighted charged-Higgs-coordinate read; explicit theta kernel and golden cell decomposition & §8.5.1; \mk{HIGGS-\allowbreak{}RIEMANN-01}: 21 exact checks and 5 rejected compositions; \mk{HIGGS-\allowbreak{}PHASE-\allowbreak{}LEAN01}: 6 finite phase/read lemmas. Integral identity carried from Riemann; numerical replay separate. \\[0.15em]
 E32 & Coframe Euler--Lagrange equation of the supplied action: full coframe derivative and on-shell equivalence to gravity--matter balance, with independent gauge connections & §7.1.1; \mk{CFEQ-01}: exact pullback, right inverse, sign and kernel checks. Curvature variation [58]; spinor stress [17,18]; component calculations retain H-01/H-02. \\[0.15em]
 E33 & Clock closure (C), the full two-state operator polynomial and the Gibbs calibration of the stationary period average & §1.2 and §9.5; \mk{CLOCK-01}: finite operator, invariant and incidence checks; \mk{THERMAL-01}: 23 finite thermal identities and controls. The canonical ensemble is supplied; physical reservoir and instrument retain their realization conditions. \\[0.15em]
 E34 & Signed recurrence area, finite axial action, complete mean/phase density-state decoder and variance/mixedness balance & §1.2; §8.2.1; source [60]; \mk{SMFIT-01}: 17 finite exact checks on the recorded comparison basis. Instrument and thermal realization retain their stated scope. \\[0.15em]
 E35 & Two-reflection carriage, common positive/signed axial coframe, logarithmic state gap and specified tangent transport & §1.7; §2.3; §9.5--9.6.4; source [61]; \mk{LIFIT-01}: 15 finite/differential checks on the recorded comparison basis, including normalization and both curvatures. Physical calibrations and R-04 retain their owners. \\[0.15em]
+E36 & Constant-acceleration clock closure, pointed axial comparison, reciprocal clock/photon reads and static-mirror echo & §9.6.4a; sources [69,70]; \mk{MC-01}: 9 symbolic composition checks and 4 rejected controls; 16 separate root/adapter identities. Shared boost and rate calibrations are stated. \\[0.15em]
 \end{longtable}
 }
 
@@ -2244,7 +2386,7 @@ $+1$ next admissible move & $n\mapsto n+1$ on $\mathbb Z/548=\mathbb Z/4\oplus\m
 
 \subsect{D.5 Current and historical receipts}
 
-Appendix D.3 is the result-by-result receipt index: E1--E35 name what is checked and give the corresponding verification addresses. The HZ02 and K42 records replay their pinned historical sources (C.1, Q-01--Q-02); E30--E31 identify the current structural-seam and charged-phase additions. E32 records the coframe variation; E33 records the clock closure and finite thermal calibration. E34--E35 locate the two integrated primary forms and their source-bound comparison checks. Exact symbolic checks, finite Lean proofs and numerical probes retain their stated scopes. Section 10 supplies the common-language result map. Its proper-time and test-body support formulas are standard definitions under I1; its recorded-meaning map and read residual are defined there from the retained record and stationary projection.
+Appendix D.3 is the result-by-result receipt index: E1--E36 name what is checked and give the corresponding verification addresses. The HZ02 and K42 records replay their pinned historical sources (C.1, Q-01--Q-02); E30--E31 identify the current structural-seam and charged-phase additions. E32 records the coframe variation; E33 records the clock closure and finite thermal calibration. E34--E35 locate the two integrated primary forms and their source-bound comparison checks. E36 records the proper-time clock and echo composition, with its explicit calibration and comparison map. Exact symbolic checks, finite Lean proofs and numerical probes retain their stated scopes. Section 10 supplies the common-language result map. Its proper-time and test-body support formulas are standard definitions under I1; its recorded-meaning map and read residual are defined there from the retained record and stationary projection.
 
 The eight inherited mathematical checkers retain their separate scopes. \mk{RLR01\allowbreak{}} checks the fixed-block reader quotient and has its own scope. Mutation controls deliberately alter a construction and require its checker to reject it; the count reports controls rejected over controls attempted. The reader-edition integration checks and the editorial preservation checks have their own receipt in the packet.
 
@@ -2264,6 +2406,8 @@ WC01 & 15 & 0 & 7/7 & Weak channels \\[0.15em]
 XN01 & 4 & 0 & 3/3 & Printed xi normalization and endpoints \\[0.15em]
 SMFIT-01 & 17 & 0 & none & Exact Symmetric Minimum comparison identities; recorded source basis \\[0.15em]
 LIFIT-01 & 15 & 0 & none & Exact Linear Infinity comparisons, both curvatures and tangent transport; recorded source basis \\[0.15em]
+MC-01 & 9 & 0 & 4/4 & Proper-time, axial, register, photon, echo and reparameterized projector compositions; stated calibration \\[0.15em]
+MC-ROOT & 16 & 0 & none & Separate exact root, Lorentz and pointed-adapter identities \\[0.15em]
 \end{longtable}
 }
 {\small
@@ -2271,13 +2415,15 @@ LIFIT-01 & 15 & 0 & none & Exact Linear Infinity comparisons, both curvatures an
 \toprule
 \textbf{Record} & \textbf{Retained result} & \textbf{Verification scope} \\ \midrule \endhead
 \bottomrule \endlastfoot
-v5 continuation & 16 checkers; 752 checks, 0 failures & Archived receipt on its original sources; overlaps other records \\[0.15em]
-v4.2 base & 98 checks, 0 failures & Historical aggregate on its pinned base; contains gates and replay checks \\[0.15em]
+v5 continuation & Historical report: 16 checkers; 752 checks, 0 failures & Original checker inventory and execution receipt currently unlocated in the checked materials \\[0.15em]
+v4.2 base & Historical report: 98 checks, 0 failures & Original checker inventory and execution receipt currently unlocated in the checked materials \\[0.15em]
 Source-bound Lean and algebra records & Original paths, hashes and toolchains retained & Historical theorem/checker scope; current text edits are independently checked \\[0.15em]
-Custody verification & Manifest and nested archive verification & Byte integrity and historical receipt custody; scope differs from rerunning every historical toolchain \\[0.15em]
+Custody verification & SHA-256 manifest verification of listed packet members & Byte integrity and retained source/receipt custody; historical toolchain execution retains its own record \\[0.15em]
 \end{longtable}
 }
-The accompanying packet preserves the unchanged input edition, its nested archives and historical manifests. Full commands, terminal outputs, hashes and source-address strings are in the edition receipt and source-address register. These records locate verification; the mathematical constructions used in this manuscript are stated here.
+The accompanying packet retains the preceding edition and its manifests, supplied author PDFs, finite checkers and their receipts, and editorial custody records. Recovered R8 formal sources, toolchain pins, receipts and the nested R7 archive are retained under \nolinkurl{Exact_Read_Audit_Clarifications/formal-r8/}. Its SHA-256 manifest specifies the supplied members. Each execution receipt applies to its named checks and pinned input; byte-integrity checks and mathematical replays have separate records.
+
+The 87 baseline algebraic Lean statements cited by E30 are enumerated by full name in the \href{https://github.com/Coppalini-Architecture/coppalini-architecture/blob/c01466419b767314e9781a92e8ff3e9374fea4e4/proofs/uft-continuation/COMPILATION_RECEIPT.json}{original continuation compilation receipt}, with source-module hashes and Lean 4.33.0 and Mathlib pins. The \href{https://github.com/Coppalini-Architecture/coppalini-architecture/blob/c01466419b767314e9781a92e8ff3e9374fea4e4/proofs/uft-continuation/sources/Audit87.lean}{frozen axiom inventory} and \href{https://github.com/Coppalini-Architecture/coppalini-architecture/blob/c01466419b767314e9781a92e8ff3e9374fea4e4/downloads/UFT_Lean_Continuation_2026-12-07.zip}{original continuation archive} retain that baseline. The \href{https://github.com/Coppalini-Architecture/coppalini-architecture/blob/c01466419b767314e9781a92e8ff3e9374fea4e4/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R8_Proof_Packet.zip}{R8 proof packet} adds seven seam and six phase/read lemmas; E30's 61 symbolic checks have the separate \href{https://github.com/Coppalini-Architecture/coppalini-architecture/blob/c01466419b767314e9781a92e8ff3e9374fea4e4/proofs/uft-continuation/r8/seams/RECEIPT.json}{SEAM-01 receipt}. These are retained historical executions on their recorded sources. The present editing pass does not rerun their Lean toolchain.
 
 \subsect{D.6 Integrated source provenance}
 
@@ -2290,6 +2436,7 @@ The following author sources supply the lineage of constructions now derived in 
 \bottomrule \endlastfoot
 Symmetric Minimum---An Inherited Closure, reference ed. 1.7.16, 19 November 2026 [60] & Signed-area read, real axial action, recognition decoder and the earlier constrained-action branch & §1.2; §7.1.1; §8.2.1 \\[0.15em]
 Linear Infinity, canonical working ed. 0.1, 13 August 2026 [61] & Two-reflection carriage, common axial coframe, quotient/cover topology and harmonic period & §1.7; §2.3; §9.5--9.6.4 \\[0.15em]
+Continuum Dynamics, v0.5.5 [69]; Master Clock Closure, 8 December 2026 [70] & Pointed boost comparison, proper-time cycle count, reciprocal clock/photon ratios and two-leg echo & §9.6.4a; §10.3; \mk{MC-01} \\[0.15em]
 The Things We Know We Can Trust, updated 8 December 2026 & Operating language of inspectable reuse, ordered passage, recoverable reference and read silence; retained as author-programme provenance & Statement; §10 \\
 The Miracle of Mercy, 18 July 2026, §§1--5 & Antipodal map, projective return, preservation of both forms, retained difference and vanishing sum & §1.9; §9.6 \\[0.15em]
 The Exact Reader v0.1; Color Bridge Read, CB-04 and CB-08, 6 December 2026 & Eight-office chart, 28 signed seams, reconstruction and seven matchings; native and equivariant color brackets; optical/retinal carriage & §6.1--6.2; §9.6; Appendix A \\[0.15em]
@@ -2306,7 +2453,7 @@ Continuum Closure in Covariant Loop Quantum Gravity v1.1; Ultraviolet Fixed-Poin
 \end{longtable}
 }
 
-\subsect{D.7 Sign ownership and orientation receipt}
+\subsect{D.7 Sign ownership and historical orientation report}
 
 {\small
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.28043\linewidth}>{\raggedright\arraybackslash}p{0.57957\linewidth}@{}}
@@ -2334,7 +2481,7 @@ B_\lambda,\qquad
 \]
 The shift follows from $N^{-1}HN=\operatorname{diag}(-1,1)\begin{pmatrix}\sqrt5/2&1/2\\1/2&\sqrt5/2\end{pmatrix}$. Substitution in §3.2 checks each vector and $xwx^{-1}=(\det\rho_x)w$. This realizes the four frame components on the real module. L-07a retains its central-sign adapter obligation.
 
-For the real-module check, write $z=\tanh(\lambda/2)$. The rotor $B_\lambda$ is a nonzero scalar multiple of $I+z\Gamma_0\Gamma_1$, whose inverse numerator is $I-z\Gamma_0\Gamma_1$. Clearing $1-z^2$ reduces each projected vector identity to three polynomial coefficients. The shift $\log\Phi$ has $z_0=\sqrt5-2$. Exact arithmetic over $\mathbb Q(\sqrt5)$ checks every coefficient for all four component lifts, the volume signs, both vacuum slots, the incidence pairing and the recurrence identities. The packet records this as a separate orientation/sign receipt; the original eight checker counts retain their scopes. The odd Pin factors use the grade involution in their vector action; $xwx^{-1}$ records the volume sign on this even Clifford element.
+For the real-module check, write $z=\tanh(\lambda/2)$. The rotor $B_\lambda$ is a nonzero scalar multiple of $I+z\Gamma_0\Gamma_1$, whose inverse numerator is $I-z\Gamma_0\Gamma_1$. Clearing $1-z^2$ reduces each projected vector identity to three polynomial coefficients. The shift $\log\Phi$ has $z_0=\sqrt5-2$. Exact arithmetic over $\mathbb Q(\sqrt5)$ checks every coefficient for all four component lifts, the volume signs, both vacuum slots, the incidence pairing and the recurrence identities. The historical ORIENTATION-SIGN report attributes 136 exact checks and 12 rejected mutation controls to this procedure. Its original checker and execution receipt are currently unlocated in the checked materials; the original eight checker counts retain their scopes. The odd Pin factors use the grade involution in their vector action; $xwx^{-1}$ records the volume sign on this even Clifford element.
 
 The incidence distinction can also be checked directly by contrasting the rejected edge matching with the path reversal used in §1.1. The perfect matching along the minus signs pairs $s$ with $e_R$ and $w$ with $\bar L_L$. This edge-matching permutation fails to preserve the incidence graph: it takes the middle edge $s$--$\bar L_L$ to the missing edge $e_R$--$w$. Its column order gives rows $(1,1),(0,1)$ and determinant $+1$. The path reversal, used in §1.1, preserves all three edges and supplies the equal-degree pairing.
 
@@ -2468,5 +2615,15 @@ The local Pin component realization and the finite cover maps of §9.3.2 have th
 \refitem{66}{Anthony Vito Coppa. \emph{Contact Recognition: A Typed Architecture for Compatible Curved Geometry and Refinement-Stable Physical Readout}. Final canonical edition 1.15, 24 September 2026. Supplied PDF retained in the accompanying packet.}
 \refitem{67}{Anthony Vito Coppa. \emph{The Mahogany Lock Box: A Weighted Boundary Identity Carried Through Fold and Read by Chatoyancy}. Formal composition draft 0.1, 22 July 2026. Supplied PDF retained in the accompanying packet.}
 \refitem{68}{Anthony Vito Coppa. \emph{The Dihedral Phase Constraint: Inversion, Phase Closure, and the Central Turning Lift}. Proof composed 28 February 2026; canonical edition, 22 August 2026. Supplied PDF retained in the accompanying packet.}
+
+
+\refitem{69}{Anthony Vito Coppa. \emph{Continuum Dynamics}. Version 0.5.5, 4 December 2026, §§1.3--1.5 and 2.3--2.4. \href{https://github.com/Coppalini-Architecture/coppalini-architecture/blob/c01466419b767314e9781a92e8ff3e9374fea4e4/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.tex}{Pinned source}. Source copy retained in the accompanying packet.}
+
+\refitem{70}{Anthony Vito Coppa. \emph{Master Clock Closure: Recurrence, Proper Time and Echo}. 8 December 2026. Standalone supplement, minimum spine, source register and exact checks retained in the accompanying packet.}
+
+
+\refitem{71}{J. D. Watson and F. H. C. Crick. ``Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid.'' \emph{Nature} 171 (1953): 737--738. \href{https://doi.org/10.1038/171737a0}{doi:10.1038/171737a0}. Chemical complement and directed duplex structure; the phase chart and register are specified here.}
+
+\refitem{72}{Anthony P. Coppa. \emph{The Magic Fold}. Family manuscript; publication date unestablished in the retained scan. T-chain recipes and unfolding: PDF pp.\ 12--13; separately calibrated molecular fold models: PDF pp.\ 26--28. \href{https://github.com/Coppalini-Architecture/coppalini-architecture/blob/c01466419b767314e9781a92e8ff3e9374fea4e4/papers/provenance/the-magic-fold-anthony-p-coppa.pdf}{Retained primary scan}; identical source copy in the accompanying packet. The block code $\kappa$ is declared in §9.6.5.}
 
 \end{document}

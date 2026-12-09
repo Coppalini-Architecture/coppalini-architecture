@@ -81,9 +81,9 @@ Summary: The paper gives the coframe construction, prepared phase clock and expl
 
 Formal basis: [Paper PDF](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf) · [TeX source](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.tex)
 
-Source record: [Latest edition DOI](https://doi.org/10.5281/zenodo.24771231) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049) · [Earlier version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
+Source record: [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [Version 6 release note](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_RELEASE.md) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [All versions DOI](https://doi.org/10.5281/zenodo.24771231) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049) · [Earlier version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
 
-Check / record: [Source and proof packet](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip) · [Publication SHA-256 manifest](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/SHA256SUMS)
+Check / record: [Source and proof packet](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip) · [Publication SHA-256 manifest](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/SHA256SUMS) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json)
 
 Boundary: The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations.
 

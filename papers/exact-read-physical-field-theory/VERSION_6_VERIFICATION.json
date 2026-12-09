@@ -1,0 +1,98 @@
+{
+  "title": "Exact-Read Physical Field Theory",
+  "release_version": "6",
+  "verified_at_utc": "2026-12-09T04:35:41.239244+00:00",
+  "status": "pass",
+  "approved_packet": {
+    "bytes": 34196440,
+    "sha256": "16a8d50dad8322a81c6063de949a60a6e12633886052f84f5a7e422d4de7f644",
+    "filename": "Exact_Read_Physical_Field_Theory_Source_and_Checks.zip"
+  },
+  "source_sha256": "c6aa2fce48a5f79865538b702fe56498e90064ec67dfc17da9070a9b5b64f620",
+  "pdf_sha256": "6fb505175be83094f7e87bcd58955388fc753e0507d33c4710760e0d8d8fe012",
+  "pdf_pages": 75,
+  "manifest": {
+    "returncode": 0,
+    "files_verified": 630,
+    "log_sha256": "3c20da377a6c4fb0121f9d33ec0944fb1ea4d0443825ffbc4475c08ea2a49bcd"
+  },
+  "retained_members": {
+    "count": 590,
+    "matching": 590,
+    "missing_or_mismatched": []
+  },
+  "exact_edit_replay": {
+    "status": "pass",
+    "operation_count": 17
+  },
+  "dna_register_check": {
+    "status": "pass",
+    "pass": 26,
+    "fail": 0,
+    "ordered_words_checked": 21845,
+    "address_residues": 548
+  },
+  "clarification_check": {
+    "status": "pass",
+    "pass": 17,
+    "fail": 0,
+    "sympy_version": "1.14.0"
+  },
+  "runs": [
+    {
+      "script": "closure-edition/verify_edits.py",
+      "arguments": [],
+      "started_at": "2026-12-09T04:35:32.638618+00:00",
+      "returncode": 0,
+      "log_sha256": "ca96ce1455f41df3c72d64deb61c46bf0d4acd936471e6980f6b4de48623aeca",
+      "log_filename": "verify_edits.log"
+    },
+    {
+      "script": "closure-edition/check_dna_seam.py",
+      "arguments": [
+        "--source",
+        "closure-edition/Exact_Read_Physical_Field_Theory.tex",
+        "--expected-sha256",
+        "c6aa2fce48a5f79865538b702fe56498e90064ec67dfc17da9070a9b5b64f620"
+      ],
+      "started_at": "2026-12-09T04:35:38.270337+00:00",
+      "returncode": 0,
+      "log_sha256": "114e99a8ae31d10ff7ad193698fc67a9ec3e244ee0a07805abeef82cb0be3c31",
+      "log_filename": "check_dna_seam.log"
+    },
+    {
+      "script": "closure-edition/check_clarifications.py",
+      "arguments": [],
+      "started_at": "2026-12-09T04:35:38.495269+00:00",
+      "returncode": 0,
+      "log_sha256": "40dae53d760f49e2fd16e270c292269d9e14a0cb819ee87a624443e12e3ea278",
+      "log_filename": "check_clarifications.log"
+    }
+  ],
+  "original_packet_tree_unchanged": true,
+  "original_file_count": 631,
+  "scope": "Re-executed only the three README-named finite checks and verified byte custody, exact edit replay, retained-member mapping and PDF page count. Existing source-bound reviews and historical Lean records retain their original scopes. No TeX rebuild, new physical validation, or historical Lean rerun.",
+  "schema": "coppalini/exact-read/version-6-verification/v1",
+  "publication_date": "2026-12-08",
+  "version_doi": "10.5281/zenodo.24992022",
+  "concept_doi": "10.5281/zenodo.24771231",
+  "previous_version_doi": "10.5281/zenodo.24988470",
+  "source_receipt_sha256": "c539e5800d0fbc581e020e35a2dde80dff598f078e4d8fe3f586a422fedbf577",
+  "publication_files": [
+    {
+      "filename": "Exact_Read_Physical_Field_Theory.pdf",
+      "bytes": 438727,
+      "sha256": "6fb505175be83094f7e87bcd58955388fc753e0507d33c4710760e0d8d8fe012"
+    },
+    {
+      "filename": "Exact_Read_Physical_Field_Theory.tex",
+      "bytes": 269667,
+      "sha256": "c6aa2fce48a5f79865538b702fe56498e90064ec67dfc17da9070a9b5b64f620"
+    },
+    {
+      "filename": "Exact_Read_Physical_Field_Theory_Source_and_Checks.zip",
+      "bytes": 34196440,
+      "sha256": "16a8d50dad8322a81c6063de949a60a6e12633886052f84f5a7e422d4de7f644"
+    }
+  ]
+}
