@@ -8,7 +8,7 @@
 .reader-tuning-copy[hidden] { display:none; }
 .reader-tuning-copy:hover { background:var(--blue); border-color:var(--blue); }
 .reader-tuning-copy:focus-visible, .reader-tuning-details > summary:focus-visible, #reader-protocol-text:focus-visible { outline:2px solid var(--blue); outline-offset:4px; }
-.reader-tuning-details { min-width:0; }
+.reader-tuning .reader-tuning-details { min-width:0; margin:0; padding:0; border:0; }
 .reader-tuning-details > summary { width:fit-content; min-height:44px; padding:.65rem 0; font:500 .84rem/1.4 ui-sans-serif,system-ui,sans-serif; cursor:pointer; }
 .reader-tuning-details[open] { flex-basis:100%; order:3; }
 .reader-tuning-body { margin-top:.5rem; max-width:76ch; }
