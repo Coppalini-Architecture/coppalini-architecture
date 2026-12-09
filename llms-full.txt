@@ -3,9 +3,9 @@
 
 Canonical site: https://eulershiddenl.ink/
 
-This is a result-first, source-indexed public reader. It distinguishes exact finite identities, field constructions, conditional formal theorems, local checks, and stated open adapters rather than collapsing them into one claim.
-Each entry below is a discovery annotation. The linked pages and their cited records remain the authority for mathematical statements, pins, DOIs, statuses, and scope.
-Exact-Read Physical Field Theory derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record.
+Coppalini Architecture publishes mathematical and physical constructions with their source equations, conditions and verification records. Exact finite identities, field constructions, conditional formal theorems and measurements keep their own scopes.
+The entries below are discovery annotations. The linked pages and their cited records own the mathematical statements, source pins, DOI identities and result statuses.
+Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.
 
 ## Scope
 
@@ -21,41 +21,112 @@ Exact-Read Physical Field Theory derives the integer coordinate Q from the elect
 
 URL: https://eulershiddenl.ink/
 
-Summary: The v5.1 R8 paper reads Q from the Yukawa sign table and pairs it with the axial turn Ω, identifies the local coframe image, and distinguishes a fixed-block population reading from the phase information retained by the full state.
+Summary: Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.
 
-Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [UFT v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
+Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Lean source and replay index](https://eulershiddenl.ink/proofs/uft-continuation/) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
 
-Source record: [v5.1 R8 paper (PDF)](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R8.pdf) · [Edition DOI](https://doi.org/10.5281/zenodo.24954049)
+Source record: [Version 6 paper (PDF)](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf) · [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [GitHub release](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/exact-read-physical-field-theory-v6)
 
-Check / record: [R8 checks and replay](https://eulershiddenl.ink/unified-field-theory/#release-files)
+Check / record: [Version 6 files and verification](https://eulershiddenl.ink/unified-field-theory/#release-files)
 
 Boundary: The construction takes the Standard Model representations, measured parameters and specified field equations as inputs.
+
+<!-- topology:unified-field-theory -->
+### Exact-Read Physical Field Theory
+
+URL: https://eulershiddenl.ink/unified-field-theory/
+
+Summary: Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope. The approved PDF, TeX source and source/checks archive are identified by SHA-256; the release receipt records 26 register checks, 17 clarification checks and exact preservation of the preceding packet.
+
+Formal basis: [Paper PDF](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf) · [TeX source](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.tex)
+
+Source record: [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [GitHub version 6 release](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/exact-read-physical-field-theory-v6) · [Version 6 release note](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_RELEASE.md) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [All versions DOI](https://doi.org/10.5281/zenodo.24771231) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049) · [Earlier version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
+
+Check / record: [Source and checks archive](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip) · [Publication SHA-256 manifest](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/SHA256SUMS) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json)
+
+Boundary: The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations.
 
 <!-- topology:realistic-unification -->
 ### Realistic Unification · Law, Field, and Record
 
 URL: https://eulershiddenl.ink/orientation/
 
-Summary: The preface introduces the Yukawa sign reference, the coframe construction, measured inputs, occurrence records, and the scope of the published R8 edition.
+Summary: The preface introduces the relation of law, field and record through the Yukawa sign reference, the coframe construction, measured inputs and retained occurrence. The page links onward to version 6.
 
 Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/)
 
-Source record: [Preface PDF](https://eulershiddenl.ink/papers/unified-field-theory/orientation/UFT_Preface_Realistic_Unification.pdf) · [Editable text](https://eulershiddenl.ink/papers/unified-field-theory/orientation/UFT_Preface_Realistic_Unification.md) · [Edition DOI](https://doi.org/10.5281/zenodo.24954049)
+Source record: [Preface PDF](https://eulershiddenl.ink/papers/unified-field-theory/orientation/UFT_Preface_Realistic_Unification.pdf) · [Editable text](https://eulershiddenl.ink/papers/unified-field-theory/orientation/UFT_Preface_Realistic_Unification.md) · [Current field theory: version 6 DOI](https://doi.org/10.5281/zenodo.24992022)
 
 Check / record: [Preface checksums](https://eulershiddenl.ink/papers/unified-field-theory/orientation/UFT_Preface_SHA256SUMS)
 
 Boundary: Reader orientation to the published construction. Each mathematical claim retains the hypotheses and verification scope of its cited source.
 
-<!-- topology:orient -->
-### Orient: where this starts
+<!-- topology:continuum-dynamics -->
+### Continuum Dynamics
 
-URL: https://eulershiddenl.ink/orient/
+URL: https://eulershiddenl.ink/continuum-dynamics/
 
-Summary: Ordinary observations on contact, difference, motion and memory; then the two-by-two root, Euler's identity as one worked case, and the word everything as relative to a stated jurisdiction. Later sections give extracts from the essay Orientation (PDF): the three properties of a reference, the notice on the classical reader, where the comparison called return appears in standard formalisms with its two-by-two translation table and the SI definitions of the second and metre, the four laws of thermodynamics and the silence they assume, the three jobs of entropy, and a map key of checkable references with hashes.
+Summary: The boost relating inertial and accelerated coframes preserves their metric and field read. In the accelerated chart the paper computes proper clock rates, local photon energy, the round-trip echo time, and the logarithmic null coordinate that advances at twice the rapidity rate. The edition checker reports 91 checks with zero failures.
 
-Formal basis: [Euler's identity as lossless closure](https://eulershiddenl.ink/about#the-url) · [Condition & Constraint](https://eulershiddenl.ink/papers/condition-and-constraint-001-v0.2.pdf)
+Formal basis: [Continuum Dynamics paper (PDF)](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.pdf) · [Unified Field Theory v0.3.4](https://doi.org/10.5281/zenodo.24842498)
 
-Boundary: The observations are motivation and are not part of the checked results. The checked results begin at the root table, the register, the readers and the Lean chain.
+Source record: [Markdown source](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.md) · [TeX source](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.tex)
+
+Check / record: [CD v0.5.5 receipt bundle](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/CD_Receipt_Bundle_v0_5_5.zip) · [CD v0.5.5 publication manifest](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/CD_Publication_Manifest_v0_5_5.sha256)
+
+Boundary: The accelerated chart is flat. Shapiro delay and solar deflection require a source of curvature. The neutrino phase calculation uses a declared energy convention and a leading-order mass approximation.
+
+<!-- topology:roster -->
+### Back of the card: where the recognizable theories fit and how
+
+URL: https://eulershiddenl.ink/roster/
+
+Summary: Twenty-eight rows give each theory’s familiar equation, its fit in the cited construction and a source route. The Einstein, Maxwell, Dirac and electroweak rows retain their edition-specific references; the current version 6 paper is linked separately. O-14 concerns the general recorded-source update, while the paper supplies its stated coupled-wave witness.
+
+Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
+
+Source record: [Pinned CHSH proof](https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean)
+
+Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
+
+Boundary: A fit is a statement about this record's relation to a theory, and each theory keeps its own domain and sources. Continuum interacting dynamics, the spectral-gap obligation, whole-root action and flow, and observable transport remain separate obligations; the Riemann adapter entry is open.
+
+<!-- topology:verify -->
+### Proofs & Verification
+
+URL: https://eulershiddenl.ink/verify
+
+Summary: The verification index starts with version 6 checksums and its replay receipt, followed by R8, R7, the original UFT package and the earlier proof atlas. Every result retains its named source and check scope.
+
+Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [External Formalization Reader](https://eulershiddenl.ink/external-formalization/)
+
+Check / record: [Version 6 files and verification](https://eulershiddenl.ink/unified-field-theory/#release-files) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json) · [Earlier R8 verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R8_VERIFICATION.json)
+
+Boundary: Reported checks and runnable finite verifiers establish only their named carrier and scope; the current closure record separates certified regular segments from the retained whole-root and observable tail.
+
+<!-- topology:uft-lean-continuation -->
+### Lean source index · 100 algebraic statements
+
+URL: https://eulershiddenl.ink/proofs/uft-continuation/
+
+Summary: The source index names all 100 algebraic statements and links the R8 aggregate audit alongside earlier per-tranche records. Version 6 carries these historical proof records with their original scopes.
+
+Source record: [Publication receipt](https://eulershiddenl.ink/proofs/uft-continuation/publication.json) · [Compilation receipt](https://eulershiddenl.ink/proofs/uft-continuation/COMPILATION_RECEIPT.json) · [R8 aggregate compilation receipt](https://eulershiddenl.ink/proofs/uft-continuation/r8/aggregate/COMPILATION_RECEIPT.json)
+
+Check / record: [100-statement axiom audit](https://eulershiddenl.ink/proofs/uft-continuation/r8/aggregate/Audit.log) · [Aggregate kernel replay](https://eulershiddenl.ink/proofs/uft-continuation/r8/aggregate/KERNEL_REPLAY.log)
+
+Boundary: Lean formalization of the coframe converse, complete field/action adapter and smooth dynamical proofs retains explicit obligations. Instrument construction and root-to-zeta zero data retain their stated open scopes.
+
+<!-- topology:library -->
+### Research Library
+
+URL: https://eulershiddenl.ink/library
+
+Summary: The library is the public reading index for selected sources and published work, retaining the historical catalog while linking active source paths.
+
+Formal basis: [Publication Records](https://eulershiddenl.ink/publication-records) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
+
+Boundary: Library inclusion is a reading and source index, not a replacement for a work’s own result, version, or verification record.
 
 <!-- topology:capstone -->
 ### The Theory of Everything, v10
@@ -70,65 +141,18 @@ Source record: [Paper PDF](https://eulershiddenl.ink/papers/theory-of-everything
 
 Check / record: [Paper hash manifest](https://eulershiddenl.ink/papers/theory-of-everything/v10/SHA256SUMS) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 
-Boundary: Complete does not say a placed demand is met; Derived is refused. The Lean carriers place no entry on the register's ladder, and the 011 chain is not cited by the paper. Independent kernel replay and a root-usage report remain open.
+Boundary: The v10 verdict is Closed and Complete over J₀, with Derived refused. Placed demands retain their native theories and sources. The independent kernel replay has its recorded result; the root-specific necessity theorem and finite-overlap evaluation retain their stated open obligations.
 
-<!-- topology:unified-field-theory -->
-### Exact-Read Physical Field Theory
+<!-- topology:orient -->
+### Orient: where this starts
 
-URL: https://eulershiddenl.ink/unified-field-theory/
+URL: https://eulershiddenl.ink/orient/
 
-Summary: The paper gives the coframe construction, prepared phase clock and explicit return, difference and receipt data. Exact finite identities, field constructions, numerical probes and historical Lean proofs retain separate scopes.
+Summary: Ordinary observations on contact, difference, motion and memory; then the two-by-two root, Euler's identity as one worked case, and the word everything as relative to a stated jurisdiction. Later sections give extracts from the essay Orientation (PDF): the three properties of a reference, the notice on the classical reader, where the comparison called return appears in standard formalisms with its two-by-two translation table and the SI definitions of the second and metre, the four laws of thermodynamics and the silence they assume, the three jobs of entropy, and a map key of checkable references with hashes.
 
-Formal basis: [Paper PDF](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf) · [TeX source](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.tex)
+Formal basis: [Euler's identity as lossless closure](https://eulershiddenl.ink/about#the-url) · [Condition & Constraint](https://eulershiddenl.ink/papers/condition-and-constraint-001-v0.2.pdf)
 
-Source record: [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [Version 6 release note](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_RELEASE.md) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [All versions DOI](https://doi.org/10.5281/zenodo.24771231) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049) · [Earlier version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
-
-Check / record: [Source and proof packet](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip) · [Publication SHA-256 manifest](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/SHA256SUMS) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json)
-
-Boundary: The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations.
-
-<!-- topology:continuum-dynamics -->
-### Continuum Dynamics
-
-URL: https://eulershiddenl.ink/continuum-dynamics/
-
-Summary: The boost relating inertial and accelerated coframes preserves their metric and field read. In the accelerated chart the paper computes proper clock rates, local photon energy, the round-trip echo time, and the logarithmic null coordinate that advances at twice the rapidity rate. The edition checker reports 91 checks with zero failures.
-
-Formal basis: [Continuum Dynamics paper (PDF)](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.pdf) · [Unified Field Theory v0.3.4](https://eulershiddenl.ink/unified-field-theory/)
-
-Source record: [Markdown source](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.md) · [TeX source](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.tex)
-
-Check / record: [CD v0.5.5 receipt bundle](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/CD_Receipt_Bundle_v0_5_5.zip) · [CD v0.5.5 publication manifest](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/CD_Publication_Manifest_v0_5_5.sha256)
-
-Boundary: The accelerated chart is flat. Shapiro delay and solar deflection require a source of curvature. The neutrino phase calculation uses a declared energy convention and a leading-order mass approximation.
-
-<!-- topology:roster -->
-### Back of the card: where the recognizable theories fit and how
-
-URL: https://eulershiddenl.ink/roster/
-
-Summary: The updated Einstein, Maxwell, Dirac and electroweak rows cite Exact-Read Physical Field Theory. The radar entry gives both mirror times in the flat accelerated chart. The coupled Einstein–Maxwell–Dirac problem is open at O-14.
-
-Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
-
-Source record: [Pinned CHSH proof](https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean)
-
-Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
-
-Boundary: A fit is a statement about this record's relation to a theory, and each theory keeps its own domain and sources. Continuum interacting dynamics, the spectral-gap obligation, whole-root action and flow, and observable transport remain separate obligations; the Riemann adapter entry is open.
-
-<!-- topology:uft-lean-continuation -->
-### Lean proofs and UFT R8 continuation
-
-URL: https://eulershiddenl.ink/proofs/uft-continuation/
-
-Summary: Exact sources, separate theorem axiom audits and fresh kernel replay receipts. Classical analytic input and numerical integral probes keep their own scopes.
-
-Source record: [Publication receipt](https://eulershiddenl.ink/proofs/uft-continuation/publication.json) · [Compilation receipt](https://eulershiddenl.ink/proofs/uft-continuation/COMPILATION_RECEIPT.json)
-
-Check / record: [Theorem axiom audit](https://eulershiddenl.ink/proofs/uft-continuation/Audit.log)
-
-Boundary: The coframe converse, complete field/action adapter and smooth dynamical proofs retain explicit obligations. Instrument and root-to-zeta zero data retain their open scopes.
+Boundary: The observations are motivation and are not part of the checked results. The checked results begin at the root table, the register, the readers and the Lean chain.
 
 <!-- topology:lean-checker -->
 ### Lean Checker Release v9
@@ -140,30 +164,6 @@ Summary: The entry page lists every artifact and source URL with its SHA-256, so
 Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 
 Boundary: The release certifies the finite and conditional statements named in its claims ledger at the stated carriers; it constructs no SmoothCompletion, physical state space, matter selector, empirical result, or global extension.
-
-<!-- topology:verify -->
-### Proofs & Verification
-
-URL: https://eulershiddenl.ink/verify
-
-Summary: Verification routes readers to Lean source, compiler receipts, finite check materials, and an explicitly scoped external-record reader.
-
-Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [External Formalization Reader](https://eulershiddenl.ink/external-formalization/)
-
-Check / record: [R8 files and replay](https://eulershiddenl.ink/unified-field-theory/#release-files) · [R8 verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R8_VERIFICATION.json)
-
-Boundary: Reported checks and runnable finite verifiers establish only their named carrier and scope; the current closure record separates certified regular segments from the retained whole-root and observable tail.
-
-<!-- topology:library -->
-### Research Library
-
-URL: https://eulershiddenl.ink/library
-
-Summary: The library is the public reading index for selected sources and published work, retaining the historical catalog while linking active source paths.
-
-Formal basis: [Publication Records](https://eulershiddenl.ink/publication-records) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
-
-Boundary: Library inclusion is a reading and source index, not a replacement for a work’s own result, version, or verification record.
 
 <!-- topology:metric-minimum -->
 ### Metric Minimum
@@ -211,7 +211,7 @@ Boundary: A correspondence annotation is not itself a theorem, a source pin, or 
 
 URL: https://eulershiddenl.ink/riemann-hypothesis/
 
-Summary: The page lists, in a results table, what this record takes from the external proof and what it checks. No register entry depends on the Riemann hypothesis, and no Lean source in the checker release uses the zeta function. It carries the check commands, the version and hash table, and the caveats.
+Summary: This page retains the v10 register’s dated distinction between its external theorem reference and local checks. No register entry depends on the Riemann hypothesis, and no Lean source in the checker release uses the zeta function. Commands, hashes and the adapter’s stated obligation remain linked to their source records.
 
 Formal basis: [Capstone](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
 
@@ -251,11 +251,11 @@ Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/)
 Boundary: Origin tags appear only where a Certified term carries them; other theorems are kernel-checked statements about their stated carriers.
 
 <!-- topology:uft-v1-replay -->
-### Lean proofs and UFT R8 continuation
+### UFT proof lineage and original v1.0 replay
 
 URL: https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html
 
-Summary: Exact sources, separate theorem axiom audits and fresh kernel replay receipts. Classical analytic input and numerical integral probes keep their own scopes.
+Summary: The upper section points to the R8 algebraic continuation. The original v1.0 section retains its source bundle, deterministic reader, CI receipt and kernel-replay commands.
 
 Formal basis: [UFT release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/)
 
@@ -545,11 +545,11 @@ Boundary: The page’s finite witness and receipts remain subject to the stated 
 
 URL: https://eulershiddenl.ink/publication-records
 
-Summary: Publication Records registers fourteen current Zenodo releases with their corresponding reader-facing site forms.
+Summary: The publication index distinguishes the version 6 citation from the all-versions DOI, retains earlier field-theory editions at their own sections, and preserves the fourteen-entry November inventory at its recorded date.
 
 Formal basis: [Research Library](https://eulershiddenl.ink/library) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
 
-Source record: [Latest field-theory edition](https://doi.org/10.5281/zenodo.24771231) · [UFT v5.1 R8 DOI](https://doi.org/10.5281/zenodo.24954049)
+Source record: [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [All field-theory versions](https://doi.org/10.5281/zenodo.24771231) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049)
 
 Boundary: A publication listing records the release and reading form; each release retains its own version, DOI, and claims.
 

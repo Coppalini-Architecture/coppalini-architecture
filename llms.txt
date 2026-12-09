@@ -3,9 +3,9 @@
 
 Canonical site: https://eulershiddenl.ink/
 
-Zero-trust formal bookkeeping, audits, results. Result-first reader for named mathematical and physical work. The full index links each route’s formal basis, source record or check, and boundary where separately addressable.
-Use this index to find the result page; use the full index and that page’s own linked records for the corresponding evidence.
-Exact-Read Physical Field Theory derives the integer coordinate Q from the electron Yukawa sign table after the stated label identification. It gives an exact criterion for a metric and electromagnetic two-form to share one local coframe. In a fixed Dirac block, opposite orientations give the same left and right populations while the full state retains the coherence difference. The earlier UFT v1.0 Lean replay has its own record.
+Zero-trust formal bookkeeping, exact-read auditing and results. Start with the current paper, then follow its sources, executable checks and earlier records.
+This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.
+Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.
 
 ## Scope
 
@@ -17,27 +17,27 @@ Exact-Read Physical Field Theory derives the integer coordinate Q from the elect
 ## Start here
 
 <!-- topology:home -->
-- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/) — Begin with Realistic Unification, a standalone reader orientation; continue to the current Exact-Read Physical Field Theory paper, Formal Lineage Deck, and roster of equations.
+- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/) — Read the version 6 field theory and its orientation, then explore the formal lineage, equation roster, laboratories and tools.
+<!-- topology:unified-field-theory -->
+- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — The 75-page version 6 paper: Yukawa sign geometry, a local coframe criterion, the prepared Dirac phase clock, accelerated clock comparisons and memory return.
 <!-- topology:realistic-unification -->
 - [Realistic Unification · Law, Field, and Record](https://eulershiddenl.ink/orientation/) — A standalone orientation to Exact-Read Physical Field Theory: realistic unification, field formalism, and the relation of law, field, and record.
-<!-- topology:orient -->
-- [Orient: where this starts](https://eulershiddenl.ink/orient/) — Orientation: a short note on where the record starts, with the main tables of the full essay (how a reading is oriented, return, the four laws of thermodynamics, the three jobs of entropy) and a map of where each claim can be checked.
-<!-- topology:capstone -->
-- [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The v10 paper (superseding v9, doi:10.5281/zenodo.24637232) with its register verdict, deterministic readers, extracted sources, the 14 Lean files its Appendix A.12 pins, the Lean checker release, the outside audit and every hash on one page.
-<!-- topology:unified-field-theory -->
-- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Exact-Read Physical Field Theory, version 6. The coframe criterion, comparison embedding and weighted charged-Higgs phase read have explicit sources and verification records.
 <!-- topology:continuum-dynamics -->
 - [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Exact-Read Physical Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
 <!-- topology:roster -->
 - [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight entries place familiar equations beside the field constructions, adapters and open problems in the public papers.
-<!-- topology:uft-lean-continuation -->
-- [Lean proofs and UFT R8 continuation](https://eulershiddenl.ink/proofs/uft-continuation/) — 100 named algebraic Lean statements across the preserved 87-theorem continuation, seven seam lemmas and six charged-phase lemmas.
-<!-- topology:lean-checker -->
-- [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:verify -->
-- [Proofs & Verification](https://eulershiddenl.ink/verify) — Replay the current Exact-Read Physical Field Theory proof packet, inspect its three verification records, or follow the earlier Lean and Minimum Mechanics proof chains.
+- [Proofs & Verification](https://eulershiddenl.ink/verify) — Verify the version 6 publication files and replay its finite checks, or follow the retained Lean sources and earlier edition records.
+<!-- topology:uft-lean-continuation -->
+- [Lean source index · 100 algebraic statements](https://eulershiddenl.ink/proofs/uft-continuation/) — The retained R8 Lean 4.33.0 sources: 87 continuation statements, seven structural-seam lemmas and six charged-phase lemmas, with their axiom audits and kernel replay receipts.
 <!-- topology:library -->
 - [Research Library](https://eulershiddenl.ink/library) — Read Exact-Read Physical Field Theory, then follow the source-linked shelves for the field constructions, foundational works and proof atlas.
+<!-- topology:capstone -->
+- [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The Theory of Everything v10 (rev a), dated 29 November 2026: its jurisdiction register, deterministic readers, pinned Lean source connections and outside audit.
+<!-- topology:orient -->
+- [Orient: where this starts](https://eulershiddenl.ink/orient/) — Formal lineage and reading guide for the 29 November 2026 register: operations, equations, conditions, sources, and routes to the current field theory.
+<!-- topology:lean-checker -->
+- [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
 <!-- topology:metric-minimum -->
 - [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/) — An exactly typed coframe-to-metric-and-flux map, its regular Einstein–Maxwell reduction, and a signed 2×2 coordinate reader inside the field carrier.
 <!-- topology:smooth-completion -->
@@ -48,7 +48,7 @@ Exact-Read Physical Field Theory derives the integer coordinate Q from the elect
 <!-- topology:formal-correspondence -->
 - [Formal Correspondence Ledger](https://eulershiddenl.ink/formal-correspondence/) — A correspondence ledger connecting public formal sources, Coppalini constructions, exact receipts, and named conditions.
 <!-- topology:riemann-hypothesis -->
-- [The Riemann hypothesis in this record](https://eulershiddenl.ink/riemann-hypothesis/) — Status of the Riemann hypothesis in this record: what is taken from the external certified proof, what is checked here, and the commands and hashes.
+- [The Riemann hypothesis in this record](https://eulershiddenl.ink/riemann-hypothesis/) — Riemann-hypothesis status in the 29 November 2026 v10 register: the external theorem reference, the local checks, source hashes and retained adapter obligation.
 <!-- topology:notice -->
 - [Notice](https://eulershiddenl.ink/notice/) — What comes back when a light pulse returns? A public notice on clocks, fields and the record of a journey.
 <!-- topology:proof-atlas -->
@@ -56,7 +56,7 @@ Exact-Read Physical Field Theory derives the integer coordinate Q from the elect
 <!-- topology:lean-checker-statements -->
 - [Lean Checker Claims and Statements](https://eulershiddenl.ink/proofs/checker/statements.html) — Twenty typed claims with Lean declarations, carriers, origin tags, hypotheses, scope, and explicit non-claims.
 <!-- topology:uft-v1-replay -->
-- [Lean proofs and UFT R8 continuation](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) — 100 named algebraic Lean statements across the preserved 87-theorem continuation, seven seam lemmas and six charged-phase lemmas.
+- [UFT proof lineage and original v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) — A proof-lineage entry linking the 100-statement R8 continuation and the original UFT v1.0 package, each with its own replay records.
 <!-- topology:formalism -->
 - [Basis & Scope](https://eulershiddenl.ink/formalism) — The stated formal basis for jurisdiction, reference, typed difference, Gate, Survival, readable evidence, and future horizon F.
 <!-- topology:language-mechanics -->
@@ -113,7 +113,7 @@ Exact-Read Physical Field Theory derives the integer coordinate Q from the elect
 <!-- topology:physical-reality -->
 - [Physical Reality Inside Constraint](https://eulershiddenl.ink/physical-reality-inside-constraint/) — Paper, source, exact verifier, finite K8 gate witness, receipts, and checksum ledger for Physical Reality Inside Constraint.
 <!-- topology:publication-records -->
-- [Publication Records](https://eulershiddenl.ink/publication-records) — The latest Exact-Read Physical Field Theory edition and earlier records and the November Zenodo inventory, with identifiers for citation and links to the papers.
+- [Publication Records](https://eulershiddenl.ink/publication-records) — Version 6 and preceding field-theory editions, alongside the dated November publication inventory, with exact DOI identities and source routes.
 
 ## Laboratories and models
 

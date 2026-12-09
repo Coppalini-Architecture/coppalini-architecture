@@ -32,9 +32,19 @@
       ]
     },
     {
-      "id": "unified-field-theory-r7",
+      "id": "exact-read-physical-field-theory-v6",
       "area": "locked",
       "route": "/unified-field-theory/",
+      "source_records": [
+        "/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf",
+        "/papers/exact-read-physical-field-theory/SHA256SUMS",
+        "/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json"
+      ]
+    },
+    {
+      "id": "unified-field-theory-r7",
+      "area": "locked",
+      "route": "/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.pdf",
       "source_records": [
         "/papers/unified-field-theory/v5.1/Unified_Field_Theory_v5_1_Canonical_Edition_R7.pdf",
         "/papers/unified-field-theory/v5.1/UFT_v5_1_Canonical_Edition_R7_Publication_SHA256SUMS",

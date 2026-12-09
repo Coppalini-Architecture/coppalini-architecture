@@ -9,6 +9,15 @@ Run from the repository root:
     npm install --no-save katex            # once, in any directory
     NODE_PATH=/path/to/node_modules python3 tools/render_roster.py --write
     python3 tools/render_roster.py --check # rebuilds in memory and compares
+
+For copy and navigation edits that preserve the published equations:
+    python3 tools/render_roster.py --write --preserve-mathml
+    python3 tools/render_roster.py --check --preserve-mathml
+
+This mode reuses the MathML from HEAD:roster/index.html only for an exact TeX
+annotation match, and refuses a new or changed formula. It requires Git history
+and avoids serializer changes between KaTeX versions. Normal rendering still
+uses the installed KaTeX version; mathematical edits use that normal mode.
 """
 import html, json, os, re, subprocess, sys
 from pathlib import Path
@@ -28,7 +37,7 @@ TITLE = "Back of the card: where the recognizable theories fit and how"
 DESC = ("Einstein’s field equation, Maxwell’s two-form, Dirac spin, and the timing of a reflected light pulse. "
         "Each roster entry gives the familiar equation and the precise result available here.")
 
-LEAD = ("A metric tells a clock how much time elapses along its path. An electromagnetic field tells a moving charge what force it feels. In [[Unified Field Theory|/unified-field-theory/]], "
+LEAD = ("A metric tells a clock how much time elapses along its path. An electromagnetic field tells a moving charge what force it feels. In [[Exact-Read Physical Field Theory|/unified-field-theory/]], "
         "one local coframe supplies both the spacetime metric and a simple electromagnetic two-form. "
         "[[Continuum Dynamics|/continuum-dynamics/]] follows a change of frame that preserves both. "
         "Two mirrors at equal distances then give different echo times on one clock. "
@@ -45,7 +54,7 @@ S1 = ("gravity-fields", "1. Gravity, electromagnetism, geometry, and motion", [
  ("maxwell",
   "Maxwell — electromagnetism",
   "Electric and magnetic fields are components of one electromagnetic field.",
-  "The alternating contraction of that same coframe gives a simple two-form of rank two. The named source-free fields satisfy Maxwell’s equations. The charged-matter equations enter through the declared coupling in [[UFT|/unified-field-theory/]].",
+  "The alternating contraction of that same coframe gives a simple two-form of rank two. The named source-free fields satisfy Maxwell’s equations. The charged-matter equations enter through the declared coupling in [[Exact-Read Physical Field Theory|/unified-field-theory/]].",
   "$df=0,\\quad d\\star_g f=0$ in vacuum",
   "$f=\\chi\\Pi^T\\widehat C\\Pi$, $\\chi\\ne0$, $f\\wedge f=0$"),
  ("einstein-radar", "Einstein — accelerated clocks and radar",
@@ -204,11 +213,30 @@ KEPT_APART = [
 ]
 
 NAV = ('<a href="/">Home</a><a href="/unified-field-theory/">Field Theory</a><a href="/roster/" aria-current="page">Roster</a>'
-       '<a href="/proofs/uft-v1/START_HERE.html">Lean proof</a><a href="/verify">Verify</a><a href="/library">Library</a>'
+       '<a href="/proofs/uft-continuation/">Lean sources</a><a href="/verify">Verify</a><a href="/library">Library</a>'
        '<a href="/notice/">Notice</a><a href="/about">About</a>')
 
 
 def mathml(tex_list):
+    if "--preserve-mathml" in sys.argv:
+        prior = subprocess.run(
+            ["git", "show", "HEAD:roster/index.html"], cwd=ROOT,
+            capture_output=True, encoding="utf-8")
+        if prior.returncode:
+            sys.exit("preserve-mathml requires the committed roster at Git HEAD")
+        cache = {}
+        for markup in re.findall(r'<span class="katex"><math\b.*?</math></span>', prior.stdout, re.S):
+            annotation = re.search(r'<annotation encoding="application/x-tex">(.*?)</annotation>', markup, re.S)
+            if annotation is None:
+                sys.exit("committed MathML lacks its exact TeX annotation")
+            tex = html.unescape(annotation.group(1))
+            if tex in cache and cache[tex] != markup:
+                sys.exit("committed MathML has inconsistent output for one TeX annotation")
+            cache[tex] = markup
+        missing = [tex for tex in tex_list if tex not in cache]
+        if missing:
+            sys.exit("preserve-mathml refuses new or changed formulas: " + repr(missing))
+        return [cache[tex] for tex in tex_list]
     env = dict(os.environ)
     p = subprocess.run(["node", str(ROOT / "tools" / "katex_mathml.cjs")], input=json.dumps(tex_list),
                        capture_output=True, encoding="utf-8", env=env)
@@ -293,7 +321,7 @@ def build():
 <p class="home-entry-links">{"".join(toc)}<a href="#kept-apart">Kept apart</a></p></div></section>
 {"".join(sec_html)}
 <section class="r59-section roster-section" id="kept-apart" aria-labelledby="kept-apart-title"><h2 id="kept-apart-title">Kept apart</h2><ul class="roster-kept">{kept}</ul>
-<p class="home-entry-links"><a href="/theory-of-everything/">The paper and its register</a><a href="/verify">Verify the record</a><a href="/orient/">Orient</a></p></section>
+<p class="home-entry-links"><a href="/unified-field-theory/">Field Theory · version 6</a><a href="/theory-of-everything/">The Theory of Everything · v10 register</a><a href="/verify">Verify the record</a><a href="/orient/">Lineage map</a></p></section>
 </main>
 <footer class="site-footer"><div class="footer-inner"><span>&copy; 2026 Anthony Vito Coppa &middot; Coppalini Architecture</span><nav aria-label="Secondary"><a href="/proofs/minimum-mechanics/">Proofs</a><a href="/verify">Verify</a><a href="/library">Library</a><a href="/about">About</a></nav></div></footer>
 </body></html>
@@ -302,6 +330,9 @@ def build():
 
 
 if __name__ == "__main__":
+    if "--help" in sys.argv:
+        print(__doc__)
+        raise SystemExit(0)
     page = build()
     if "--write" in sys.argv:
         OUT.parent.mkdir(exist_ok=True)

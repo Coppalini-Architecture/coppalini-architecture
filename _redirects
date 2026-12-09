@@ -75,6 +75,7 @@
 # The checker’s source table is the public directory index: individual Lean
 # files retain their direct /proofs/checker/sources/<file>.lean addresses.
 /proofs/checker/sources  /proofs/checker/START_HERE.html  301!
+/proofs/checker/sources/  /proofs/checker/START_HERE.html  301!
 /proofs/checker/sources/index.html  /proofs/checker/START_HERE.html  301!
 
 # Current integrated routes and retained historical-source aliases.
@@ -117,3 +118,9 @@
 /research/audit/W0_WEINBERG_SEAM_RECEIPT_v0_2.txt  /research/audit/w0_weinberg_seam_receipt_v0_2.txt  301!
 /research/audit/W1_CARRIER_ADAPTER_RECEIPT_v0_2.txt  /research/audit/w1_carrier_adapter_receipt_v0_2.txt  301!
 /verification/the-3-body-mirror/README.md  /verification/the-3-body-mirror/readme.md  301!
+
+# Retained source references: exact destinations and model selection.
+/proofs/checker/ZENODO_SHA256SUMS  /proofs/checker/followup/ZENODO_SHA256SUMS  301!
+/proofs/checker/Lean_checker_release_surface_7737212.zip  /downloads/Lean_checker_release_surface_7737212.zip  301!
+/models/view/clear-onyx-native-engine-v0.2.html%3Fmodel=hydrogen.html  /models/view/clear-onyx-native-engine-v0.2.html?model=hydrogen  301!
+/models/view/clear-onyx-native-engine-v0.2%3Fmodel=watch.html  /models/view/clear-onyx-native-engine-v0.2.html?model=watch  301!
