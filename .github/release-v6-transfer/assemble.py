@@ -14,6 +14,8 @@ import tempfile
 TRANSFER = Path(__file__).resolve().parent
 ROOT = TRANSFER.parents[1]
 TRANSFER_RELATIVE = ".github/release-v6-transfer"
+WORKFLOW_RELATIVE = ".github/workflows/version-6-transfer.yml"
+EXPECTED_WORKFLOW_SHA256 = "dd2ecbc80bd9891dc89d8dd6b773c70c5936d1457c33a1c1a2d8d39c72b008aa"
 ZIP_RELATIVE = "papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip"
 EXPECTED_BYTES = 34196440
 EXPECTED_SHA256 = "16a8d50dad8322a81c6063de949a60a6e12633886052f84f5a7e422d4de7f644"
@@ -51,6 +53,10 @@ def main() -> None:
     require(TRANSFER == ROOT / TRANSFER_RELATIVE, "unexpected assembly directory")
     require(Path(git("rev-parse", "--show-toplevel")).resolve() == ROOT, "unexpected repository root")
     require(not git("status", "--porcelain"), "assembly requires a clean checkout")
+    workflow = file_path(WORKFLOW_RELATIVE)
+    require(workflow.is_file(), "expected one-time transfer workflow")
+    require(hashlib.sha256(workflow.read_bytes()).hexdigest() == EXPECTED_WORKFLOW_SHA256,
+            "one-time transfer workflow hash mismatch")
     manifest = json.loads((TRANSFER / "transfer_manifest.json").read_text(encoding="utf-8"))
     require(manifest["staging_directory"] == TRANSFER_RELATIVE, "unexpected staging directory")
     require(manifest["expected_final_tree"] == EXPECTED_TREE, "unexpected final tree")
@@ -66,7 +72,7 @@ def main() -> None:
     require(len(other_files) == 10 and len({r["path"] for r in other_files}) == 10,
             "expected ten other release files")
     for record in other_files:
-        require(record["path"] != ZIP_RELATIVE and not record["path"].startswith(TRANSFER_RELATIVE + "/"),
+        require(record["path"] not in {ZIP_RELATIVE, WORKFLOW_RELATIVE} and not record["path"].startswith(TRANSFER_RELATIVE + "/"),
                 "invalid release-file path")
         verify_bytes(file_path(record["path"]).read_bytes(), record)
     target = file_path(ZIP_RELATIVE)
@@ -100,14 +106,16 @@ def main() -> None:
     finally:
         if temporary is not None:
             temporary.unlink(missing_ok=True)
+    workflow.unlink()
     shutil.rmtree(TRANSFER)
-    intended_paths = [r["path"] for r in other_files] + [ZIP_RELATIVE, TRANSFER_RELATIVE]
+    intended_paths = [r["path"] for r in other_files] + [ZIP_RELATIVE, TRANSFER_RELATIVE, WORKFLOW_RELATIVE]
     git("add", "-A", "--", *intended_paths)
     tree = git("write-tree")
     require(tree == EXPECTED_TREE, "final Git tree differs: " + tree)
     print(json.dumps({"status": "pass", "bytes": EXPECTED_BYTES, "sha256": EXPECTED_SHA256,
                       "git_blob_sha": EXPECTED_BLOB, "tree": tree,
-                      "transfer_directory_removed": TRANSFER_RELATIVE}, indent=2))
+                      "transfer_directory_removed": TRANSFER_RELATIVE,
+                      "control_workflow_removed": WORKFLOW_RELATIVE}, indent=2))
 
 
 if __name__ == "__main__":
