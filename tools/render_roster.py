@@ -43,6 +43,21 @@ LEAD = ("A metric tells a clock how much time elapses along its path. An electro
         "Two mirrors at equal distances then give different echo times on one clock. "
         "Read across a row for the familiar law, the construction that meets it, and the conditions under which the two agree.")
 
+READER_KEY = '''<aside class="roster-key" aria-labelledby="roster-key-title">
+<h2 id="roster-key-title">Mechanical minimum · reading key</h2>
+<dl><div><dt>Form</dt><dd>The declared structure and reader.</dd></div><div><dt>Fit</dt><dd>Witnessed compatibility under stated conditions.</dd></div><div><dt>Function</dt><dd>The operation carried through admitted Fit.</dd></div></dl>
+<p>These <a href="/papers/form-lambda-fit-delta-function-003-v0.2.pdf#page=2">three offices</a> organize each row. Each minimum retains its native identity, pair or relation chain. <a href="/papers/condition-and-constraint-001-v0.2.pdf#page=2">Condition &amp; Constraint</a> keeps its two offices: where a term applies; what must continue to hold.</p>
+</aside>'''
+
+READER_KEY_CSS = '''<style>
+.roster-page .roster-key{margin:1.3rem 0 0;padding:1rem 0;border-top:1px solid var(--r59-rule);border-bottom:1px solid var(--r59-rule)}
+.roster-page .roster-key h2{margin:0 0 .7rem;font:750 .68rem/1.4 ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--r59-muted)}
+.roster-page .roster-key dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem 1.1rem;margin:0}
+.roster-page .roster-key dt{font-weight:700;font-size:.9rem}.roster-page .roster-key dd{margin:.2rem 0 0;font-size:.86rem;line-height:1.5}
+.roster-page .roster-key p{margin:.8rem 0 0;font-size:.82rem;line-height:1.55;color:var(--r59-muted)}
+@media(max-width:38rem){.roster-page .roster-key dl{grid-template-columns:1fr;gap:.6rem}}
+</style>'''
+
 # (id, reference, sentence, fit, original, here)
 S1 = ("gravity-fields", "1. Gravity, electromagnetism, geometry, and motion", [
  ("einstein",
@@ -300,7 +315,7 @@ def build():
 
     kept = "".join(f"<li>{R(k)}</li>" for k in KEPT_APART)
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "Back of the card", "url": "https://eulershiddenl.ink/roster/",
-                     "datePublished": DATE, "dateModified": "2026-12-06", "author": {"@type": "Person", "name": "Anthony Vito Coppa"},
+                     "datePublished": DATE, "dateModified": "2026-12-09", "author": {"@type": "Person", "name": "Anthony Vito Coppa"},
                      "isPartOf": {"@type": "WebSite", "name": "Coppalini Architecture", "url": "https://eulershiddenl.ink/"}},
                     ensure_ascii=False, separators=(",", ":"))
     page = f'''<!doctype html>
@@ -310,6 +325,7 @@ def build():
 <link rel="canonical" href="https://eulershiddenl.ink/roster/"><title>{html.escape(TITLE)} &mdash; Coppalini Architecture</title>
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/coppalini-seam-matrix-favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#f7f3eb">
 <link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/proof-led-r59.css"><link rel="stylesheet" href="/assets/capstone.css">
+{READER_KEY_CSS}
 <meta property="og:type" content="article"><meta property="og:site_name" content="Coppalini Architecture"><meta property="og:title" content="{html.escape(TITLE)} &mdash; Coppalini Architecture"><meta property="og:description" content="{html.escape(DESC)}"><meta property="og:url" content="https://eulershiddenl.ink/roster/">
 <script type="application/ld+json">{ld}</script>
 </head><body class="r59 r60 roster-page"><a class="skip-link" href="#main">Skip to content</a>
@@ -318,7 +334,8 @@ def build():
 <main id="main">
 <section class="r59-section home-entry home-plain roster-top" aria-labelledby="roster-title"><p class="eyebrow">Roster</p><h1 id="roster-title">Back of the card</h1>
 <div class="home-entry-body"><p class="home-entry-lead">Where the recognizable theories fit, and how.</p><p>{R(LEAD)}</p>
-<p class="home-entry-links">{"".join(toc)}<a href="#kept-apart">Kept apart</a></p></div></section>
+<p class="home-entry-links">{"".join(toc)}<a href="#kept-apart">Kept apart</a></p>
+{READER_KEY}</div></section>
 {"".join(sec_html)}
 <section class="r59-section roster-section" id="kept-apart" aria-labelledby="kept-apart-title"><h2 id="kept-apart-title">Kept apart</h2><ul class="roster-kept">{kept}</ul>
 <p class="home-entry-links"><a href="/unified-field-theory/">Field Theory · version 6</a><a href="/theory-of-everything/">The Theory of Everything · v10 register</a><a href="/verify">Verify the record</a><a href="/orient/">Lineage map</a></p></section>

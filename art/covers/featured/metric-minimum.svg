@@ -7,25 +7,77 @@
   <text x="400" y="191" text-anchor="middle" fill="#24211d" font-family="Georgia, 'Times New Roman', serif" font-size="43">Minimum</text>
 
   <g stroke-linecap="round">
-    <circle cx="400" cy="555" r="204" fill="none" stroke="#d5c9b3" stroke-width="1.4"/>
-    <circle cx="400" cy="555" r="187" fill="none" stroke="#d6b07a" stroke-width="1.2"/>
-    <circle cx="400" cy="555" r="156" fill="#faf8f3" stroke="#ebe4d7" stroke-width="1.2"/>
-    <path d="M400 555L289 444A156 156 0 0 1 511 444Z" fill="#b8c3ba" opacity=".36"/>
-    <path d="M400 555L511 666A156 156 0 0 1 289 666Z" fill="#a5adc8" opacity=".36"/>
-    <g stroke="#d6b07a" stroke-width="1.2">
+    <circle cx="400" cy="555" r="204" fill="none" stroke="#bed2c9" stroke-width="1.4"/>
+    <circle cx="400" cy="555" r="187" fill="none" stroke="#8aafa5" stroke-width="1.2"/>
+    <circle cx="400" cy="555" r="156" fill="#faf8f3" stroke="#e1ebe5" stroke-width="1.2"/>
+    <path d="M400 555L289 444A156 156 0 0 1 511 444Z" fill="#80a69d" opacity=".36"/>
+    <path d="M400 555L511 666A156 156 0 0 1 289 666Z" fill="#b3bf91" opacity=".36"/>
+    <g stroke="#8aafa5" stroke-width="1.2">
       <path d="M400 334V345"/><path d="M510 363l-5.5 9.5"/><path d="M591 444l-9.5 5.5"/>
       <path d="M621 555h-11"/><path d="M591 666l-9.5-5.5"/><path d="M510 747l-5.5-9.5"/>
       <path d="M400 776v-11"/><path d="M290 747l5.5-9.5"/><path d="M209 666l9.5-5.5"/>
       <path d="M179 555h11"/><path d="M209 444l9.5 5.5"/><path d="M290 363l5.5 9.5"/>
     </g>
-    <path d="M289 444L511 666M511 444L289 666" fill="none" stroke="#a5adc8" stroke-width="2.4"/>
-    <path d="M400 380V730" fill="none" stroke="#b8c3ba" stroke-width="2.4"/>
-    <path d="M289 444L400 555L511 444" fill="none" stroke="#b8c3ba" stroke-width="1.5"/>
-    <path d="M289 666L400 555L511 666" fill="none" stroke="#b8c3ba" stroke-width="1.5"/>
-    <circle cx="400" cy="555" r="5.5" fill="#faf8f3" stroke="#d6b07a" stroke-width="1.8"/>
+    <path d="M289 444L511 666M511 444L289 666" fill="none" stroke="#b3bf91" stroke-width="2.4"/>
+    <path d="M400 380V730" fill="none" stroke="#80a69d" stroke-width="2.4"/>
+    <path d="M289 444L400 555L511 444" fill="none" stroke="#80a69d" stroke-width="1.5"/>
+    <path d="M289 666L400 555L511 666" fill="none" stroke="#80a69d" stroke-width="1.5"/>
+    <circle cx="400" cy="555" r="5.5" fill="#faf8f3" stroke="#8aafa5" stroke-width="1.8"/>
   </g>
 
   <text x="400" y="833" text-anchor="middle" fill="#4a4741" font-family="Georgia, 'Times New Roman', serif" font-size="29">Π → (g, F_sol) → F_em</text>
   <text x="400" y="928" text-anchor="middle" fill="#676662" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3.2">ANTHONY VITO COPPA</text>
   <text x="400" y="954" text-anchor="middle" fill="#676662" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2.5">COPPALINI ARCHITECTURE</text>
+  <metadata id="palette-provenance">{
+  &quot;title&quot;: &quot;Metric Minimum&quot;,
+  &quot;source_path&quot;: &quot;art/covers/featured/metric-minimum.svg&quot;,
+  &quot;source_sha256&quot;: &quot;92f42cfa98f4ad6713a65c0f6841582b9be3a8a01a11f54782dadca6fd9f16d9&quot;,
+  &quot;palette&quot;: &quot;Teal and celadon&quot;,
+  &quot;editorial_association&quot;: &quot;Measurement; a quiet green range for the coframe and metric record.&quot;,
+  &quot;ground&quot;: &quot;#faf8f3&quot;,
+  &quot;color_roles&quot;: {
+    &quot;accent_A&quot;: {
+      &quot;hex&quot;: &quot;#80a69d&quot;,
+      &quot;elements&quot;: &quot;Upper sector, vertical axis, upper and lower chevrons.&quot;
+    },
+    &quot;accent_B&quot;: {
+      &quot;hex&quot;: &quot;#b3bf91&quot;,
+      &quot;elements&quot;: &quot;Lower sector and diagonal cross.&quot;
+    },
+    &quot;ring&quot;: {
+      &quot;hex&quot;: &quot;#8aafa5&quot;,
+      &quot;elements&quot;: &quot;Middle ring, twelve ticks, center-point outline.&quot;
+    },
+    &quot;outer_outline&quot;: &quot;#bed2c9&quot;,
+    &quot;inner_outline&quot;: &quot;#e1ebe5&quot;
+  },
+  &quot;paint_substitutions&quot;: {
+    &quot;#b8c3ba&quot;: {
+      &quot;replacement&quot;: &quot;#80a69d&quot;,
+      &quot;paint_attributes&quot;: 4
+    },
+    &quot;#a5adc8&quot;: {
+      &quot;replacement&quot;: &quot;#b3bf91&quot;,
+      &quot;paint_attributes&quot;: 2
+    },
+    &quot;#d6b07a&quot;: {
+      &quot;replacement&quot;: &quot;#8aafa5&quot;,
+      &quot;paint_attributes&quot;: 3
+    },
+    &quot;#d5c9b3&quot;: {
+      &quot;replacement&quot;: &quot;#bed2c9&quot;,
+      &quot;paint_attributes&quot;: 1
+    },
+    &quot;#ebe4d7&quot;: {
+      &quot;replacement&quot;: &quot;#e1ebe5&quot;,
+      &quot;paint_attributes&quot;: 1
+    }
+  },
+  &quot;preserved&quot;: &quot;All geometry, SVG element grouping, text, type, placement, opacity, stroke width, paper ground and text ink.&quot;,
+  &quot;scope&quot;: &quot;Editorial cover styling. Colors retain the existing element partitions and assign no new mathematical color meaning.&quot;,
+  &quot;checks&quot;: {
+    &quot;only_five_paint_colors_changed&quot;: true,
+    &quot;all_other_existing_attributes_and_text_exact&quot;: true
+  }
+}</metadata>
 </svg>

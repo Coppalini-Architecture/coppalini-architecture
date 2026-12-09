@@ -19,8 +19,12 @@
 .book-card .cover { width: 100%; }
 .book-card .book-office { margin: .66rem 0 .18rem; overflow: hidden; color: var(--muted); font: .52rem/1.35 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .045em; text-overflow: ellipsis; text-transform: uppercase; white-space: nowrap; }
 .book-card h3 { margin: 0; font-size: 1.06rem; font-weight: 570; line-height: 1.28; }
+.book-card > .cover + h3 { margin-top: .75rem; }
 .book-card .book-edition { min-height: 0; margin: .32rem 0 .62rem; color: var(--muted); font-size: .77rem; line-height: 1.45; }
 .book-links { display: flex; flex-wrap: wrap; gap: .45rem .95rem; margin-top: .15rem; padding-top: .58rem; border-top: 1px solid var(--line); font-size: .74rem; font-weight: 690; }
+.book-card-text { padding: 1.1rem; border: 1px solid #cfc8bb; background: #fbfaf6; }
+.book-card-text .book-office { margin: 0 0 .5rem; white-space: normal; }
+.book-card-text .book-links { margin-top: .7rem; }
 .shelf-zero-covers { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; margin-top: 1.4rem; }
 .shelf-zero-cover { width: 100%; }
 .shelf-zero-return { margin: 1rem 0 0; color: var(--muted); font: .71rem/1.55 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .03em; }
@@ -36,13 +40,13 @@
 .basis-route p { margin: 0; color: var(--muted); font-size: .85rem; line-height: 1.6; }
 .basis-route strong { color: var(--ink); }
 .basis-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .55rem 1.15rem; padding-top: .85rem; border-top: 1px solid var(--line); font-size: .78rem; font-weight: 700; }
+@media (max-width: 64rem) { .book-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 54rem) { .book-grid, .shelf-zero-covers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem 1.2rem; } .formal-basis-entry, .basis-route { grid-template-columns: 1fr; } }
 @media (max-width: 40rem) { .library-main { padding-top: 2rem; } .section-title { align-items: start; } .section-title > span { padding-top: .35rem; font-size: .58rem; } .shelf-description { font-size: .83rem; } .book-grid, .shelf-zero-covers { gap: 1.6rem .9rem; } .book-card .book-office { margin-top: .5rem; font-size: .45rem; letter-spacing: .02em; } .book-card h3 { font-size: .91rem; } .book-card .book-edition { font-size: .68rem; } .book-links { gap: .35rem .75rem; font-size: .68rem; } .basis-outline { grid-template-columns: 1fr; } }
-@media (max-width: 23rem) { .book-grid, .shelf-zero-covers { grid-template-columns: 1fr; } }
+@media (max-width: 23rem) { .book-grid, .shelf-zero-covers, body.library-page .lm-shelf .book-grid { grid-template-columns: 1fr; } }
 
 /* R63 · shelves: four plates across, folded detail */
 .fold { margin-top: 1.6rem; border-top: 1px solid #d8d1c4; padding-top: .7rem; max-width: 52rem; }
 .fold > summary { cursor: pointer; font: 650 .84rem/1.4 ui-sans-serif, system-ui, sans-serif; color: var(--ink); }
 .fold[open] > summary { margin-bottom: .8rem; }
 .fold p { font-size: .9rem; line-height: 1.62; color: var(--muted); }
-@media (max-width: 64rem) { .book-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

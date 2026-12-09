@@ -1,0 +1,154 @@
+{
+  "record": "The Endurance of Motion — historical draft and correspondence",
+  "prepared_on": "2026-12-09",
+  "source_authority": "Original uploads supplied and attributed by Anthony Vito Coppa",
+  "manuscript_printed_date": "2025-11-23",
+  "first_email_date": "2025-11-25",
+  "review_month": "December 2025, as recalled by the author; handwriting is undated",
+  "january_and_may_year": "2026, from the author’s chronology; screenshots show month and day",
+  "pdf": {
+    "original_filename": "EOM draft 1 UNick markup.pdf",
+    "original_sha256": "9e29072eb8fb53d776bd377cd73b5d9607eedfa8eb13ae20ba652c08d1cc1168",
+    "public_file": "papers/provenance/endurance-of-motion-nicholas-coppa-markup.pdf",
+    "public_sha256": "8da1b76d02e2ff1a8c75fdd75409fa7f7ee45a812cc8f362e2459fae2b472add",
+    "pages": 9,
+    "contents": "Six paper pages followed by three handwritten discussion pages",
+    "redactions": [
+      {
+        "page": 1,
+        "rect_pdf_points": [
+          236,
+          0,
+          435,
+          91
+        ],
+        "reason": "Handwritten mailing address",
+        "label": "Contact detail omitted"
+      },
+      {
+        "page": 5,
+        "rect_pdf_points": [
+          15,
+          614,
+          585,
+          630
+        ],
+        "reason": "Printed export string crossing the scan",
+        "label": "Export string omitted"
+      }
+    ],
+    "original_export_timestamp_utc": "2026-01-28T22:54:23Z",
+    "export_timestamp_scope": "Dates the PDF export, not the manuscript or review"
+  },
+  "correspondence": [
+    {
+      "original_filename": "IMG_5066.png",
+      "original_sha256": "ab9549833befb0e2a0999d788ee16f0ac3217c3c511ee80d64d16487d19c363c",
+      "public_file": "assets/provenance/endurance-of-motion/2025-11-25-first-letter.png",
+      "public_sha256": "c6f715362d537d87a228f36db37e31e14030e1be4dcef1b6b61ce35919aee9fa",
+      "crop_pixels_ltrb": [
+        24,
+        472,
+        1264,
+        2476
+      ],
+      "dimensions_px": [
+        1240,
+        2004
+      ],
+      "date": "25 November 2025",
+      "description": "Initial request for critical reading"
+    },
+    {
+      "original_filename": "IMG_5067.png",
+      "original_sha256": "2220f0099ada4d890172ce065212ef970c0fbcc950f03b5741be08944568ff42",
+      "public_file": "assets/provenance/endurance-of-motion/2025-11-27-reply.png",
+      "public_sha256": "6c9d364afa73dfeaa2740d8c5ab3b3586048513a86242caf70489b15137c4b13",
+      "crop_pixels_ltrb": [
+        24,
+        446,
+        1264,
+        1410
+      ],
+      "dimensions_px": [
+        1240,
+        964
+      ],
+      "date": "27 November 2025",
+      "description": "Offer to read, comment and suggest submissions"
+    },
+    {
+      "original_filename": "IMG_5065.jpeg",
+      "original_sha256": "39e1a31702fac9c0a00380dcdc8e79b821340a7a9f68d76f14619f51ea9e622a",
+      "public_file": "assets/provenance/endurance-of-motion/2026-01-07-reading-invitation.png",
+      "public_sha256": "d70cd5981d276e3933c1cb40426993cec3a617a49d184397d4583bf09c86e1e5",
+      "crop_pixels_ltrb": [
+        45,
+        1628,
+        982,
+        2458
+      ],
+      "dimensions_px": [
+        937,
+        830
+      ],
+      "date": "7 January 2026, 1:43 a.m.",
+      "description": "Request to read the language paper; visit-location exchange excluded"
+    },
+    {
+      "original_filename": "IMG_5064.png",
+      "original_sha256": "634a9c5b7d8854cdc680c17e0eed8e506272542b2caa508d4aff6b5a8c23a652",
+      "public_file": "assets/provenance/endurance-of-motion/2026-01-07-form-and-fit.png",
+      "public_sha256": "24a27f217997c3793edd6785e1bf3809d535cbe879858e433a9832e5056ba791",
+      "crop_pixels_ltrb": [
+        315,
+        505,
+        1240,
+        1612
+      ],
+      "dimensions_px": [
+        925,
+        1107
+      ],
+      "date": "7 January 2026, 2:34 p.m.",
+      "description": "Thank-you after the visit and the condition / constraint / form / fit passage"
+    },
+    {
+      "original_filename": "IMG_5068.png",
+      "original_sha256": "c3c94d7d913ae3c28d31ab245cb6fb93995cbfa0a91e2cfe26b869f2373c59c5",
+      "public_file": "assets/provenance/endurance-of-motion/2026-01-15-encouragement.png",
+      "public_sha256": "5376a6adf44c6a57a66c1c6ebd6dfa907d8aeed0d3f5ebec69d2df474a40de55",
+      "crop_pixels_ltrb": [
+        25,
+        292,
+        1264,
+        2510
+      ],
+      "dimensions_px": [
+        1239,
+        2218
+      ],
+      "date": "15 January 2026",
+      "description": "Encouragement, clear introduction and application; contact strip excluded"
+    },
+    {
+      "original_filename": "IMG_5069.png",
+      "original_sha256": "4fce0b21be06ecea1faa2f614fc2a2dc02ee1bcd772eaab6c2deaca67825ac9a",
+      "public_file": "assets/provenance/endurance-of-motion/2026-05-05-correspondence.png",
+      "public_sha256": "3dcd86a0f536a3a6cbd6aad7098869ff140b84b030c25ca0a4d9d985c23eb0bd",
+      "crop_pixels_ltrb": [
+        25,
+        510,
+        1264,
+        2400
+      ],
+      "dimensions_px": [
+        1239,
+        1890
+      ],
+      "date": "5 May 2026",
+      "description": "Continued correspondence and a draft offered in return"
+    }
+  ],
+  "method": "PDF redactions remove underlying image pixels; full-save garbage collection removes discarded objects. Screenshot excerpts are lossless crops with metadata omitted. Originals remain unchanged."
+}

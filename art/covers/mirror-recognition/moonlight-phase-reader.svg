@@ -1,0 +1,577 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="1050" viewBox="0 0 800 1050" role="img" aria-labelledby="cover-title cover-description" data-edition="public redacted derivative v0.8.4">
+  <title id="cover-title">MOONLIGHT Phase Reader — cover</title>
+  <desc id="cover-description">MOONLIGHT Phase Reader v0.8.4, public redacted derivative. The A8 office registry places infinity at the center and seven finite office addresses around it. Four green dotted M0 edges pair infinity with 0, 1 with 6, 2 with 5, and 3 with 4. The independent phase rail retains its source colors and yellow theta-J tonic. A solid radius and green circle mark tick 360, one seventh of a turn; a dashed radius and orange diamond mark its tonic mirror, six sevenths of a visible turn. Signed phase lift is retained in units of 1/2520 turn. The caption states the seven-match partition of the 28 pairs, recomputed from the source construction. Only the eight core office addresses are graph vertices. Phase marks and crossings add no vertices. The source carries no clock, time-standard or UTC claim. The original ivory Coppalini frame remains unchanged.</desc>
+  <rect width="800" height="1050" fill="#faf8f3" />
+  <text x="400" y="143" fill="#262522" stroke="none" font-family="Georgia, Times New Roman, serif" text-anchor="middle" font-size="42">MOONLIGHT</text>
+  <text x="400" y="192" fill="#262522" stroke="none" font-family="Georgia, Times New Roman, serif" text-anchor="middle" font-size="42">Phase Reader</text>
+  <g fill="none" stroke="#b38d4e" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter">
+    <circle cx="400" cy="560" r="202" />
+    <circle cx="400" cy="560" r="185" opacity=".5" />
+    <path d="M605,560 L616,560" opacity=".5" />
+    <path d="M599.86022,605.61679 L604.73486,606.7294" opacity=".5" />
+    <path d="M584.69862,648.94617 L589.20346,651.11559" opacity=".5" />
+    <path d="M560.27545,687.81541 L564.18461,690.93286" opacity=".5" />
+    <path d="M527.81541,720.27545 L530.93286,724.18461" opacity=".5" />
+    <path d="M488.94617,744.69862 L491.11559,749.20346" opacity=".5" />
+    <path d="M445.61679,759.86022 L446.7294,764.73486" opacity=".5" />
+    <path d="M400,765 L400,776" opacity=".5" />
+    <path d="M354.38321,759.86022 L353.2706,764.73486" opacity=".5" />
+    <path d="M311.05383,744.69862 L308.88441,749.20346" opacity=".5" />
+    <path d="M272.18459,720.27545 L269.06714,724.18461" opacity=".5" />
+    <path d="M239.72455,687.81541 L235.81539,690.93286" opacity=".5" />
+    <path d="M215.30138,648.94617 L210.79654,651.11559" opacity=".5" />
+    <path d="M200.13978,605.61679 L195.26514,606.7294" opacity=".5" />
+    <path d="M195,560 L184,560" opacity=".5" />
+    <path d="M200.13978,514.38321 L195.26514,513.2706" opacity=".5" />
+    <path d="M215.30138,471.05383 L210.79654,468.88441" opacity=".5" />
+    <path d="M239.72455,432.18459 L235.81539,429.06714" opacity=".5" />
+    <path d="M272.18459,399.72455 L269.06714,395.81539" opacity=".5" />
+    <path d="M311.05383,375.30138 L308.88441,370.79654" opacity=".5" />
+    <path d="M354.38321,360.13978 L353.2706,355.26514" opacity=".5" />
+    <path d="M400,355 L400,344" opacity=".5" />
+    <path d="M445.61679,360.13978 L446.7294,355.26514" opacity=".5" />
+    <path d="M488.94617,375.30138 L491.11559,370.79654" opacity=".5" />
+    <path d="M527.81541,399.72455 L530.93286,395.81539" opacity=".5" />
+    <path d="M560.27545,432.18459 L564.18461,429.06714" opacity=".5" />
+    <path d="M584.69862,471.05383 L589.20346,468.88441" opacity=".5" />
+    <path d="M599.86022,514.38321 L604.73486,513.2706" opacity=".5" />
+    <path d="M400,344 L400,375" opacity=".65" />
+    <path d="M400,745 L400,776" opacity=".65" />
+    <path d="M184,560 L215,560" opacity=".65" />
+    <path d="M585,560 L616,560" opacity=".65" />
+    <path d="M335.28415,397.40584 A175 175 0 0 1 464.71585,397.40584" stroke="#a4bfae" stroke-width="6" opacity=".7" />
+    <path d="M486.77156,408.02732 A175 175 0 0 1 567.4709,509.22109" stroke="#a2b4cd" stroke-width="6" opacity=".7" />
+    <path d="M572.91821,533.08732 A175 175 0 0 1 544.11695,659.27389" stroke="#a6a4c5" stroke-width="6" opacity=".7" />
+    <path d="M528.85392,678.41312 A175 175 0 0 1 412.24,734.57143" stroke="#b9a8bf" stroke-width="6" opacity=".7" />
+    <path d="M387.76,734.57143 A175 175 0 0 1 271.14608,678.41312" stroke="#d8a6a3" stroke-width="6" opacity=".7" />
+    <path d="M255.88305,659.27389 A175 175 0 0 1 227.08179,533.08732" stroke="#e1bc9b" stroke-width="6" opacity=".7" />
+    <path d="M232.5291,509.22109 A175 175 0 0 1 313.22844,408.02732" stroke="#d9d09e" stroke-width="6" opacity=".7" />
+  </g>
+  <g id="verified-diagram" data-center="400,560" data-max-content-radius="169" data-source="moonlight-phase-reader-v0.8.4.html: palette, matching(), draw()" stroke-linecap="round">
+    <circle cx="400" cy="560" r="134" fill="none" stroke="#b38d4e" stroke-width=".7" opacity=".4" data-role="phase-circle" />
+    <path d="M277.554888346 626.546256334 L522.445111654 493.453743666" fill="none" stroke="#262522" stroke-width=".7" opacity=".18" data-role="source-tonic-axis" />
+    <g id="phase-color-rail" fill="none" stroke-width="4" stroke-linecap="butt" data-role="independent-seven-color-phase-register">
+      <path d="M517.735684283 496.013215064 L514.684211961 490.692485783" stroke="#F4E3A4" data-phase-segment="0" />
+      <path d="M514.746376032 490.795453997 L511.459262723 485.616986124" stroke="#EFE1A3" data-phase-segment="1" />
+      <path d="M511.525983851 485.717061676 L508.009849364 480.691283957" stroke="#EBDFA2" data-phase-segment="2" />
+      <path d="M508.080993180 480.788265307 L504.342918542 475.925298989" stroke="#E6DDA1" data-phase-segment="3" />
+      <path d="M504.418341773 476.018990829 L500.465854968 471.328629279" stroke="#E2DBA0" data-phase-segment="4" />
+      <path d="M500.545405722 471.418842928 L496.386466533 466.910531910" stroke="#DDD99F" data-phase-segment="5" />
+      <path d="M496.469984605 466.997085689 L492.112968582 462.679904341" stroke="#D9D79E" data-phase-segment="6" />
+      <path d="M492.200285777 462.762623942 L487.653967370 458.645266493" stroke="#D4D59D" data-phase-segment="7" />
+      <path d="M487.744907844 458.723985330 L483.018442734 454.814743590" stroke="#D0D39C" data-phase-segment="8" />
+      <path d="M483.112823343 454.889303133 L478.215730002 451.196049795" stroke="#CBD19B" data-phase-segment="9" />
+      <path d="M478.313360678 451.266299891 L473.255501199 447.796472675" stroke="#C7D09B" data-phase-segment="10" />
+      <path d="M473.356185326 447.862271851 L468.147745566 444.622858528" stroke="#C2CE9A" data-phase-segment="11" />
+      <path d="M468.251280379 444.684074272 L462.902749442 441.681598588" stroke="#BDCC99" data-phase-segment="12" />
+      <path d="M463.008926437 441.738107620 L457.531075552 438.978616163" stroke="#B9CA98" data-phase-segment="13" />
+      <path d="M457.639680902 439.030304681 L452.043541733 436.519354699" stroke="#B4C897" data-phase-segment="14" />
+      <path d="M452.154356721 436.566118610 L446.451199146 434.308766822" stroke="#B0C696" data-phase-segment="15" />
+      <path d="M446.564000606 434.350511949 L440.765310027 432.351304361" stroke="#ABC495" data-phase-segment="16" />
+      <path d="M440.879870791 432.387946635 L434.997324998 430.650909385" stroke="#A7C294" data-phase-segment="17" />
+      <path d="M435.113414356 430.682375013 L429.158860014 429.211006263" stroke="#A2C093" data-phase-segment="18" />
+      <path d="M429.276244178 429.237231878 L423.261672966 428.034494769" stroke="#9EBE92" data-phase-segment="19" />
+      <path d="M423.380115540 428.055427556 L417.317640005 427.123744241" stroke="#99BC91" data-phase-segment="20" />
+      <path d="M417.436902461 427.139342044 L411.338731622 426.480588807" stroke="#98BB94" data-phase-segment="21" />
+      <path d="M411.458573781 426.490820215 L405.336988542 426.106323699" stroke="#97BB96" data-phase-segment="22" />
+      <path d="M405.457169059 426.111168106 L399.324497477 426.001702636" stroke="#96BA99" data-phase-segment="23" />
+      <path d="M399.444774324 426.001150287 L393.313366785 426.166936312" stroke="#95B99C" data-phase-segment="24" />
+      <path d="M393.433497739 426.160988318 L387.315702082 426.601691966" stroke="#94B99F" data-phase-segment="25" />
+      <path d="M387.435445217 426.590360307 L381.343581867 427.305094060" stroke="#92B8A1" data-phase-segment="26" />
+      <path d="M381.462696035 427.288401555 L375.409033195 428.275726035" stroke="#91B7A4" data-phase-segment="27" />
+      <path d="M375.527278517 428.253706302 L369.524007458 429.511633168" stroke="#90B6A7" data-phase-segment="28" />
+      <path d="M369.641145803 429.484330550 L363.700356314 431.010326505" stroke="#8FB6A9" data-phase-segment="29" />
+      <path d="M363.816151781 430.977795988 L357.949807821 432.768787879" stroke="#8EB5AC" data-phase-segment="30" />
+      <path d="M358.064027214 432.731094974 L352.283942820 434.783475982" stroke="#8DB4AF" data-phase-segment="31" />
+      <path d="M352.396356116 434.740696597 L346.714171607 437.050333500" stroke="#8CB4B1" data-phase-segment="32" />
+      <path d="M346.824552420 437.002553788 L341.251710961 439.564795284" stroke="#8BB3B4" data-phase-segment="33" />
+      <path d="M341.359837000 439.512111466 L335.907561551 442.321797542" stroke="#8AB2B7" data-phase-segment="34" />
+      <path d="M336.013215064 442.264315717 L330.692485783 445.315788039" stroke="#89B2BA" data-phase-segment="35" />
+      <path d="M330.795453997 445.253623968 L325.616986124 448.540737277" stroke="#87B1BC" data-phase-segment="36" />
+      <path d="M325.717061676 448.474016149 L320.691283957 451.990150636" stroke="#86B0BF" data-phase-segment="37" />
+      <path d="M320.788265307 451.919006820 L315.925298989 455.657081458" stroke="#85AFC2" data-phase-segment="38" />
+      <path d="M316.018990829 455.581658227 L311.328629279 459.534145032" stroke="#84AFC4" data-phase-segment="39" />
+      <path d="M311.418842928 459.454594278 L306.910531910 463.613533467" stroke="#83AEC7" data-phase-segment="40" />
+      <path d="M306.997085689 463.530015395 L302.679904341 467.887031418" stroke="#84ADC7" data-phase-segment="41" />
+      <path d="M302.762623942 467.799714223 L298.645266493 472.346032630" stroke="#85ACC7" data-phase-segment="42" />
+      <path d="M298.723985330 472.255092156 L294.814743590 476.981557266" stroke="#86AAC6" data-phase-segment="43" />
+      <path d="M294.889303133 476.887176657 L291.196049795 481.784269998" stroke="#87A9C6" data-phase-segment="44" />
+      <path d="M291.266299891 481.686639322 L287.796472675 486.744498801" stroke="#89A8C6" data-phase-segment="45" />
+      <path d="M287.862271851 486.643814674 L284.622858528 491.852254434" stroke="#8AA7C6" data-phase-segment="46" />
+      <path d="M284.684074272 491.748719621 L281.681598588 497.097250558" stroke="#8BA6C6" data-phase-segment="47" />
+      <path d="M281.738107620 496.991073563 L278.978616163 502.468924448" stroke="#8CA4C5" data-phase-segment="48" />
+      <path d="M279.030304681 502.360319098 L276.519354699 507.956458267" stroke="#8DA3C5" data-phase-segment="49" />
+      <path d="M276.566118610 507.845643279 L274.308766822 513.548800854" stroke="#8EA2C5" data-phase-segment="50" />
+      <path d="M274.350511949 513.435999394 L272.351304361 519.234689973" stroke="#8FA1C5" data-phase-segment="51" />
+      <path d="M272.387946635 519.120129209 L270.650909385 525.002675002" stroke="#90A0C5" data-phase-segment="52" />
+      <path d="M270.682375013 524.886585644 L269.211006263 530.841139986" stroke="#919EC4" data-phase-segment="53" />
+      <path d="M269.237231878 530.723755822 L268.034494769 536.738327034" stroke="#929DC4" data-phase-segment="54" />
+      <path d="M268.055427556 536.619884460 L267.123744241 542.682359995" stroke="#949CC4" data-phase-segment="55" />
+      <path d="M267.139342044 542.563097539 L266.480588807 548.661268378" stroke="#959BC4" data-phase-segment="56" />
+      <path d="M266.490820215 548.541426219 L266.106323699 554.663011458" stroke="#969AC4" data-phase-segment="57" />
+      <path d="M266.111168106 554.542830941 L266.001702636 560.675502523" stroke="#9798C3" data-phase-segment="58" />
+      <path d="M266.001150287 560.555225676 L266.166936312 566.686633215" stroke="#9897C3" data-phase-segment="59" />
+      <path d="M266.160988318 566.566502261 L266.601691966 572.684297918" stroke="#9996C3" data-phase-segment="60" />
+      <path d="M266.590360307 572.564554783 L267.305094060 578.656418133" stroke="#9B96C3" data-phase-segment="61" />
+      <path d="M267.288401555 578.537303965 L268.275726035 584.590966805" stroke="#9D96C2" data-phase-segment="62" />
+      <path d="M268.253706302 584.472721483 L269.511633168 590.475992542" stroke="#9E96C2" data-phase-segment="63" />
+      <path d="M269.484330550 590.358854197 L271.010326505 596.299643686" stroke="#A096C1" data-phase-segment="64" />
+      <path d="M270.977795988 596.183848219 L272.768787879 602.050192179" stroke="#A296C1" data-phase-segment="65" />
+      <path d="M272.731094974 601.935972786 L274.783475982 607.716057180" stroke="#A495C1" data-phase-segment="66" />
+      <path d="M274.740696597 607.603643884 L277.050333500 613.285828393" stroke="#A695C0" data-phase-segment="67" />
+      <path d="M277.002553788 613.175447580 L279.564795284 618.748289039" stroke="#A795C0" data-phase-segment="68" />
+      <path d="M279.512111466 618.640163000 L282.321797542 624.092438449" stroke="#A995BF" data-phase-segment="69" />
+      <path d="M282.264315717 623.986784936 L285.315788039 629.307514217" stroke="#AB95BF" data-phase-segment="70" />
+      <path d="M285.253623968 629.204546003 L288.540737277 634.383013876" stroke="#AD95BF" data-phase-segment="71" />
+      <path d="M288.474016149 634.282938324 L291.990150636 639.308716043" stroke="#AF95BE" data-phase-segment="72" />
+      <path d="M291.919006820 639.211734693 L295.657081458 644.074701011" stroke="#B095BE" data-phase-segment="73" />
+      <path d="M295.581658227 643.981009171 L299.534145032 648.671370721" stroke="#B295BD" data-phase-segment="74" />
+      <path d="M299.454594278 648.581157072 L303.613533467 653.089468090" stroke="#B495BD" data-phase-segment="75" />
+      <path d="M303.530015395 653.002914311 L307.887031418 657.320095659" stroke="#B694BD" data-phase-segment="76" />
+      <path d="M307.799714223 657.237376058 L312.346032630 661.354733507" stroke="#B894BC" data-phase-segment="77" />
+      <path d="M312.255092156 661.276014670 L316.981557266 665.185256410" stroke="#B994BC" data-phase-segment="78" />
+      <path d="M316.887176657 665.110696867 L321.784269998 668.803950205" stroke="#BB94BB" data-phase-segment="79" />
+      <path d="M321.686639322 668.733700109 L326.744498801 672.203527325" stroke="#BD94BB" data-phase-segment="80" />
+      <path d="M326.643814674 672.137728149 L331.852254434 675.377141472" stroke="#BE91B5" data-phase-segment="81" />
+      <path d="M331.748719621 675.315925728 L337.097250558 678.318401412" stroke="#BE8DAF" data-phase-segment="82" />
+      <path d="M336.991073563 678.261892380 L342.468924448 681.021383837" stroke="#BF8AA9" data-phase-segment="83" />
+      <path d="M342.360319098 680.969695319 L347.956458267 683.480645301" stroke="#BF86A3" data-phase-segment="84" />
+      <path d="M347.845643279 683.433881390 L353.548800854 685.691233178" stroke="#C0839D" data-phase-segment="85" />
+      <path d="M353.435999394 685.649488051 L359.234689973 687.648695639" stroke="#C08097" data-phase-segment="86" />
+      <path d="M359.120129209 687.612053365 L365.002675002 689.349090615" stroke="#C17C91" data-phase-segment="87" />
+      <path d="M364.886585644 689.317624987 L370.841139986 690.788993737" stroke="#C1798B" data-phase-segment="88" />
+      <path d="M370.723755822 690.762768122 L376.738327034 691.965505231" stroke="#C27585" data-phase-segment="89" />
+      <path d="M376.619884460 691.944572444 L382.682359995 692.876255759" stroke="#C37280" data-phase-segment="90" />
+      <path d="M382.563097539 692.860657956 L388.661268378 693.519411193" stroke="#C36F7A" data-phase-segment="91" />
+      <path d="M388.541426219 693.509179785 L394.663011458 693.893676301" stroke="#C46B74" data-phase-segment="92" />
+      <path d="M394.542830941 693.888831894 L400.675502523 693.998297364" stroke="#C4686E" data-phase-segment="93" />
+      <path d="M400.555225676 693.998849713 L406.686633215 693.833063688" stroke="#C56468" data-phase-segment="94" />
+      <path d="M406.566502261 693.839011682 L412.684297918 693.398308034" stroke="#C56162" data-phase-segment="95" />
+      <path d="M412.564554783 693.409639693 L418.656418133 692.694905940" stroke="#C65E5C" data-phase-segment="96" />
+      <path d="M418.537303965 692.711598445 L424.590966805 691.724273965" stroke="#C65A56" data-phase-segment="97" />
+      <path d="M424.472721483 691.746293698 L430.475992542 690.488366832" stroke="#C75750" data-phase-segment="98" />
+      <path d="M430.358854197 690.515669450 L436.299643686 688.989673495" stroke="#C7534A" data-phase-segment="99" />
+      <path d="M436.183848219 689.022204012 L442.050192179 687.231212121" stroke="#C85044" data-phase-segment="100" />
+      <path d="M441.935972786 687.268905026 L447.716057180 685.216524018" stroke="#CA5344" data-phase-segment="101" />
+      <path d="M447.603643884 685.259303403 L453.285828393 682.949666500" stroke="#CB5745" data-phase-segment="102" />
+      <path d="M453.175447580 682.997446212 L458.748289039 680.435204716" stroke="#CD5A45" data-phase-segment="103" />
+      <path d="M458.640163000 680.487888534 L464.092438449 677.678202458" stroke="#CE5D46" data-phase-segment="104" />
+      <path d="M463.986784936 677.735684283 L469.307514217 674.684211961" stroke="#D06146" data-phase-segment="105" />
+      <path d="M469.204546003 674.746376032 L474.383013876 671.459262723" stroke="#D16447" data-phase-segment="106" />
+      <path d="M474.282938324 671.525983851 L479.308716043 668.009849364" stroke="#D36747" data-phase-segment="107" />
+      <path d="M479.211734693 668.080993180 L484.074701011 664.342918542" stroke="#D46A48" data-phase-segment="108" />
+      <path d="M483.981009171 664.418341773 L488.671370721 660.465854968" stroke="#D66E48" data-phase-segment="109" />
+      <path d="M488.581157072 660.545405722 L493.089468090 656.386466533" stroke="#D87149" data-phase-segment="110" />
+      <path d="M493.002914311 656.469984605 L497.320095659 652.112968582" stroke="#D97449" data-phase-segment="111" />
+      <path d="M497.237376058 652.200285777 L501.354733507 647.653967370" stroke="#DB7849" data-phase-segment="112" />
+      <path d="M501.276014670 647.744907844 L505.185256410 643.018442734" stroke="#DC7B4A" data-phase-segment="113" />
+      <path d="M505.110696867 643.112823343 L508.803950205 638.215730002" stroke="#DE7E4A" data-phase-segment="114" />
+      <path d="M508.733700109 638.313360678 L512.203527325 633.255501199" stroke="#DF824B" data-phase-segment="115" />
+      <path d="M512.137728149 633.356185326 L515.377141472 628.147745566" stroke="#E1854B" data-phase-segment="116" />
+      <path d="M515.315925728 628.251280379 L518.318401412 622.902749442" stroke="#E2884C" data-phase-segment="117" />
+      <path d="M518.261892380 623.008926437 L521.021383837 617.531075552" stroke="#E48B4C" data-phase-segment="118" />
+      <path d="M520.969695319 617.639680902 L523.480645301 612.043541733" stroke="#E58F4D" data-phase-segment="119" />
+      <path d="M523.433881390 612.154356721 L525.691233178 606.451199146" stroke="#E7924D" data-phase-segment="120" />
+      <path d="M525.649488051 606.564000606 L527.648695639 600.765310027" stroke="#E89651" data-phase-segment="121" />
+      <path d="M527.612053365 600.879870791 L529.349090615 594.997324998" stroke="#E89A56" data-phase-segment="122" />
+      <path d="M529.317624987 595.113414356 L530.788993737 589.158860014" stroke="#E99E5A" data-phase-segment="123" />
+      <path d="M530.762768122 589.276244178 L531.965505231 583.261672966" stroke="#EAA25E" data-phase-segment="124" />
+      <path d="M531.944572444 583.380115540 L532.876255759 577.317640005" stroke="#EAA663" data-phase-segment="125" />
+      <path d="M532.860657956 577.436902461 L533.519411193 571.338731622" stroke="#EBAA67" data-phase-segment="126" />
+      <path d="M533.509179785 571.458573781 L533.893676301 565.336988542" stroke="#ECAE6B" data-phase-segment="127" />
+      <path d="M533.888831894 565.457169059 L533.998297364 559.324497477" stroke="#ECB270" data-phase-segment="128" />
+      <path d="M533.998849713 559.444774324 L533.833063688 553.313366785" stroke="#EDB674" data-phase-segment="129" />
+      <path d="M533.839011682 553.433497739 L533.398308034 547.315702082" stroke="#EEBB79" data-phase-segment="130" />
+      <path d="M533.409639693 547.435445217 L532.694905940 541.343581867" stroke="#EEBF7D" data-phase-segment="131" />
+      <path d="M532.711598445 541.462696035 L531.724273965 535.409033195" stroke="#EFC381" data-phase-segment="132" />
+      <path d="M531.746293698 535.527278517 L530.488366832 529.524007458" stroke="#EFC786" data-phase-segment="133" />
+      <path d="M530.515669450 529.641145803 L528.989673495 523.700356314" stroke="#F0CB8A" data-phase-segment="134" />
+      <path d="M529.022204012 523.816151781 L527.231212121 517.949807821" stroke="#F1CF8E" data-phase-segment="135" />
+      <path d="M527.268905026 518.064027214 L525.216524018 512.283942820" stroke="#F1D393" data-phase-segment="136" />
+      <path d="M525.259303403 512.396356116 L522.949666500 506.714171607" stroke="#F2D797" data-phase-segment="137" />
+      <path d="M522.997446212 506.824552420 L520.435204716 501.251710961" stroke="#F3DB9B" data-phase-segment="138" />
+      <path d="M520.487888534 501.359837000 L517.678202458 495.907561551" stroke="#F3DFA0" data-phase-segment="139" />
+    </g>
+    <g id="matching-M0" fill="none" stroke="#99BC91" stroke-width="2" stroke-dasharray=".08 4" stroke-linecap="round" data-role="green-M0-perfect-matching">
+      <path d="M400.000000000 560.000000000 L472.996124255 520.328193340" data-pair="infinity,0" />
+      <path d="M414.495671635 478.194365085 L476.529006462 592.335701167" data-pair="1,6" />
+      <path d="M345.079682616 497.661848452 L422.433985896 639.993766487" data-pair="2,5" />
+      <path d="M317.019812757 564.071231402 L351.445716380 627.414894068" data-pair="3,4" />
+    </g>
+    <path d="M400.000000000 560.000000000 L523.433881390 612.154356721" fill="none" stroke="#262522" stroke-width="1" stroke-dasharray="3 4" opacity=".45" data-role="tonic-mirror-radius" />
+    <path d="M400.000000000 560.000000000 L423.380115540 428.055427556" fill="none" stroke="#262522" stroke-width="1" opacity=".62" data-role="phase-radius" />
+    <g id="phase-address-marks">
+      <circle cx="517.735684283" cy="496.013215064" r="2.7" fill="#F4E3A4" data-role="phase-band-0" data-glyph="θJ" />
+      <text x="534.429549965" y="486.940461976" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#898060" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill" data-role="phase-glyph-0">
+        <tspan>θ</tspan>
+        <tspan baseline-shift="sub" font-size="8">J</tspan>
+      </text>
+      <circle cx="423.380115540" cy="428.055427556" r="2.7" fill="#99BC91" data-role="phase-band-1" data-glyph="π" />
+      <text x="426.695206549" y="409.346868777" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#5D6D57" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill" data-role="phase-glyph-1">π</text>
+      <circle cx="311.418842928" cy="459.454594278" r="2.7" fill="#83AEC7" data-role="phase-band-2" data-glyph="ε" />
+      <text x="298.858828120" y="445.198156153" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#536771" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill" data-role="phase-glyph-2">ε</text>
+      <circle cx="266.160988318" cy="566.566502261" r="2.7" fill="#9996C3" data-role="phase-band-3" data-glyph="Φ" />
+      <text x="247.183815020" y="567.497573477" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#5D5B6F" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill" data-role="phase-glyph-3">Φ</text>
+      <circle cx="321.686639322" cy="668.733700109" r="2.7" fill="#BD94BB" data-role="phase-band-4" data-glyph="Λ" />
+      <text x="310.582506092" y="684.151165050" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#6E5A6B" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill" data-role="phase-glyph-4">Λ</text>
+      <circle cx="436.183848219" cy="689.022204012" r="2.7" fill="#C85044" data-role="phase-band-5" data-glyph="Ψ" />
+      <text x="441.314393861" y="707.316397118" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#743A32" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill" data-role="phase-glyph-5">Ψ</text>
+      <circle cx="523.433881390" cy="612.154356721" r="2.7" fill="#E7924D" data-role="phase-band-6" data-glyph="Θ" />
+      <text x="540.935700393" y="619.549377450" font-family="Georgia, Times New Roman, serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#835937" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill" data-role="phase-glyph-6">Θ</text>
+    </g>
+    <g id="office-addresses">
+      <circle cx="400.000000000" cy="560.000000000" r="2.8" fill="#262522" data-office-address="infinity" data-office="A8.Gravity" />
+      <text x="400.000000000" y="577.000000000" font-family="Georgia, Times New Roman, serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#262522" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill">∞ · Gravity</text>
+      <circle cx="472.996124255" cy="520.328193340" r="2.8" fill="#262522" data-office-address="0" data-office="A8.Light" />
+      <text x="472.996124255" y="508.328193340" font-family="Georgia, Times New Roman, serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#262522" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill">0 · Light</text>
+      <circle cx="414.495671635" cy="478.194365085" r="2.8" fill="#262522" data-office-address="1" data-office="A8.Memory" />
+      <text x="414.495671635" y="466.194365085" font-family="Georgia, Times New Roman, serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#262522" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill">1 · Memory</text>
+      <circle cx="345.079682616" cy="497.661848452" r="2.8" fill="#262522" data-office-address="2" data-office="A8.Time" />
+      <text x="345.079682616" y="485.661848452" font-family="Georgia, Times New Roman, serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#262522" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill">2 · Time</text>
+      <circle cx="317.019812757" cy="564.071231402" r="2.8" fill="#262522" data-office-address="3" data-office="A8.Horizon" />
+      <text x="317.019812757" y="576.071231402" font-family="Georgia, Times New Roman, serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#262522" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill">3 · Horizon</text>
+      <circle cx="351.445716380" cy="627.414894068" r="2.8" fill="#262522" data-office-address="4" data-office="A8.Silence" />
+      <text x="351.445716380" y="639.414894068" font-family="Georgia, Times New Roman, serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#262522" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill">4 · Silence</text>
+      <circle cx="422.433985896" cy="639.993766487" r="2.8" fill="#262522" data-office-address="5" data-office="A8.Scope" />
+      <text x="422.433985896" y="651.993766487" font-family="Georgia, Times New Roman, serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#262522" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill">5 · Scope</text>
+      <circle cx="476.529006462" cy="592.335701167" r="2.8" fill="#262522" data-office-address="6" data-office="A8.Motion" />
+      <text x="476.529006462" y="604.335701167" font-family="Georgia, Times New Roman, serif" font-size="10" text-anchor="middle" dominant-baseline="central" fill="#262522" stroke="#faf8f3" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill">6 · Motion</text>
+    </g>
+    <path d="M523.433881390 607.154356721 L528.433881390 612.154356721 L523.433881390 617.154356721 L518.433881390 612.154356721 Z" fill="#E7924D" stroke="#262522" stroke-width=".8" data-role="tonic-mirror-visible-phase-six-sevenths" />
+    <circle cx="423.380115540" cy="428.055427556" r="4.4" fill="#99BC91" stroke="#262522" stroke-width=".8" data-role="selected-visible-phase-one-seventh" />
+  </g>
+  <g id="equation" data-center="400,836" data-source="public reader matching() and MC-001-P computed C7" data-latex="E(K_8)=\bigsqcup_{r\in\mathbb Z_7}M_r" aria-label="The pairs of K eight are partitioned by the seven matchings M r">
+    <svg width="161.660000" height="47.200000" viewBox="0 0 137 40" version="1.1" x="319.170000" y="812.400000">
+      <metadata>
+        <rdf:RDF>
+          <ns2:Work>
+            <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+            <dc:date>2026-12-09T11:27:54.213756</dc:date>
+            <dc:format>image/svg+xml</dc:format>
+            <dc:creator>
+              <ns2:Agent>
+                <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+              </ns2:Agent>
+            </dc:creator>
+          </ns2:Work>
+        </rdf:RDF>
+      </metadata>
+      <defs>
+  </defs>
+      <g id="equation-figure_1">
+        <g id="equation-text_1">
+          <g style="fill: #4d4940" transform="translate(0 17) scale(0.22 -0.22)">
+            <defs>
+              <path id="equation-STIXGeneral-Italic-45" d="M 4058 4179  L 3859 3194  L 3718 3206  Q 3738 3366 3738 3501  Q 3738 3789 3501 3878  Q 3264 3968 2509 3968  Q 2240 3968 2157 3939  Q 2074 3910 2042 3802  L 1619 2310  L 2118 2310  Q 2541 2310 2681 2412  Q 2822 2515 3008 2931  L 3123 2906  L 2688 1421  L 2560 1453  Q 2605 1651 2605 1786  Q 2605 1939 2560 1984  Q 2451 2080 2061 2080  L 1562 2080  L 1357 1363  Q 1126 550 1126 429  Q 1126 211 1632 211  Q 2458 211 2931 461  Q 3174 589 3533 1088  L 3635 1037  L 3238 0  L -6 0  L -6 102  Q 269 154 352 227  Q 435 301 512 576  L 1299 3405  Q 1370 3642 1370 3814  Q 1370 3942 1270 3996  Q 1171 4051 877 4077  L 877 4179  L 4058 4179  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-28" d="M 1946 -1030  L 1869 -1133  Q 1126 -710 716 32  Q 307 774 307 1613  Q 307 3386 1888 4326  L 1946 4224  Q 1293 3667 1075 3126  Q 858 2586 858 1632  Q 858 685 1082 96  Q 1306 -493 1946 -1030  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Italic-4b" d="M 4621 4179  L 4621 4077  Q 4442 4077 4128 3840  L 2221 2400  L 3296 525  Q 3443 269 3552 201  Q 3661 134 3962 102  L 3962 0  L 2202 0  L 2202 102  L 2387 122  Q 2682 147 2682 326  Q 2682 365 2672 409  Q 2662 454 2630 515  Q 2598 576 2579 611  Q 2560 646 2509 736  Q 2458 826 2445 851  L 1658 2227  L 1242 710  Q 1171 467 1171 384  Q 1171 237 1264 182  Q 1357 128 1626 102  L 1626 0  L 45 0  L 45 102  Q 320 134 403 211  Q 486 288 563 557  L 1357 3405  Q 1446 3725 1446 3802  Q 1446 3936 1337 4000  Q 1229 4064 941 4077  L 941 4179  L 2669 4179  L 2669 4077  Q 2400 4058 2253 3958  Q 2106 3859 2035 3603  L 1696 2362  L 2675 3059  Q 3590 3706 3590 3936  Q 3590 4032 3360 4058  L 3206 4077  L 3206 4179  L 4621 4179  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-38" d="M 2848 992  Q 2848 499 2505 204  Q 2163 -90 1587 -90  Q 1050 -90 704 204  Q 358 499 358 954  Q 358 1293 524 1533  Q 691 1773 1190 2125  Q 710 2522 553 2765  Q 397 3008 397 3328  Q 397 3782 745 4054  Q 1094 4326 1638 4326  Q 2106 4326 2410 4060  Q 2714 3795 2714 3411  Q 2714 3059 2531 2848  Q 2349 2637 1856 2374  Q 2432 1990 2640 1689  Q 2848 1389 2848 992  z M 2272 3411  Q 2272 3744 2086 3945  Q 1901 4147 1574 4147  Q 1248 4147 1059 3977  Q 870 3808 870 3513  Q 870 3219 1059 2979  Q 1248 2739 1670 2490  Q 1997 2682 2134 2896  Q 2272 3110 2272 3411  z M 1734 1741  L 1357 1997  Q 1075 1766 960 1545  Q 845 1325 845 1011  Q 845 576 1065 333  Q 1286 90 1658 90  Q 1971 90 2166 285  Q 2362 480 2362 794  Q 2362 1082 2214 1299  Q 2067 1517 1734 1741  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-29" d="M 186 4224  L 262 4326  Q 992 3891 1408 3148  Q 1824 2406 1824 1581  Q 1824 -166 243 -1133  L 186 -1030  Q 845 -486 1059 54  Q 1274 595 1274 1562  Q 1274 2534 1059 3120  Q 845 3706 186 4224  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-3d" d="M 4077 2048  L 307 2048  L 307 2470  L 4077 2470  L 4077 2048  z M 4077 768  L 307 768  L 307 1190  L 4077 1190  L 4077 768  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-2a06" d="M 5312 -1658  L 602 -1658  L 602 4883  L 1114 4883  L 1114 -1146  L 4800 -1146  L 4800 4883  L 5312 4883  L 5312 -1658  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Italic-72" d="M 1126 1427  L 1229 1651  Q 1446 2131 1830 2534  Q 2106 2822 2336 2822  Q 2470 2822 2553 2732  Q 2637 2643 2637 2496  Q 2637 2349 2557 2249  Q 2477 2150 2336 2150  Q 2214 2150 2112 2317  Q 2061 2406 2010 2406  Q 1837 2406 1485 1805  Q 1267 1434 1136 1104  Q 1005 774 774 0  L 288 0  L 806 1869  Q 909 2246 909 2394  Q 909 2560 666 2560  Q 614 2560 467 2541  L 467 2650  L 1459 2822  L 1478 2810  L 1126 1427  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-2208" d="M 4000 -173  L 2138 -173  Q 1382 -173 883 355  Q 384 883 384 1612  Q 384 2342 877 2870  Q 1370 3398 2118 3398  L 4000 3398  L 4000 2976  L 2144 2976  Q 1664 2976 1286 2633  Q 909 2291 826 1824  L 4000 1824  L 4000 1402  L 819 1402  Q 902 934 1280 592  Q 1658 250 2138 250  L 4000 250  L 4000 -173  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Italic-2124" d="M 4800 3942  L 1382 256  L 1382 237  L 4128 237  L 4070 0  L 45 0  L 45 237  L 3494 3930  L 3494 3942  L 909 3942  L 966 4179  L 4800 4179  L 4800 3942  z M 4467 3942  L 3827 3942  L 390 237  L 1050 237  L 4467 3942  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-37" d="M 2874 4134  L 1517 -51  L 1101 -51  L 2368 3763  L 992 3763  Q 717 3763 582 3667  Q 448 3571 243 3238  L 128 3296  L 512 4237  L 2874 4237  L 2874 4134  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Italic-4d" d="M 5581 4179  L 5581 4077  Q 5318 4032 5225 3945  Q 5133 3859 5062 3603  L 4275 768  Q 4186 448 4186 371  Q 4186 243 4301 176  Q 4416 109 4704 102  L 4698 0  L 2963 0  L 2963 102  Q 3277 134 3405 243  Q 3533 352 3616 653  L 4422 3590  L 2016 0  L 1907 0  L 1510 3494  L 755 755  Q 698 550 698 410  Q 698 134 1146 102  L 1146 0  L -115 0  L -115 102  Q 141 134 259 284  Q 378 435 525 960  L 1254 3526  Q 1331 3789 1331 3859  Q 1331 4051 858 4077  L 858 4179  L 2016 4179  L 2374 1030  L 4518 4179  L 5581 4179  z " transform="scale(0.015625)" />
+            </defs>
+            <use xlink:href="#equation-STIXGeneral-Italic-45" transform="translate(0 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-28" transform="translate(61.099991 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-4b" transform="translate(94.399979 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-38" transform="translate(161.099976 -12.525) scale(0.7)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-29" transform="translate(200.50934 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-3d" transform="translate(248.249324 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-2a06" transform="translate(382.189305 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-72" transform="translate(331.189305 -89.660937) scale(0.7)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-2208" transform="translate(368.527298 -89.660937) scale(0.7)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-2124" transform="translate(426.585285 -89.660937) scale(0.7)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-37" transform="translate(479.365281 -98.920625) scale(0.49)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-4d" transform="translate(506.951836 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-72" transform="translate(590.251824 -12.525) scale(0.7)" />
+          </g>
+        </g>
+      </g>
+    </svg>
+  </g>
+  <g fill="#777065" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="400" y="932" font-size="11" letter-spacing="2.2">ANTHONY VITO COPPA</text>
+    <text x="400" y="956" font-size="9" letter-spacing="1.7">COPPALINI ARCHITECTURE</text>
+  </g>
+  <metadata id="cover-provenance">{
+  "title": "MOONLIGHT Phase Reader",
+  "carrier_title": "MOONLIGHT · Minimum Wheel · v0.8.4",
+  "author": "Anthony Vito Coppa",
+  "imprint": "Coppalini Architecture",
+  "source_file": "models/view/moonlight-phase-reader-v0.8.4.html",
+  "source_sha256": "70adec4bc28bf55590920cd3f402d469bbc592e2dbadd2409e69e6ea2ca080cb",
+  "source_receipt": "verification/receipts/MOONLIGHT-MC-001-P.public-recheck.json",
+  "source_receipt_sha256": "ad9c3a1cfffdc755cefaa75965ee5053abd69567c20891f53801a95248d0b798",
+  "frame_reference": "papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/COPPALINI_COVER_FRAME.svg",
+  "frame_sha256": "cca541de2294366cf1e9790d3a465be81d1ee2bd08d153d5990950eaffa03a6b",
+  "frame_preservation": "Original ivory ground, title typography and two-line reference baselines, all rings/ticks/bands, equation center, author and imprint.",
+  "selected_state": {
+    "registry": "A8",
+    "matching": "M0",
+    "view": "2d",
+    "tick": 360,
+    "visible_phase": "1/7",
+    "signed_phase_lift": "1/7",
+    "tonic_mirror_signed_lift": "-1/7",
+    "tonic_mirror_visible_phase": "6/7"
+  },
+  "display_map": {
+    "center": [
+      400,
+      560
+    ],
+    "phase_radius": 134,
+    "core_radius_ratio": 0.62,
+    "source_tonic_axis": "atan2(500,920)",
+    "formula": "(x,y)=(400+R cos(axis+2 pi phase),560-R sin(axis+2 pi phase))"
+  },
+  "phase_palette": [
+    {
+      "index": 0,
+      "glyph": "θJ",
+      "name": "yellow",
+      "hex": "#F4E3A4"
+    },
+    {
+      "index": 1,
+      "glyph": "π",
+      "name": "green",
+      "hex": "#99BC91"
+    },
+    {
+      "index": 2,
+      "glyph": "ε",
+      "name": "blue",
+      "hex": "#83AEC7"
+    },
+    {
+      "index": 3,
+      "glyph": "Φ",
+      "name": "indigo",
+      "hex": "#9996C3"
+    },
+    {
+      "index": 4,
+      "glyph": "Λ",
+      "name": "violet",
+      "hex": "#BD94BB"
+    },
+    {
+      "index": 5,
+      "glyph": "Ψ",
+      "name": "red",
+      "hex": "#C85044"
+    },
+    {
+      "index": 6,
+      "glyph": "Θ",
+      "name": "orange",
+      "hex": "#E7924D"
+    }
+  ],
+  "matching_palette": [
+    {
+      "matching": "M0",
+      "name": "green",
+      "hex": "#99BC91"
+    },
+    {
+      "matching": "M1",
+      "name": "blue",
+      "hex": "#83AEC7"
+    },
+    {
+      "matching": "M2",
+      "name": "indigo",
+      "hex": "#9996C3"
+    },
+    {
+      "matching": "M3",
+      "name": "violet",
+      "hex": "#BD94BB"
+    },
+    {
+      "matching": "M4",
+      "name": "red",
+      "hex": "#C85044"
+    },
+    {
+      "matching": "M5",
+      "name": "orange",
+      "hex": "#E7924D"
+    },
+    {
+      "matching": "M6",
+      "name": "yellow",
+      "hex": "#F4E3A4"
+    }
+  ],
+  "matchings": [
+    [
+      [
+        "infinity",
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    [
+      [
+        "infinity",
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      [
+        "infinity",
+        2
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    [
+      [
+        "infinity",
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    [
+      [
+        "infinity",
+        4
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        "infinity",
+        5
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      [
+        "infinity",
+        6
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  ],
+  "displayed_matching": [
+    [
+      "infinity",
+      0
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "checks": {
+    "matching_count": 7,
+    "pairs_per_matching": 4,
+    "distinct_pairs": 28,
+    "each_matching_covers_all_eight_addresses": true,
+    "all_pairs_equal_K8": true
+  },
+  "boundaries": [
+    "A8 office addresses retain their own names; center infinity is an office address.",
+    "Phase rail and matching colors retain separate source assignments.",
+    "The 548-address iris calculator is a separate reader and is not represented on this plate.",
+    "The tonic mirror is represented; the separate declared-coordinate mirror M is not drawn.",
+    "The public derivative carries no clock, time-standard or UTC claim.",
+    "The inherited colored frame is publication styling. Phase ticks, phase marks and crossings add no graph vertices."
+  ],
+  "cover_layout_changes": "Uniform diagram scaling and translation; typography follows the locked cover frame; no office or color-role reassignment."
+}</metadata>
+</svg>

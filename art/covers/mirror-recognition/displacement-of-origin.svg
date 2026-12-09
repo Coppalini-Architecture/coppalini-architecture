@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="1050" viewBox="0 0 800 1050" role="img" aria-labelledby="cover-title cover-description" data-source-edition="v0.2; canonical reader edition">
+  <title id="cover-title">The Displacement of the Origin — cover</title>
+  <desc id="cover-description">Return with retained lift, from Exact Closure II of The Displacement of the Origin. The quotient read returns, q(xi + varpi) = q(xi), while the occurrence addresses remain distinct, xi + varpi != xi. The one-turn path and its projected phase ellipse follow the source visual companion. A dashed vertical correspondence joins the distinct reference and return addresses. Only these two endpoints are marked. The height, pitch, ellipse compression and angle are schematic layout conventions without numerical calibration. The original ivory Coppalini frame, typography, rings, bands and footer are retained.</desc>
+  <rect width="800" height="1050" fill="#faf8f3" />
+  <text x="400" y="143" fill="#262522" stroke="none" font-family="Georgia, Times New Roman, serif" text-anchor="middle" font-size="42">The Displacement</text>
+  <text x="400" y="192" fill="#262522" stroke="none" font-family="Georgia, Times New Roman, serif" text-anchor="middle" font-size="42">of the Origin</text>
+  <g fill="none" stroke="#b38d4e" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter">
+    <circle cx="400" cy="560" r="202" />
+    <circle cx="400" cy="560" r="185" opacity=".5" />
+    <path d="M605,560 L616,560" opacity=".5" />
+    <path d="M599.86022,605.61679 L604.73486,606.7294" opacity=".5" />
+    <path d="M584.69862,648.94617 L589.20346,651.11559" opacity=".5" />
+    <path d="M560.27545,687.81541 L564.18461,690.93286" opacity=".5" />
+    <path d="M527.81541,720.27545 L530.93286,724.18461" opacity=".5" />
+    <path d="M488.94617,744.69862 L491.11559,749.20346" opacity=".5" />
+    <path d="M445.61679,759.86022 L446.7294,764.73486" opacity=".5" />
+    <path d="M400,765 L400,776" opacity=".5" />
+    <path d="M354.38321,759.86022 L353.2706,764.73486" opacity=".5" />
+    <path d="M311.05383,744.69862 L308.88441,749.20346" opacity=".5" />
+    <path d="M272.18459,720.27545 L269.06714,724.18461" opacity=".5" />
+    <path d="M239.72455,687.81541 L235.81539,690.93286" opacity=".5" />
+    <path d="M215.30138,648.94617 L210.79654,651.11559" opacity=".5" />
+    <path d="M200.13978,605.61679 L195.26514,606.7294" opacity=".5" />
+    <path d="M195,560 L184,560" opacity=".5" />
+    <path d="M200.13978,514.38321 L195.26514,513.2706" opacity=".5" />
+    <path d="M215.30138,471.05383 L210.79654,468.88441" opacity=".5" />
+    <path d="M239.72455,432.18459 L235.81539,429.06714" opacity=".5" />
+    <path d="M272.18459,399.72455 L269.06714,395.81539" opacity=".5" />
+    <path d="M311.05383,375.30138 L308.88441,370.79654" opacity=".5" />
+    <path d="M354.38321,360.13978 L353.2706,355.26514" opacity=".5" />
+    <path d="M400,355 L400,344" opacity=".5" />
+    <path d="M445.61679,360.13978 L446.7294,355.26514" opacity=".5" />
+    <path d="M488.94617,375.30138 L491.11559,370.79654" opacity=".5" />
+    <path d="M527.81541,399.72455 L530.93286,395.81539" opacity=".5" />
+    <path d="M560.27545,432.18459 L564.18461,429.06714" opacity=".5" />
+    <path d="M584.69862,471.05383 L589.20346,468.88441" opacity=".5" />
+    <path d="M599.86022,514.38321 L604.73486,513.2706" opacity=".5" />
+    <path d="M400,344 L400,375" opacity=".65" />
+    <path d="M400,745 L400,776" opacity=".65" />
+    <path d="M184,560 L215,560" opacity=".65" />
+    <path d="M585,560 L616,560" opacity=".65" />
+    <path d="M335.28415,397.40584 A175 175 0 0 1 464.71585,397.40584" stroke="#a4bfae" stroke-width="6" opacity=".7" />
+    <path d="M486.77156,408.02732 A175 175 0 0 1 567.4709,509.22109" stroke="#a2b4cd" stroke-width="6" opacity=".7" />
+    <path d="M572.91821,533.08732 A175 175 0 0 1 544.11695,659.27389" stroke="#a6a4c5" stroke-width="6" opacity=".7" />
+    <path d="M528.85392,678.41312 A175 175 0 0 1 412.24,734.57143" stroke="#b9a8bf" stroke-width="6" opacity=".7" />
+    <path d="M387.76,734.57143 A175 175 0 0 1 271.14608,678.41312" stroke="#d8a6a3" stroke-width="6" opacity=".7" />
+    <path d="M255.88305,659.27389 A175 175 0 0 1 227.08179,533.08732" stroke="#e1bc9b" stroke-width="6" opacity=".7" />
+    <path d="M232.5291,509.22109 A175 175 0 0 1 313.22844,408.02732" stroke="#d9d09e" stroke-width="6" opacity=".7" />
+  </g>
+  <g id="verified-diagram" data-center="400,560" data-max-content-radius="169" data-source="Exact Closure II — Return · Memory · Transport; readable-reality-return.svg" stroke-linecap="round">
+    <ellipse cx="400" cy="670" rx="105" ry="24" fill="none" stroke="#b38d4e" stroke-width="1" opacity=".48" data-role="projected-phase-circle" />
+    <path d="M400 424V694" fill="none" stroke="#a4bfae" stroke-width="1.2" stroke-dasharray="3 5" data-role="same-read-correspondence-between-distinct-occurrence-addresses" />
+    <path d="M400 694 C406.872233930 691.187500000 413.744297930 688.220293891 420.484483812 685.101346730 C427.224669693 681.982399568 433.832644128 678.711726510 440.181760398 675.298108780 C446.530876669 671.884491050 452.620820786 668.327958377 458.334874467 664.642770695 C464.048928148 660.957583014 469.386808811 657.143783483 474.246212025 653.220562748 C479.105615238 649.297342014 483.486300686 645.264755005 487.304309292 641.146185592 C491.122317897 637.027616180 494.377460845 632.823128953 497.007350914 628.559402377 C499.637240982 624.295675801 501.641748112 619.972781644 502.982454442 615.619667728 C504.323160773 611.266553813 505.000000000 606.883296327 505.000000000 602.500000000 C505.000000000 598.116703673 504.323160773 593.733446187 502.982454442 589.380332272 C501.641748112 585.027218356 499.637240982 580.704324199 497.007350914 576.440597623 C494.377460845 572.176871047 491.122317897 567.972383820 487.304309292 563.853814408 C483.486300686 559.735244995 479.105615238 555.702657986 474.246212025 551.779437252 C469.386808811 547.856216517 464.048928148 544.042416986 458.334874467 540.357229305 C452.620820786 536.672041623 446.530876669 533.115508950 440.181760398 529.701891220 C433.832644128 526.288273490 427.224669693 523.017600432 420.484483812 519.898653270 C413.744297930 516.779706109 406.872233930 513.812500000 400.000000000 511.000000000 C393.127766070 508.187500000 386.255702070 505.529706109 379.515516188 503.023653270 C372.775330307 500.517600432 366.167355872 498.163273490 359.818239602 495.951891220 C353.469123331 493.740508950 347.379179214 491.672041623 341.665125533 489.732229305 C335.951071852 487.792416986 330.613191189 485.981216517 325.753787975 484.279437252 C320.894384762 482.577657986 316.513699314 480.985244995 312.695690708 479.478814408 C308.877682103 477.972383820 305.622539155 476.551871047 302.992649086 475.190597623 C300.362759018 473.829324199 298.358251888 472.527218356 297.017545558 471.255332272 C295.676839227 469.983446187 295.000000000 468.741703673 295.000000000 467.500000000 C295.000000000 466.258296327 295.676839227 465.016553813 297.017545558 463.744667728 C298.358251888 462.472781644 300.362759018 461.170675801 302.992649086 459.809402377 C305.622539155 458.448128953 308.877682103 457.027616180 312.695690708 455.521185592 C316.513699314 454.014755005 320.894384762 452.422342014 325.753787975 450.720562748 C330.613191189 449.018783483 335.951071852 447.207583014 341.665125533 445.267770695 C347.379179214 443.327958377 353.469123331 441.259491050 359.818239602 439.048108780 C366.167355872 436.836726510 372.775330307 434.482399568 379.515516188 431.976346730 C386.255702070 429.470293891 393.127766070 426.812500000 400.000000000 424.000000000" fill="none" stroke="#b38d4e" stroke-width="1.6" data-role="one-lifted-return-path" data-parameterization="x=400+105 sin(t); y=670+24 cos(t)-270 t/(2 pi); 0&lt;=t&lt;=2 pi" />
+    <path d="M499.940762519 574.507788965 L493.173048707 570.841994406 L494.828838563 578.358533500" fill="none" stroke="#b38d4e" stroke-width="1.2" data-role="transport-direction" />
+    <circle cx="400" cy="694" r="4.2" fill="#d9d09e" stroke="#b38d4e" stroke-width="1.2" data-role="reference-occurrence-xi" />
+    <circle cx="400" cy="424" r="4.2" fill="#faf8f3" stroke="#b38d4e" stroke-width="1.2" data-role="returned-occurrence-xi-plus-varpi" />
+    <svg width="7.000000" height="13.000000" viewBox="0 0 7 13" version="1.1" x="415.500000" y="695.500000" aria-label="reference occurrence xi">
+      <metadata>
+        <rdf:RDF>
+          <ns2:Work>
+            <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+            <dc:date>2026-12-09T10:57:52.888007</dc:date>
+            <dc:format>image/svg+xml</dc:format>
+            <dc:creator>
+              <ns2:Agent>
+                <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+              </ns2:Agent>
+            </dc:creator>
+          </ns2:Work>
+        </rdf:RDF>
+      </metadata>
+      <defs>
+  </defs>
+      <g id="formula-1-figure_1">
+        <g id="formula-1-text_1">
+          <g style="fill: #4d4940" transform="translate(0 10) scale(0.14 -0.14)">
+            <defs>
+              <path id="formula-1-STIXGeneral-Italic-3be" d="M 1894 4371  L 1920 4269  Q 1453 4115 1453 3808  Q 1453 3654 1638 3622  Q 2221 4013 2554 4013  Q 2854 4013 2854 3814  Q 2854 3622 2601 3510  Q 2349 3398 1856 3398  Q 1619 3398 1465 3180  Q 1312 2963 1312 2790  Q 1312 2573 1478 2451  Q 1856 2714 2362 2714  Q 2701 2714 2701 2522  Q 2701 2406 2617 2326  Q 2534 2246 2406 2208  Q 2278 2170 2169 2154  Q 2061 2138 1965 2138  Q 1779 2138 1504 2221  Q 1158 2106 841 1741  Q 525 1376 518 1043  Q 518 730 694 589  Q 870 448 1216 448  Q 1261 448 1350 451  Q 1440 454 1459 454  Q 1862 454 2080 294  Q 2298 134 2298 -134  Q 2298 -422 2118 -678  Q 1978 -896 1728 -1040  Q 1478 -1184 1261 -1184  Q 1082 -1184 957 -1101  Q 832 -1018 832 -851  Q 832 -742 909 -662  Q 986 -582 1107 -582  Q 1210 -582 1328 -675  Q 1446 -768 1523 -768  Q 1734 -768 1888 -643  Q 2042 -518 2042 -326  Q 2042 -6 1555 -6  Q 1472 -6 1270 -38  Q 1069 -70 973 -70  Q 192 -70 192 685  Q 198 1210 508 1651  Q 819 2093 1312 2336  Q 1075 2496 1075 2739  Q 1075 3117 1446 3424  Q 1363 3424 1254 3510  Q 1146 3597 1146 3712  Q 1146 4179 1894 4371  z " transform="scale(0.015625)" />
+            </defs>
+            <use xlink:href="#formula-1-STIXGeneral-Italic-3be" transform="translate(0 0.703125)" />
+          </g>
+        </g>
+      </g>
+    </svg>
+    <svg width="32.000000" height="13.000000" viewBox="0 0 32 13" version="1.1" x="414.000000" y="414.500000" aria-label="returned occurrence xi plus varpi">
+      <metadata>
+        <rdf:RDF>
+          <ns2:Work>
+            <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+            <dc:date>2026-12-09T10:57:52.895982</dc:date>
+            <dc:format>image/svg+xml</dc:format>
+            <dc:creator>
+              <ns2:Agent>
+                <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+              </ns2:Agent>
+            </dc:creator>
+          </ns2:Work>
+        </rdf:RDF>
+      </metadata>
+      <defs>
+  </defs>
+      <g id="formula-2-figure_1">
+        <g id="formula-2-text_1">
+          <g style="fill: #4d4940" transform="translate(0 10) scale(0.14 -0.14)">
+            <defs>
+              <path id="formula-2-STIXGeneral-Italic-3be" d="M 1894 4371  L 1920 4269  Q 1453 4115 1453 3808  Q 1453 3654 1638 3622  Q 2221 4013 2554 4013  Q 2854 4013 2854 3814  Q 2854 3622 2601 3510  Q 2349 3398 1856 3398  Q 1619 3398 1465 3180  Q 1312 2963 1312 2790  Q 1312 2573 1478 2451  Q 1856 2714 2362 2714  Q 2701 2714 2701 2522  Q 2701 2406 2617 2326  Q 2534 2246 2406 2208  Q 2278 2170 2169 2154  Q 2061 2138 1965 2138  Q 1779 2138 1504 2221  Q 1158 2106 841 1741  Q 525 1376 518 1043  Q 518 730 694 589  Q 870 448 1216 448  Q 1261 448 1350 451  Q 1440 454 1459 454  Q 1862 454 2080 294  Q 2298 134 2298 -134  Q 2298 -422 2118 -678  Q 1978 -896 1728 -1040  Q 1478 -1184 1261 -1184  Q 1082 -1184 957 -1101  Q 832 -1018 832 -851  Q 832 -742 909 -662  Q 986 -582 1107 -582  Q 1210 -582 1328 -675  Q 1446 -768 1523 -768  Q 1734 -768 1888 -643  Q 2042 -518 2042 -326  Q 2042 -6 1555 -6  Q 1472 -6 1270 -38  Q 1069 -70 973 -70  Q 192 -70 192 685  Q 198 1210 508 1651  Q 819 2093 1312 2336  Q 1075 2496 1075 2739  Q 1075 3117 1446 3424  Q 1363 3424 1254 3510  Q 1146 3597 1146 3712  Q 1146 4179 1894 4371  z " transform="scale(0.015625)" />
+              <path id="formula-2-STIXGeneral-Regular-2b" d="M 4070 1408  L 2400 1408  L 2400 -262  L 1978 -262  L 1978 1408  L 307 1408  L 307 1830  L 1978 1830  L 1978 3501  L 2400 3501  L 2400 1830  L 4070 1830  L 4070 1408  z " transform="scale(0.015625)" />
+              <path id="formula-2-STIXGeneral-Italic-3d6" d="M 5325 2739  L 5184 2266  L 4774 2266  Q 4826 2061 4826 1824  Q 4826 1357 4550 838  Q 4307 390 3974 160  Q 3642 -70 3309 -70  Q 2982 -70 2832 45  Q 2682 160 2579 390  Q 2381 141 2176 35  Q 1971 -70 1638 -70  Q 1299 -70 1056 160  Q 813 390 813 832  Q 813 1101 877 1350  Q 1011 1837 1376 2266  L 1152 2266  Q 858 2266 646 2102  Q 435 1939 211 1638  L 109 1638  Q 262 2022 624 2380  Q 986 2739 1395 2739  L 5325 2739  z M 4250 2266  L 1882 2266  Q 1658 1965 1504 1504  Q 1350 1043 1350 666  Q 1350 64 1715 64  Q 1939 64 2185 301  Q 2432 538 2496 774  Q 2483 870 2483 1152  Q 2483 1434 2630 1702  Q 2778 1971 2989 1971  Q 3194 1971 3194 1677  Q 3194 1299 2829 736  Q 2816 691 2816 602  Q 2816 384 2928 224  Q 3040 64 3232 64  Q 3514 64 3734 278  Q 3955 493 4067 813  Q 4179 1133 4233 1430  Q 4288 1728 4288 1971  Q 4288 2099 4250 2266  z " transform="scale(0.015625)" />
+            </defs>
+            <use xlink:href="#formula-2-STIXGeneral-Italic-3be" transform="translate(0 0.703125)" />
+            <use xlink:href="#formula-2-STIXGeneral-Regular-2b" transform="translate(59.83999 0.703125)" />
+            <use xlink:href="#formula-2-STIXGeneral-Italic-3d6" transform="translate(142.779971 0.703125)" />
+          </g>
+        </g>
+      </g>
+    </svg>
+  </g>
+  <g id="equation" data-center="400,836" data-latex="q(\xi+\varpi)=q(\xi),\quad\xi+\varpi\ne\xi" data-source="displacement-of-origin-v0.2.txt, Exact Closure II">
+    <svg width="279.660000" height="24.780000" viewBox="0 0 237 21" version="1.1" x="260.170000" y="823.610000" aria-label="q of xi plus varpi equals q of xi; xi plus varpi is distinct from xi">
+      <metadata>
+        <rdf:RDF>
+          <ns2:Work>
+            <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+            <dc:date>2026-12-09T10:57:52.903567</dc:date>
+            <dc:format>image/svg+xml</dc:format>
+            <dc:creator>
+              <ns2:Agent>
+                <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+              </ns2:Agent>
+            </dc:creator>
+          </ns2:Work>
+        </rdf:RDF>
+      </metadata>
+      <defs>
+  </defs>
+      <g id="formula-3-figure_1">
+        <g id="formula-3-text_1">
+          <g style="fill: #4d4940" transform="translate(0 16) scale(0.22 -0.22)">
+            <defs>
+              <path id="formula-3-STIXGeneral-Italic-71" d="M 3098 2739  L 2042 -966  Q 2029 -1018 2029 -1037  Q 2029 -1235 2394 -1235  L 2490 -1235  L 2490 -1338  L 973 -1338  L 973 -1235  Q 1267 -1216 1382 -1139  Q 1498 -1062 1555 -877  L 2131 979  Q 1754 378 1466 154  Q 1178 -70 800 -70  Q 499 -70 329 128  Q 160 326 160 672  Q 160 1165 445 1670  Q 730 2176 1168 2499  Q 1606 2822 2035 2822  Q 2438 2822 2528 2426  L 2630 2739  L 3098 2739  z M 2432 2298  Q 2432 2458 2323 2570  Q 2214 2682 2054 2682  Q 1792 2682 1459 2368  Q 1133 2054 921 1606  Q 710 1158 710 762  Q 710 269 1050 269  Q 1312 269 1574 499  Q 1901 781 2166 1341  Q 2432 1901 2432 2298  z " transform="scale(0.015625)" />
+              <path id="formula-3-STIXGeneral-Regular-28" d="M 1946 -1030  L 1869 -1133  Q 1126 -710 716 32  Q 307 774 307 1613  Q 307 3386 1888 4326  L 1946 4224  Q 1293 3667 1075 3126  Q 858 2586 858 1632  Q 858 685 1082 96  Q 1306 -493 1946 -1030  z " transform="scale(0.015625)" />
+              <path id="formula-3-STIXGeneral-Italic-3be" d="M 1894 4371  L 1920 4269  Q 1453 4115 1453 3808  Q 1453 3654 1638 3622  Q 2221 4013 2554 4013  Q 2854 4013 2854 3814  Q 2854 3622 2601 3510  Q 2349 3398 1856 3398  Q 1619 3398 1465 3180  Q 1312 2963 1312 2790  Q 1312 2573 1478 2451  Q 1856 2714 2362 2714  Q 2701 2714 2701 2522  Q 2701 2406 2617 2326  Q 2534 2246 2406 2208  Q 2278 2170 2169 2154  Q 2061 2138 1965 2138  Q 1779 2138 1504 2221  Q 1158 2106 841 1741  Q 525 1376 518 1043  Q 518 730 694 589  Q 870 448 1216 448  Q 1261 448 1350 451  Q 1440 454 1459 454  Q 1862 454 2080 294  Q 2298 134 2298 -134  Q 2298 -422 2118 -678  Q 1978 -896 1728 -1040  Q 1478 -1184 1261 -1184  Q 1082 -1184 957 -1101  Q 832 -1018 832 -851  Q 832 -742 909 -662  Q 986 -582 1107 -582  Q 1210 -582 1328 -675  Q 1446 -768 1523 -768  Q 1734 -768 1888 -643  Q 2042 -518 2042 -326  Q 2042 -6 1555 -6  Q 1472 -6 1270 -38  Q 1069 -70 973 -70  Q 192 -70 192 685  Q 198 1210 508 1651  Q 819 2093 1312 2336  Q 1075 2496 1075 2739  Q 1075 3117 1446 3424  Q 1363 3424 1254 3510  Q 1146 3597 1146 3712  Q 1146 4179 1894 4371  z " transform="scale(0.015625)" />
+              <path id="formula-3-STIXGeneral-Regular-2b" d="M 4070 1408  L 2400 1408  L 2400 -262  L 1978 -262  L 1978 1408  L 307 1408  L 307 1830  L 1978 1830  L 1978 3501  L 2400 3501  L 2400 1830  L 4070 1830  L 4070 1408  z " transform="scale(0.015625)" />
+              <path id="formula-3-STIXGeneral-Italic-3d6" d="M 5325 2739  L 5184 2266  L 4774 2266  Q 4826 2061 4826 1824  Q 4826 1357 4550 838  Q 4307 390 3974 160  Q 3642 -70 3309 -70  Q 2982 -70 2832 45  Q 2682 160 2579 390  Q 2381 141 2176 35  Q 1971 -70 1638 -70  Q 1299 -70 1056 160  Q 813 390 813 832  Q 813 1101 877 1350  Q 1011 1837 1376 2266  L 1152 2266  Q 858 2266 646 2102  Q 435 1939 211 1638  L 109 1638  Q 262 2022 624 2380  Q 986 2739 1395 2739  L 5325 2739  z M 4250 2266  L 1882 2266  Q 1658 1965 1504 1504  Q 1350 1043 1350 666  Q 1350 64 1715 64  Q 1939 64 2185 301  Q 2432 538 2496 774  Q 2483 870 2483 1152  Q 2483 1434 2630 1702  Q 2778 1971 2989 1971  Q 3194 1971 3194 1677  Q 3194 1299 2829 736  Q 2816 691 2816 602  Q 2816 384 2928 224  Q 3040 64 3232 64  Q 3514 64 3734 278  Q 3955 493 4067 813  Q 4179 1133 4233 1430  Q 4288 1728 4288 1971  Q 4288 2099 4250 2266  z " transform="scale(0.015625)" />
+              <path id="formula-3-STIXGeneral-Regular-29" d="M 186 4224  L 262 4326  Q 992 3891 1408 3148  Q 1824 2406 1824 1581  Q 1824 -166 243 -1133  L 186 -1030  Q 845 -486 1059 54  Q 1274 595 1274 1562  Q 1274 2534 1059 3120  Q 845 3706 186 4224  z " transform="scale(0.015625)" />
+              <path id="formula-3-STIXGeneral-Regular-3d" d="M 4077 2048  L 307 2048  L 307 2470  L 4077 2470  L 4077 2048  z M 4077 768  L 307 768  L 307 1190  L 4077 1190  L 4077 768  z " transform="scale(0.015625)" />
+              <path id="formula-3-STIXGeneral-Regular-2c" d="M 531 -902  L 467 -781  Q 998 -422 998 -96  Q 998 -13 909 -13  Q 883 -13 822 -25  Q 762 -38 723 -38  Q 352 -38 352 288  Q 352 454 457 553  Q 563 653 736 653  Q 954 653 1101 496  Q 1248 339 1248 96  Q 1248 -198 1053 -473  Q 858 -749 531 -902  z " transform="scale(0.015625)" />
+              <path id="formula-3-STIXGeneral-Regular-2260" d="M 4077 768  L 1990 768  L 1222 -998  L 877 -998  L 1645 768  L 307 768  L 307 1190  L 1830 1190  L 2208 2048  L 307 2048  L 307 2470  L 2394 2470  L 3162 4237  L 3507 4237  L 2733 2470  L 4077 2470  L 4077 2048  L 2554 2048  L 2176 1190  L 4077 1190  L 4077 768  z " transform="scale(0.015625)" />
+            </defs>
+            <use xlink:href="#formula-3-STIXGeneral-Italic-71" transform="translate(0 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Regular-28" transform="translate(49.999985 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Italic-3be" transform="translate(83.299973 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Regular-2b" transform="translate(143.139963 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Italic-3d6" transform="translate(226.079944 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Regular-29" transform="translate(305.279926 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Regular-3d" transform="translate(353.01991 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Italic-71" transform="translate(435.959891 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Regular-28" transform="translate(485.959875 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Italic-3be" transform="translate(519.259863 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Regular-29" transform="translate(564.659857 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Regular-2c" transform="translate(597.959845 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Italic-3be" transform="translate(709.599808 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Regular-2b" transform="translate(769.439798 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Italic-3d6" transform="translate(852.379779 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Regular-2260" transform="translate(946.019757 0.703125)" />
+            <use xlink:href="#formula-3-STIXGeneral-Italic-3be" transform="translate(1028.959738 0.703125)" />
+          </g>
+        </g>
+      </g>
+    </svg>
+  </g>
+  <g fill="#777065" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="400" y="932" font-size="11" letter-spacing="2.2">ANTHONY VITO COPPA</text>
+    <text x="400" y="956" font-size="9" letter-spacing="1.7">COPPALINI ARCHITECTURE</text>
+  </g>
+  <metadata id="cover-provenance">{
+  "title": "The Displacement of the Origin",
+  "subtitle": "Refusal Wall · Readable Reality Closure",
+  "author": "Anthony Vito Coppa",
+  "imprint": "Coppalini Architecture",
+  "source_date": "2026-11-24",
+  "source_version": "v0.2",
+  "source_reference": "Exact Closure II — Return · Memory · Transport",
+  "source_files": {
+    "displacement-of-origin-v0.2.txt": "7a4ec67c4d8fe7550746857d0dd5d1c3443bfcb934ee5e54927661609113cfbe",
+    "Displacement_Of_Origin_reader_edition.tex": "1de8d5801de82bf8a9ef27b10c3ee2cbf36e13641a606d826033025c7e6fd980",
+    "readable-reality-return.svg": "ddb1ae6da91af34382ccf55fdb6df0299275bf0af8b27f7d2128aa7a85566872"
+  },
+  "frame_reference": "papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/COPPALINI_COVER_FRAME.svg",
+  "frame_sha256": "cca541de2294366cf1e9790d3a465be81d1ee2bd08d153d5990950eaffa03a6b",
+  "background": "#faf8f3",
+  "frame_preservation": "Original canvas, title style, two-line reference baselines, rings, ticks, seven bands, equation centre, author and imprint.",
+  "diagram_roles": {
+    "ellipse": "projected phase circle",
+    "gold_path": "one lifted return",
+    "dashed_correspondence": "same quotient read with distinct occurrence addresses",
+    "endpoints": [
+      "reference xi",
+      "return xi+varpi"
+    ],
+    "arrow": "direction of addressed transport"
+  },
+  "layout_model": "Linear drawing projection (cos t, sin t, t/(2 pi)) -&gt; (400+105 sin t, 670+24 cos t-270 t/(2 pi)). The model only illustrates the source relation.",
+  "layout_boundary": "Display height and ellipse compression have no numerical calibration. Path crossings add no vertices. Frame colours retain their publication role."
+}</metadata>
+</svg>

@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="1050" viewBox="0 0 800 1050" role="img" aria-labelledby="cover-title cover-description" data-edition="Reader edition of Consolidation v0.2, 29 November 2026">
+  <title id="cover-title">Thermodynamics: The Typed Root of Entropy — cover</title>
+  <desc id="cover-description">Four distinct microstates form one compatible fiber E(m) under the coarse read pi-th. Every map arrow terminates at the separate macrostate m. With the explicitly illustrative unit counting measure, Omega(m)=4. The printed general caption is S_B(m)=k_B ln Omega(m), equation (3) of Thermodynamics: The Typed Root of Entropy, reader edition of Consolidation v0.2. The geometry displays a read and its fiber, with all four microstate distinctions retained. The original ivory Coppalini frame and subtitle typography are preserved.</desc>
+  <rect width="800" height="1050" fill="#faf8f3" />
+  <text x="400" y="143" fill="#262522" stroke="none" font-family="Georgia, Times New Roman, serif" text-anchor="middle" font-size="42">Thermodynamics</text>
+  <text x="400" y="191" fill="#262522" stroke="none" font-family="Georgia, Times New Roman, serif" text-anchor="middle" font-size="18" opacity=".65">The Typed Root of Entropy</text>
+  <g fill="none" stroke="#b38d4e" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter">
+    <circle cx="400" cy="560" r="202" />
+    <circle cx="400" cy="560" r="185" opacity=".5" />
+    <path d="M605,560 L616,560" opacity=".5" />
+    <path d="M599.86022,605.61679 L604.73486,606.7294" opacity=".5" />
+    <path d="M584.69862,648.94617 L589.20346,651.11559" opacity=".5" />
+    <path d="M560.27545,687.81541 L564.18461,690.93286" opacity=".5" />
+    <path d="M527.81541,720.27545 L530.93286,724.18461" opacity=".5" />
+    <path d="M488.94617,744.69862 L491.11559,749.20346" opacity=".5" />
+    <path d="M445.61679,759.86022 L446.7294,764.73486" opacity=".5" />
+    <path d="M400,765 L400,776" opacity=".5" />
+    <path d="M354.38321,759.86022 L353.2706,764.73486" opacity=".5" />
+    <path d="M311.05383,744.69862 L308.88441,749.20346" opacity=".5" />
+    <path d="M272.18459,720.27545 L269.06714,724.18461" opacity=".5" />
+    <path d="M239.72455,687.81541 L235.81539,690.93286" opacity=".5" />
+    <path d="M215.30138,648.94617 L210.79654,651.11559" opacity=".5" />
+    <path d="M200.13978,605.61679 L195.26514,606.7294" opacity=".5" />
+    <path d="M195,560 L184,560" opacity=".5" />
+    <path d="M200.13978,514.38321 L195.26514,513.2706" opacity=".5" />
+    <path d="M215.30138,471.05383 L210.79654,468.88441" opacity=".5" />
+    <path d="M239.72455,432.18459 L235.81539,429.06714" opacity=".5" />
+    <path d="M272.18459,399.72455 L269.06714,395.81539" opacity=".5" />
+    <path d="M311.05383,375.30138 L308.88441,370.79654" opacity=".5" />
+    <path d="M354.38321,360.13978 L353.2706,355.26514" opacity=".5" />
+    <path d="M400,355 L400,344" opacity=".5" />
+    <path d="M445.61679,360.13978 L446.7294,355.26514" opacity=".5" />
+    <path d="M488.94617,375.30138 L491.11559,370.79654" opacity=".5" />
+    <path d="M527.81541,399.72455 L530.93286,395.81539" opacity=".5" />
+    <path d="M560.27545,432.18459 L564.18461,429.06714" opacity=".5" />
+    <path d="M584.69862,471.05383 L589.20346,468.88441" opacity=".5" />
+    <path d="M599.86022,514.38321 L604.73486,513.2706" opacity=".5" />
+    <path d="M400,344 L400,375" opacity=".65" />
+    <path d="M400,745 L400,776" opacity=".65" />
+    <path d="M184,560 L215,560" opacity=".65" />
+    <path d="M585,560 L616,560" opacity=".65" />
+    <path d="M335.28415,397.40584 A175 175 0 0 1 464.71585,397.40584" stroke="#a4bfae" stroke-width="6" opacity=".7" />
+    <path d="M486.77156,408.02732 A175 175 0 0 1 567.4709,509.22109" stroke="#a2b4cd" stroke-width="6" opacity=".7" />
+    <path d="M572.91821,533.08732 A175 175 0 0 1 544.11695,659.27389" stroke="#a6a4c5" stroke-width="6" opacity=".7" />
+    <path d="M528.85392,678.41312 A175 175 0 0 1 412.24,734.57143" stroke="#b9a8bf" stroke-width="6" opacity=".7" />
+    <path d="M387.76,734.57143 A175 175 0 0 1 271.14608,678.41312" stroke="#d8a6a3" stroke-width="6" opacity=".7" />
+    <path d="M255.88305,659.27389 A175 175 0 0 1 227.08179,533.08732" stroke="#e1bc9b" stroke-width="6" opacity=".7" />
+    <path d="M232.5291,509.22109 A175 175 0 0 1 313.22844,408.02732" stroke="#d9d09e" stroke-width="6" opacity=".7" />
+  </g>
+  <g id="verified-diagram" data-center="400,560" data-max-content-radius="169" data-source="Thermodynamics reader edition v0.2, section 1 equations (1)-(3), section 4 equation (7)" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="335" cy="560" rx="67" ry="103" fill="#b8c3ba" fill-opacity=".09" stroke="#8fa99b" stroke-width="1.1" stroke-opacity=".65" data-role="compatible-fiber-E-m" />
+    <text x="335" y="441" font-family="Georgia, Times New Roman, serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#4d4940" stroke="#faf8f3" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill" font-style="italic" data-role="fiber-label">E(m)</text>
+    <g id="coarse-read-map" stroke="#b38d4e" stroke-width="1.2" fill="none" opacity=".8">
+      <path d="M330 492 C385 492 452 560 514 560" data-role="pi-th-gamma-1-equals-m" />
+      <path d="M434.821180533 531.893728692 L438.288000000 536.064000000 L432.883120357 535.619842318" data-role="coarse-read-direction-1" />
+      <path d="M304 536 C385 536 452 560 514 560" data-role="pi-th-gamma-2-equals-m" />
+      <path d="M432.051498713 548.636141295 L436.624000000 551.552000000 L431.340734638 552.775563288" data-role="coarse-read-direction-2" />
+      <path d="M304 584 C385 584 452 560 514 560" data-role="pi-th-gamma-3-equals-m" />
+      <path d="M431.340734638 567.224436712 L436.624000000 568.448000000 L432.051498713 571.363858705" data-role="coarse-read-direction-3" />
+      <path d="M330 628 C385 628 452 560 514 560" data-role="pi-th-gamma-4-equals-m" />
+      <path d="M432.883120357 584.380157682 L438.288000000 583.936000000 L434.821180533 588.106271308" data-role="coarse-read-direction-4" />
+    </g>
+    <text x="471" y="520" font-family="Georgia, Times New Roman, serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#4d4940" stroke="#faf8f3" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill" data-role="coarse-read-label">
+      <tspan font-style="italic">π</tspan>
+      <tspan baseline-shift="sub" font-size="9" font-style="normal">th</tspan>
+    </text>
+    <g id="distinct-microstates">
+      <circle cx="330" cy="492" r="3.2" fill="#262522" data-microstate="gamma1" />
+      <text x="317" y="492" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#4d4940" stroke="#faf8f3" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill" data-role="microstate-label-1">
+        <tspan font-style="italic">γ</tspan>
+        <tspan baseline-shift="sub" font-size="8">1</tspan>
+      </text>
+      <circle cx="304" cy="536" r="3.2" fill="#262522" data-microstate="gamma2" />
+      <text x="291" y="536" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#4d4940" stroke="#faf8f3" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill" data-role="microstate-label-2">
+        <tspan font-style="italic">γ</tspan>
+        <tspan baseline-shift="sub" font-size="8">2</tspan>
+      </text>
+      <circle cx="304" cy="584" r="3.2" fill="#262522" data-microstate="gamma3" />
+      <text x="291" y="584" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#4d4940" stroke="#faf8f3" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill" data-role="microstate-label-3">
+        <tspan font-style="italic">γ</tspan>
+        <tspan baseline-shift="sub" font-size="8">3</tspan>
+      </text>
+      <circle cx="330" cy="628" r="3.2" fill="#262522" data-microstate="gamma4" />
+      <text x="317" y="628" font-family="Georgia, Times New Roman, serif" font-size="12" text-anchor="end" dominant-baseline="central" fill="#4d4940" stroke="#faf8f3" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill" data-role="microstate-label-4">
+        <tspan font-style="italic">γ</tspan>
+        <tspan baseline-shift="sub" font-size="8">4</tspan>
+      </text>
+    </g>
+    <circle cx="514" cy="560" r="4.8" fill="#faf8f3" stroke="#b38d4e" stroke-width="1.5" data-role="macrostate-m" />
+    <text x="514" y="541" font-family="Georgia, Times New Roman, serif" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#4d4940" stroke="#faf8f3" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill" font-style="italic" data-role="macrostate-label">m</text>
+  </g>
+  <g id="equation" data-center="400,836" data-source="Thermodynamics: The Typed Root of Entropy, reader edition v0.2, section 1 equation (3), page 1" data-latex="S_B(m)=k_B\ln\Omega(m)" aria-label="Boltzmann entropy of macrostate m equals the Boltzmann constant times the logarithm of its compatible multiplicity">
+    <svg width="189.980000" height="23.600000" viewBox="0 0 161 20" version="1.1" x="305.010000" y="824.200000">
+      <metadata>
+        <rdf:RDF>
+          <ns2:Work>
+            <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+            <dc:date>2026-12-09T12:36:47.562728</dc:date>
+            <dc:format>image/svg+xml</dc:format>
+            <dc:creator>
+              <ns2:Agent>
+                <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+              </ns2:Agent>
+            </dc:creator>
+          </ns2:Work>
+        </rdf:RDF>
+      </metadata>
+      <defs>
+  </defs>
+      <g id="equation-figure_1">
+        <g id="equation-text_1">
+          <g style="fill: #4d4940" transform="translate(0 16) scale(0.22 -0.22)">
+            <defs>
+              <path id="equation-STIXGeneral-Italic-53" d="M 3251 4269  L 2995 2989  L 2880 3008  Q 2880 3539 2720 3795  Q 2560 4051 2118 4051  Q 1786 4051 1594 3881  Q 1402 3712 1402 3411  Q 1402 3168 1504 3005  Q 1606 2842 2035 2413  Q 2464 1978 2611 1715  Q 2758 1453 2758 1133  Q 2758 589 2390 237  Q 2022 -115 1466 -115  Q 1222 -115 800 32  Q 595 109 499 109  Q 288 109 224 -96  L 109 -96  L 326 1338  L 454 1325  Q 442 1267 442 1178  Q 442 710 701 409  Q 960 109 1363 109  Q 1734 109 1968 336  Q 2202 563 2202 928  Q 2202 1139 2118 1308  Q 2035 1478 1818 1715  L 1568 1984  Q 1549 2003 1459 2102  Q 1370 2202 1318 2253  Q 1030 2560 934 2755  Q 838 2950 838 3213  Q 838 3699 1168 3980  Q 1498 4262 1978 4262  Q 2310 4262 2522 4173  Q 2707 4102 2816 4102  Q 2925 4102 2982 4134  Q 3040 4166 3104 4269  L 3251 4269  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Italic-42" d="M 832 4179  L 2432 4179  Q 3763 4179 3763 3219  Q 3763 2771 3354 2496  Q 3136 2349 2643 2246  L 2643 2240  Q 3450 1997 3450 1280  Q 3450 653 2973 326  Q 2496 0 1690 0  L -51 0  L -51 102  Q 211 141 304 230  Q 397 320 480 614  L 1254 3405  Q 1325 3654 1325 3814  Q 1325 3955 1229 4003  Q 1133 4051 832 4077  L 832 4179  z M 1587 2323  L 1830 2323  Q 2458 2323 2787 2572  Q 3117 2822 3117 3296  Q 3117 3654 2937 3820  Q 2758 3987 2368 3987  Q 2221 3987 2166 3977  Q 2112 3968 2067 3920  Q 2022 3872 1990 3757  L 1587 2323  z M 1523 2118  L 1318 1357  Q 1094 506 1094 461  Q 1094 192 1523 192  Q 2086 192 2422 473  Q 2758 755 2758 1280  Q 2758 1568 2636 1773  Q 2515 1978 2330 2042  Q 2112 2118 1523 2118  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-28" d="M 1946 -1030  L 1869 -1133  Q 1126 -710 716 32  Q 307 774 307 1613  Q 307 3386 1888 4326  L 1946 4224  Q 1293 3667 1075 3126  Q 858 2586 858 1632  Q 858 685 1082 96  Q 1306 -493 1946 -1030  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Italic-6d" d="M 4506 672  L 4474 627  Q 3981 -58 3552 -58  Q 3296 -58 3296 237  Q 3296 333 3379 659  L 3750 2112  Q 3795 2291 3795 2355  Q 3795 2413 3756 2451  Q 3718 2490 3667 2490  Q 3366 2490 2829 1741  Q 2592 1408 2457 1072  Q 2323 736 2138 0  L 1658 0  L 1830 595  Q 2266 2099 2266 2330  Q 2266 2490 2125 2490  Q 1965 2490 1702 2237  Q 1440 1984 1171 1574  Q 1011 1325 899 1043  Q 787 762 557 0  L 77 0  L 352 922  Q 704 2093 704 2381  Q 704 2522 442 2522  L 282 2522  L 282 2624  L 1318 2822  L 1338 2810  L 966 1472  Q 1798 2822 2374 2822  Q 2560 2822 2659 2720  Q 2758 2618 2758 2438  Q 2758 2195 2502 1466  Q 2842 2003 3069 2275  Q 3296 2547 3526 2694  Q 3731 2822 3930 2822  Q 4102 2822 4201 2710  Q 4301 2598 4301 2419  Q 4301 2336 4282 2240  L 3846 634  Q 3782 390 3782 346  Q 3782 243 3859 243  Q 4000 243 4275 582  L 4410 749  L 4506 672  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-29" d="M 186 4224  L 262 4326  Q 992 3891 1408 3148  Q 1824 2406 1824 1581  Q 1824 -166 243 -1133  L 186 -1030  Q 845 -486 1059 54  Q 1274 595 1274 1562  Q 1274 2534 1059 3120  Q 845 3706 186 4224  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-3d" d="M 4077 2048  L 307 2048  L 307 2470  L 4077 2470  L 4077 2048  z M 4077 768  L 307 768  L 307 1190  L 4077 1190  L 4077 768  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Italic-6b" d="M 2950 2739  L 2950 2637  Q 2720 2624 2464 2448  Q 2208 2272 1510 1651  L 1747 1088  Q 2099 262 2266 262  Q 2400 262 2554 531  Q 2586 582 2650 698  L 2746 627  Q 2522 224 2374 77  Q 2227 -70 2035 -70  Q 1894 -70 1782 42  Q 1670 154 1517 454  Q 1325 826 1133 1357  L 877 1152  L 570 0  L 90 0  L 992 3379  Q 1082 3699 1107 3942  Q 1088 4096 781 4096  L 666 4096  L 666 4198  Q 1146 4256 1670 4371  L 1709 4333  L 941 1414  L 1216 1626  Q 2131 2330 2131 2522  Q 2131 2637 1894 2637  L 1805 2637  L 1805 2739  L 2950 2739  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-6c" d="M 1645 0  L 134 0  L 134 96  Q 435 122 531 221  Q 627 320 627 589  L 627 3590  Q 627 3821 569 3910  Q 512 4000 358 4000  Q 224 4000 122 3987  L 122 4090  Q 730 4237 1133 4371  L 1165 4346  L 1165 557  Q 1165 288 1254 201  Q 1344 115 1645 96  L 1645 0  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-6e" d="M 3104 0  L 1773 0  L 1779 96  Q 2016 115 2096 233  Q 2176 352 2176 672  L 2176 1946  Q 2176 2592 1709 2592  Q 1549 2592 1408 2515  Q 1267 2438 1050 2227  L 1050 461  Q 1050 269 1136 192  Q 1222 115 1466 96  L 1466 0  L 115 0  L 115 96  Q 358 115 435 214  Q 512 314 512 602  L 512 2157  Q 512 2394 467 2483  Q 422 2573 288 2573  Q 160 2573 102 2547  L 102 2656  Q 550 2784 979 2944  L 1030 2925  L 1030 2426  L 1037 2426  Q 1491 2944 1958 2944  Q 2323 2944 2518 2688  Q 2714 2432 2714 1958  L 2714 544  Q 2714 288 2790 205  Q 2867 122 3104 96  L 3104 0  z " transform="scale(0.015625)" />
+              <path id="equation-STIXGeneral-Regular-3a9" d="M 4576 0  L 2746 0  L 2790 1030  Q 3187 1126 3440 1574  Q 3693 2022 3693 2554  Q 3693 3251 3344 3673  Q 2995 4096 2380 4096  Q 1766 4096 1417 3635  Q 1069 3174 1069 2554  Q 1069 2054 1315 1600  Q 1562 1146 1965 1030  L 2022 0  L 186 0  L 186 1094  L 346 1094  Q 352 806 438 707  Q 525 608 742 608  L 1709 608  L 1696 845  Q 1018 1037 678 1446  Q 339 1856 339 2541  Q 339 3238 899 3782  Q 1459 4326 2380 4326  Q 3302 4326 3862 3804  Q 4422 3283 4422 2541  Q 4422 1235 3046 845  L 3034 608  L 4019 608  Q 4397 608 4416 1082  L 4576 1082  L 4576 0  z " transform="scale(0.015625)" />
+            </defs>
+            <use xlink:href="#equation-STIXGeneral-Italic-53" transform="translate(0 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-42" transform="translate(49.999985 -12.525) scale(0.7)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-28" transform="translate(97.179353 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-6d" transform="translate(130.479341 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-29" transform="translate(202.679323 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-3d" transform="translate(250.419307 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-6b" transform="translate(333.359288 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-42" transform="translate(377.759282 -12.525) scale(0.7)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-6c" transform="translate(424.938651 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-6e" transform="translate(452.738638 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-3a9" transform="translate(514.772194 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-28" transform="translate(589.172188 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Italic-6d" transform="translate(622.472176 0.703125)" />
+            <use xlink:href="#equation-STIXGeneral-Regular-29" transform="translate(694.672157 0.703125)" />
+          </g>
+        </g>
+      </g>
+    </svg>
+  </g>
+  <g fill="#777065" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="400" y="932" font-size="11" letter-spacing="2.2">ANTHONY VITO COPPA</text>
+    <text x="400" y="956" font-size="9" letter-spacing="1.7">COPPALINI ARCHITECTURE</text>
+  </g>
+  <metadata id="cover-provenance">{
+  "title": "Thermodynamics: The Typed Root of Entropy",
+  "edition": "Reader edition of Consolidation v0.2",
+  "source_note_date": "2026-08-28",
+  "reader_edition_date": "2026-11-29",
+  "author": "Anthony Vito Coppa",
+  "imprint": "Coppalini Architecture",
+  "source_file": "papers/thermodynamics-typed-root-of-entropy-reader-v0.2.pdf",
+  "source_sha256": "048bc8d3dd0c86f16efbea923b5515ba17421c68ea8551c1da7ea47ecee3942b",
+  "source_pages": 5,
+  "source_passages": {
+    "page_1_section_1_equation_1": "pi_th: Gamma -&gt; M",
+    "page_1_section_1_equation_2": "E(m)=pi_th^{-1}(m)",
+    "page_1_section_1_equation_3": "Omega(m)=mu(E(m)); S_B(m)=k_B ln Omega(m)",
+    "page_2_section_4_equation_7": "Finite model supplies the read and a measure with 0&lt;Omega(m)&lt;infinity."
+  },
+  "frame_reference": "papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/COPPALINI_COVER_FRAME.svg",
+  "frame_sha256": "cca541de2294366cf1e9790d3a465be81d1ee2bd08d153d5990950eaffa03a6b",
+  "subtitle_reference": "geometry_audit/references/independent-tunability(2).svg",
+  "diagram_type": "Finite function graph embedded in the locked plate drawing aperture.",
+  "illustrative_model": {
+    "Gamma": [
+      "gamma1",
+      "gamma2",
+      "gamma3",
+      "gamma4"
+    ],
+    "M": [
+      "m"
+    ],
+    "pi_th": {
+      "gamma1": "m",
+      "gamma2": "m",
+      "gamma3": "m",
+      "gamma4": "m"
+    },
+    "measure": {
+      "gamma1": 1,
+      "gamma2": 1,
+      "gamma3": 1,
+      "gamma4": 1
+    },
+    "fiber": [
+      "gamma1",
+      "gamma2",
+      "gamma3",
+      "gamma4"
+    ],
+    "Omega_m": 4,
+    "S_B_over_k_B": "ln(4)=2 ln(2)",
+    "status": "Explicit illustration choice for the printed definition."
+  },
+  "geometry_roles": {
+    "oval": "The compatible fiber E(m).",
+    "four_dark_points": "Four distinct microstates, equally weighted by the illustrative counting measure.",
+    "four_curved_map_edges": "The assignments pi_th(gamma_i)=m.",
+    "separate_point_m": "The resolved macrostate.",
+    "curvature_and_lengths": "Layout choices for the function graph.",
+    "colors": "Publication styling, with no additional physical color assignment.",
+    "outer_seven_bands": "Unchanged publication frame."
+  },
+  "scope": "Boltzmann compatible-multiplicity read under a declared carrier, coarse read and supplied measure; k_B&gt;0. Diagram arrows denote read assignments. All microstate distinctions remain explicitly visible.",
+  "checks": {
+    "four_distinct_microstates": true,
+    "all_four_read_as_m": true,
+    "fiber_cardinality": 4,
+    "counting_measure_multiplicity": 4,
+    "positive_finite_multiplicity": true,
+    "logarithm_identity": true,
+    "source_formula_present": true,
+    "locked_frame_preserved": true
+  },
+  "frame_preservation": "Original ivory ground, title and subtitle typography, rings/ticks/bands, equation center, author and imprint."
+}</metadata>
+</svg>
