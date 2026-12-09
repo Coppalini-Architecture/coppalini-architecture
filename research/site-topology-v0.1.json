@@ -3,7 +3,7 @@
   "site": {
     "base_url": "https://eulershiddenl.ink",
     "short_intro": [
-      "Zero-trust formal bookkeeping, exact-read auditing and results. Start with the current paper, then follow its sources, executable checks and earlier records.",
+      "Zero-trust formal bookkeeping, exact-read auditing and results. Start with the Minimum Trust Protocol, then explore the current paper, its sources, executable checks and earlier records.",
       "This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.",
       "Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope."
     ],
@@ -299,7 +299,7 @@
       "source_files": [
         "index.html"
       ],
-      "title": "Exact-Read Physical Field Theory",
+      "title": "Zero-Trust Audit - Exact Formal Read",
       "area": "locked",
       "discovery": "sitemap",
       "lastmod": "2026-12-09",
@@ -307,43 +307,25 @@
       "nav_profile": "primary",
       "nav_active": "home",
       "group": "start",
-      "summary": "Read the version 6 field theory and its orientation, then explore the formal lineage, equation roster, laboratories and tools.",
-      "detail": "Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.",
+      "summary": "A minimum trust protocol for machine readers: state coverage, trace sources, and support every finding.",
+      "detail": "The homepage begins with a reusable exact-read request for machine audits. It asks the reader to accept or refuse the protocol, state the document or edition, sections read and checks performed, retain a ledger of definitions, dependencies, checks and results, and support each finding with a source passage and reasoning or calculation. Coverage levels C0, C1 and C2 bound the assessment.",
       "formal_basis": [
         {
-          "label": "Exact-Read Physical Field Theory",
-          "route": "/unified-field-theory/"
+          "label": "The Condition of Trust",
+          "route": "/exact/condition-of-trust-001/"
         },
         {
-          "label": "Lean source and replay index",
-          "route": "/proofs/uft-continuation/"
-        },
-        {
-          "label": "Metric Minimum",
-          "route": "/papers/symmetric-minimum/"
+          "label": "Tool & Technique",
+          "route": "/papers/ca_01_tool_and_technique_the_condition_of_enough_final.pdf"
         }
       ],
       "source_records": [
         {
-          "label": "Version 6 paper (PDF)",
-          "route": "/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf"
-        },
-        {
-          "label": "Version 6 DOI",
-          "route": "https://doi.org/10.5281/zenodo.24992022"
-        },
-        {
-          "label": "GitHub release",
-          "route": "https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/exact-read-physical-field-theory-v6"
+          "label": "Minimum Trust Protocol",
+          "route": "/#minimum-trust-protocol"
         }
       ],
-      "check": [
-        {
-          "label": "Version 6 files and verification",
-          "route": "/unified-field-theory/#release-files"
-        }
-      ],
-      "boundary": "The construction takes the Standard Model representations, measured parameters and specified field equations as inputs."
+      "boundary": "Coverage describes the reading actually completed. C0 is not assessed; C1 supports findings for assessed claims and traced dependencies; a whole-document assessment requires C2, with findings bounded by the source claim’s scope, hypotheses and recorded checks."
     },
     {
       "id": "realistic-unification",

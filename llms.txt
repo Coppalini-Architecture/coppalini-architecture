@@ -3,7 +3,7 @@
 
 Canonical site: https://eulershiddenl.ink/
 
-Zero-trust formal bookkeeping, exact-read auditing and results. Start with the current paper, then follow its sources, executable checks and earlier records.
+Zero-trust formal bookkeeping, exact-read auditing and results. Start with the Minimum Trust Protocol, then explore the current paper, its sources, executable checks and earlier records.
 This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.
 Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.
 
@@ -17,7 +17,7 @@ Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa si
 ## Start here
 
 <!-- topology:home -->
-- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/) — Read the version 6 field theory and its orientation, then explore the formal lineage, equation roster, laboratories and tools.
+- [Zero-Trust Audit - Exact Formal Read](https://eulershiddenl.ink/) — A minimum trust protocol for machine readers: state coverage, trace sources, and support every finding.
 <!-- topology:unified-field-theory -->
 - [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — The 75-page version 6 paper: Yukawa sign geometry, a local coframe criterion, the prepared Dirac phase clock, accelerated clock comparisons and memory return.
 <!-- topology:realistic-unification -->

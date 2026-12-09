@@ -17,19 +17,17 @@ Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa si
 ## Start here
 
 <!-- topology:home -->
-### Exact-Read Physical Field Theory
+### Zero-Trust Audit - Exact Formal Read
 
 URL: https://eulershiddenl.ink/
 
-Summary: Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.
+Summary: The homepage begins with a reusable exact-read request for machine audits. It asks the reader to accept or refuse the protocol, state the document or edition, sections read and checks performed, retain a ledger of definitions, dependencies, checks and results, and support each finding with a source passage and reasoning or calculation. Coverage levels C0, C1 and C2 bound the assessment.
 
-Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Lean source and replay index](https://eulershiddenl.ink/proofs/uft-continuation/) · [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/)
+Formal basis: [The Condition of Trust](https://eulershiddenl.ink/exact/condition-of-trust-001/) · [Tool & Technique](https://eulershiddenl.ink/papers/ca_01_tool_and_technique_the_condition_of_enough_final.pdf)
 
-Source record: [Version 6 paper (PDF)](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf) · [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [GitHub release](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/exact-read-physical-field-theory-v6)
+Source record: [Minimum Trust Protocol](https://eulershiddenl.ink/#minimum-trust-protocol)
 
-Check / record: [Version 6 files and verification](https://eulershiddenl.ink/unified-field-theory/#release-files)
-
-Boundary: The construction takes the Standard Model representations, measured parameters and specified field equations as inputs.
+Boundary: Coverage describes the reading actually completed. C0 is not assessed; C1 supports findings for assessed claims and traced dependencies; a whole-document assessment requires C2, with findings bounded by the source claim’s scope, hypotheses and recorded checks.
 
 <!-- topology:unified-field-theory -->
 ### Exact-Read Physical Field Theory
