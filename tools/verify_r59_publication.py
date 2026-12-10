@@ -123,13 +123,13 @@ SYMMETRIC_MINIMUM_BUNDLE = "downloads/symmetric-minimum-v1.7.16-source-and-verif
 SYMMETRIC_MINIMUM_BUNDLE_SHA256 = "3960f7a78edc21805f31672ec126d26c9e474702b6b0d641c0ba5aa2a8e5b4e2"
 CIVIC_NOTICE_MARKERS = (
  "The things we know we can trust.",
- "Every life has a way here.",
- "The reader belongs in the picture.",
- "Recognition carries a difference.",
- "Precision gives attention back.",
- "Common reference.",
- "Let closure carry the next turn.",
- "1 + 1 = 2",
+ "Field, clock and reader.",
+ "Light reads timing. Mirror stick carries the turn.",
+ "A return carries its history.",
+ "Trust Dynamics.",
+ "Every reader has a way here.",
+ "The relation returns. The passage remains.",
+ "The eight offices and 28 pair addresses",
  'id="mathematical-pins"',
 )
 # Keep the edition, replay links, lineage deck, and supporting releases reachable.
@@ -1010,13 +1010,13 @@ def verify():
             errors.append("Gauge & Matter v0.5.9 source package is not a readable ZIP")
     about = (ROOT/"about.html").read_text(encoding="utf-8")
     for marker in (
-        "Field investigations, read from their records.",
+        "An inquiry into what endures.",
         "One physical architecture. Two papers.",
         "What are the things we know we can trust?",
-        "Coppa’s mechanical fold adapter",
-        "Fields, clocks, and a reader who can return.",
-        "three-body inverse and its local boundary",
-        "The puzzle comes back to the reader.",
+        "Anthony P. Coppa: a family line of inquiry.",
+        "Verified scope and source conditions",
+        "three-body inverse</a>",
+        "Read the map.",
     ):
         if marker not in about:
             errors.append("About page missing stated scope marker: " + marker)
