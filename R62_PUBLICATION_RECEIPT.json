@@ -1,0 +1,57 @@
+{
+  "schema": "coppalini.publication-receipt/r62",
+  "release": "R62",
+  "title": "MoneyROOT deterministic read-sufficiency publication",
+  "date": "2026-12-10",
+  "git_parent": "34eef5999d14c0f63e8c189212a6216a0cb46b00",
+  "publication_route": "/moneyroot/",
+  "result": "If R(x) = R(y) and D(x) != D(y), there is no g : C -> A with D = g composed with R.",
+  "source_identity": {
+    "canonical_archive": "downloads/moneyroot-v0.3-lean.zip",
+    "canonical_archive_sha256": "b959ec1cf4f5aca4acb0623f4ee2b5175998ae01d1580c6d17e48b8a08a5b437",
+    "published_source": "proofs/moneyroot/MoneyRoot_v0_3.lean",
+    "published_source_sha256": "4f2a8bf0d2754e9ceed87b339abbb678674355344cbc5200e28b91d9a0312c0c",
+    "proof_changed": false
+  },
+  "lean_replay": {
+    "toolchain": "Lean 4.33.0",
+    "platform": "x86_64-w64-windows-gnu",
+    "lean_commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "command": "lean MoneyRoot_v0_3.lean",
+    "started_at": "2026-12-10T05:45:43.1599962-05:00",
+    "ended_at": "2026-12-10T05:46:33.1580343-05:00",
+    "exit_code": 0,
+    "stdout_bytes": 0,
+    "stderr_bytes": 0,
+    "pre_run_sha256": "4f2a8bf0d2754e9ceed87b339abbb678674355344cbc5200e28b91d9a0312c0c",
+    "post_run_sha256": "4f2a8bf0d2754e9ceed87b339abbb678674355344cbc5200e28b91d9a0312c0c",
+    "byte_identity": true
+  },
+  "publication_checks": {
+    "desktop_preview": true,
+    "mobile_viewport": "390x844",
+    "mobile_body_client_width": 375,
+    "mobile_body_scroll_width": 375,
+    "homepage_bridge": "/#moneyroot-result",
+    "field_theory_bridge": "/unified-field-theory/#moneyroot-boundary",
+    "topology_route": true,
+    "sitemap_route": true,
+    "llms_discovery": true
+  },
+  "file_sha256": {
+    "R62_MONEYROOT_PUBLICATION_NOTE.md": "c19242c50f6a568d207bb6f411f7cd1451471d9f282c2f7c4a6f42d275a7635e",
+    "index.html": "f1971ff75b711166b86bbf23da6597857bf80ac656b226508b6deefc67737e53",
+    "unified-field-theory/index.html": "371a674f69fe5401b221c4bfb0a28ab52f5314f6a4ad98b8e2015050385b5964",
+    "moneyroot/index.html": "2377290da0800dedc437d83d2ee35ca50206c183a304ddecb199214bf7e4fce3",
+    "assets/moneyroot.css": "ee19a0b48fb6cfce92135d142905f959bf1d4220d919b4ab266f5964030a8941",
+    "proofs/moneyroot/MoneyRoot_v0_3.lean": "4f2a8bf0d2754e9ceed87b339abbb678674355344cbc5200e28b91d9a0312c0c",
+    "proofs/moneyroot/LEAN_VERIFICATION_2026-12-10.md": "1b8b74ac0c4b42c38ebd34867fa5bd2c0a930a40e3a8ca7b38d69a932137f617",
+    "proofs/moneyroot/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "research/moneyroot-v0.3-verification.json": "f11ffe86665b0aebe13428c6ec5b758aeeb54d6b49c007fe995109cc9a22679c",
+    "research/site-topology-v0.1.json": "8c59d8a32be53f73ba512e15ff852e6aa7b87cd8dde7d570fd4835187857194b",
+    "sitemap.xml": "2accdd71dc9808249157a9df2e09d5ecf2aab9dd3cdd746eded32eb98f46e513",
+    "llms.txt": "c13b7d8b81acacb9719a38d13c1e1237f51eb1405bca73bfb07b68b1826bc220",
+    "llms-full.txt": "cf2f7f1eb7ada1775f340e7fb82e0b6ed1cfea9789cc2486ba3a0e01de91aa91"
+  },
+  "boundary": "The implication is universally exact. An application to an actual monetary system begins with an actual same-money-read and different-required-decision witness."
+}

@@ -6,6 +6,7 @@ Canonical site: https://eulershiddenl.ink/
 Zero-trust formal bookkeeping, exact-read auditing and results. Start with the Minimum Trust Protocol, then explore the current paper, its sources, executable checks and earlier records.
 This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.
 Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.
+MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together.
 
 ## Scope
 
@@ -20,6 +21,8 @@ Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa si
 - [Zero-Trust Audit - Exact Formal Read](https://eulershiddenl.ink/) — A minimum trust protocol for machine readers: state coverage, trace sources, and support every finding.
 <!-- topology:unified-field-theory -->
 - [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — The 75-page version 6 paper: Yukawa sign geometry, a local coframe criterion, the prepared Dirac phase clock, accelerated clock comparisons and memory return.
+<!-- topology:moneyroot -->
+- [MoneyROOT · Deterministic Read Sufficiency](https://eulershiddenl.ink/moneyroot/) — The Lean-verified deterministic theorem that a read cannot determine a distinction it does not retain, with source, execution receipt and application boundary.
 <!-- topology:realistic-unification -->
 - [Realistic Unification · Law, Field, and Record](https://eulershiddenl.ink/orientation/) — A standalone orientation to Exact-Read Physical Field Theory: realistic unification, field formalism, and the relation of law, field, and record.
 <!-- topology:continuum-dynamics -->

@@ -5,12 +5,14 @@
     "short_intro": [
       "Zero-trust formal bookkeeping, exact-read auditing and results. Start with the Minimum Trust Protocol, then explore the current paper, its sources, executable checks and earlier records.",
       "This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.",
-      "Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope."
+      "Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.",
+      "MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together."
     ],
     "full_intro": [
       "Coppalini Architecture publishes mathematical and physical constructions with their source equations, conditions and verification records. Exact finite identities, field constructions, conditional formal theorems and measurements keep their own scopes.",
       "The entries below are discovery annotations. The linked pages and their cited records own the mathematical statements, source pins, DOI identities and result statuses.",
-      "Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope."
+      "Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.",
+      "MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together."
     ],
     "disclosures": [
       "A finite identity, field construction, conditional theorem, and measurement are distinct kinds of result.",
@@ -37,6 +39,11 @@
         "id": "paper",
         "label": "Field Theory",
         "route": "/unified-field-theory/"
+      },
+      {
+        "id": "moneyroot",
+        "label": "MoneyROOT",
+        "route": "/moneyroot/"
       },
       {
         "id": "roster",
@@ -206,6 +213,7 @@
       "routes": [
         "home",
         "unified-field-theory",
+        "moneyroot",
         "realistic-unification",
         "continuum-dynamics",
         "roster",
@@ -302,7 +310,7 @@
       "title": "Zero-Trust Audit - Exact Formal Read",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-10",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "home",
@@ -428,7 +436,7 @@
       "title": "Exact-Read Physical Field Theory",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-10",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "paper",
@@ -477,6 +485,10 @@
         {
           "label": "Earlier UFT v1.0 Lean replay",
           "route": "/proofs/uft-v1/START_HERE.html"
+        },
+        {
+          "label": "MoneyROOT deterministic read-sufficiency theorem",
+          "route": "/moneyroot/"
         }
       ],
       "check": [
@@ -494,6 +506,66 @@
         }
       ],
       "boundary": "The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations."
+    },
+    {
+      "id": "moneyroot",
+      "route": "/moneyroot/",
+      "source_files": [
+        "moneyroot/index.html"
+      ],
+      "title": "MoneyROOT · Deterministic Read Sufficiency",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-10",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": "moneyroot",
+      "group": "start",
+      "summary": "The Lean-verified deterministic theorem that a read cannot determine a distinction it does not retain, with source, execution receipt and application boundary.",
+      "detail": "MoneyROOT v0.3 formalizes read sufficiency for arbitrary functions. If two states receive the same read but require different decisions, no rule whose complete input is that read can determine both. The page states the quotient-factorization result, exact recovery obstruction, policy consequence, supplement necessity and no-least-supplement counterexample, with the byte-identical Lean source and execution receipt.",
+      "formal_basis": [
+        {
+          "label": "MoneyROOT v0.3 Lean source",
+          "route": "/proofs/moneyroot/MoneyRoot_v0_3.lean"
+        },
+        {
+          "label": "Canonical handoff archive",
+          "route": "/downloads/moneyroot-v0.3-lean.zip"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "R62 formal publication note",
+          "route": "/R62_MONEYROOT_PUBLICATION_NOTE.md"
+        },
+        {
+          "label": "R62 publication receipt",
+          "route": "/R62_PUBLICATION_RECEIPT.json"
+        },
+        {
+          "label": "Human-readable verification report",
+          "route": "/proofs/moneyroot/LEAN_VERIFICATION_2026-12-10.md"
+        },
+        {
+          "label": "Machine-readable verification record",
+          "route": "/research/moneyroot-v0.3-verification.json"
+        },
+        {
+          "label": "Exact-Read Physical Field Theory",
+          "route": "/unified-field-theory/"
+        }
+      ],
+      "check": [
+        {
+          "label": "Lean execution receipt",
+          "route": "/research/moneyroot-v0.3-verification.json"
+        },
+        {
+          "label": "Pinned toolchain selector",
+          "route": "/proofs/moneyroot/lean-toolchain"
+        }
+      ],
+      "boundary": "The theorem is universally exact as an implication. Application to an actual monetary system requires a separately established pair of actual states with the same declared monetary read and different continuation requirements."
     },
     {
       "id": "continuum-dynamics",
@@ -2700,3 +2772,4 @@
     }
   ]
 }
+
