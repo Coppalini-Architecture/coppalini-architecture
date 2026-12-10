@@ -1,0 +1,60 @@
+{
+  "schema": "coppalini.moneyroot.verification/v0.3",
+  "title": "MoneyROOT v0.3 Lean verification",
+  "status": "LEAN_ELABORATED",
+  "verified_at": "2026-12-10T00:55:21.5618818-05:00",
+  "repository": {
+    "name": "Coppalini-Architecture/coppalini-architecture",
+    "canonical_archive_path": "downloads/moneyroot-v0.3-lean.zip",
+    "commit": "4e5775bc9e3cc7f4eade494bdc48513af8b211fd",
+    "git_blob": "9b7290a865507950c0fd50e7f95785172774cd4f",
+    "archive_sha256": "b959ec1cf4f5aca4acb0623f4ee2b5175998ae01d1580c6d17e48b8a08a5b437"
+  },
+  "source": {
+    "path": "MoneyRoot_v0_3.lean",
+    "sha256": "4f2a8bf0d2754e9ceed87b339abbb678674355344cbc5200e28b91d9a0312c0c",
+    "pre_run_sha256": "4f2a8bf0d2754e9ceed87b339abbb678674355344cbc5200e28b91d9a0312c0c",
+    "post_run_sha256": "4f2a8bf0d2754e9ceed87b339abbb678674355344cbc5200e28b91d9a0312c0c"
+  },
+  "toolchain": {
+    "selector": "leanprover/lean4:v4.33.0",
+    "version": "Lean 4.33.0",
+    "platform": "x86_64-w64-windows-gnu",
+    "commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "release_archive_sha256": "60d045a2ef45fca55a620b7d55be682e8439ec8d1fc9a8bcd2615da7dffba26a"
+  },
+  "execution": {
+    "command": "lean MoneyRoot_v0_3.lean",
+    "exit_code": 0,
+    "stdout_bytes": 0,
+    "stderr_bytes": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "theorem_line": [
+    "T1_injective_iff_read_equality_reflects_state",
+    "T2_factorization_iff_fiber_refinement",
+    "T3_collision_refutes_coordinate_only_rule",
+    "T4_collision_refutes_exact_decoder",
+    "T5_induced_action_fiber_refines",
+    "T6_decision_collision_forces_supplement_distinction",
+    "T7_no_least_bool_sufficient_supplement"
+  ],
+  "assumptions": {
+    "imports": [],
+    "user_written_axioms": [],
+    "proof_holes": [],
+    "core_axiom_dependencies": {
+      "quotient_path": [
+        "Quot.sound"
+      ],
+      "t7_finite_chain": [
+        "propext"
+      ]
+    },
+    "classical_choice": false
+  },
+  "exact_result": "If R(x) = R(y) and D(x) ≠ D(y), there is no g : C → A with D = g ∘ R.",
+  "boundary": "Application to an actual monetary system requires a separately established same-money-read / different-continuation witness."
+}
+

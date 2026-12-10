@@ -6,6 +6,7 @@ Canonical site: https://eulershiddenl.ink/
 Coppalini Architecture publishes mathematical and physical constructions with their source equations, conditions and verification records. Exact finite identities, field constructions, conditional formal theorems and measurements keep their own scopes.
 The entries below are discovery annotations. The linked pages and their cited records own the mathematical statements, source pins, DOI identities and result statuses.
 Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.
+MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together.
 
 ## Scope
 
@@ -38,11 +39,26 @@ Summary: Version 6 of Exact-Read Physical Field Theory starts from the electron 
 
 Formal basis: [Paper PDF](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf) · [TeX source](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.tex)
 
-Source record: [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [GitHub version 6 release](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/exact-read-physical-field-theory-v6) · [Version 6 release note](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_RELEASE.md) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [All versions DOI](https://doi.org/10.5281/zenodo.24771231) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049) · [Earlier version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html)
+Source record: [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [GitHub version 6 release](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/exact-read-physical-field-theory-v6) · [Version 6 release note](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_RELEASE.md) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [All versions DOI](https://doi.org/10.5281/zenodo.24771231) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049) · [Earlier version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [MoneyROOT deterministic read-sufficiency theorem](https://eulershiddenl.ink/moneyroot/)
 
 Check / record: [Source and checks archive](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip) · [Publication SHA-256 manifest](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/SHA256SUMS) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json)
 
 Boundary: The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations.
+
+<!-- topology:moneyroot -->
+### MoneyROOT · Deterministic Read Sufficiency
+
+URL: https://eulershiddenl.ink/moneyroot/
+
+Summary: MoneyROOT v0.3 formalizes read sufficiency for arbitrary functions. If two states receive the same read but require different decisions, no rule whose complete input is that read can determine both. The page states the quotient-factorization result, exact recovery obstruction, policy consequence, supplement necessity and no-least-supplement counterexample, with the byte-identical Lean source and execution receipt.
+
+Formal basis: [MoneyROOT v0.3 Lean source](https://eulershiddenl.ink/proofs/moneyroot/MoneyRoot_v0_3.lean) · [Canonical handoff archive](https://eulershiddenl.ink/downloads/moneyroot-v0.3-lean.zip)
+
+Source record: [R62 formal publication note](https://eulershiddenl.ink/R62_MONEYROOT_PUBLICATION_NOTE.md) · [R62 publication receipt](https://eulershiddenl.ink/R62_PUBLICATION_RECEIPT.json) · [Human-readable verification report](https://eulershiddenl.ink/proofs/moneyroot/LEAN_VERIFICATION_2026-12-10.md) · [Machine-readable verification record](https://eulershiddenl.ink/research/moneyroot-v0.3-verification.json) · [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/)
+
+Check / record: [Lean execution receipt](https://eulershiddenl.ink/research/moneyroot-v0.3-verification.json) · [Pinned toolchain selector](https://eulershiddenl.ink/proofs/moneyroot/lean-toolchain)
+
+Boundary: The theorem is universally exact as an implication. Application to an actual monetary system requires a separately established pair of actual states with the same declared monetary read and different continuation requirements.
 
 <!-- topology:realistic-unification -->
 ### Realistic Unification · Law, Field, and Record

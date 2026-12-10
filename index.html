@@ -14,8 +14,9 @@
 <link rel="stylesheet" href="/assets/orientation.css">
 <link rel="stylesheet" href="/assets/reader-tuning.css">
 <script defer src="/assets/reader-tuning.js"></script>
+<link rel="stylesheet" href="/assets/moneyroot.css">
 </head><body class="r59 r60 home-page"><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="header-inner"><a class="brand" href="/">Coppalini Architecture</a><nav class="primary-nav" aria-label="Primary"><a href="/" aria-current="page">Home</a><a href="/unified-field-theory/">Field Theory</a><a href="/roster/">Roster</a><a href="/proofs/uft-v1/START_HERE.html">Lean proof</a><a href="/verify">Verify</a><a href="/library">Library</a><a href="/notice/">Notice</a><a href="/about">About</a></nav></div></header>
+<header class="site-header"><div class="header-inner"><a class="brand" href="/">Coppalini Architecture</a><nav class="primary-nav" aria-label="Primary"><a href="/" aria-current="page">Home</a><a href="/unified-field-theory/">Field Theory</a><a href="/moneyroot/">MoneyROOT</a><a href="/roster/">Roster</a><a href="/library">Library</a><a href="/proofs/uft-continuation/">Lean sources</a><a href="/verify">Verify</a><a href="/notice/">Notice</a><a href="/about">About</a></nav></div></header>
 <div class="eq-band" aria-hidden="true"><div class="eq-gradient"></div><div class="eq-ruler"></div></div>
 <p class="eyebrow site-description" id="site-description">ZERO-TRUST FORMAL BOOKKEEPING, EXACT-READ AUDITING &amp; RESULTS</p>
 <main id="main" class="home-main">
@@ -71,6 +72,30 @@ Unread = not assessed. If C2 cannot be reached in this session, state where the 
 <p>The 75-page version 6 includes its source, executable checks and preservation receipts. The linked <a href="/proofs/uft-continuation/">Lean 4.33.0 results</a> retain their named statements, source pins and replay records.</p>
 <div class="r59-inline-links hero-actions"><a href="/unified-field-theory/">Read the field theory</a><a href="/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf">Paper (PDF · 75 pages)</a><a href="/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip">Source and checks (ZIP)</a><a href="/papers/exact-read-physical-field-theory/SHA256SUMS">Publication checksums</a><a href="/unified-field-theory/#release-files">Files and verification</a><a href="https://doi.org/10.5281/zenodo.24992022">Version 6 DOI</a><a href="https://doi.org/10.5281/zenodo.24771231">All versions DOI</a><a href="https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/exact-read-physical-field-theory-v6">GitHub release</a><a href="/continuum-dynamics/">Companion paper · Continuum Dynamics</a></div>
 </div></section>
+
+<div class="r59-section moneyroot-bridge" id="moneyroot-result" role="region" aria-labelledby="moneyroot-result-title">
+<p class="eyebrow">Deterministic read sufficiency · MoneyROOT v0.3</p>
+<time class="publication-stamp" datetime="2026-12-10">10 December 2026</time>
+<div class="moneyroot-bridge-grid">
+<div>
+<h2 id="moneyroot-result-title">A read cannot determine a distinction it does not retain.</h2>
+<p>Exact-Read Physical Field Theory fixes how declared structures, fields, clocks and records are carried. MoneyROOT closes the next question in classical deterministic form: when can a read determine a required decision?</p>
+<p>If two states receive the same read but require different decisions, no rule whose complete input is that read can determine both. The obstruction is exact equality and exact inequality, not approximation, forecast or confidence.</p>
+</div>
+<div class="moneyroot-equation" role="img" aria-label="If R of x equals R of y while D of x does not equal D of y, there is no function g such that D equals g composed with R.">
+<span>R(x) = R(y)</span>
+<span>D(x) ≠ D(y)</span>
+<strong>∴ ¬∃ g : D = g ∘ R</strong>
+</div>
+</div>
+<div class="moneyroot-bridge-points">
+<div><strong>No floating point</strong><span>Exact typed equality, finite witnesses and Lean elaboration.</span></div>
+<div><strong>No probabilistic repair</strong><span>A distribution over a collapsed fiber does not restore the missing distinction.</span></div>
+<div><strong>Constructive continuation</strong><span>Every sufficient supplement must separate the residual pair.</span></div>
+</div>
+<nav class="r59-inline-links moneyroot-links" aria-label="MoneyROOT result"><a href="/moneyroot/">Read the exact exposition</a><a href="/proofs/moneyroot/MoneyRoot_v0_3.lean">Open the Lean source</a><a href="/research/moneyroot-v0.3-verification.json">Verification record</a><a href="/downloads/moneyroot-v0.3-lean.zip">Download the canonical package</a></nav>
+<p class="r59-quiet moneyroot-boundary">Application boundary: the theorem is universally exact. A claim about a particular monetary system begins with a concrete same-money-read / different-continuation witness.</p>
+</div>
 
 <section class="lineage" id="formal-lineage" aria-labelledby="lineage-title"><header class="lineage-heading"><div><p class="eyebrow">Formal Lineage Deck / 24 historical constructions</p><time class="publication-stamp" datetime="2026-10-28">28 October 2026</time><h2 id="lineage-title">Formal Lineage Deck</h2></div><p>Twenty-four earlier constructions: each names an operation, its governing equation, the conditions it needs, and its source.</p></header>
 <ol class="lineage-track" id="lineage-track" data-source="/assets/lineage-1028/lineage-data.json" tabindex="0" aria-label="Historical formal lineage. Use left and right arrow keys to browse."></ol>
@@ -149,5 +174,6 @@ Unread = not assessed. If C2 cannot be reached in this session, state where the 
 </main>
 <dialog class="lineage-dialog" id="lineage-dialog" aria-labelledby="lineage-dialog-title"><div class="lineage-dialog-bar"><p>Formal lineage / record</p><button type="button" class="lineage-close" id="lineage-close">Close</button></div><div class="lineage-inspection"><div class="lineage-inspection-art" id="lineage-inspection-art"></div><div class="lineage-inspection-copy"><h2 id="lineage-dialog-title"></h2><p class="lineage-operation" id="lineage-operation"></p><h3>Governing equation</h3><p class="lineage-equation" id="lineage-equation"></p><p class="lineage-equation-text" id="lineage-equation-text"></p><h3>Construction</h3><p id="lineage-construction"></p><h3>Conditions</h3><p id="lineage-scope"></p><h3>Sources</h3><ul id="lineage-source"></ul><div class="lineage-source-links"><a id="lineage-download" download>Download card SVG ↓</a></div><nav class="lineage-dialog-navigation" aria-label="Lineage record"><button type="button" id="lineage-dialog-prev">← Previous</button><button type="button" id="lineage-dialog-next">Next →</button></nav></div></div></dialog>
 <footer class="site-footer"><div class="footer-inner"><span>© 2026 Coppalini Architecture</span><nav aria-label="Secondary"><a href="/unified-field-theory/">Exact-Read Physical Field Theory</a><a href="/theory-of-everything/">Theory of Everything</a><a href="/#formal-lineage">Formal lineage</a><a href="/proofs/uft-v1/START_HERE.html">Lean proof</a><a href="/verify">Verify</a><a href="/library">Library</a><a href="/notice/">Notice</a><a href="/about">About</a></nav></div></footer></body></html>
+
 
 
