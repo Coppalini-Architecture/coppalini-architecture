@@ -5,7 +5,7 @@
     "short_intro": [
       "Zero-trust formal bookkeeping, exact-read auditing and results. Begin with the central Standard Model Higgs–Yukawa derivation, its shared coframe, and three linked papers; the Minimum Trust Protocol follows as a reusable reading contract.",
       "This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.",
-      "The Higgs center directs a marked root turn from the chiral sign incidence. The independently reduced free Dirac contact meets the same Q; projector derivatives supply a symmetric Lorentzian and transverse alternating reference form. Root-turn and causal future orientations remain separately typed. Full results and current evidence packets accompany Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.16.",
+      "The Higgs center directs a marked root turn from the chiral sign incidence. The independently reduced free Dirac contact meets the same Q; projector derivatives supply a symmetric Lorentzian and transverse alternating reference form. Root-turn and causal future orientations remain separately typed. Full results and current evidence packets accompany Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.20.",
       "MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together."
     ],
     "full_intro": [
@@ -312,13 +312,13 @@
       "title": "Coppalini Architecture · Higgs Center · Exact-Read Physical Field Theory",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-10",
+      "lastmod": "2026-12-11",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "home",
       "group": "start",
       "summary": "Derived from the central Higgs–Yukawa dynamics of the Standard Model. The homepage leads with the Higgs-marked root turn, mirror coframe, three related mathematical papers and paper-first C2 verification.",
-      "detail": "The homepage opens with the central Standard Model Higgs–Yukawa/Dirac derivation, Higgs-marked turn orientation, the shared coframe, and three linked mathematical manuscripts: Version 6, Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.16. It preserves the original Zero-Trust orientation line, formal lineage, public roster and Gauge & Matter Laboratory. The Minimum Trust Protocol remains available below the field introduction, with edition-specific C2 addresses and two audit modes.",
+      "detail": "The homepage opens with the central Standard Model Higgs–Yukawa/Dirac derivation, Higgs-marked turn orientation, the shared coframe, and three linked mathematical manuscripts: Version 6, Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.20. It preserves the original Zero-Trust orientation line, formal lineage, public roster and Gauge & Matter Laboratory. The Minimum Trust Protocol remains available below the field introduction, with edition-specific C2 addresses and two audit modes.",
       "formal_basis": [
         {
           "label": "The Condition of Trust",
@@ -339,7 +339,7 @@
           "route": "/papers/higgs-dirac-contact/"
         },
         {
-          "label": "Infinity Mirror Stick v0.16",
+          "label": "Infinity Mirror Stick v0.20",
           "route": "/papers/infinity-mirror-stick/"
         }
       ],
@@ -924,7 +924,7 @@
       "title": "Research Library",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-11",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
@@ -2834,16 +2834,16 @@
       "source_files": [
         "papers/infinity-mirror-stick/index.html"
       ],
-      "title": "Infinity Mirror Stick · Higgs Center v0.16",
+      "title": "Infinity Mirror Stick · v0.20 · Standalone master",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-10",
+      "lastmod": "2026-12-11",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": null,
       "group": "start",
-      "summary": "The 31-page Infinity Mirror Stick derives exact cross-carrier reader return, finite Dirac spectral reciprocity and Appendix C proof by refusal, with explicit continuum Yang–Mills boundary.",
-      "detail": "Starting from the Higgs–Yukawa central sign reference and Dirac contact, the paper gives mirror/axial quotient, Heisenberg extension, Euler three-body, Suture, metric and quantum projector witnesses; Appendix C proves an observable quotient equivalence on a constructed vacuum-cyclic physical quantum field theory. It separately states YM-GAP-01. C2 evidence contains current source, Version 6 primary documents and independent exact replays.",
+      "summary": "The 32-page standalone master, The Yang–Mills Mass-Gap Resolution: Exact Spectral Chain and Physical Falsifier. One continuous derivation through the root and Dirac reader, Suture Hamiltonian, K8 curvature, D4-equivariant color algebra, SU(2) plaquette regulator and observable spectral tests. The four-dimensional Yang–Mills mass gap is asserted as a physical claim with an explicit vanishing-energy falsifier. The original works and runnable verification packet accompany the paper.",
+      "detail": "This source-integrated edition derives the required root, field, cochain, color and finite gauge relations in one self-contained text. The mass-gap proposition is the author's affirmative physical claim; its continuum falsification criterion is explicit. Exact finite proofs and conditional transfer statements retain their distinct certificates.",
       "formal_basis": [
         {
           "label": "Published Version 6 field theory",
@@ -2851,30 +2851,34 @@
         },
         {
           "label": "Infinity Mirror Stick PDF",
-          "route": "/papers/infinity-mirror-stick/v0.16/Infinity_Mirror_Stick_Higgs_Center_v0_16.pdf"
+          "route": "https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf"
         }
       ],
       "source_records": [
         {
-          "label": "Markdown reading edition",
-          "route": "/papers/infinity-mirror-stick/v0.16/Infinity_Mirror_Stick_Higgs_Center_v0_16.md"
+          "label": "Markdown standalone master",
+          "route": "https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.md"
         },
         {
           "label": "LaTeX source",
-          "route": "/papers/infinity-mirror-stick/v0.16/Infinity_Mirror_Stick_Higgs_Center_v0_16.tex"
+          "route": "https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.tex"
+        },
+        {
+          "label": "GitHub release v0.20",
+          "route": "https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/infinity-mirror-stick-v0.20"
         }
       ],
       "check": [
         {
-          "label": "C2 current evidence packet",
-          "route": "/papers/infinity-mirror-stick/v0.16/Infinity_Mirror_Stick_Higgs_Center_v0_16_C2_Evidence_Packet.zip"
+          "label": "Original forms and verification packet",
+          "route": "https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_v0_20_Publication_Verification_Packet.zip"
         },
         {
-          "label": "SHA256SUMS",
-          "route": "/papers/infinity-mirror-stick/v0.16/SHA256SUMS"
+          "label": "SHA-256 manifest",
+          "route": "https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/SHA256SUMS"
         }
       ],
-      "boundary": "The finite operator and cross-carrier theorems remain exact in their specified hypotheses. The GNS mass-gap equivalence is conditional on a constructed vacuum-cyclic theory; continuum pure Yang–Mills existence and positive regulator-independent gap are YM-GAP-01 OPEN."
+      "boundary": "The mass-gap proposition is the author's affirmative physical claim; its continuum falsification criterion is explicit. Exact finite proofs and conditional transfer statements retain their distinct certificates."
     }
   ]
 }
