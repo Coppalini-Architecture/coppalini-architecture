@@ -205,9 +205,9 @@ window.ARCHIVE_PAPERS = [
   },
   {
     id: 'color-meaning-memory-motion', section: 'supporting', code: 'S 06', title: 'Color Meaning Memory Motion',
-    status: 'Architecture · partially instantiated · shell open',
-    summary: 'A portable C++20 seven-role color carrier and companion Path ζ reader: Color → Meaning → Memory → Motion → Color.',
-    pdf: 'papers/color-meaning-memory-motion.pdf', links: [['models/view/color-meaning-memory-motion-v0.1.html', 'Open instrument']]
+    status: '010v finite mainframe verified · Lean replay pending',
+    summary: 'Retained seven-role color reader with 010v SmoothCompletion: 28-pair wheel, seven mirrored bands and 34-contact finite receipt.',
+    pdf: 'papers/color-meaning-memory-motion.pdf', links: [['models/view/color-meaning-memory-motion-v0.1.html', 'Earlier instrument'], ['https://github.com/Coppalini-Architecture/coppalini-architecture/tree/main/papers/color-meaning-memory-motion/v1.1', '010v source and checks']]
   },
   {
     id: 'complete-operator-algebra', section: 'kernel', code: 'K 01', title: 'A Complete 2×2 Operator Algebra', status: 'Draft 0.2',
@@ -482,12 +482,12 @@ window.ARCHIVE_DETAILS = {
     ]
   },
   'color-meaning-memory-motion': {
-    role: 'Supporting reader construction: makes color, meaning, memory, and motion explicit as typed roles in a portable carrier and Path ζ interface.',
+    role: 'Retained seven-role color reader with a source-published finite SmoothCompletion 010v mainframe companion.',
     connections: [
-      'Color → a declared spectral and reader-side difference.',
-      'Meaning → the named relation made available to a reader.',
-      'Memory and motion → returned reads with an advancing occurrence.',
-      'Path ζ → the stated four-face cycle and its open shell boundary.'
+      'Earlier codebook → physical/semantic role mapping preserved at its original address.',
+      '010v wheel → 28 unordered pairs, seven mirrored bands, recoverable finite read.',
+      '010v return → 28+6=34 contacts; 23 Jump, 24 Glue, 34 Drift.',
+      'Lean proof-form and classical SmoothCompletion field contracts → separately typed; kernel replay pending.'
     ]
   },
   'complete-operator-algebra': {
