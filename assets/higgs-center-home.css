@@ -24,3 +24,10 @@
 .hc-paper-page .hc-sha { overflow-wrap:anywhere; font-size:.81rem; }
 @media(max-width:60rem){.hc-publications{grid-template-columns:repeat(2,minmax(0,1fr));}.hc-paper:first-child{grid-column:span 2}}
 @media(max-width:40rem){.higgs-center-feature{margin:.7rem auto 2rem;padding:1.1rem;}.higgs-center-feature h1{font-size:clamp(1.85rem,8vw,2.45rem);}.hc-publications{grid-template-columns:1fr;}.hc-paper:first-child{grid-column:span 1;}.hc-spine code{white-space:normal;}.hc-paper nav{gap:.5rem 1rem;}}
+
+/* R64 · adopted house-frame covers in the three-paper release and paper landing pages. */
+.hc-paper-cover { display:block; align-self:flex-start; width:7.1rem; max-width:48%; margin:0 0 .85rem; aspect-ratio:800/1050; }
+.hc-paper-cover img { display:block; width:100%; height:auto; border:1px solid var(--line); background:var(--surface); }
+.hc-page-cover { float:right; width:clamp(9rem,20vw,14rem); max-width:42%; margin:.1rem 0 1.3rem 2rem; }
+.hc-page-cover img { display:block; width:100%; height:auto; border:1px solid var(--line); background:var(--surface); }
+@media(max-width:39rem) { .hc-page-cover { float:none; width:min(13rem,68%); max-width:unset; margin:.4rem 0 1.3rem; } }
