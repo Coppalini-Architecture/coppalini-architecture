@@ -997,7 +997,8 @@ function readPanels(){
  $('meaning-sub').textContent=`Reader selected · UTF-8 ${view.source.byteLength} bytes`;
  $('memory-value').textContent=`${machine.occurrence} contacts`;
  $('memory-sub').textContent=`${machine.base.history.length} append-only records · cycle ${Math.floor(machine.occurrence/34)} · ${projectionMode} projection`;
- $('motion-value').textContent=`${(stage.theta/Math.PI).toFixed(3)}π`; $('motion-sub').textContent=`U(θ) · ${stage.wheel}/28 phase · Π fixed · ${projectionMode==='axial'?'RGB through π':'flat chart'}`;
+ $('motion-value').textContent=`${(stage.theta/Math.PI).toFixed(3)}π`;
+ $('motion-sub').textContent=`U(θ) · ${stage.wheel}/28 phase · Π fixed · ${projectionMode==='axial'?'RGB through π':'flat chart'}`;
  $('source-hash').textContent=`UTF-8/${view.source.byteLength} · FNV32 ${view.source.hash}`;
  $('view-indicator').textContent=projectionMode==='axial'?'⊥ CLEAR RGB FIELD / EYE AXIS':'— FLAT / RETURN COMPARISON CHART';
  $('scope-g').textContent=xfmt(contact.metric,5);
