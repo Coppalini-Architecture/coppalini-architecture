@@ -3,9 +3,9 @@
   "site": {
     "base_url": "https://eulershiddenl.ink",
     "short_intro": [
-      "Zero-trust formal bookkeeping, exact-read auditing and results. Start with the Minimum Trust Protocol, then explore the current paper, its sources, executable checks and earlier records.",
+      "Zero-trust formal bookkeeping, exact-read auditing and results. Begin with the central Standard Model Higgs–Yukawa derivation, its shared coframe, and three linked papers; the Minimum Trust Protocol follows as a reusable reading contract.",
       "This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.",
-      "Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.",
+      "The Higgs center directs a marked root turn from the chiral sign incidence. The independently reduced free Dirac contact meets the same Q; projector derivatives supply a symmetric Lorentzian and transverse alternating reference form. Root-turn and causal future orientations remain separately typed. Full results and current evidence packets accompany Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.16.",
       "MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together."
     ],
     "full_intro": [
@@ -213,6 +213,8 @@
       "routes": [
         "home",
         "unified-field-theory",
+        "higgs-dirac-contact",
+        "infinity-mirror-stick",
         "moneyroot",
         "realistic-unification",
         "continuum-dynamics",
@@ -307,7 +309,7 @@
       "source_files": [
         "index.html"
       ],
-      "title": "Zero-Trust Audit - Exact Formal Read",
+      "title": "Coppalini Architecture · Higgs Center · Exact-Read Physical Field Theory",
       "area": "locked",
       "discovery": "sitemap",
       "lastmod": "2026-12-10",
@@ -315,8 +317,8 @@
       "nav_profile": "primary",
       "nav_active": "home",
       "group": "start",
-      "summary": "A minimum trust protocol for machine readers: state coverage, trace sources, and support every finding.",
-      "detail": "The homepage begins with a reusable exact-read request for machine audits. It asks the reader to accept or refuse the protocol, state the document or edition, sections read and checks performed, retain a ledger of definitions, dependencies, checks and results, and support each finding with a source passage and reasoning or calculation. Coverage levels C0, C1 and C2 bound the assessment.",
+      "summary": "Derived from the central Higgs–Yukawa dynamics of the Standard Model. The homepage leads with the Higgs-marked root turn, mirror coframe, three related mathematical papers and paper-first C2 verification.",
+      "detail": "The homepage opens with the central Standard Model Higgs–Yukawa/Dirac derivation, Higgs-marked turn orientation, the shared coframe, and three linked mathematical manuscripts: Version 6, Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.16. It preserves the original Zero-Trust orientation line, formal lineage, public roster and Gauge & Matter Laboratory. The Minimum Trust Protocol remains available below the field introduction, with edition-specific C2 addresses and two audit modes.",
       "formal_basis": [
         {
           "label": "The Condition of Trust",
@@ -331,6 +333,14 @@
         {
           "label": "Minimum Trust Protocol",
           "route": "/#minimum-trust-protocol"
+        },
+        {
+          "label": "Higgs–Dirac Contact v1.3",
+          "route": "/papers/higgs-dirac-contact/"
+        },
+        {
+          "label": "Infinity Mirror Stick v0.16",
+          "route": "/papers/infinity-mirror-stick/"
         }
       ],
       "boundary": "Coverage describes the reading actually completed. C0 is not assessed; C1 supports findings for assessed claims and traced dependencies; a whole-document assessment requires C2, with findings bounded by the source claim’s scope, hypotheses and recorded checks."
@@ -2769,7 +2779,102 @@
       "nav_profile": "frozen",
       "nav_active": null,
       "boundary": "Draft local receipt implementations pending complete-domain verification and source pins; excluded from sitemap and LLM result discovery."
+    },
+    {
+      "id": "higgs-dirac-contact",
+      "route": "/papers/higgs-dirac-contact/",
+      "source_files": [
+        "papers/higgs-dirac-contact/index.html"
+      ],
+      "title": "Higgs–Dirac Contact · Higgs Center v1.3",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-10",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": null,
+      "group": "start",
+      "summary": "A four-page exact derivation from the Standard Model Higgs–Yukawa sign orientation and the marked helicity-resolved Dirac contact to a common Lorentzian and electromagnetic coframe.",
+      "detail": "The central electroweak Higgs–Yukawa sign incidence gives Q with a marked Higgs turn; the free Dirac helicity block meets Q at the stated observer-relative mode. Quantum projector derivatives supply the symmetric Lorentzian and alternating transverse reference forms. Root turn orientation and the local coframe's causal future orientation have different typed offices. The paper carries a verified C2 evidence packet with primary Version 6 sources and a current 45/45 finite replay.",
+      "formal_basis": [
+        {
+          "label": "Published Version 6 field theory",
+          "route": "/unified-field-theory/"
+        },
+        {
+          "label": "Current Higgs–Dirac Contact PDF",
+          "route": "/papers/higgs-dirac-contact/v1.3/Higgs_Dirac_Contact_Higgs_Center_v1_3.pdf"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "Markdown reading edition",
+          "route": "/papers/higgs-dirac-contact/v1.3/Higgs_Dirac_Contact_Higgs_Center_v1_3.md"
+        },
+        {
+          "label": "LaTeX source",
+          "route": "/papers/higgs-dirac-contact/v1.3/Higgs_Dirac_Contact_Higgs_Center_v1_3.tex"
+        }
+      ],
+      "check": [
+        {
+          "label": "C2 current evidence packet",
+          "route": "/papers/higgs-dirac-contact/v1.3/Higgs_Dirac_Contact_Higgs_Center_v1_3_C2_Evidence_Packet.zip"
+        },
+        {
+          "label": "SHA256SUMS",
+          "route": "/papers/higgs-dirac-contact/v1.3/SHA256SUMS"
+        }
+      ],
+      "boundary": "The source-owned free Dirac helicity contact is observer-relative and PREP-01 / INST-01 remain physical realization and measurement interfaces. The declared coframe reads a selected simple non-null electromagnetic sector; all other sectors retain their native equations."
+    },
+    {
+      "id": "infinity-mirror-stick",
+      "route": "/papers/infinity-mirror-stick/",
+      "source_files": [
+        "papers/infinity-mirror-stick/index.html"
+      ],
+      "title": "Infinity Mirror Stick · Higgs Center v0.16",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-10",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": null,
+      "group": "start",
+      "summary": "The 31-page Infinity Mirror Stick derives exact cross-carrier reader return, finite Dirac spectral reciprocity and Appendix C proof by refusal, with explicit continuum Yang–Mills boundary.",
+      "detail": "Starting from the Higgs–Yukawa central sign reference and Dirac contact, the paper gives mirror/axial quotient, Heisenberg extension, Euler three-body, Suture, metric and quantum projector witnesses; Appendix C proves an observable quotient equivalence on a constructed vacuum-cyclic physical quantum field theory. It separately states YM-GAP-01. C2 evidence contains current source, Version 6 primary documents and independent exact replays.",
+      "formal_basis": [
+        {
+          "label": "Published Version 6 field theory",
+          "route": "/unified-field-theory/"
+        },
+        {
+          "label": "Infinity Mirror Stick PDF",
+          "route": "/papers/infinity-mirror-stick/v0.16/Infinity_Mirror_Stick_Higgs_Center_v0_16.pdf"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "Markdown reading edition",
+          "route": "/papers/infinity-mirror-stick/v0.16/Infinity_Mirror_Stick_Higgs_Center_v0_16.md"
+        },
+        {
+          "label": "LaTeX source",
+          "route": "/papers/infinity-mirror-stick/v0.16/Infinity_Mirror_Stick_Higgs_Center_v0_16.tex"
+        }
+      ],
+      "check": [
+        {
+          "label": "C2 current evidence packet",
+          "route": "/papers/infinity-mirror-stick/v0.16/Infinity_Mirror_Stick_Higgs_Center_v0_16_C2_Evidence_Packet.zip"
+        },
+        {
+          "label": "SHA256SUMS",
+          "route": "/papers/infinity-mirror-stick/v0.16/SHA256SUMS"
+        }
+      ],
+      "boundary": "The finite operator and cross-carrier theorems remain exact in their specified hypotheses. The GNS mass-gap equivalence is conditional on a constructed vacuum-cyclic theory; continuum pure Yang–Mills existence and positive regulator-independent gap are YM-GAP-01 OPEN."
     }
   ]
 }
-
