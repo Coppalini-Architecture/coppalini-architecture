@@ -1,0 +1,591 @@
+\documentclass[10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{booktabs,array,tabularx,longtable}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[hypertexnames=false,hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Color, Meaning, Memory, Motion: Canonical Normal Form},
+  pdfauthor={Anthony Vito Coppa},
+  pdfsubject={A declared code for physical color reading, semantic role, carried occurrence, and language}
+}
+
+\geometry{paperwidth=6.75in,paperheight=9.75in,top=0.68in,bottom=0.72in,left=0.72in,right=0.72in}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.16}
+\allowdisplaybreaks[2]
+
+\definecolor{CMMMRed}{RGB}{169,48,48}
+\definecolor{CMMMOrange}{RGB}{190,104,35}
+\definecolor{CMMMYellow}{RGB}{151,119,0}
+\definecolor{CMMMGreen}{RGB}{35,112,68}
+\definecolor{CMMMBlue}{RGB}{38,91,164}
+\definecolor{CMMMIndigo}{RGB}{74,62,147}
+\definecolor{CMMMViolet}{RGB}{118,57,141}
+\definecolor{RuleGray}{RGB}{92,92,88}
+
+\newcommand{\CMMM}{\textsc{Cmmm}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Role}[2]{\textcolor{#1}{\textbf{#2}}}
+\newcommand{\Center}{\Role{CMMMRed}{Center}}
+\newcommand{\Flow}{\Role{CMMMOrange}{Flow}}
+\newcommand{\Orient}{\Role{CMMMYellow}{Orientation}}
+\newcommand{\Memory}{\Role{CMMMGreen}{Memory}}
+\newcommand{\Motion}{\Role{CMMMBlue}{Motion}}
+\newcommand{\Return}{\Role{CMMMIndigo}{Return}}
+\newcommand{\Recognition}{\Role{CMMMViolet}{Recognition}}
+\newcommand{\Status}[1]{\textsc{[#1]}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\scriptsize\scshape Color, Meaning, Memory, Motion}
+\fancyhead[R]{\scriptsize A. V. Coppa}
+\fancyfoot[C]{\scriptsize\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\headheight}{13pt}
+
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\arabic{subsection}}
+\titleformat{\section}{\normalfont\large\scshape}{\thesection.}{0.55em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.45em}{0.60em}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.35em}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\scshape Color, Meaning, Memory, Motion\par}
+\vspace{0.16em}
+{\large Canonical Normal Form\par}
+\vspace{0.55em}
+{\normalsize A declared code for physical color reading, semantic role,\par
+carried occurrence, and language\par}
+\vspace{0.8em}
+{\normalsize Anthony Vito Coppa\par}
+{\small Coppalini Architecture\par}
+\vspace{0.30em}
+{\small Canonical synthesis \textbar\ 1 November 2026\par}
+{\small SmoothCompletion companion edition v1.1 \textbar\ 11 December 2026\par}
+\end{center}
+
+\vspace{0.35em}
+\noindent\color{RuleGray}\rule{\linewidth}{0.35pt}\color{black}
+\vspace{0.8em}
+
+\noindent\textbf{Abstract.}
+Color, Meaning, Memory, Motion names a compact reader architecture. Color begins as a physical read of light at a declared contact: an incident spectrum, a path, a material situation, a calibrated observer, and a colorimetric output. Meaning begins when a declared codebook gives that read a semantic office. Memory keeps an addressed prior occurrence available. Motion is the ordered advance through which later comparison becomes possible. This paper gives the canonical normal form for keeping those four layers distinct and composable.
+
+The physical layer uses the CIE-standard observer relation carried by \emph{Scope Recognition: Metric Minimum}. The formal layer inherits the oriented Fibonacci carrier, split metric, mirror, lift, and returning reader from \emph{Metric Mirror Symmetry}, \emph{Mirror Recognition}, and \emph{Time Evolution}. The situated reader and claim-strength discipline follow \emph{Contact Recognition}; the common-language distinction between returned form and advancing occurrence follows \emph{The Structure of Survival}. The seven-role code is fixed as \Center, \Flow, \Orient, \Memory, \Motion, \Return, and \Recognition. Its final sections give a color-indexed phonetic glossary, including truth, trust, translation, timing, teleology, and trace.
+
+\medskip
+\noindent\textbf{Status.}
+\Status{DEF} marks definitions introduced here. \Status{DER} marks consequences of the displayed definitions. \Status{CERT} names a result carried from its cited source. \Status{APP} marks a use that requires its own reader, calibration, and evidence record.
+
+\section{The ordinary starting point}
+
+Someone looking at a rainbow, a traffic light, a ripe fruit, a chart, or a page sees color through a situation. Light arrives from somewhere; it has met material and geometry; an eye or instrument receives it from a particular place; a reader recognizes a difference that can guide the next act. The physical event and the meaningful use belong together in experience, while they carry different jobs.
+
+A rainbow makes this division easy to see. Its spectrum is a physical effect of light, water, geometry, and an observer's position. The words \emph{red}, \emph{warning}, \emph{warm}, \emph{home}, or \emph{stop} belong to a language user and a declared situation. A dependable account keeps both the color read and the use of the color addressable.
+
+The core claim of this paper is exact within its declared interface:
+\begin{quote}
+\emph{A color can guide meaning when the physical read, semantic code, reader, situation, and occurrence record are stated together.}
+\end{quote}
+
+The architecture supplies a minimal way to state them together while keeping the four layers separately typed.
+
+\section{Four layers and one declared circuit}
+
+\subsection{The layers}
+
+Let $q_n$ denote a physical contact event. The architecture has four layers.
+
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.55em,itemsep=0.35em]
+\item \textbf{Physical color read.} A spectrum, path, geometry, observer function, calibration, and measurement protocol produce a colorimetric result.
+\item \textbf{Semantic role.} A declared codebook assigns one of seven offices to a readable color cue.
+\item \textbf{Carried occurrence.} A receipt keeps the contact, comparison, and relevant difference available at a later address.
+\item \textbf{Language and action.} A word, sentence, diagram, or instruction uses the assigned role under a stated reader and purpose.
+\end{enumerate}
+
+The first layer is a physical measurement. The second is a controlled semantic convention. The third is the condition for a later comparison. The fourth is the usable human interface. Each layer has its own test.
+
+\subsection{The normal form}
+
+\Status{DEF} The canonical \CMMM\ packet is
+\begin{equation}
+\mathfrak{C}_{\mathrm{CMMM}}
+=
+(\mathcal D,\mathcal C,\rho,\Pi;\mathcal P,\mathcal V,\Sigma_7,\mathcal L;
+r_{\mathrm{CIE}},\kappa,\ell,T,R).
+\tag{1}
+\end{equation}
+Here $\mathcal D$ is the declared domain, $\mathcal C$ the comparison contract, $\rho$ the reader, and $\Pi$ the evidence and calibration packet. $\mathcal P$ is the physical input space, $\mathcal V=\R^3$ the colorimetric output space, $\Sigma_7$ the finite semantic-role set, and $\mathcal L$ the language space. The maps have separate offices:
+\begin{align}
+r_{\mathrm{CIE}}&:\mathcal P\longrightarrow\mathcal V,
+&&\text{physical color read},\nonumber\\
+\kappa&:\mathcal V\times\Pi\longrightarrow\Sigma_7,
+&&\text{declared color-role code},\nonumber\\
+\ell&:\Sigma_7\times\mathcal C\longrightarrow\mathcal L,
+&&\text{lexical realization},\nonumber\\
+T&:\mathcal O_n\longrightarrow\mathcal O_{n+1},
+&&\text{addressed occurrence transition},\nonumber\\
+R_{n+1}&=R_n\mathbin{\frown}o_{n+1},
+&&\text{append-only receipt.}
+\tag{2}
+\end{align}
+
+The declared circuit is
+\begin{equation}
+r_{\mathrm{CIE}}(q_n)\longrightarrow\kappa\longrightarrow\ell
+\longrightarrow R_n\longrightarrow T\longrightarrow r_{\mathrm{CIE}}(q_{n+1}).
+\tag{3}
+\end{equation}
+Equation (3) names a circuit of typed operations. A physical reader gives the first color read; $\kappa$ assigns its declared semantic office; $\ell$ gives that office a language form; $R_n$ carries the occurrence; $T$ advances it; and the later contact gives the next color read. Every arrow has its own declared domain.
+
+\Status{DEF} The 15 July C++20 \CMMM\ implementation fixed the seven role names as a portable program carrier. The present document fixes their canonical typeset normal form: a physical color reader, a declared semantic code, a carried occurrence record, and a language interface \cite{earliercmmm}.
+
+\section{Physical color: light made readable}
+
+\subsection{CIE coordinate read}
+
+\Status{CERT} \emph{Scope Recognition: Metric Minimum} specifies the detector-side eye reader as a situated protocol. At a declared contact, its physical output is a CIE-standard triplet:
+\begin{equation}
+(X,Y,Z)=k\int_{\Lambda}L_{\lambda}
+\bigl(\bar x(\lambda),\bar y(\lambda),\bar z(\lambda)\bigr)\,d\lambda.
+\tag{4}
+\end{equation}
+The symbols $L_\lambda$, $\bar x$, $\bar y$, and $\bar z$ stand for the recorded spectral distribution and the selected standard-observer matching functions. The normalization, geometry, observer, and calibration belong to $\Pi$. The output is a report from a declared reader, complete with its reading situation \cite{scope,ciespec}.
+
+For two contacts $q_n$ and $q_{n+1}$, a returned color read is
+\begin{equation}
+r_{\mathrm{CIE}}(q_{n+1})=r_{\mathrm{CIE}}(q_n).
+\tag{5}
+\end{equation}
+Their occurrence record can still carry distinct paths, contact coordinates, calibrations, phase addresses, and receipts. The returned read is therefore a comparison result; the occurrence record keeps the advance readable \cite{scope,time}.
+
+\subsection{The rainbow and the seven-role code}
+
+The visible spectrum is continuous at the reader's declared resolution. The familiar rainbow bands are a useful human partition of that read. \CMMM\ uses seven named color cues as a finite code. CIE colorimetry supplies the physical read; the codebook supplies the semantic office. A semantic office begins when the codebook, reader, and use have been declared.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}X@{}}
+\toprule
+\textbf{Color cue} & \textbf{Office} & \textbf{Minimum question carried}\\
+\midrule
+\Role{CMMMRed}{Red} & \Center & Where is the active reference or contact?\\
+\Role{CMMMOrange}{Orange} & \Flow & What is being carried from here to there?\\
+\Role{CMMMYellow}{Yellow} & \Orient & Which way, when, or under which aim is the next turn placed?\\
+\Role{CMMMGreen}{Green} & \Memory & What earlier relation remains available for comparison?\\
+\Role{CMMMBlue}{Blue} & \Motion & What changes through the ordered occurrence?\\
+\Role{CMMMIndigo}{Indigo} & \Return & What read can be applied again?\\
+\Role{CMMMViolet}{Violet} & \Recognition & What fit has been identified at the declared resolution?\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{The seven offices}
+
+\subsection{Center --- red}
+
+\Status{DEF} \Center\ is the situated reference from which a comparison begins. It may be a bodily contact, a chart origin, a named object, a question, a coordinate, or an agreed term. It fixes an addressable relation within a changing field.
+
+\subsection{Flow --- orange}
+
+\Status{DEF} \Flow\ is the carrying of a relation, signal, material, attention, or instruction through a declared path. It answers how a readable difference travels from one contact to another. In language, flow is the transport that lets a sentence progress while its prior words remain available to the read.
+
+\subsection{Orientation --- yellow}
+
+\Status{DEF} \Orient\ is the signed placement of a turn. It includes direction, order, timing address, and an explicitly stated end condition when one governs selection. Orientation makes the next step locatable in a series and gives selection an ordered relation.
+
+\subsection{Memory --- green}
+
+\Status{DEF} \Memory\ is the carried availability of an earlier occurrence for a later comparison. A carrier keeps the relation addressable through time: a body, a record, an instrument state, a mark, a ledger, a shared practice, or a trained reader.
+
+\subsection{Motion --- blue}
+
+\Status{DEF} \Motion\ is an ordered difference between occurrences. A reader describes change by comparing an earlier address with a later address. Memory carries the prior comparison point into the later read: motion requires that availability in order to be stated.
+
+\subsection{Return --- indigo}
+
+\Status{DEF} \Return\ is the lawful reapplication of a declared reader or operation. It keeps the relation available through advance. A clock hand returning to a mark, a color matching under a calibrated protocol, and a repeated word in a new sentence are all return events at different resolutions.
+
+\subsection{Recognition --- violet}
+
+\Status{DEF} \Recognition\ is the act or result of identifying a returned relation under a declared reader and resolution. It names the reference, the applicable comparison, and the fit that permits the result to be used again.
+
+\section{Root carrier, lift, and occurrence}
+
+\Status{CERT} The mathematical carrier inherited from \emph{Metric Mirror Symmetry} and \emph{Time Evolution} begins with the integer recurrence matrix and oriented two-form
+\begin{equation}
+Q=\begin{pmatrix}1&1\\1&0\end{pmatrix},\qquad
+\Omega=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+B=[Q,\Omega]=\begin{pmatrix}-2&1\\1&2\end{pmatrix},\qquad B^2=5I.
+\tag{6}
+\end{equation}
+In its native formal scope, this gives a planar carrier with an oriented difference, a split metric, null directions, an axial transport, and a mirror relation \cite{metric,time}. It supplies the formal distinction that \CMMM\ needs: an observable read may return while the lifted occurrence advances.
+
+\Status{CERT} \emph{Time Evolution} states this distinction with separately typed invariant structure, advancing state, returning observation, and carried succession. \emph{The Structure of Survival} gives its common-language form: the dial returns, the carriage continues, and the completed turn remains addressable \cite{time,survival}. In the present paper, that distinction is applied to a color-language reader.
+
+Let the complete \CMMM\ occurrence be
+\begin{equation}
+o_n=(q_n,p_n,r_{\mathrm{CIE}}(q_n),\kappa_n,\ell_n,\Pi_n),
+\qquad R_{n+1}=R_n\mathbin{\frown}o_{n+1}.
+\tag{7}
+\end{equation}
+The color value, semantic role, word choice, and receipt are all recorded at their own declared resolution. A reader can therefore say both: ``the color read returned,'' and ``this is a later occurrence.''
+
+\section{Contact, claim strength, and use}
+
+\subsection{The situated reader}
+
+\Status{CERT} \emph{Contact Recognition} fixes the reader inside the reality it reads: a present contact, chart, coordinate image, carrier, and typed map remain separately named. It also separates definitions, derivations, certified results, stated interfaces, and open calculations \cite{contact}. \CMMM\ carries the same discipline into the color-language field.
+
+Every deployed color cue therefore declares, at minimum:
+\begin{equation}
+\mathcal R_{\mathrm{color}}(q_n)=
+(\mathcal D,\mathcal C,\rho;q_n;L_\lambda,\Pi_n;\kappa;\ell;R_n;\varepsilon_n).
+\tag{8}
+\end{equation}
+The packet names the domain, comparison contract, reader, contact, spectral or image source, calibration, codebook, word mapping, receipt, and residual. A diagram may omit fields from its visible surface when its linked record preserves them.
+
+\subsection{The gate}
+
+The code admits a color-language claim when its reader, codebook, and use are declared. A candidate with a missing office remains outside the present code's admission path. A different reader may supply the needed carrier and thereby open a new, declared path.
+
+The established markers remain distinct:
+\begin{center}
+\begin{tabularx}{0.88\linewidth}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}X@{}}
+\toprule
+\textbf{Mark} & \textbf{Office}\\
+\midrule
+$n=$ \emph{No} & The reader-side sign of refusal: the typed candidate fails the present admission condition.\\
+$N=$ \emph{Notice} & The recognition and record of that refusal, so its address remains available for later comparison.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+These marks carry a grammar of admission and receipt. The seven-color code may accompany them in a designed interface, while their formal office remains Gate and record.
+
+\section{Language: color as a reader discipline}
+
+Color in this architecture works as a visible cue for the job a word is doing. A word can carry several associations in ordinary use. The code makes one declared office prominent at a time, so the relation can be inspected through stated terms and declared use.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}X@{}}
+\toprule
+\textbf{Role} & \textbf{Language work} & \textbf{Example prompt}\\
+\midrule
+\Center & names the present reference & ``What exact thing, event, or question is here?''\\
+\Flow & carries relation across phrases or media & ``What is transmitted from this term to the next?''\\
+\Orient & gives direction, order, or aim & ``Which turn belongs now, and by what timing?''\\
+\Memory & keeps a prior relation available & ``What earlier occurrence must remain readable?''\\
+\Motion & reports a changed relation & ``What has changed between the stated addresses?''\\
+\Return & reapplies the declared read & ``What relation can be checked again?''\\
+\Recognition & states a fit at declared resolution & ``What has been identified and can now be used?''\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\Status{DER} A sentence becomes more inspectable when its load-bearing words reveal these jobs. This is a discipline of composition and review. It makes a sentence's reference, carriage, orientation, memory, motion, return, and recognized fit easier to locate.
+
+\section{Phonetic index}
+
+\subsection{Color, sound, and form}
+
+Each color office has a small anchor family. Together these families form the minimum alliterative mechanical consonance of this paper. Color makes an office visible; shared initial sound makes its terms easy to carry in speech and writing; the declared definition, reader, and record determine the term's usable meaning.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}X@{}}
+\toprule
+\textbf{Color office} & \textbf{Anchor family} & \textbf{Mechanical work}\\
+\midrule
+\Center & center, contact, coordinate, constraint & Fixes the active reference and its admissible boundary.\\
+\Flow & flow, form, function, framing & Carries a readable relation through a stated path or representation.\\
+\Orient & orientation, order, outcome, objective & Places the next turn by direction, timing, and end condition.\\
+\Memory & memory, mark, measure, mirror & Keeps an earlier comparison available at a later address.\\
+\Motion & motion, move, momentum, mutation & Names ordered change through a declared occurrence.\\
+\Return & return, relation, receipt, repetition & Reapplies a reader and keeps the relation available through advance.\\
+\Recognition & recognition, reference, residual, resolution & States the identified fit and its remaining difference.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The doubled families receive their precise office from color and definition: green \emph{M} names carried comparison, blue \emph{M} names change; indigo \emph{R} names return, violet \emph{R} names recognition. The same sound can therefore travel through more than one office while its color, reader, and relation keep the use exact.
+
+\subsection{The T-register}
+
+The T-register crosses the seven offices as one audible operational thread. It gives a compact glossary for truth, trust, translation, timing, teleology, trace, and their mechanical companions.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}p{0.51\linewidth}@{}}
+\toprule
+\textbf{Term} & \textbf{Color office} & \textbf{Canonical definition}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Term} & \textbf{Color office} & \textbf{Canonical definition}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textbf{Touch} & \Center & A situated contact at which a reader, a carrier, and a comparison begin. In physical measurement, touch may be optical, instrumental, bodily, or computational.\\[0.30em]
+\textbf{Term} & \Center & A named unit whose reference and permitted use are declared before it carries further inference.\\[0.30em]
+\textbf{Threshold} & \Center & A stated boundary at which a read, decision, or resolution changes its admissible result.\\[0.30em]
+\textbf{Translation} & \Flow & A map carrying a declared relation from one language, representation, or medium to another while preserving its stated invariant.\\[0.30em]
+\textbf{Transport} & \Flow & The ordered carriage of a state, signal, form, or constraint through an admissible path.\\[0.30em]
+\textbf{Timing} & \Orient & The addressed placement of a turn in an ordered sequence: when this operation belongs relative to the declared reference and cadence.\\[0.30em]
+\textbf{Teleology} & \Orient & A declared end condition together with the criterion by which it guides selection among admissible actions. Its authority comes from the stated scope and constraint.\\[0.30em]
+\textbf{Tuning} & \Orient & Adjustment of a reader, parameter, or practice toward a declared fit criterion while keeping the record of the adjustment.\\[0.30em]
+\textbf{Trace} & \Memory & An addressable record of a path, transition, or comparison sufficient for a later reader to reconstruct the relevant relation.\\[0.30em]
+\textbf{Testimony} & \Memory & A carried human report whose source, context, and limits remain named for a later comparison.\\[0.30em]
+\textbf{Turn} & \Motion & One ordered application of a transition that carries an occurrence from an earlier address to a later address.\\[0.30em]
+\textbf{Travel} & \Motion & Motion read across a declared path, including the path and relation required to say that departure and arrival differ.\\[0.30em]
+\textbf{Test} & \Return & A reapplication of a declared reader or criterion to determine whether a relation returns within stated tolerance.\\[0.30em]
+\textbf{Trust} & \Return & Warranted reliance within a declared relation, supported by a record that commitments, measurements, or practices have returned intact under relevant tests. Human trust also carries consent, care, and context.\\[0.30em]
+\textbf{Truth} & \Recognition & A proposition's recognized fit to its declared reference, reader, evidence, and resolution. The paper's use is report truth: a claim earns this status within the comparison it states.\\[0.30em]
+\textbf{Triage} & \Recognition & Ordering available differences by their stated consequence for the active constraint, so the next corrective action preserves the declared reference.\\
+\end{longtable}
+
+The requested terms form one operational sequence:
+\begin{equation}
+\begin{gathered}
+\text{translation}\ \longrightarrow\ \text{timing}\ \longrightarrow\ \text{teleology}\\
+\longrightarrow\ \text{trace}\ \longrightarrow\ \text{test}\ \longrightarrow\ \text{trust}
+\ \longrightarrow\ \text{truth}\ \longrightarrow\ \text{next reference}.
+\end{gathered}
+\tag{9}
+\end{equation}
+Translation carries the relation. Timing places its use. Teleology declares the end condition. Trace keeps the operation available. Test reapplies the reader. Trust is reliance warranted by returned receipts. Truth is the recognized fit of a stated claim under the declared reader. That recognition can become the next declared reference. The sequence is a compositional tool; every term keeps its own type and evidence condition.
+
+\section{Use protocol}
+
+For a diagram, paper, program, or conversation using the code, the minimum sufficient procedure is:
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=1.55em,itemsep=0.35em]
+\item Fix the contact and reference.\quad \Center.
+\item State what relation is being carried.\quad \Flow.
+\item Give the direction, order, or end condition.\quad \Orient.
+\item Keep the prior comparison available.\quad \Memory.
+\item State the occurring change.\quad \Motion.
+\item Reapply the declared reader.\quad \Return.
+\item State the resulting fit, residual, or refusal.\quad \Recognition.
+\end{enumerate}
+
+This is the color form of a readable mechanical sentence. It begins with reference and ends with an inspectable result. It leaves the next lawful comparison available.
+
+\section{Dependency register}
+
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.33\linewidth}X@{}}
+\toprule
+\textbf{Source construction} & \textbf{Office carried into \CMMM}\\
+\midrule
+\emph{Scope Recognition: Metric Minimum} & Situated CIE-standard eye reader; physical event, calibration, residual, and receipt.\\
+\emph{Metric Mirror Symmetry} & Oriented Fibonacci carrier, signature-$(1,1)$ form, mirror, lift, and typed realization discipline.\\
+\emph{Contact Recognition} & Situated reader, chart/contact distinction, claim-strength labels, and explicit interface conditions.\\
+\emph{Time Evolution} & Invariant structure, advancing state, returning read, receipt extension, and timing register.\\
+\emph{The Structure of Survival} & Common-language account of returned form, advancing occurrence, memory, and recognition.\\
+\emph{Mirror Recognition} & Mirror relation, recurrence, occurrence record, and formal reference ledger.\\
+\emph{Language Mechanics: Axiomatic Closure} & Written-reference grammar, reader discipline, and the finite occurrence register.\\
+\bottomrule
+\end{tabularx}
+
+\section{SmoothCompletion: the executable wheel}
+
+\noindent\textbf{Center.} The CMMM recognition address is $\pi_{\rm off}$.
+The registered Silence read is $\Phi_{\rm off}(\pi_{\rm off})$;
+$U(\theta)=\exp(\theta C_1)$ carries its turn, with $C_1^2=-I$ and
+$U(\pi)=-I$. These are named operator offices: $\Phi_{\rm off}$ is
+a CMMM read, while $\varphi=(1+\sqrt5)/2$ is the scalar golden root.
+The nonzero electroweak vacuum has the separately typed neutral stabilizer
+$Q_{\rm em}\mathcal H_0=0$. The marked Higgs--Dirac contact fixes the
+source-owned orientation of the root and its coframe read.
+
+\begin{equation}
+Q=\begin{pmatrix}1&1\\1&0\end{pmatrix},\quad
+\Omega=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\quad
+G=[Q,\Omega],\quad G^2=5I,\quad Q^T GQ=-G.
+\tag{11}
+\end{equation}
+The even carriage restores the signed relation,
+$(Q^2)^TGQ^2=G$. The mirror reverses axial movement:
+$HL_sH=L_{-s}$. Each sign belongs to its operation. The local
+four-dimensional coframe $\Pi$ and Dirac spinor carry distinct types;
+$\Pi$ evaluates $g$ and a selected $F$ while the Clifford action
+carries spinorial motion.
+
+\subsection{Twenty-eight pair seams and seven colored bands}
+
+Eight addressed positions generate the complete alternating comparison space
+$W=\Lambda^2(\mathbb R^8)^*$, with $\dim W=\binom82=28$.
+Set the vertex labels to $\{\infty\}\cup\mathbb Z_7$ and form
+\begin{equation}
+M_\ell=\{\{\infty,\ell\}\}\cup
+\{\{\ell+j,\ell-j\}:j=1,2,3\},\qquad \ell\in\mathbb Z_7.
+\tag{12}
+\end{equation}
+These seven perfect matchings partition all twenty-eight edges exactly,
+four edges in every band. The corresponding orthogonal projectors obey
+\begin{equation}
+W=\bigoplus_{\ell=0}^{6}W_\ell,\qquad
+w=\sum_{\ell=0}^{6}P_\ell w,\qquad
+\|w\|^2=\sum_{\ell=0}^{6}\|P_\ell w\|^2.
+\tag{13}
+\end{equation}
+The signed rainbow has band weights
+$(0,1,2,3,-3,-2,-1)$ for $\ell=0,\dots,6$.
+With $J_{\rm rbw}$ induced by $\ell\mapsto-\ell$, its self-adjoint
+band operator $\mathcal R_{\rm rbw}=\sum_\ell\nu_\ell P_\ell$ satisfies
+\begin{equation}
+J_{\rm rbw}\mathcal R_{\rm rbw}J_{\rm rbw}=-\mathcal R_{\rm rbw}.
+\tag{14}
+\end{equation}
+\noindent\textbf{Rainbow codebook (current).}
+Red $\Psi$: $-3$; orange $\Theta$: $-2$; yellow $\theta$: $-1$;
+green $\pi$: $0$; blue $e$: $+1$; indigo $\Phi$: $+2$;
+violet $\Lambda$: $+3$.
+Green fixes the center. The opposed bands exchange under the mirror.
+
+\noindent\textbf{Two codebooks, two offices.} The original November
+2026 CMMM seven-office table (red=Center, green=Memory, etc.) remains
+an earlier \emph{semantic cue code}. The seven signed spectral bands
+above are the \emph{rainbow wheel registry}. The executable module
+stores them as separate types; a project-specific adapter may relate
+them without overwriting either original assignment.
+
+\subsection{Thirty-four exact addresses: the closed relay}
+
+\begingroup\small
+\begin{longtable}{@{}r p{0.41\linewidth}p{0.31\linewidth}@{}}
+\toprule Contact & Source owner & Mechanical word\\\midrule\endhead
+01 & Einstein & Seam\\
+02 & Cartan & Solder\\
+03 & Lorentz & Glide\\
+04 & Riemann & Bend\\
+05 & Bianchi & Close\\
+06 & ADM & Lift\\
+07 & Hodge & Dual\\
+08 & Maxwell & Propagate\\
+09 & Stokes & Bound\\
+10 & Aharonov--Bohm & Wind\\
+11 & Schr\"odinger & Evolve\\
+12 & Klein--Gordon & Mode\\
+13 & Dirac & Spin\\
+14 & Weyl & Split\\
+15 & Higgs & Fit\\
+16 & Yang--Mills & Curve\\
+17 & Noether & Keep\\
+18 & Klein & Fold\\
+19 & Jacobi & Invert\\
+20 & Mellin & Transform\\
+21 & Riemann $\xi$ & Return\\
+22 & Cartan--Dirac & Solder\\
+23 & Connection curvature & \textbf{Jump}\\
+24 & Higgs--Yukawa & \textbf{Glue}\\
+25 & Spin--gauge holonomy & Wind\\
+26 & Exterior algebra & Unfold\\
+27 & Completed mirror & Return\\
+28 & Fourier & Resolve\\
+29 & Stone & Generate\\
+30 & Spectral theorem & Separate\\
+31 & Lichnerowicz & Square\\
+32 & Chern--Weil & Quantize\\
+33 & Atiyah--Singer & Index\\
+34 & K\"all\'en--Lehmann & \textbf{Drift}\\
+\bottomrule
+\end{longtable}
+\endgroup
+The first twenty-eight contacts complete the wheel; six further
+$\Delta$ contacts, numbered 29--34, complete the spectral handoff.
+The last seven addresses retain the ordered split
+$(28,29,30)\,(31,32,33,34)$.
+
+\begin{equation}
+\boxed{28+6\Delta=\Phi^2}
+\qquad\text{(canonical CMMM SmoothCompletion form).}
+\tag{15}
+\end{equation}
+This is the author-defined \emph{typed structural form}. Its
+finite address count is $28+6=34$; $\Phi^2$ is the named closure
+in this register, not an assertion that the real golden scalar squared
+is the integer thirty-four. The separately registered return expression
+$\sum\Delta=D_{4,\infty}$ remains a formal namespace identity pending
+its operator-specific realization.
+
+\subsection{The native smooth bracket and executable source boundary}
+
+The classical $C^\infty$ Einstein--Maxwell record on compact
+boundaryless $\mathbb T^3$ supplies seven named geometric roles and
+six canonical bracket relations. Its load-bearing normal bracket is
+\begin{equation}
+\{\mathcal H[N],\mathcal H[M]\}
+=\mathcal D[w]-\mathcal G_{\rm EM}[w^iA_i],\quad
+w^i=\gamma^{ij}(N\partial_jM-M\partial_jN).
+\tag{16}
+\end{equation}
+Five companion brackets complete that classical closure. The finite
+Lean \texttt{SmoothCompletion} interface and the real analytic
+construction retain their separately recorded proof statuses. Six
+\emph{classical brackets} and six \emph{closing contacts} are distinct
+uses of the number six.
+
+\noindent\textbf{Executable companion.}
+\texttt{CMMM\_SmoothCompletion\_010v.cpp} checks the finite integer
+root identities, all 28 edges in seven disjoint matchings, mirrored
+band signs, one Lagrange two-form witness, exactly 34 ordered contact
+receipts, and the $28+6$ contact count. It exports a JSON receipt for
+integration with the R$^2$ CMMM $\Delta6$ instrument. The source-owned
+field equations are preserved as named contracts, not fabricated
+numerical solutions. \texttt{CMMM\_SmoothCompletion\_010v.lean}
+contains a corresponding finite proof-form source, subject to its
+independent Lean kernel replay.
+
+\noindent\textbf{Return.} The phase display may close while the
+occurrence record advances. A handoff between different papers becomes
+an asserted formal conjunction only when its intertwining map and
+commutation law are carried in the receipt. The 34-contact registry
+closes at Drift. The earlier canonical CMMM paper and its physical
+colorimeter remain unchanged in their native offices.
+
+
+\section{Result}
+
+\Status{DER} \CMMM\ is a normal form for using color as a disciplined reader interface. It preserves four distinctions at once:
+\begin{equation}
+\text{physical color read}\ ;\quad
+\text{semantic office}\ ;\quad
+\text{carried occurrence}\ ;\quad
+\text{language use}.
+\tag{17}
+\end{equation}
+The signed seven-band wheel now carries the finite exterior-square registry and its exact mirror; the original seven-office color cue code remains separately declared. The CIE observer gives a standard measurement interface. The seven-role code gives an inspectable semantic layer. The receipt keeps a returned read distinct from the later occurrence through which it returned. The phonetic glossary gives language a compact, audible registry for the same offices.
+
+\begin{center}
+\textcolor{CMMMGreen}{\textbf{Memory carries the prior comparison.}}\quad
+\textcolor{CMMMIndigo}{\textbf{Return keeps the relation.}}\quad
+\textcolor{CMMMViolet}{\textbf{Recognition states the fit.}}
+\end{center}
+
+\begin{thebibliography}{99}
+\bibitem{scope} A. V. Coppa, \emph{Scope Recognition: Metric Minimum: Reference, Return \& Residual in the Relativistic Field Metric}, Coppalini Architecture, 31 October 2026.
+\bibitem{metric} A. V. Coppa, \emph{Metric Mirror Symmetry: Riemann's $i$ Machine}, Coppalini Architecture, September 2026.
+\bibitem{contact} A. V. Coppa, \emph{Contact Recognition: A Typed Architecture for Compatible Curved Geometry and Refinement-Stable Physical Readout}, final canonical edition 1.15, Coppalini Architecture, 24 September 2026.
+\bibitem{time} A. V. Coppa, \emph{Time Evolution: Conserved Form, Selected Return, and Seed-Admitted Descent}, technical edition 0.6, Coppalini Architecture, 30 October 2026.
+\bibitem{survival} A. V. Coppa, \emph{The Structure of Survival: The Minimum Geometry of Motion, Memory, and Recognition}, review edition v66, Coppalini Architecture, 27 October 2026.
+\bibitem{mirror} A. V. Coppa, \emph{Mirror Recognition: The Minimum Symmetric Field Closure}, typeset working edition, Coppalini Architecture, 11 September 2026.
+\bibitem{lm} A. V. Coppa, \emph{Language Mechanics: Axiomatic Closure}, edition 1.0, Coppalini Architecture, 1 November 2026.
+\bibitem{earliercmmm} A. V. Coppa, \emph{Color Meaning Memory Motion: Portable C++20 Color-Meaning Core}, technical implementation record, 15 July 2026.
+\bibitem{smoothnative} A. V. Coppa, \emph{Einstein--Maxwell Field Closure on $\mathbb T^3$}, real $C^\infty$ SmoothCompletion construction, source and receipt.
+\bibitem{wheelreg} A. V. Coppa, \emph{The Structure of Survival}, seven-band spectral carriage and mirror pairing, review edition v56.
+\bibitem{eulerzeta} A. V. Coppa, \emph{Eternity Time Mirror Zeta}, 22 August 2026 canonical edition.
+\bibitem{ciespec} International Commission on Illumination, \emph{Colorimetry --- Part 1: CIE Standard Colorimetric Observers}, ISO/CIE 11664-1:2019(E), 2019.
+\end{thebibliography}
+
+\end{document}
