@@ -1,0 +1,3 @@
+# 010ae · staged laboratory integration
+
+Build an independent `clear-onyx-cmmm-scalar-pupil-v0.6.8.html`. To embed in the development Gauge & Matter Laboratory, replace only the `cmmm-smoothcompletion` entry in the sandboxed study registry, preserving all original four studies and each native field engine. Use exactly the standalone HTML bytes for `srcdoc` escaped as one JSON value (`<` escaped as `\u003c`), with sandbox `allow-scripts allow-downloads`. Keep the source key/selector value unchanged and update title to `CMMM · Scalar Retinal Pupil · π ⇄ Π`. Carry the native CMMM source and contact receipts without reinterpretation. Put this on a new versioned branch; do not update production or the homepage.
