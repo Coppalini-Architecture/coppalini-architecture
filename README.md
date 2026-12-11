@@ -171,3 +171,7 @@ The explicit repository inclusion of this latest laboratory is an author-selecte
 
 [November 2026 provenance and verification register](RELEASES/2026-11-07.md) · [Six-paper physical-field addition receipt](RELEASES/2026-11-09-six-paper-addition.md).
 <!-- END NOVEMBER_2026_PUBLICATIONS -->
+
+## Infinity Mirror Stick · standalone master v0.20 (11 December 2026)
+
+[32-page master PDF](papers/infinity-mirror-stick/v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf) · [versioned source and verification packet](papers/infinity-mirror-stick/v0.20/) · [falsifiable physical Yang–Mills claim](papers/infinity-mirror-stick/PHYSICAL_SPECTRAL_CLAIM_2026-12-11.md). The author asserts a positive four-dimensional pure Yang–Mills mass gap with an explicit physical falsifier; finite calculations and conditional transfer theorems retain their proven scope. Prior v0.16 remains archived.

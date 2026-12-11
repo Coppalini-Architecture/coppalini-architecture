@@ -122,3 +122,7 @@ Their package identity, executable receipts, and scope boundaries are recorded i
 ## CMMM SmoothCompletion · 11 December 2026
 
 [*Color, Meaning, Memory, Motion — SmoothCompletion 010v*](papers/color-meaning-memory-motion/v1.1/) is the source-published finite mainframe companion to the retained November CMMM normal form and R² CMMM Δ6 instrument. It carries the K8 28-pair/seven-band wheel, the 34-contact relay (23 Jump, 24 Glue, 34 Drift), typed `28+6Δ=Φ²` closure, the C++20 runner, JSON receipt, Python verifier, and an uncompiled Lean 4 proof form. C++20 source checks passed; Lean kernel replay and cross-paper intertwiners retain their original boundaries. The versioned PDF and matching ZIP are preserved in the user's CMMM Library workspace; the repository commits the inspectable text source and manifest. No earlier paper, checksum record, or deployed site copy is replaced.
+
+## Infinity Mirror Stick · 11 December 2026 (standalone master)
+
+The current canonical source is [v0.20](papers/infinity-mirror-stick/v0.20/), a 32-page standalone mathematical edition with the full references and original forms 26–31 in its verification packet. Its physical Yang–Mills proposition is affirmative and falsifiable; its finite and conditional proofs have their specified certificates. The [v0.16 edition](papers/infinity-mirror-stick/v0.16/) and the [public physical claim](papers/infinity-mirror-stick/PHYSICAL_SPECTRAL_CLAIM_2026-12-11.md) remain independently addressable.

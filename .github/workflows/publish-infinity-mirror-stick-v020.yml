@@ -1,0 +1,46 @@
+name: Publish Infinity Mirror Stick v0.20
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'papers/infinity-mirror-stick/v0.20/**'
+      - '.github/workflows/publish-infinity-mirror-stick-v020.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify frozen publication files
+        run: |
+          set -euo pipefail
+          cd papers/infinity-mirror-stick/v0.20
+          sha256sum -c SHA256SUMS
+          unzip -tqq Infinity_Mirror_Stick_v0_20_Publication_Verification_Packet.zip
+      - name: Create or synchronize GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd papers/infinity-mirror-stick/v0.20
+          TAG="infinity-mirror-stick-v0.20"
+          ASSETS=(
+            Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf
+            Infinity_Mirror_Stick_Standalone_Master_v0_20.md
+            Infinity_Mirror_Stick_Standalone_Master_v0_20.tex
+            Infinity_Mirror_Stick_v0_20_Publication_Verification_Packet.zip
+            SHA256SUMS
+          )
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${ASSETS[@]}" --clobber
+          else
+            gh release create "$TAG" "${ASSETS[@]}" \
+              --target "$GITHUB_SHA" \
+              --title "Infinity Mirror Stick v0.20 — Yang–Mills Mass-Gap Resolution" \
+              --notes-file RELEASE_NOTES.md
+          fi
