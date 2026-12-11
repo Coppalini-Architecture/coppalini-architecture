@@ -1,0 +1,26 @@
+/* Higgs Center — 10 December 2026. Scoped homepage / paper-page styling. */
+.higgs-center-feature { margin: 1.2rem auto 2.8rem; padding: clamp(1.25rem,3.1vw,2.9rem); border: 1px solid var(--line); border-top: 3px solid var(--ink); background: linear-gradient(135deg,rgba(255,253,248,.96),rgba(239,225,197,.28)); }
+.hc-head { max-width: 63rem; }
+.higgs-center-feature h1 { max-width: 25ch; margin: .3rem 0 1.25rem; font-family: ui-serif,Georgia,Cambria,serif; font-size: clamp(2rem,4.5vw,3.85rem); letter-spacing:-.045em; line-height:1.08; font-weight:540; }
+.hc-deck { max-width: 58rem; margin: 0 0 1.2rem; font-family:ui-serif,Georgia,Cambria,serif; font-size: clamp(1.12rem,2.1vw,1.42rem); line-height:1.42; }
+.hc-meaning { margin: 0; color:var(--muted); font-size:.94rem; letter-spacing:.009em; }
+.hc-spine { display:flex; flex-wrap:wrap; gap:.5rem .6rem; margin:2rem 0 1.15rem; padding:1rem 0; border-block:1px solid var(--line); }
+.hc-spine code { display:inline-block; font-size:.8rem; white-space:nowrap; line-height:1.5; background:var(--surface); border:1px solid color-mix(in srgb,var(--line) 75%,white); padding:.4rem .55rem; }
+.hc-scope { max-width:58rem; font-size:.86rem; color:var(--muted); margin:.7rem 0 1.8rem; }
+.hc-publications { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.hc-paper { padding:1.15rem; background:var(--surface); border:1px solid var(--line); min-width:0; display:flex; flex-direction:column; }
+.hc-paper-tag { margin:0 0 .85rem; color:var(--red); font-weight:700; font-size:.67rem; text-transform:uppercase; letter-spacing:.1em; }
+.hc-paper h2 { margin:0 0 .7rem; font-family:ui-serif,Georgia,serif; line-height:1.18; font-size:clamp(1.18rem,1.5vw,1.48rem); }
+.hc-paper p:not(.hc-paper-tag) { margin:.15rem 0 .9rem; font-size:.85rem; color:var(--muted); line-height:1.52; flex:1; }
+.hc-paper nav { display:flex; flex-wrap:wrap; gap:.4rem .9rem; padding-top:.75rem; border-top:1px solid var(--line); font-size:.79rem; font-weight:650; }
+.hc-closer { margin:1.65rem 0 0; font-family:ui-serif,Georgia,serif; font-size:clamp(1.1rem,2vw,1.35rem); font-style:italic; }
+.page-title h2#page-title-heading { font-family:ui-serif,Georgia,serif; font-size:clamp(2.1rem,4.4vw,3.4rem); letter-spacing:-.035em; max-width:25ch; margin:.3rem 0 1.1rem; }
+.hc-paper-page { padding:clamp(2.4rem,6vw,4.5rem) 0; }
+.hc-paper-page h1 { max-width:26ch; }
+.hc-paper-page .deck { max-width:48rem; }
+.hc-files { display:flex; flex-wrap:wrap; gap: .6rem 1.2rem; margin:2rem 0; }
+.hc-files a { padding:.48rem .05rem; font-weight:700; }
+.hc-paper-page .hc-footnotes { max-width:60rem; color:var(--muted); font-size:.93rem; }
+.hc-paper-page .hc-sha { overflow-wrap:anywhere; font-size:.81rem; }
+@media(max-width:60rem){.hc-publications{grid-template-columns:repeat(2,minmax(0,1fr));}.hc-paper:first-child{grid-column:span 2}}
+@media(max-width:40rem){.higgs-center-feature{margin:.7rem auto 2rem;padding:1.1rem;}.higgs-center-feature h1{font-size:clamp(1.85rem,8vw,2.45rem);}.hc-publications{grid-template-columns:1fr;}.hc-paper:first-child{grid-column:span 1;}.hc-spine code{white-space:normal;}.hc-paper nav{gap:.5rem 1rem;}}
