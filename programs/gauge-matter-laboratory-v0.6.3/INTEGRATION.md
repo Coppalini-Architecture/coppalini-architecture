@@ -1,0 +1,5 @@
+# 010z · Gauge & Matter Laboratory study integration
+
+Preserve the existing `study:cmmm-smoothcompletion` selector value. In a new `models/view/clear-onyx-gauge-laboratory-v0.6.3.html`, replace only the value of the `"cmmm-smoothcompletion"` entry in `ClearOnyxStudyRegistry` with the exact HTML source `clear-onyx-cmmm-clear-field-v0.6.3.html` (escaping `<` inside JSON). Retain the other four original studies and gauge/matter carrier engines byte-for-byte, and preserve `allow-scripts allow-downloads` on the CMMM iframe. Preserve v0.6.2 untouched as a comparison reference.
+
+The study's `signal` envelope states: finite eight-coordinate source, 28 edge projectors, four-dimensional coframe `Π=I₄`, selected neutral Higgs adapter, seven-to-RGB display interpolation, and intact 34-contact receipt. The v0.5.9 `SU(3)` field is still an independent selectable native solver; no cross-field equality is asserted. Candidate development branch only. Production `site-r57` and the public homepage remain unchanged.

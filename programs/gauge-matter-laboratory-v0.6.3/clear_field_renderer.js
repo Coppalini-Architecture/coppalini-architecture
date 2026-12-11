@@ -1,0 +1,143 @@
+/* Clear Onyx / CMMM 010z — clear RGB signal-field display adapter.
+ * Source authority: 010y 28 signed K8 edge reads and 010x unit source pair.
+ * Display: a declared normalized spatial interpolation of those exact values
+ * into an RGB pixel lattice. It is neither the SU(3) gauge operator nor a
+ * physical model of transmission through an LCD. No opaque puncture mask.
+ */
+(function (factory) {
+ const V = typeof module === 'object' && module.exports
+   ? require('./axial_projection.js') : globalThis.CMMMAxialProjection010y;
+ const R = factory(V);
+ if (typeof module === 'object' && module.exports) module.exports = R;
+ if (typeof globalThis === 'object') globalThis.CMMMClearField010z = R;
+})(function (V) {
+'use strict';
+const TAU = 2*Math.PI;
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const PALETTE=Object.freeze({
+  Green:[64,241,167],Blue:[36,168,255],Indigo:[104,103,255],
+  Violet:[213,80,250],Red:[255,70,102],Orange:[255,137,58],Yellow:[255,237,54]
+});
+function linear(rgb){return rgb.map(v=>{
+  const x=v/255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4;
+});}
+const LINEAR=Object.fromEntries(Object.entries(PALETTE).map(([k,v])=>[k,linear(v)]));
+function encoded(x){const a=clamp(x,0,1);return Math.round(255*(a<=.0031308?12.92*a:1.055*a**(1/2.4)-.055));}
+function spots(siteLattice,theta,side,lens=1,flow=0){
+ if(!siteLattice||siteLattice.sites.length!==28||!Number.isFinite(theta)||!(lens>0))throw Error('010z: invalid π-site carrier');
+ const orientation=side==='outside'?-1:1;
+ const wedge=siteLattice.sites.reduce((s,x)=>s+x.weight,0);
+ const base=Math.sqrt(Math.max(wedge,1e-15)/28);
+ return siteLattice.sites.map(site=>{
+   const angle=orientation*theta+site.ell*TAU/7+(site.slot-1.5)*.063;
+   const phase=TAU*flow*orientation;
+   const radialPulse=.11*Math.sin(phase+site.slot*1.33+site.ell*.6);
+   const cos=Math.cos(angle),sin=Math.sin(angle);
+   const amp=clamp(Math.sqrt(site.weight)/Math.max(base,1e-11),0,3.3);
+   return {site:site.site,ell:site.ell,slot:site.slot,signed:site.signed,weight:site.weight,
+     rgb:LINEAR[site.colorName],cos,sin,phase:phase+site.slot*.5+site.ell*.8,
+     radius:(.3+.24*site.slot+radialPulse)*lens,
+     amplitude:amp,
+     width:.17+.025*site.slot,
+     length:.57+.11*site.slot};
+ });
+}
+// A direct pixel read from the 28 source sites. Geometry is the declared
+// camera/chart interpolation; its RGB values are not certified wavelengths.
+function sample(spots,x,y,theta,side,v=1){
+ if(spots.length!==28)throw Error('010z: 28 sites required');
+ let R=0,G=0,B=0;
+ const mirror=side==='outside'?-1:1;
+ const r=Math.hypot(x,y);
+ // Bloom is generated from the actual site amplitudes — no central disc.
+ const puncture=Math.exp(-.5*(r/.43)**2);
+ for(const p of spots){
+   const along=x*p.cos+y*p.sin;
+   const across=-x*p.sin+y*p.cos;
+   // The source's signed edge enters the chiral direction of the display
+   // shear; the nonnegative weight controls energy/brightness.
+   const bend=.16*Math.sin(2.1*along+p.phase+Math.sign(p.signed)*.45);
+   const sd=(across-bend)/p.width;
+   const rd=(along-p.radius)/p.length;
+   const profile=Math.exp(-.5*(sd*sd+rd*rd));
+   const gate=puncture*(.018+.04/(1+.3*p.slot));
+   const phaseWave=Math.cos(10.4*along-3.1*across-1.3*p.phase+.48*Math.sign(p.signed));
+   const harmonic=.19+.81*(phaseWave*phaseWave);
+   const field=p.amplitude*(profile*harmonic+gate);
+   R+=field*p.rgb[0];G+=field*p.rgb[1];B+=field*p.rgb[2];
+ }
+ const amplitude=.64+.25*clamp(v,0,2);
+ const soft=.06+puncture*.045;
+ // Exponential camera-response law; continuously interpolates signed-site
+ // source packets into light emitted by the actual RGB display pixels.
+ const exposure=.145*amplitude;
+ return [
+  encoded(1-Math.exp(-exposure*(R+soft))),
+  encoded(1-Math.exp(-exposure*(G+soft))),
+  encoded(1-Math.exp(-exposure*(B+soft)))
+ ];
+}
+let bufferCanvas=null,bufferCtx=null,image=null,shape='';
+function pixels(width,height,siteLattice,theta,side,v,lens,flow=0){
+ const rw=clamp(Math.round(width*.29),96,240);
+ const rh=clamp(Math.round(height*.29),80,140);
+ const sp=spots(siteLattice,theta,side,lens,flow);
+ const raw=new Uint8ClampedArray(rw*rh*4);
+ // Coordinate unit: half the viewport height; preserves the retinal frame
+ // on wide and tall screens while the scalar g is unchanged.
+ const zoom=height*.5;
+ const rx=width/2,cy=height*.52;
+ for(let iy=0;iy<rh;iy++){
+   const y=(cy-(iy+.5)*height/rh)/zoom;
+   for(let ix=0;ix<rw;ix++){
+     const x=((ix+.5)*width/rw-rx)/zoom;
+     const rgb=sample(sp,x,y,theta,side,v);
+     const off=(iy*rw+ix)*4;
+     raw[off]=rgb[0];raw[off+1]=rgb[1];raw[off+2]=rgb[2];raw[off+3]=255;
+   }
+ }
+ const center=sample(sp,0,0,theta,side,v);
+ const mean=raw.reduce((a,_,i)=>i%4!==3?a+raw[i]:a,0)/(rw*rh*3);
+ return {width:rw,height:rh,data:raw,center,mean,sites:28,mode:'RGB field · 28 exact K8 π-sites',lut:'spectral band → declared sRGB emission'};
+}
+function draw(ctx,args){
+ const {width,height,siteLattice,theta,side,v,phaseTime=0,lens=1,step=0}=args;
+ const field=pixels(width,height,siteLattice,theta,side,v,lens,(phaseTime/7300)%1);
+ if(typeof document==='undefined')return field;
+ const signature=field.width+'x'+field.height;
+ if(!bufferCanvas||shape!==signature){bufferCanvas=document.createElement('canvas');bufferCanvas.width=field.width;bufferCanvas.height=field.height;bufferCtx=bufferCanvas.getContext('2d',{alpha:false});shape=signature;}
+ image=new ImageData(field.data,field.width,field.height);
+ bufferCtx.putImageData(image,0,0);
+ ctx.save();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(bufferCanvas,0,0,width,height);
+ // Depth geometry is a translucent registration, never an occluding disc.
+ const cam=V.camera(width,height,lens);
+ const cX=cam.cx,cY=cam.cy;
+ const radius=cam.focal*.45/cam.gate;
+ ctx.globalCompositeOperation='screen';
+ for(const [scale,alpha] of [[.73,.17],[1,.37],[1.28,.1]]){
+   ctx.beginPath();ctx.ellipse(cX,cY,radius*scale,radius*scale,0,0,TAU);
+   ctx.lineWidth=scale===1?1.8:.75;ctx.strokeStyle=`rgba(188,255,233,${alpha})`;ctx.stroke();
+ }
+ for(const site of siteLattice.sites){
+   const [sx,sy]=V.project(V.location(site,side==='outside'?-theta:theta,cam.gate),cam);
+   const a=.15+Math.min(.50,Math.sqrt(site.weight)*1.9);
+   const w=1.5+Math.sqrt(site.weight)*7;
+   ctx.globalAlpha=a;ctx.fillStyle=site.color;ctx.fillRect(sx-w/2,sy-w/2,w,w);
+ }
+ ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+ // The iris is the transparent field at the optical axis; no text/black mask.
+ // Small status typography sits only on the scope rim, outside the optical read.
+ // The frame carries its office labels outside the optical pixel field.
+ ctx.restore();
+ return {camera:cam,piSites:field.sites,total:siteLattice.total,bandSums:siteLattice.bandSums.slice(),side,
+   pixelCenter:field.center,meanRGB:field.mean,sampling:[field.width,field.height],lut:field.lut};
+}
+function test(){
+ let tests=0,errors=[];const check=(name,x)=>{tests++;if(!x)errors.push(name)};
+ check('seven palettized signed bands',Object.keys(PALETTE).length===7);
+ for(const v of Object.values(PALETTE))check('screen band color',v.length===3&&v.every(x=>x>=0&&x<=255));
+ check('transparent source code carries no opaque center mask',!draw.toString().includes('ctx.arc(cX,cY,radius'));
+ return {pass:!errors.length,tests,errors};
+}
+return {PALETTE,linear,encoded,spots,sample,pixels,draw,test};
+});
