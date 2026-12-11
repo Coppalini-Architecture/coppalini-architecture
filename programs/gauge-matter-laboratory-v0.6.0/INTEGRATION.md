@@ -1,0 +1,7 @@
+# Clear Onyx CMMM SmoothCompletion v0.6.0 · staged integration
+
+Development branch only. The original laboratory v0.5.9 is retained at `models/view/clear-onyx-gauge-laboratory-v0.5.9.html`. The new page v0.6.0 adds one `study:cmmm-smoothcompletion` selector option and one sandboxed registry entry, whose `srcdoc` is byte-for-byte the standalone 010w study from this edition. Existing four study readers and physics models retain their original source JSON and executable definitions. The sandbox `allow-downloads` exception is limited to the new study so the user may export its contact receipt.
+
+Open `models/view/clear-onyx-gauge-laboratory-v0.6.0.html` and select `CMMM SmoothCompletion · π ⇄ Π`; the new reader is also available standalone at `models/view/clear-onyx-cmmm-smoothcompletion-v0.6.0.html`. The Python browser smoke test and Node finite self-check run on the standalone code. Integrated host-selector browser re-test and any production deployment remain pending review.
+
+The fixed coframe Π=I4 is a declared reference chart. The metric and simple 2-form, Higgs selected vacuum and neutral generator, K8 28-pair seven-band wheel, 34-contact source order, and Uθ clock are algebraic reads. Native smooth field brackets are source-carried, not numerically solved by the browser. The user-registered SmoothCompletion label is typed separately from ordinary golden scalar arithmetic. Earlier releases and homepage copy remain unchanged.
