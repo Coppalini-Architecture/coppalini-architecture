@@ -3,7 +3,7 @@
   "site": {
     "base_url": "https://eulershiddenl.ink",
     "short_intro": [
-      "Zero-trust formal bookkeeping, exact-read auditing and results. Begin with the central Standard Model Higgs–Yukawa derivation, its shared coframe, and three linked papers; the Minimum Trust Protocol follows as a reusable reading contract.",
+      "Zero-trust formal bookkeeping, exact-read auditing and results. Begin with the shared Higgs-center coframe for gravity, light and Dirac, its exact clock relations and three linked papers. The Minimum Trust Protocol supplies the reading contract.",
       "This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.",
       "The Higgs center directs a marked root turn from the chiral sign incidence. The independently reduced free Dirac contact meets the same Q; projector derivatives supply a symmetric Lorentzian and transverse alternating reference form. Root-turn and causal future orientations remain separately typed. Full results and current evidence packets accompany Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.20.",
       "MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together."
@@ -304,16 +304,16 @@
       "source_files": [
         "index.html"
       ],
-      "title": "Coppalini Architecture · Higgs Center · Exact-Read Physical Field Theory",
+      "title": "Gravity, light and Dirac on one coframe · Coppalini Architecture",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-11",
+      "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "home",
       "group": "start",
-      "summary": "Einstein, Maxwell and Dirac through the Higgs center: three current papers and one stepwise construction, with source, calibration and continuum obligations retained.",
-      "detail": "The homepage retains its house style, three-paper display, formal lineage, Gauge & Matter laboratory, roster and Minimum Trust Protocol. The Yukawa opening follows the paper display. A single central-construction walkthrough connects the sign record, minimum plane, shared coframe, Dirac lift, field action, spectral chain and calibrated return, with the earlier Suture carrier and exact Lean receipts in its source trail.",
+      "summary": "Gravity, light and Dirac on one coframe: field and clock relations, three current papers, and a folded dynamical reading key.",
+      "detail": "The homepage retains its house style, three-paper display, formal lineage, Gauge & Matter laboratory, roster and Minimum Trust Protocol. The Yukawa opening follows the paper display. A single central-construction walkthrough connects the sign record, minimum plane, shared coframe, Dirac lift, field action, spectral chain and calibrated return, with the earlier Suture carrier and exact Lean receipts in its source trail. A folded glyph card retains eight paired readings, with center charge π and contact frame Π.",
       "formal_basis": [
         {
           "label": "The Condition of Trust",
@@ -587,7 +587,7 @@
       "nav_active": null,
       "group": "start",
       "summary": "Apply the Exact-Read Physical Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.",
-      "detail": "The boost relating inertial and accelerated coframes preserves their metric and field read. In the accelerated chart the paper computes proper clock rates, local photon energy, the round-trip echo time, and the logarithmic null coordinate that advances at twice the rapidity rate. The edition checker reports 91 checks with zero failures.",
+      "detail": "The boost relating inertial and accelerated coframes preserves their metric and field read. Clock-rate and photon-energy comparisons use the accelerated metric’s lapse; integration of the radial null equation gives the round-trip echo time and logarithmic coordinate, which advances at twice the rapidity rate. The edition checker reports 91 checks with zero failures.",
       "formal_basis": [
         {
           "label": "Continuum Dynamics paper (PDF)",
@@ -2846,7 +2846,7 @@
         },
         {
           "label": "Infinity Mirror Stick PDF",
-          "route": "https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf"
+          "route": "/papers/infinity-mirror-stick/v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf"
         }
       ],
       "source_records": [

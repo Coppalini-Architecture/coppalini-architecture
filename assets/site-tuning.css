@@ -65,3 +65,20 @@
 .about-page .about-patent-plate figcaption b{display:block;color:var(--ink);font-weight:600}
 .about-page .about-patent-plate figcaption span{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:.35rem}
 .about-page .about-reading-links{display:flex;flex-wrap:wrap;gap:.65rem 1.5rem;margin-top:1.1rem;font-size:.85rem;line-height:1.6}
+
+/* Folded reading card, using the existing paper, ink and line tokens. */
+.glyph-key-card{position:relative;max-width:51rem;margin:2rem 0;border:1px solid var(--line);background:var(--surface);box-shadow:3px 3px 0 color-mix(in srgb,var(--line) 28%,var(--paper))}
+.glyph-key-card::before{content:"";position:absolute;top:-1px;right:-1px;width:1rem;height:1rem;background:linear-gradient(225deg,var(--paper) 47%,var(--line) 49%,var(--surface) 54%);pointer-events:none}
+.glyph-key-card>summary{position:relative;display:flex;align-items:baseline;flex-wrap:wrap;gap:.3rem 1rem;padding:1rem 2.8rem 1rem 1.2rem;cursor:pointer;list-style:none;font:540 1.1rem/1.5 ui-serif,Georgia,serif}
+.glyph-key-card>summary::-webkit-details-marker{display:none}
+.glyph-key-card>summary::after{content:"+";position:absolute;right:1.2rem;top:1rem;color:var(--muted);font:400 1.2rem/1.35 ui-monospace,monospace}
+.glyph-key-card[open]>summary::after{content:"−"}
+.glyph-key-card>summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.glyph-key-card>summary small{color:var(--muted);font:500 .7rem/1.5 ui-sans-serif,system-ui,sans-serif}
+.glyph-key-body{padding:0 1.2rem 1.1rem;border-top:1px solid var(--line)}
+.glyph-key-body>p{max-width:42rem;margin:1rem 0;color:var(--muted);font-size:.8rem;line-height:1.6}
+.glyph-key-body table{width:100%;border-collapse:collapse;font-size:.83rem;line-height:1.5}
+.glyph-key-body th{padding:.5rem .7rem;text-align:left;color:var(--muted);font-size:.63rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase}
+.glyph-key-body td{padding:.65rem .7rem;border-top:1px solid var(--line);vertical-align:middle}
+.glyph-key-body .glyph-mark{width:12%;font:500 1.3rem/1.3 ui-serif,Georgia,serif;font-variant-emoji:text}
+@media(max-width:640px){.glyph-key-card>summary{padding-left:.85rem;font-size:1rem}.glyph-key-body{padding-inline:.55rem}.glyph-key-body>p{padding-inline:.3rem}.glyph-key-body th,.glyph-key-body td{padding:.55rem .4rem}.glyph-key-body table{font-size:.75rem}.glyph-key-body .glyph-mark{font-size:1.17rem}}

@@ -38,7 +38,7 @@
       "operation": "Electromagnetic polarization · Pauli double cover",
       "art": "art/covers/four-dual-forms/time-scope.svg",
       "equation": "Uπz = −z,  Scope(Uπz) = Scope(z),  Vα = e⁻ⁱασz",
-      "relation": "Linear electromagnetic polarization and a Pauli two-level state realize the same projective double cover: Uπz = −z while Scope(Uπz) = Scope(z), and Vα = e⁻ⁱασz reads (⟨σx⟩, ⟨σy⟩) = (cos 2α, sin 2α). [TS.5, TS.20–TS.22]",
+      "relation": "Linear electromagnetic polarization and a Pauli two-level state realize the same projective double cover: Uπz = −z while Scope(Uπz) = Scope(z). For the stated |+x⟩ preparation, Vα = e⁻ⁱασz transports the two-level state; the Pauli expectation map reads (⟨σx⟩, ⟨σy⟩) = (cos 2α, sin 2α). [TS.5, TS.20–TS.22]",
       "result": "The phase difference is Δα = ωΔt − k·Δx. A polarizer and Bloch read each return the projective direction while the local phase continues through the turn.",
       "links": [
         {"label": "Paper record", "url": "papers/four-dual-forms/time-scope"},

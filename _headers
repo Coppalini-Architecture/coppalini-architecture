@@ -165,3 +165,9 @@
   Content-Type: text/plain; charset=utf-8
 /proofs/uft-continuation/r8/aggregate/*.log
   Content-Type: text/plain; charset=utf-8
+
+# Read the frozen Infinity Mirror Stick PDF directly in the browser.
+/papers/infinity-mirror-stick/v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf
+  Content-Type: application/pdf
+  Content-Disposition: inline; filename="Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf"
+  X-Content-Type-Options: nosniff

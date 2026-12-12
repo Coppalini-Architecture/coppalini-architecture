@@ -38,10 +38,12 @@ DESC = ("Einstein’s field equation, Maxwell’s two-form, Dirac spin, and the 
         "Each roster entry gives the familiar equation and the precise result available here.")
 
 LEAD = ('Gravity, light and spin meet in one coframe construction. The Higgs–Yukawa sign record fixes the minimum '
- 'turn; its interval and area forms carry the shared field seam. [[Version 6|/unified-field-theory/]] '
- 'gives the field equations, prepared clock and retained return. [[Infinity Mirror '
- 'Stick|/papers/infinity-mirror-stick/]] carries the spectral chain and physical falsifier. Each row '
- 'states the familiar law, its exact local fit and the carrier on which it holds.')
+ 'turn; its interval and area forms carry the shared field seam. Stationary variation of the combined '
+ 'Einstein–Standard Model action gives the field equations; prepared Dirac evolution and the '
+ 'occurrence-record update carry phase and retained return. [[Version 6|/unified-field-theory/]] records '
+ 'these maps. [[Infinity Mirror Stick|/papers/infinity-mirror-stick/]] records the spectral chain and '
+ 'physical falsifier. Each row states the familiar law, its exact local fit and the carrier on which it '
+ 'holds.')
 
 READER_KEY = '''<aside class="roster-key" aria-labelledby="roster-key-title">
 <h2 id="roster-key-title">Mechanical minimum · reading key</h2>
@@ -65,8 +67,8 @@ S1 = ('gravity-fields',
    'Einstein — general relativity',
    'Energy and momentum enter the curvature of the spacetime intervals we measure.',
    'One coframe carries the metric and electromagnetic stress in the exact Bertotti–Robinson and null-wave '
-   'solutions. The coupled matter solution adds the spinor stress in [[Version 6 §§2, 9.3.1|@UFT_PDF@]]. '
-   'The Einstein constant is κ = 8πG_N/c⁴.',
+   'solutions. The coupled matter solution adds the spinor stress in [[Version 6 §§2, 9.3.1|@UFT_PDF@]]. The '
+   'Einstein constant is κ = 8πG_N/c⁴.',
    '$\\mathrm{Ein}_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=\\kappa T_{\\mu\\nu}$',
    '$g=\\Pi^T\\widehat\\eta\\Pi$, $\\widehat\\eta=G\\oplus I_2$, $G=[Q,\\Omega]$'),
   ('maxwell',
@@ -81,19 +83,20 @@ S1 = ('gravity-fields',
   ('einstein-radar',
    'Einstein — accelerated clocks and radar',
    'An observer’s clock records the round-trip time of reflected light.',
-   'The accelerated chart compares the same clock with mirrors at equal proper distance. The '
-   'toward-horizon echo takes longer and the away echo shorter; [[Continuum Dynamics '
-   '§2.4|/continuum-dynamics/]] and [[Version 6 §9.6.4a|@UFT_PDF@]] supply the clock calibration and exact '
-   'return times.',
+   'Lorentz boost flow relates the accelerated clocks, and radial null propagation with ideal mirror '
+   'reflection gives their echo times. At equal proper mirror distances, the toward-horizon echo takes '
+   'longer and the away echo shorter. The calibration and calculation are recorded in [[Continuum Dynamics '
+   '§2.4|/continuum-dynamics/]] and [[Version 6 §9.6.4a|@UFT_PDF@]].',
    '$ds^2=-\\xi^2d\\eta^2+d\\xi^2$ in the radial plane, with $a=c^2/\\xi$',
    '$x=ah/c^2$, $0<x<1$. Toward: $T=-(2c/a)\\ln(1-x)$. Away: $T=(2c/a)\\ln(1+x)$. Here $a$ is the sender’s '
    'proper acceleration and $h$ the mirror distance.'),
   ('riemann-metric',
    'Riemann I — metric geometry',
    'Metric geometry compares intervals and carries their curvature.',
-   'The root commutator gives the signed two-plane. Two transverse directions complete the '
-   'four-dimensional metric carrier, and the local coframe carries that form into spacetime. [[Version 6 '
-   '§§1.3–2|@UFT_PDF@]] computes the connection and curvature of its field realizations.',
+   'The root commutator gives the signed two-plane. Two transverse directions complete the four-dimensional '
+   'metric carrier, and the local coframe carries that form into spacetime. The Levi–Civita connection of '
+   'that metric determines the curvature of the field realizations recorded in [[Version 6 '
+   '§§1.3–2|@UFT_PDF@]].',
    '$ds^2=g_{\\mu\\nu}dx^\\mu dx^\\nu$',
    '$H=G_{\\rm root}/\\sqrt5$, $\\operatorname{sig}H=(1,1)$, $\\operatorname{sig}(G_{\\rm root}\\oplus '
    'I_2)=(3,1)$'),
@@ -101,16 +104,17 @@ S1 = ('gravity-fields',
    'Hodge — metric duality',
    'Metric and orientation pair an area form with its complementary area.',
    'The coframe metric supplies the actual Hodge operator in Maxwell’s equations. On Lorentzian two-forms '
-   'its square is −I. The displayed pullback identity uses an orientation-reversing involutive isometry, '
-   'as in the root mirror construction; [[Version 6 §§1.7, 2.7|@UFT_PDF@]] fixes the geometry.',
+   'its square is −I. The displayed pullback identity uses an orientation-reversing involutive isometry, as '
+   'in the root mirror construction; [[Version 6 §§1.7, 2.7|@UFT_PDF@]] fixes the geometry.',
    '$\\alpha\\wedge\\star_g\\beta=\\langle\\alpha,\\beta\\rangle_g\\,\\mathrm{vol}_g$',
    '$\\star_g^{\\,2}=-I$, $C_1^2=-I$; orientation reversal gives $h^*\\star_gh^*=-\\star_g$'),
   ('euler-lagrange',
    'Euler–Lagrange · Hamilton — action and evolution',
    'Stationary action sets the motion of the declared system.',
-   'The first-order axial action gives the root carriage directly. The shared field action yields the '
-   'metric, gauge, Higgs and Dirac equations; the [[regular Suture branch|/proofs/smooth-completion/]] '
-   'carries its local Einstein–Maxwell reduction. See [[Version 6 §7.1|@UFT_PDF@]].',
+   'Euler–Lagrange variation of the first-order axial action gives the root carriage. Stationary variation '
+   'of the shared field action gives the metric, gauge, Higgs and Dirac equations; the [[regular Suture '
+   'branch|/proofs/smooth-completion/]] carries its local Einstein–Maxwell reduction. See [[Version 6 '
+   '§7.1|@UFT_PDF@]].',
    "$\\frac{d}{ds}\\partial_{z'}L-\\partial_zL=0$",
    "$L_{\\rm ax}=\\tfrac12z^T\\Omega z'+\\tfrac12z^THz$, giving $\\Omega z'+Hz=0$, hence $z'=Sz$"),
   ('noether',
@@ -127,7 +131,7 @@ S1 = ('gravity-fields',
    '[[SmoothCompletion|/proofs/smooth-completion/]] constructs the seven geometric roles on compact '
    'boundaryless T³. The [[Lean proof-chain|/proofs/checker/START_HERE.html]] replays the six brackets for '
    'that constructed carrier. [[Infinity Mirror Stick '
-   '§5|https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf]] '
+   '§5|/papers/infinity-mirror-stick/v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf]] '
    'carries the classical generator in the standalone chain.',
    'Pure gravity: $\\{H[N],H[M]\\}=D[w]$',
    '$\\{H[N],H[M]\\}=D[w]-G_{\\rm EM}[w^iA_i]$, where $w^i=\\gamma^{ij}(N\\partial_jM-M\\partial_jN)$')])
@@ -140,26 +144,23 @@ S2 = ('quantum-gauge',
  '2. Quantum states, matter, and gauge fields',
  [('dirac-spinor',
    'Dirac — relativistic spinors',
-   'A spinor carries relativistic motion through a frame and returns its sign after two full spatial '
-   'turns.',
+   'A spinor carries relativistic motion through a frame and returns its sign after two full spatial turns.',
    'The root gives four real Clifford matrices and their coframe spin lift. [[Version 6 §§3, '
-   '5.3.1|@UFT_PDF@]] fixes the (−+++) Dirac convention, the minimally coupled tree-level spin factor 2 '
-   'and the prepared electron mode whose generator is Q. The [[Dirac laboratory|@LAB@?carrier=dirac]] '
-   'retains its own 2+1 carrier.',
+   '5.3.1|@UFT_PDF@]] fixes the (−+++) Dirac convention, the minimally coupled tree-level spin factor 2 and '
+   'the prepared electron mode whose generator is Q. The [[Dirac laboratory|@LAB@?carrier=dirac]] retains '
+   'its own 2+1 carrier.',
    '$(\\gamma^\\mu D_\\mu-m)\\psi=0$ in natural units, with the (−+++) Clifford convention',
-   '$\\{\\Gamma_a,\\Gamma_b\\}=2\\eta_{ab}I$, $\\eta=\\mathrm{diag}(-1,1,1,1)$; $R(2\\pi)=-I$, '
-   '$R(4\\pi)=I$'),
+   '$\\{\\Gamma_a,\\Gamma_b\\}=2\\eta_{ab}I$, $\\eta=\\mathrm{diag}(-1,1,1,1)$; $R(2\\pi)=-I$, $R(4\\pi)=I$'),
   ('yang-mills',
    'Yang–Mills — non-Abelian gauge theory',
    'Gauge transport compares internal states; curvature records their return around a loop.',
    '[[Version 6 §§6–7|@UFT_PDF@]] carries the gauge action on the coframe metric. [[Infinity Mirror Stick '
    '§§4, '
-   '12–14|https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf]] '
-   'proves its finite regulator and conditional spectral transfers and states the four-dimensional gap '
-   'claim with a vanishing-energy falsifier. The displayed correlation criterion belongs to the '
-   'constructed positive, unique-vacuum, vacuum-cyclic sector; continuum existence and uniform physical '
-   'bounds retain YM-GAP-01. The [[SU(3) laboratory|@LAB@?carrier=su3]] checks finite link covariance and '
-   'loop traces.',
+   '12–14|/papers/infinity-mirror-stick/v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf]] '
+   'proves its finite regulator and conditional spectral transfers and states the four-dimensional gap claim '
+   'with a vanishing-energy falsifier. The displayed correlation criterion belongs to the constructed '
+   'positive, unique-vacuum, vacuum-cyclic sector; continuum existence and uniform physical bounds retain '
+   'YM-GAP-01. The [[SU(3) laboratory|@LAB@?carrier=su3]] checks finite link covariance and loop traces.',
    '$F_A=dA+A\\wedge A,\\ D_A\\star_g F_A=0$, in an anti-Hermitian convention',
    '$\\mathcal C_\\tau(A)\\le e^{-\\tau\\Delta}\\omega_G(B^*B)$, $B=A-\\omega_G(A)I$, τ, Δ > 0'),
   ('higgs',
@@ -167,24 +168,23 @@ S2 = ('quantum-gauge',
    'The neutral Higgs vacuum joins the chiral electron fields and leaves the photon direction unbroken.',
    'The Yukawa sign record fixes Q, and the Higgs sign mark fixes Ω. At the neutral vacuum, the electron '
    'mass coefficient enters the prepared Dirac clock. The weak mass matrix retains its zero photon '
-   'direction; the vacuum scale, representations and measured couplings keep their input roles in '
-   '[[Version 6 §§4–5|@UFT_PDF@]] and the [[Higgs laboratory|@LAB@?carrier=higgs]].',
+   'direction; the vacuum scale, representations and measured couplings keep their input roles in [[Version '
+   '6 §§4–5|@UFT_PDF@]] and the [[Higgs laboratory|@LAB@?carrier=higgs]].',
    '$m_W=g_2v/2,\\ m_Z=v\\sqrt{g_2^2+g_Y^2}/2$',
    '$M_{\\rm neutral}^2=\\tfrac{v^2}{4}uu^T$, $u=(g_2,-g_Y)^T$; $\\det M_{\\rm neutral}^2=0$'),
   ('coupled-emd',
    'Einstein–Maxwell–Dirac — coupled matter',
-   'Charged matter supplies the current and stress that govern its electromagnetic and gravitational '
-   'fields.',
+   'Charged matter supplies the current and stress that govern its electromagnetic and gravitational fields.',
    '[[Version 6 §9.3.1|@UFT_PDF@]] gives a massless charged wave solving the Einstein, Maxwell and Dirac '
    'equations together. Its sampled field sequence has an explicit recurrence and occurrence record. '
    'Deriving later physical sources from earlier records retains O-14.',
    '$T=T_{\\rm EM}+T_{\\rm Dirac}$, with the Dirac current sourcing Maxwell’s equation',
-   'The spinor current supplies Maxwell’s source, $j^v=-1$. The electromagnetic and spinor stresses '
-   'together supply Einstein’s source.'),
+   'The spinor current supplies Maxwell’s source, $j^v=-1$. The electromagnetic and spinor stresses together '
+   'supply Einstein’s source.'),
   ('schrodinger',
    'Schrödinger — quantum evolution',
    'The Hamiltonian carries quantum amplitudes and phase through time.',
-   'The prepared massive Dirac mode becomes the two-state Q generator after the stated normalization and '
+   'The prepared massive Dirac mode’s two-component Hamiltonian becomes Q after the stated normalization and '
    'energy-origin shift. Its projector returns with period 2π/√5 while the occurrence address retains '
    'passage. [[Version 6 §§5.3.1, 8.2.1|@UFT_PDF@]] fixes the preparation, state and phase conventions.',
    '$i\\hbar\\partial_t\\psi=\\widehat H\\psi$',
@@ -192,8 +192,8 @@ S2 = ('quantum-gauge',
   ('born-pauli',
    'Born · Pauli — probability and spin',
    'A quantum state supplies probabilities for a specified measurement and a direction for its spin read.',
-   'The normalized doublet has an exact Bloch direction and SU(2) lift. The mean-and-phase read recovers '
-   'its two-state density matrix; [[Version 6 §§8.2–8.2.1|@UFT_PDF@]] retains the specified ensemble, '
+   'The normalized doublet has an exact Bloch direction and SU(2) lift. The mean-and-phase read recovers its '
+   'two-state density matrix; [[Version 6 §§8.2–8.2.1|@UFT_PDF@]] retains the specified ensemble, '
    'measurement rule, physical instrument and occurrence record.',
    '$p(P\\mid\\psi)=\\langle\\psi,P\\psi\\rangle,\\ \\|\\psi\\|=1$',
    'For a normalized doublet, $n_j(z)=z^\\dagger\\sigma_jz$, $\\|n(z)\\|=1$, $n(-z)=n(z)$, '
@@ -201,8 +201,8 @@ S2 = ('quantum-gauge',
   ('bell-chsh',
    'J. S. Bell · CHSH · Tsirelson — correlations',
    'The correlation assumptions fix the attainable measurement correlations.',
-   'The same root involutions H and S give the explicit Bell-state value 2√2. [[Version 6 '
-   '§8.2.2|@UFT_PDF@]] states the quantum witness and its measurement conditions; the [[pinned CHSH '
+   'The same root involutions H and S give the explicit Bell-state value 2√2. [[Version 6 §8.2.2|@UFT_PDF@]] '
+   'states the quantum witness and its measurement conditions; the [[pinned CHSH '
    'proof|/proofs/checker/sources/CHSH.lean]] retains the integer certificate.',
    'Under the standard local CHSH assumptions, $\\lvert\\langle\\mathcal B\\rangle\\rvert\\le2$',
    '$\\mathcal B=\\sqrt2(H\\otimes H+S\\otimes S)$, with $\\langle\\Phi^+\\rvert\\mathcal '
@@ -210,16 +210,16 @@ S2 = ('quantum-gauge',
   ('quantum-geometry',
    'Ashtekar–Lewandowski · Rovelli and collaborators — quantum geometry',
    'Connections and fluxes carry geometric data through constraints and refinement.',
-   '[[Version 6 §8.6|@UFT_PDF@]] fixes the compatibility closure and the mirror-balanced helicity-two '
-   'residue of the specified Gaussian packet. [[Infinity Mirror Stick '
-   '§§6–7|https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf]] '
-   'carries the finite TT and curvature calculations. The selected physical overlap β_TT remains its named '
-   'witness; the [[continuum interface|/papers/continuum-closure-covariant-lqg-v1.1.pdf]] retains its '
-   'physical-quotient hypotheses.',
+   '[[Version 6 §8.6|@UFT_PDF@]] states the compatibility closure and mirror-balanced helicity-two residue '
+   'for the specified Gaussian packet. [[Infinity Mirror Stick '
+   '§§6–7|/papers/infinity-mirror-stick/v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf]] '
+   'records the finite TT projection and curvature calculations. The selected physical overlap β_TT remains '
+   'its named witness; the [[continuum interface|/papers/continuum-closure-covariant-lqg-v1.1.pdf]] retains '
+   'its physical-quotient hypotheses.',
    'Native construction: connection holonomies $h_e=\\mathcal P\\exp\\int_eA$, with a physical quotient '
    'formed under the rigging-map hypotheses',
-   '$F_{\\rm comp}=0$, $Z_h^{-1}=12\\beta_{\\rm TT}^2/\\alpha_{\\rm ref}$, $\\alpha_{\\rm ref}>0$; a '
-   'nonzero residue requires β_TT ≠ 0')])
+   '$F_{\\rm comp}=0$, $Z_h^{-1}=12\\beta_{\\rm TT}^2/\\alpha_{\\rm ref}$, $\\alpha_{\\rm ref}>0$; a nonzero '
+   'residue requires β_TT ≠ 0')])
 S2_NOTE = ('The Bell witness uses the same H and S involutions and the normalized vector '
  '$\\Phi^+=(\\lvert00\\rangle+\\lvert11\\rangle)/\\sqrt2$. The Yang–Mills correlation criterion assumes '
  'the positive, unique-vacuum, vacuum-cyclic carrier of Infinity Mirror Stick (C.4)–(C.8). Its continuum '
@@ -231,51 +231,50 @@ S3 = ('classical-horizons',
    'Newton · Euler — gravitation and the three-body orbit',
    'Force changes momentum; an orbit carries position and velocity through the same motion.',
    'On the hyperbolic plane of the [[Euler-orbit linearization|/papers/the-3-body-mirror.pdf]], sampled '
-   'Newtonian evolution is conjugate to Q² and its reversor is the root mirror. This is the worked '
-   'classical mechanical realization of the same carriage and return, with its orbit and sampling fixed.',
+   'Newtonian evolution is conjugate to Q² and its reversor is the root mirror. This is the worked classical '
+   'mechanical realization of the same carriage and return, with its orbit and sampling fixed.',
    '$\\mathbf F=d\\mathbf p/dt$',
    '$e^{A_h\\sigma_*}C=CQ^2$, $R_hC=CH$, with $\\sigma_*=2\\log\\Phi/\\nu$'),
   ('navier-stokes',
    'Navier–Stokes — fluid motion',
    'Fluid motion balances momentum transport, pressure, forcing and viscous dissipation.',
    'The full momentum residual remains the fluid equation, and positive concentration scales acquire an '
-   'exact logarithmic address. The scale adapter carries the root’s 2 log Φ shift. Its equation, domain '
-   'and regularity requirements remain attached to the [[source record|/library#field-boundaries-shelf]].',
+   'exact logarithmic address. The scale adapter carries the root’s 2 log Φ shift. Its equation, domain and '
+   'regularity requirements remain attached to the [[source record|/library#field-boundaries-shelf]].',
    '$\\partial_tu+(u\\cdot\\nabla)u-\\nu\\Delta u+\\nabla p=f,\\ \\nabla\\cdot u=0$',
    '$\\Delta_{\\rm NS}=0$; $\\Lambda_{\\rm NS}(q)=\\log(q_*/q)$, so $\\Lambda_{\\rm '
    'NS}(\\Phi^{-2}q)=\\Lambda_{\\rm NS}(q)+2\\log\\Phi$'),
   ('boltzmann',
    'Boltzmann — statistical entropy',
    'Entropy is the logarithmic read of compatible microscopic multiplicity.',
-   'The [[coarse read|/papers/coarse-grained-entropy-and-exterior-records-v0.1.pdf]] fixes its fiber and '
-   'the supplied state-counting measure fixes its multiplicity. [[Version 6 §9.5|@UFT_PDF@]] also gives '
-   'the prepared two-level clock’s canonical thermal state; each ensemble retains its measure and '
-   'temperature.',
+   'The [[coarse read|/papers/coarse-grained-entropy-and-exterior-records-v0.1.pdf]] fixes its fiber and the '
+   'supplied state-counting measure fixes its multiplicity. [[Version 6 §9.5|@UFT_PDF@]] also gives the '
+   'prepared two-level clock’s canonical thermal state; each ensemble retains its measure and temperature.',
    '$S_B=k_B\\log\\Omega$',
    '$E(m)=\\pi_{\\rm th}^{-1}(m)$, $\\Omega(m)=\\mu(E(m))$, $S_B(m)=k_B\\log\\mu(\\pi_{\\rm th}^{-1}(m))$'),
   ('clausius',
    'Clausius — entropy balance',
    'Entropy changes through transfer and irreversible production.',
-   'The [[thermodynamic reader|/papers/thermodynamics-typed-root-of-entropy-reader-v0.2.pdf]] carries '
-   'heat, work, reservoir exchange and production through one process record. [[Version 6 §§8.3, '
-   '9.5|@UFT_PDF@]] keeps the ensemble and physical thermal reference explicit.',
+   'The [[thermodynamic reader|/papers/thermodynamics-typed-root-of-entropy-reader-v0.2.pdf]] carries heat, '
+   'work, reservoir exchange and production through one process record. [[Version 6 §§8.3, 9.5|@UFT_PDF@]] '
+   'keeps the ensemble and physical thermal reference explicit.',
    '$dS=\\delta Q_{\\rm rev}/T,\\ \\Delta S_{\\rm tot}\\ge0$',
    '$\\nabla_\\mu s^\\mu=r+\\sigma$, $\\sigma\\ge0$, with the corresponding process receipt'),
   ('shannon',
    'Shannon — information and recoverability',
    'A distribution fixes uncertainty; a record carries the distinctions a later read can recover.',
-   'The decoder condition states recoverability from a declared read. [[MoneyROOT|/moneyroot/]] supplies '
-   'the exact same-read/different-decision obstruction, while [[Version 6 §§8.2.1, 9.3–9.5|@UFT_PDF@]] '
-   'places retained phase, occurrence and coarse reads on their own carriers.',
+   'The decoder condition states recoverability from a declared read. [[MoneyROOT|/moneyroot/]] supplies the '
+   'exact same-read/different-decision obstruction, while [[Version 6 §§8.2.1, 9.3–9.5|@UFT_PDF@]] places '
+   'retained phase, occurrence and coarse reads on their own carriers.',
    '$H(X)=-\\sum_xp(x)\\log_2p(x)$',
    '$d_{\\rm req}=\\delta_{\\rm req}\\circ\\rho$'),
   ('bekenstein-hawking',
    'Bekenstein · Hawking — black-hole thermodynamics',
    'Horizon area and surface gravity set semiclassical entropy and temperature.',
-   'The semiclassical horizon laws supply the physical area and temperature inputs. The [[exterior-record '
-   'theorem|/papers/coarse-grained-entropy-and-exterior-records-v0.1.pdf]] fixes which historical '
-   'distinctions a specified exterior record resolves. Its decoder statement and the thermodynamic state '
-   'retain their own physical data.',
+   'The semiclassical horizon laws supply the physical area and temperature inputs. The exterior read '
+   'followed by its decoder maps equal exterior records to equal decoded results. The [[exterior-record '
+   'theorem|/papers/coarse-grained-entropy-and-exterior-records-v0.1.pdf]] states this limit on '
+   'distinguishability. The thermodynamic state retains its own physical data.',
    'Planck units (G_N = c = ħ = k_B = 1): $T_H=\\kappa_H/(2\\pi),\\ S_{\\rm BH}=A_H/4$',
    '$P_{\\rm ext}(h_1)=P_{\\rm ext}(h_2)\\Rightarrow R_{\\rm ext}P_{\\rm ext}(h_1)=R_{\\rm ext}P_{\\rm '
    'ext}(h_2)$'),
@@ -293,9 +292,9 @@ S4 = ('structures',
  [('euler-phase',
    'Euler — phase',
    'Phase returns after a full turn; a retained occurrence records the traversal.',
-   'The quarter-turn gives the exact real-matrix phase law. The '
-   '[[escapement|/papers/mirror-escapement-time-lift.pdf]] and [[Version 6 §9.6.4|@UFT_PDF@]] carry the '
-   'display return and advancing lift in one register.',
+   'The quarter-turn gives the exact real-matrix phase law. The four-contact [[escapement '
+   'update|/papers/mirror-escapement-time-lift.pdf]] returns the phase display while advancing the axial '
+   'state in the same register, as recorded in [[Version 6 §9.6.4|@UFT_PDF@]].',
    '$e^{i\\alpha}=\\cos\\alpha+i\\sin\\alpha$',
    '$U(\\alpha)=I\\cos\\alpha+C_1\\sin\\alpha$; $F_{\\rm esc}^{4}(\\varphi,z)=(\\varphi,L_{\\rm ax}z)$'),
   ('fibonacci',
@@ -318,10 +317,11 @@ S4 = ('structures',
   ('riemann-zeta',
    'Riemann II — zeta, the critical line, and the i-machine',
    'The completed zeta function pairs reflection with an oscillating phase kernel.',
-   '[[Version 6 §8.5|@UFT_PDF@]] and [[Metric Mirror '
-   'Symmetry|/papers/metric-mirror-symmetry-riemanns-i-machine-2026-09-09.pdf]] represent the cosine '
-   'kernel by the root’s phase trace. Logarithmic carriage retains the analytic traversal. The [[Riemann '
-   'register|/riemann-hypothesis/]] owns the external theorem and adapter status.',
+   'The half-trace map on the root’s phase matrices gives the cosine kernel, as recorded in [[Version 6 '
+   '§8.5|@UFT_PDF@]] and [[Metric Mirror '
+   'Symmetry|/papers/metric-mirror-symmetry-riemanns-i-machine-2026-09-09.pdf]]. Logarithmic carriage '
+   'retains the analytic traversal. The [[Riemann register|/riemann-hypothesis/]] owns the external theorem '
+   'and adapter status.',
    '$\\xi(s)=\\xi(1-s),\\ \\Xi(t)=\\xi(\\tfrac12+it)$',
    '$\\rho_t(\\lambda)=e^{(t\\lambda/2)C_1}$, $\\Xi(t)=\\int_0^\\infty '
    'K(\\lambda)\\,\\tfrac12\\operatorname{tr}\\rho_t(\\lambda)\\,d\\lambda$'),
@@ -329,23 +329,22 @@ S4 = ('structures',
    'Gödel · Rosser — the formal horizon',
    'A consistent effective arithmetic theory leaves a typed sentence undecided.',
    'Exact encoding and decoding preserve the sentence while the proof reader retains its theory and search '
-   'bound. [[Version 6 Appendix B|@UFT_PDF@]] places this formal horizon beside the source-preserving '
-   'field and occurrence registers.',
+   'bound. [[Version 6 Appendix B|@UFT_PDF@]] places this formal horizon beside the source-preserving field '
+   'and occurrence registers.',
    'For the stated consistent effective arithmetic theory, $T\\nvdash R_T$ and $T\\nvdash\\neg R_T$',
-   '$\\operatorname{decode}_T(\\ulcorner\\sigma\\urcorner)=\\sigma$, with the two-sided finite proof '
-   'reader retaining its theory and search bound')])
+   '$\\operatorname{decode}_T(\\ulcorner\\sigma\\urcorner)=\\sigma$, with the two-sided finite proof reader '
+   'retaining its theory and search bound')])
 
 SECTIONS = [(S1, S1_NOTE), (S2, S2_NOTE), (S3, None), (S4, None)]
 
-KEPT_APART = ['Each equation keeps its native carrier. $G_{\\rm root}$ is the root interval form; the Einstein tensor '
- 'and electromagnetic Gauss generator keep their indexed labels. H is the root mirror, and the Hamiltonian '
+KEPT_APART = ['Each equation keeps its native carrier. $G_{\\rm root}$ is the root interval form; the Einstein tensor and '
+ 'electromagnetic Gauss generator keep their indexed labels. H is the root mirror, and the Hamiltonian '
  'retains its own operator label.',
- 'The first-order axial action generates the carriage. The oscillator action gives its Noether charge on '
- 'its own equation of motion. Version 6 adds the coframe field action and the separately calibrated '
- 'prepared clock.',
- 'The finite Dirac gap carries its mass scale, and the pure Yang–Mills gap carries its physical '
- 'Hamiltonian and continuum obligations. The spectral criterion connects the latter gap to centered '
- 'observable decay.',
+ 'Euler–Lagrange variation of the first-order axial action gives the carriage. Noether’s construction gives '
+ 'the oscillator charge, conserved on its equation of motion. Stationary variation of the coframe field '
+ 'action and calibration of the prepared clock retain their distinct operations.',
+ 'The finite Dirac gap carries its mass scale, and the pure Yang–Mills gap carries its physical Hamiltonian '
+ 'and continuum obligations. The spectral criterion connects the latter gap to centered observable decay.',
  'The [[Riemann register|/riemann-hypothesis/]] retains its external sources and named adapter. The '
  'phase-trace equation here is the explicit kernel representation in the cited construction.']
 

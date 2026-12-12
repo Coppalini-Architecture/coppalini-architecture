@@ -16,7 +16,7 @@
   "@id": "https://eulershiddenl.ink/exact/recompute-kernel/#software",
   "name": "Coppalini Recompute Kernel v0.2",
   "version": "0.2",
-  "description": "One atom registry generates the executable results, Markdown ledger, and machine-readable manifest for the stated 2×2 root algebra.",
+  "description": "The Python runner evaluates the declared 2×2 root-algebra atoms and generates their Markdown ledger and machine-readable manifest.",
   "programmingLanguage": "Python",
   "runtimePlatform": "Python 3 standard library; optional SymPy for S01",
   "url": "https://eulershiddenl.ink/exact/recompute-kernel/",
@@ -43,11 +43,11 @@
       <p class="deck">One atom registry. Ten core exact-integer atoms. One reproducible table.</p>
       <p class="summary">The stated inputs, executable checks, Markdown ledger, machine record, and result fingerprints travel in one packet. The core run uses only Python’s standard library; SymPy is optional for S01.</p>
       <nav class="exact-actions" aria-label="Recompute Kernel resources"><a href="/downloads/Coppalini_Recompute_Kernel_v0_2.zip">Download packet</a><a href="/exact/recompute-kernel/run_all.py">Read runner</a><a href="/exact/recompute-kernel/ledger.md">Read atom ledger</a><a href="/exact/recompute-kernel/manifest.json">Machine manifest</a></nav>
-      <p class="exact-rule">input → atom registry → executable result → ledger → manifest → SHA-256</p>
+      <p class="exact-rule">input → run_all.py (atom registry) → result → ledger → manifest → SHA-256</p>
     </section>
 
     <section class="section" aria-labelledby="recompute-run-title">
-      <div class="exact-section-title"><p class="eyebrow">Run one command</p><h2 id="recompute-run-title">The shortest path is the calculation.</h2><p>Unzip the packet, verify its contents, and run the same registry that generated the readable ledger and JSON record.</p></div>
+      <div class="exact-section-title"><p class="eyebrow">Run one command</p><h2 id="recompute-run-title">The shortest path is the calculation.</h2><p>Unzip the packet, verify its contents, and run <code>run_all.py</code> to evaluate the registered atoms and regenerate the readable ledger and JSON record.</p></div>
       <div class="recompute-command-grid">
         <div class="recompute-command"><p class="exact-tag">1 · verify the packet</p><pre>sha256sum -c SHA256SUMS</pre></div>
         <div class="recompute-command"><p class="exact-tag">2 · run all core atoms</p><pre>python3 -I run_all.py</pre></div>
@@ -83,7 +83,7 @@
         <article class="exact-register"><p class="exact-meta">Direct source</p><h3>Read and recompute</h3><p>The core tier uses exact standard-library integer arithmetic. A changed relation causes a nonzero exit; a changed generated ledger fails byte-for-byte synchronization.</p><nav class="exact-record-links" aria-label="Recompute source links"><a href="/exact/recompute-kernel/run_all.py">run_all.py</a><a href="/exact/recompute-kernel/ledger.md">ledger.md</a><a href="/exact/recompute-kernel/manifest.json">manifest.json</a><a href="/exact/recompute-kernel/SHA256SUMS">SHA256SUMS</a></nav></article>
         <article class="exact-register"><p class="exact-meta">Declared scope</p><h3>Keep the interval visible.</h3><p>A05 and A06 name n = 1…40; A10 names m = 1…3000. The packet preserves those finite domains in the statement rather than enlarging them in prose.</p><nav class="exact-record-links" aria-label="Recompute scope links"><a href="/exact/recompute-kernel/ledger.md">Atom boundaries</a><a href="/exact/recompute-kernel/manifest.json">Machine record</a><a href="/exact/">Exact Reader</a></nav></article>
       </div>
-      <p class="exact-boundary"><strong>Claim scope.</strong> This packet recomputes the stated matrix identities, finite searches, and optional symbolic identities from its declared inputs. Each subsequent field construction carries its own equations, parameters, and receipt.</p>
+      <p class="exact-boundary"><strong>Claim scope.</strong> The Python runner <code>run_all.py</code> recomputes the stated matrix identities and finite searches from the declared inputs; its optional <code>S01</code> check evaluates the symbolic identities when SymPy is available. Each subsequent field construction carries its own equations, parameters, and receipt.</p>
     </section>
   </main>
   <footer class="site-footer">Anthony Vito Coppa · Coppalini Architecture · <a href="/exact/">Exact Reader</a></footer>
