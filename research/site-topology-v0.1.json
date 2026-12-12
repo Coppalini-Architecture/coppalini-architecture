@@ -41,11 +41,6 @@
         "route": "/unified-field-theory/"
       },
       {
-        "id": "moneyroot",
-        "label": "MoneyROOT",
-        "route": "/moneyroot/"
-      },
-      {
         "id": "roster",
         "label": "Roster",
         "route": "/roster/"
@@ -317,8 +312,8 @@
       "nav_profile": "primary",
       "nav_active": "home",
       "group": "start",
-      "summary": "Derived from the central Higgs–Yukawa dynamics of the Standard Model. The homepage leads with the Higgs-marked root turn, mirror coframe, three related mathematical papers and paper-first C2 verification.",
-      "detail": "The homepage opens with the central Standard Model Higgs–Yukawa/Dirac derivation, Higgs-marked turn orientation, the shared coframe, and three linked mathematical manuscripts: Version 6, Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.20. It preserves the original Zero-Trust orientation line, formal lineage, public roster and Gauge & Matter Laboratory. The Minimum Trust Protocol remains available below the field introduction, with edition-specific C2 addresses and two audit modes.",
+      "summary": "Einstein, Maxwell and Dirac through the Higgs center: three current papers and one stepwise construction, with source, calibration and continuum obligations retained.",
+      "detail": "The homepage retains its house style, three-paper display, formal lineage, Gauge & Matter laboratory, roster and Minimum Trust Protocol. The Yukawa opening follows the paper display. A single central-construction walkthrough connects the sign record, minimum plane, shared coframe, Dirac lift, field action, spectral chain and calibrated return, with the earlier Suture carrier and exact Lean receipts in its source trail.",
       "formal_basis": [
         {
           "label": "The Condition of Trust",
@@ -446,13 +441,13 @@
       "title": "Exact-Read Physical Field Theory",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-10",
+      "lastmod": "2026-12-11",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "paper",
       "group": "start",
-      "summary": "The 75-page version 6 paper: Yukawa sign geometry, a local coframe criterion, the prepared Dirac phase clock, accelerated clock comparisons and memory return.",
-      "detail": "Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope. The approved PDF, TeX source and source/checks archive are identified by SHA-256; the release receipt records 26 register checks, 17 clarification checks and exact preservation of the preceding packet.",
+      "summary": "Gravity, light and spin through the Higgs center: one coframe, the combined field action, prepared Dirac clock and retained return.",
+      "detail": "Version 6 opens with its approved cover and concise physical map, followed by its field solutions, clock construction and source verification. The detailed coframe theorem remains in the manuscript. Earlier editions are a compact archive link row, with legacy section addresses retained.",
       "formal_basis": [
         {
           "label": "Paper PDF",
@@ -529,7 +524,7 @@
       "lastmod": "2026-12-10",
       "canonical": "required",
       "nav_profile": "primary",
-      "nav_active": "moneyroot",
+      "nav_active": null,
       "group": "start",
       "summary": "The Lean-verified deterministic theorem that a read cannot determine a distinction it does not retain, with source, execution receipt and application boundary.",
       "detail": "MoneyROOT v0.3 formalizes read sufficiency for arbitrary functions. If two states receive the same read but require different decisions, no rule whose complete input is that read can determine both. The page states the quotient-factorization result, exact recovery obstruction, policy consequence, supplement necessity and no-least-supplement counterexample, with the byte-identical Lean source and execution receipt.",
@@ -756,13 +751,13 @@
       "title": "Back of the card: where the recognizable theories fit and how",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-11",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "roster",
       "group": "start",
-      "summary": "Twenty-eight entries place familiar equations beside the field constructions, adapters and open problems in the public papers.",
-      "detail": "Twenty-eight rows give each theory’s familiar equation, its fit in the cited construction and a source route. The Einstein, Maxwell, Dirac and electroweak rows retain their edition-specific references; the current version 6 paper is linked separately. O-14 concerns the general recorded-source update, while the paper supplies its stated coupled-wave witness.",
+      "summary": "Twenty-eight source-linked equation pairs connect the familiar laws with their current coframe, spin, gauge, clock, mechanical and record constructions.",
+      "detail": "Recognizable sentences and fit descriptions follow Exact-Read Physical Field Theory version 6 and Infinity Mirror Stick v0.20. The roster uses the source Dirac signature, sourced Maxwell form, neutral mass-squared matrix, prepared Q clock, observable gap criterion and selected-packet spin-two residue, with units and named continuum obligations retained.",
       "formal_basis": [
         {
           "label": "Exact-Read Physical Field Theory",
@@ -921,7 +916,7 @@
       "source_files": [
         "library.html"
       ],
-      "title": "Research Library",
+      "title": "Research Archive",
       "area": "locked",
       "discovery": "sitemap",
       "lastmod": "2026-12-11",
@@ -929,8 +924,8 @@
       "nav_profile": "primary",
       "nav_active": "library",
       "group": "start",
-      "summary": "Read Exact-Read Physical Field Theory, then follow the source-linked shelves for the field constructions, foundational works and proof atlas.",
-      "detail": "The library is the public reading index for selected sources and published work, retaining the historical catalog while linking active source paths.",
+      "summary": "A cover-led research archive: the three current papers, then shelves of Language Mechanics, field constructions, foundational works, readers and the proof atlas.",
+      "detail": "The Research Archive opens directly into its cover shelves. All 64 book records remain accessible by cover, with edition descriptions, sources and verification routes in expandable records across eleven shelves.",
       "formal_basis": [
         {
           "label": "Publication Records",
@@ -1240,13 +1235,13 @@
       "title": "About the Research",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-11",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "about",
       "group": "discipline",
       "summary": "The question of enduring pattern: condition and constraint, form, fit and function, family lineage, and two papers within Einstein’s spacetime architecture.",
-      "detail": "A concise public chronology follows the inquiry into enduring mechanical use. Anthony P. Coppa’s T-chain has its canonical placement in the version 6 sequence register; current field, clock and reader constructions lead into the Notice.",
+      "detail": "The inquiry into enduring mechanical use retains the marked Endurance of Motion white paper, NVC’s advice on quantification and the author’s form-and-fit insight. The personal correspondence gallery is pruned. Family lineage, research chronology and source conditions retain their existing records.",
       "formal_basis": [
         {
           "label": "Exact-Read Physical Field Theory",

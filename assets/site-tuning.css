@@ -1,0 +1,67 @@
+/* Editorial tuning within the existing Coppalini house palette. */
+.home-page .hc-return-origin{margin:1.7rem 0 1rem;padding-top:1.4rem;border-top:1px solid var(--line);font-size:clamp(1rem,1.7vw,1.18rem);line-height:1.55}
+.home-page .hc-time-order{margin:1.3rem 0 .3rem;font-family:ui-serif,Georgia,serif;font-style:italic;font-size:1.15rem}
+.home-page .hc-time-order+.hc-closer{margin-top:.35rem}
+.central-construction{padding-block:clamp(2.5rem,5vw,4.2rem)}
+.central-construction>h2{max-width:27ch;font:540 clamp(1.8rem,3.7vw,2.8rem)/1.15 ui-serif,Georgia,serif;letter-spacing:-.025em}
+.construction-lead{max-width:60rem;color:var(--muted);font-size:1rem;line-height:1.65}
+.construction-steps{list-style:none;margin:2.1rem 0;padding:0;display:grid;gap:0;max-width:65rem}
+.construction-steps>li{display:grid;grid-template-columns:2.5rem minmax(0,1fr);gap:1.2rem;padding:1.55rem 0;border-top:1px solid var(--line)}
+.construction-number{color:var(--red);font:700 .7rem/1.5 ui-monospace,Consolas,monospace;padding-top:.2rem;letter-spacing:.09em}
+.construction-steps h3{font:540 1.35rem/1.3 ui-serif,Georgia,serif;margin:0 0 .65rem;letter-spacing:-.01em}
+.construction-steps p{font-size:.96rem;line-height:1.75;color:var(--muted);margin:.4rem 0 .7rem;max-width:62rem}
+.construction-steps .construction-equation{margin:.85rem 0;line-height:1.7}
+.construction-equation code{white-space:normal;font-size:.79rem;overflow-wrap:anywhere}
+.construction-source{font-size:.74rem;font-weight:650;text-underline-offset:.2em}
+.construction-record{margin:1.1rem 0;padding:1rem 0;border-block:1px solid var(--line);font-size:.85rem}
+.construction-record>summary{font-weight:650;cursor:pointer;line-height:1.6}
+.construction-record .chain-source{padding:1.6rem 0 .5rem;background:transparent;border:0;margin:0}
+.construction-record .chain-source>h3{font:540 1.4rem/1.3 ui-serif,Georgia,serif}
+.construction-record .chain-step p,.construction-record .chain-step dd{font-size:.87rem;line-height:1.75}
+.construction-files,.construction-reading{display:flex;flex-wrap:wrap;gap:.65rem 1.4rem;font-size:.8rem;line-height:1.6;margin:1rem 0}
+.construction-reading{padding-top:1.2rem;border-top:1px solid var(--line);font-weight:700}
+.nvc-advice{margin:1.6rem 0;padding:1.2rem 1.5rem;border-left:3px solid var(--ink);background:var(--surface)}
+.nvc-advice p{font:500 clamp(1.15rem,2.3vw,1.5rem)/1.5 ui-serif,Georgia,serif;margin:0 0 .7rem;color:var(--ink)}
+.nvc-advice cite{font-size:.78rem;font-style:normal;color:var(--muted)}
+.library-page .library-main{padding-top:clamp(1.6rem,3.5vw,2.6rem)}
+.library-page .library-intro{border:0;padding-bottom:.2rem}
+.library-page .library-intro h1{font-family:ui-serif,Georgia,serif;font-size:clamp(2.2rem,4vw,3.2rem);letter-spacing:-.035em;margin:.35rem 0 .75rem}
+.library-page .library-intro .lead{max-width:59rem;font-size:1rem;line-height:1.65}
+.library-page .current-papers-shelf{padding-top:1.6rem}
+.library-page .current-papers-shelf .section-title h2{font-size:1.18rem;font-weight:500;letter-spacing:0}
+.library-page .current-papers-shelf .shelf-kicker{font-size:.59rem}
+.library-page .current-papers-shelf .book-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.2rem,4vw,3rem);margin-top:1.2rem;max-width:59rem}
+.library-page .book-card .cover{box-shadow:3px 5px 0 color-mix(in srgb,var(--line) 42%,var(--surface));transition:transform .15s ease,box-shadow .15s ease}
+.library-page .book-card .cover:hover{transform:translateY(-3px);box-shadow:3px 8px 0 color-mix(in srgb,var(--line) 42%,var(--surface))}
+.library-page .book-card h3{margin:.85rem 0 .25rem;font-family:ui-serif,Georgia,serif;font-size:1.04rem;line-height:1.3;min-height:0}
+.library-page .book-record{margin:.1rem 0 0;padding:.2rem 0 0;width:100%}
+.library-page .book-record>summary{font-size:.68rem;line-height:1.6;font-weight:600;color:var(--muted);cursor:pointer;min-height:1.6rem}
+.library-page .book-record[open]>summary{margin-bottom:.65rem}
+.library-page .book-record .book-office{margin:.5rem 0 .4rem}
+.library-page .book-record .book-edition{font-size:.76rem;line-height:1.55}
+.library-page .book-record .book-links{font-size:.71rem}
+.library-page .library-record-routes{padding:1.5rem 0 2.5rem}
+@media(max-width:640px){.construction-steps>li{grid-template-columns:1.6rem minmax(0,1fr);gap:.6rem;padding:1.3rem 0}.construction-steps h3{font-size:1.18rem}.construction-steps p{font-size:.9rem}.construction-reading{gap:.8rem 1.2rem}.nvc-advice{padding:1rem}.library-page .current-papers-shelf .book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 1rem}.library-page .current-papers-shelf .book-card:first-child{grid-column:1/-1;width:calc(50% - .5rem);justify-self:center}.library-page .book-card h3{font-size:.93rem}.library-page .section-title{gap:.8rem}.library-page .section-title>span{font-size:.55rem}}
+@media(prefers-reduced-motion:reduce){.library-page .book-card .cover{transition:none}.library-page .book-card .cover:hover{transform:none}}
+
+/* Field landing: the existing cover plate beside the physical map. */
+.uft-page .field-cover{display:block;width:min(100%,16rem);margin:0 auto 1.45rem}
+.uft-page .field-cover img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.uft-page .hero-side .eyebrow{line-height:1.65}
+.uft-page .hero-side small{display:block;margin-top:1rem;line-height:1.6}
+.uft-page .edition-links{display:flex;flex-wrap:wrap;gap:.65rem 1.5rem;align-items:baseline;padding:1.5rem 0 2.4rem;border-top:1px solid var(--line);font-size:.8rem;line-height:1.65}
+.uft-page .edition-links>span{color:var(--muted);font-weight:600}
+.uft-page .legacy-anchor{display:block;scroll-margin-top:6rem}
+.roster-page .home-entry-links{display:flex;flex-wrap:wrap;gap:.7rem 1.5rem;align-items:baseline;line-height:1.65}
+.roster-page .roster-next-links{margin:1.7rem 0 .2rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.92rem;font-weight:650}
+.roster-page .roster-next-links a{display:inline-block;padding:.35rem 0;text-underline-offset:.2em}
+@media(max-width:640px){.uft-page .field-cover{width:min(13rem,66%);margin:0 0 1.2rem}.roster-page .roster-next-links{column-gap:1.1rem;row-gap:.55rem}}
+
+/* About: the original patent source card and four reading links. */
+.about-page .about-patent-plate{display:grid;grid-template-columns:82px minmax(0,1fr);gap:1.25rem;align-items:center;max-width:42rem;margin:2rem 0;padding:1.2rem;border:1px solid var(--line);background:var(--surface)}
+.about-page .about-patent-plate>a{display:block}
+.about-page .about-patent-plate img{display:block;width:82px;height:120px}
+.about-page .about-patent-plate figcaption{margin:0;color:var(--muted);font:.78rem/1.6 ui-serif,Georgia,serif}
+.about-page .about-patent-plate figcaption b{display:block;color:var(--ink);font-weight:600}
+.about-page .about-patent-plate figcaption span{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:.35rem}
+.about-page .about-reading-links{display:flex;flex-wrap:wrap;gap:.65rem 1.5rem;margin-top:1.1rem;font-size:.85rem;line-height:1.6}
