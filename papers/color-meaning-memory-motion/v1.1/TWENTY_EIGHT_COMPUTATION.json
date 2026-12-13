@@ -1,0 +1,946 @@
+{
+  "scope": "Exact eight-coordinate signed comparison closure, fixed-reference reconstruction, seven-band inventory and explicit weak-doublet turn.",
+  "office_order": [
+    "Gravity",
+    "Light",
+    "Memory",
+    "Motion",
+    "Color",
+    "Meaning",
+    "Recognition",
+    "Lift"
+  ],
+  "source_indexing": "infinity=Gravity; Z7 0..6=Light,Memory,Motion,Color,Meaning,Recognition,Lift",
+  "root_form": [
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      0
+    ]
+  ],
+  "formula": "P=[m^T;r^T]; D=P^T Omega P=m r^T-r m^T",
+  "unit_reference_reconstruction": "r=a m+D^T m, a=m^T r, m^T m=1",
+  "higgs_turn": {
+    "carrier": "complete standard complex Higgs doublet",
+    "generator": "C1,H=-i sigma2=2 T2,std; C1,H=2 Uweak (i Hroot/2) Uweak^-1",
+    "action": "exp(theta C1) (0,v/sqrt(2))^T=(-v sin(theta),v cos(theta))^T/sqrt(2)",
+    "vacuum_generator_norm_squared": "v^2/2 > 0 for v != 0",
+    "preserved_modulus_squared": "v^2/2",
+    "electromagnetic_representation": "diag(exp(i theta),1) fixes neutral vacuum"
+  },
+  "source_git_blob": "25db61c2ca95dac60cdf6dc7f6ec8ad4b2e93425",
+  "pairs": [
+    {
+      "n": 1,
+      "pair": [
+        "Gravity",
+        "Light"
+      ],
+      "indices": [
+        0,
+        1
+      ],
+      "operator": "m[0]*r[1]-m[1]*r[0]",
+      "example_value": "-23/204"
+    },
+    {
+      "n": 2,
+      "pair": [
+        "Gravity",
+        "Memory"
+      ],
+      "indices": [
+        0,
+        2
+      ],
+      "operator": "m[0]*r[2]-m[2]*r[0]",
+      "example_value": "-3/34"
+    },
+    {
+      "n": 3,
+      "pair": [
+        "Gravity",
+        "Motion"
+      ],
+      "indices": [
+        0,
+        3
+      ],
+      "operator": "m[0]*r[3]-m[3]*r[0]",
+      "example_value": "-37/204"
+    },
+    {
+      "n": 4,
+      "pair": [
+        "Gravity",
+        "Color"
+      ],
+      "indices": [
+        0,
+        4
+      ],
+      "operator": "m[0]*r[4]-m[4]*r[0]",
+      "example_value": "-3/17"
+    },
+    {
+      "n": 5,
+      "pair": [
+        "Gravity",
+        "Meaning"
+      ],
+      "indices": [
+        0,
+        5
+      ],
+      "operator": "m[0]*r[5]-m[5]*r[0]",
+      "example_value": "-1/4"
+    },
+    {
+      "n": 6,
+      "pair": [
+        "Gravity",
+        "Recognition"
+      ],
+      "indices": [
+        0,
+        6
+      ],
+      "operator": "m[0]*r[6]-m[6]*r[0]",
+      "example_value": "-9/34"
+    },
+    {
+      "n": 7,
+      "pair": [
+        "Gravity",
+        "Lift"
+      ],
+      "indices": [
+        0,
+        7
+      ],
+      "operator": "m[0]*r[7]-m[7]*r[0]",
+      "example_value": "-65/204"
+    },
+    {
+      "n": 8,
+      "pair": [
+        "Light",
+        "Memory"
+      ],
+      "indices": [
+        1,
+        2
+      ],
+      "operator": "m[1]*r[2]-m[2]*r[1]",
+      "example_value": "11/68"
+    },
+    {
+      "n": 9,
+      "pair": [
+        "Light",
+        "Motion"
+      ],
+      "indices": [
+        1,
+        3
+      ],
+      "operator": "m[1]*r[3]-m[3]*r[1]",
+      "example_value": "3/34"
+    },
+    {
+      "n": 10,
+      "pair": [
+        "Light",
+        "Color"
+      ],
+      "indices": [
+        1,
+        4
+      ],
+      "operator": "m[1]*r[4]-m[4]*r[1]",
+      "example_value": "43/204"
+    },
+    {
+      "n": 11,
+      "pair": [
+        "Light",
+        "Meaning"
+      ],
+      "indices": [
+        1,
+        5
+      ],
+      "operator": "m[1]*r[5]-m[5]*r[1]",
+      "example_value": "3/17"
+    },
+    {
+      "n": 12,
+      "pair": [
+        "Light",
+        "Recognition"
+      ],
+      "indices": [
+        1,
+        6
+      ],
+      "operator": "m[1]*r[6]-m[6]*r[1]",
+      "example_value": "53/204"
+    },
+    {
+      "n": 13,
+      "pair": [
+        "Light",
+        "Lift"
+      ],
+      "indices": [
+        1,
+        7
+      ],
+      "operator": "m[1]*r[7]-m[7]*r[1]",
+      "example_value": "9/34"
+    },
+    {
+      "n": 14,
+      "pair": [
+        "Memory",
+        "Motion"
+      ],
+      "indices": [
+        2,
+        3
+      ],
+      "operator": "m[2]*r[3]-m[3]*r[2]",
+      "example_value": "-13/68"
+    },
+    {
+      "n": 15,
+      "pair": [
+        "Memory",
+        "Color"
+      ],
+      "indices": [
+        2,
+        4
+      ],
+      "operator": "m[2]*r[4]-m[4]*r[2]",
+      "example_value": "-3/34"
+    },
+    {
+      "n": 16,
+      "pair": [
+        "Memory",
+        "Meaning"
+      ],
+      "indices": [
+        2,
+        5
+      ],
+      "operator": "m[2]*r[5]-m[5]*r[2]",
+      "example_value": "-15/68"
+    },
+    {
+      "n": 17,
+      "pair": [
+        "Memory",
+        "Recognition"
+      ],
+      "indices": [
+        2,
+        6
+      ],
+      "operator": "m[2]*r[6]-m[6]*r[2]",
+      "example_value": "-3/17"
+    },
+    {
+      "n": 18,
+      "pair": [
+        "Memory",
+        "Lift"
+      ],
+      "indices": [
+        2,
+        7
+      ],
+      "operator": "m[2]*r[7]-m[7]*r[2]",
+      "example_value": "-1/4"
+    },
+    {
+      "n": 19,
+      "pair": [
+        "Motion",
+        "Color"
+      ],
+      "indices": [
+        3,
+        4
+      ],
+      "operator": "m[3]*r[4]-m[4]*r[3]",
+      "example_value": "41/204"
+    },
+    {
+      "n": 20,
+      "pair": [
+        "Motion",
+        "Meaning"
+      ],
+      "indices": [
+        3,
+        5
+      ],
+      "operator": "m[3]*r[5]-m[5]*r[3]",
+      "example_value": "3/34"
+    },
+    {
+      "n": 21,
+      "pair": [
+        "Motion",
+        "Recognition"
+      ],
+      "indices": [
+        3,
+        6
+      ],
+      "operator": "m[3]*r[6]-m[6]*r[3]",
+      "example_value": "43/204"
+    },
+    {
+      "n": 22,
+      "pair": [
+        "Motion",
+        "Lift"
+      ],
+      "indices": [
+        3,
+        7
+      ],
+      "operator": "m[3]*r[7]-m[7]*r[3]",
+      "example_value": "3/17"
+    },
+    {
+      "n": 23,
+      "pair": [
+        "Color",
+        "Meaning"
+      ],
+      "indices": [
+        4,
+        5
+      ],
+      "operator": "m[4]*r[5]-m[5]*r[4]",
+      "example_value": "-13/68"
+    },
+    {
+      "n": 24,
+      "pair": [
+        "Color",
+        "Recognition"
+      ],
+      "indices": [
+        4,
+        6
+      ],
+      "operator": "m[4]*r[6]-m[6]*r[4]",
+      "example_value": "-3/34"
+    },
+    {
+      "n": 25,
+      "pair": [
+        "Color",
+        "Lift"
+      ],
+      "indices": [
+        4,
+        7
+      ],
+      "operator": "m[4]*r[7]-m[7]*r[4]",
+      "example_value": "-37/204"
+    },
+    {
+      "n": 26,
+      "pair": [
+        "Meaning",
+        "Recognition"
+      ],
+      "indices": [
+        5,
+        6
+      ],
+      "operator": "m[5]*r[6]-m[6]*r[5]",
+      "example_value": "11/68"
+    },
+    {
+      "n": 27,
+      "pair": [
+        "Meaning",
+        "Lift"
+      ],
+      "indices": [
+        5,
+        7
+      ],
+      "operator": "m[5]*r[7]-m[7]*r[5]",
+      "example_value": "3/34"
+    },
+    {
+      "n": 28,
+      "pair": [
+        "Recognition",
+        "Lift"
+      ],
+      "indices": [
+        6,
+        7
+      ],
+      "operator": "m[6]*r[7]-m[7]*r[6]",
+      "example_value": "-23/204"
+    }
+  ],
+  "bands": [
+    {
+      "band": 0,
+      "pairs": [
+        [
+          "Gravity",
+          "Light"
+        ],
+        [
+          "Memory",
+          "Lift"
+        ],
+        [
+          "Motion",
+          "Recognition"
+        ],
+        [
+          "Color",
+          "Meaning"
+        ]
+      ]
+    },
+    {
+      "band": 1,
+      "pairs": [
+        [
+          "Gravity",
+          "Memory"
+        ],
+        [
+          "Light",
+          "Motion"
+        ],
+        [
+          "Color",
+          "Lift"
+        ],
+        [
+          "Meaning",
+          "Recognition"
+        ]
+      ]
+    },
+    {
+      "band": 2,
+      "pairs": [
+        [
+          "Gravity",
+          "Motion"
+        ],
+        [
+          "Memory",
+          "Color"
+        ],
+        [
+          "Light",
+          "Meaning"
+        ],
+        [
+          "Recognition",
+          "Lift"
+        ]
+      ]
+    },
+    {
+      "band": 3,
+      "pairs": [
+        [
+          "Gravity",
+          "Color"
+        ],
+        [
+          "Motion",
+          "Meaning"
+        ],
+        [
+          "Memory",
+          "Recognition"
+        ],
+        [
+          "Light",
+          "Lift"
+        ]
+      ]
+    },
+    {
+      "band": 4,
+      "pairs": [
+        [
+          "Gravity",
+          "Meaning"
+        ],
+        [
+          "Color",
+          "Recognition"
+        ],
+        [
+          "Motion",
+          "Lift"
+        ],
+        [
+          "Light",
+          "Memory"
+        ]
+      ]
+    },
+    {
+      "band": 5,
+      "pairs": [
+        [
+          "Gravity",
+          "Recognition"
+        ],
+        [
+          "Meaning",
+          "Lift"
+        ],
+        [
+          "Light",
+          "Color"
+        ],
+        [
+          "Memory",
+          "Motion"
+        ]
+      ]
+    },
+    {
+      "band": 6,
+      "pairs": [
+        [
+          "Gravity",
+          "Lift"
+        ],
+        [
+          "Light",
+          "Recognition"
+        ],
+        [
+          "Memory",
+          "Meaning"
+        ],
+        [
+          "Motion",
+          "Color"
+        ]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "one alternating root form generates all 64 matrix entries",
+      "pass": true
+    },
+    {
+      "name": "signed pair antisymmetry",
+      "pass": true
+    },
+    {
+      "name": "retained-reference reconstruction identity",
+      "pass": true
+    },
+    {
+      "name": "Lagrange comparison norm",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0123",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0124",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0125",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0126",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0127",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0134",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0135",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0136",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0137",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0145",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0146",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0147",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0156",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0157",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0167",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0234",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0235",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0236",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0237",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0245",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0246",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0247",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0256",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0257",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0267",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0345",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0346",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0347",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0356",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0357",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0367",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0456",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0457",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0467",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 0567",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1234",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1235",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1236",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1237",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1245",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1246",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1247",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1256",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1257",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1267",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1345",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1346",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1347",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1356",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1357",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1367",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1456",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1457",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1467",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 1567",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2345",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2346",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2347",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2356",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2357",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2367",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2456",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2457",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2467",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 2567",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 3456",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 3457",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 3467",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 3567",
+      "pass": true
+    },
+    {
+      "name": "Plucker closure 4567",
+      "pass": true
+    },
+    {
+      "name": "record difference reconstruction",
+      "pass": true
+    },
+    {
+      "name": "whole-doublet turn action",
+      "pass": true
+    },
+    {
+      "name": "whole-doublet turn unitarity",
+      "pass": true
+    },
+    {
+      "name": "whole-doublet turn determinant",
+      "pass": true
+    },
+    {
+      "name": "turn preserves Higgs modulus",
+      "pass": true
+    },
+    {
+      "name": "turn generator vacuum image",
+      "pass": true
+    },
+    {
+      "name": "turn generator nonzero norm when v nonzero",
+      "pass": true
+    },
+    {
+      "name": "neutral electromagnetic action",
+      "pass": true
+    },
+    {
+      "name": "standard weak generator",
+      "pass": true
+    },
+    {
+      "name": "fixed weak-frame adapter to Higgs-turn generator",
+      "pass": true
+    },
+    {
+      "name": "band 0: four disjoint pairs cover eight offices",
+      "pass": true
+    },
+    {
+      "name": "band 1: four disjoint pairs cover eight offices",
+      "pass": true
+    },
+    {
+      "name": "band 2: four disjoint pairs cover eight offices",
+      "pass": true
+    },
+    {
+      "name": "band 3: four disjoint pairs cover eight offices",
+      "pass": true
+    },
+    {
+      "name": "band 4: four disjoint pairs cover eight offices",
+      "pass": true
+    },
+    {
+      "name": "band 5: four disjoint pairs cover eight offices",
+      "pass": true
+    },
+    {
+      "name": "band 6: four disjoint pairs cover eight offices",
+      "pass": true
+    },
+    {
+      "name": "28 unique pairs, no omissions or duplicates",
+      "pass": true
+    },
+    {
+      "name": "four phase addresses times one binary lift give eight addresses",
+      "pass": true
+    },
+    {
+      "name": "example reference norm",
+      "pass": true
+    },
+    {
+      "name": "example compared-record norm",
+      "pass": true
+    },
+    {
+      "name": "example reconstruction residual",
+      "pass": true
+    },
+    {
+      "name": "example total squared pair read",
+      "pass": true
+    },
+    {
+      "name": "example reads all 28 pairs nonzero",
+      "pass": true
+    }
+  ],
+  "passed": 98,
+  "failed": 0
+}

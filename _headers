@@ -171,3 +171,8 @@
   Content-Type: application/pdf
   Content-Disposition: inline; filename="Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf"
   X-Content-Type-Options: nosniff
+
+# Read the frozen CMMM companion paper in the browser.
+/papers/color-meaning-memory-motion/v1.1/Color_Meaning_Memory_Motion_SmoothCompletion_v1_1.pdf
+  Content-Type: application/pdf
+  Content-Disposition: inline; filename="Color_Meaning_Memory_Motion_SmoothCompletion_v1_1.pdf"

@@ -1,0 +1,9970 @@
+{
+  "scope": "Finite combinatorial, cochain and selected color-adapter computation; original sources remain unchanged.",
+  "sources": [
+    {
+      "path": "work\\ims-v021\\frozen-packet\\VERIFICATION\\verification\\verify_ims_k8_root_tt.py",
+      "sha256": "ae934550b24c91987c7f27924275132fed3cd5583721995cfe5e426121da0cb9",
+      "bytes": 5047
+    },
+    {
+      "path": "work\\ims-v021\\frozen-packet\\VERIFICATION\\verification\\verify_ims_d4_hodge_theta_v018.py",
+      "sha256": "cedefb10ec0b2d61b2c5af2e76a13d415304e5c52bbd77f0b45e1e9432046ec5",
+      "bytes": 5215
+    },
+    {
+      "path": "work\\ims-v021\\frozen-packet\\VERIFICATION\\verification\\color_source_matched\\color_bridge_check.py",
+      "sha256": "26fb25d13cb4f5186bc0dd489fdc216cae4023a96b8224976570b46f2e5691fa",
+      "bytes": 28044
+    },
+    {
+      "path": "work\\ims-v021\\frozen-packet\\PAPER\\Infinity_Mirror_Stick_Standalone_Master_v0_20.md",
+      "sha256": "acaa9076ecf5c8640ecd581e208754a7fcf1bcb97bd29a3452db7fceb6c168a0",
+      "bytes": 104332
+    },
+    {
+      "path": "work\\operator-map\\returned-sources\\cmmm_core_010w.js",
+      "sha256": "28bf14f82a7a2bf1c8395baaa5325d8445efafc380fbb28806494adb11443d28",
+      "bytes": 9970
+    },
+    {
+      "path": "work\\operator-map\\returned-sources\\aperture_core.js",
+      "sha256": "b614ff72cbe1b464d4effca7eec2186c4f88ddacaadd6f67b003f7d8e18b83ee",
+      "bytes": 13077
+    },
+    {
+      "path": "work\\operator-map\\returned-sources\\clear-onyx-cmmm-exponential-aperture-v0.8.0.html",
+      "sha256": "9153da65e44942365f293e93164a6f0dd99399c47319cd37234614f03537a4eb",
+      "bytes": 89785
+    },
+    {
+      "path": "work\\operator-map\\returned-sources\\Color_Meaning_Memory_Motion_SmoothCompletion_v1_1.tex",
+      "sha256": "5841bf6f1f890c7b2d85e600543004b4d668097b7529b5a81ed47765a5c188fb",
+      "bytes": 35117
+    }
+  ],
+  "replays": {
+    "k8": {
+      "lastLine": "RECEIPT: 24 exact checks, 0 failures",
+      "log": "results/k8-root-tt-fresh.log"
+    },
+    "d4": {
+      "lastLine": "IMS-V018 PASS=28 FAIL=0",
+      "log": "results/d4-hodge-theta-fresh.log",
+      "passed": 28,
+      "failed": 0
+    },
+    "color": {
+      "lastLine": "CB01 PASS=84 FAIL=0",
+      "log": "results/source-matched-color-fresh.log",
+      "passed": 84,
+      "failed": 0
+    }
+  },
+  "addressRegister": {
+    "order": [
+      "e0",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "e6",
+      "e7"
+    ],
+    "carrier": "A8 real eight-flag D4 regular carrier; scanner labels 0..6 and infinity=7",
+    "D4Enumeration": [
+      "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "Matrix([[0, I, 0], [-I, 0, 0], [0, 0, 1]])",
+      "Matrix([[-1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "Matrix([[0, I, 0], [I, 0, 0], [0, 0, 1]])",
+      "Matrix([[0, -I, 0], [-I, 0, 0], [0, 0, 1]])",
+      "Matrix([[1, 0, 0], [0, -1, 0], [0, 0, 1]])",
+      "Matrix([[0, -I, 0], [I, 0, 0], [0, 0, 1]])",
+      "Matrix([[-1, 0, 0], [0, -1, 0], [0, 0, 1]])"
+    ],
+    "D4Multiplication": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ],
+      [
+        2,
+        4,
+        0,
+        6,
+        1,
+        7,
+        3,
+        5
+      ],
+      [
+        3,
+        5,
+        1,
+        7,
+        0,
+        6,
+        2,
+        4
+      ],
+      [
+        4,
+        2,
+        6,
+        0,
+        7,
+        1,
+        5,
+        3
+      ],
+      [
+        5,
+        3,
+        7,
+        1,
+        6,
+        0,
+        4,
+        2
+      ],
+      [
+        6,
+        7,
+        4,
+        5,
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "D4Orders": [
+      1,
+      2,
+      2,
+      4,
+      4,
+      2,
+      2,
+      2
+    ],
+    "antipodes": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "semanticOfficeBinding": "No office-name-to-e_i binding is asserted by the frozen IMS finite verifiers. Any such binding must retain its owning source.",
+    "D4Words": [
+      "I",
+      "H",
+      "S",
+      "HS",
+      "SH",
+      "HSH",
+      "SHS",
+      "HSHS"
+    ]
+  },
+  "binaryBase": {
+    "sourceOffice": "IMS section 1 records operation-to-fermion sign incidence with minus=1 and plus=0, before ordered identification produces Q.",
+    "Q": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    "Omega": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "-1",
+        "0"
+      ]
+    ],
+    "G": [
+      [
+        "-2",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ]
+    ],
+    "Q_mod2": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    "Q_mod2_order": 3,
+    "Q_mod2_cubed_identity": true,
+    "nonzero_vectors": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "Q_mod2_action": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "GL2_F2_order": 6,
+    "GL2_F2_matrices": [
+      [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ]
+    ],
+    "scope": "The additional F2 calculation is a diagnostic of the explicitly stated binary sign incidence. It does not identify eight real basis directions with a two-state bit carrier or supply a semantic office adapter.",
+    "orderedSignPath": [
+      "e_R",
+      "spatial turn",
+      "Lbar_L",
+      "weak center"
+    ],
+    "signPathAutomorphisms": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "signPathSideExchangingAutomorphisms": [
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "uniqueSideExchanger": true
+  },
+  "triangles": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      1,
+      4
+    ],
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      1,
+      6
+    ],
+    [
+      0,
+      1,
+      7
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      2,
+      5
+    ],
+    [
+      0,
+      2,
+      6
+    ],
+    [
+      0,
+      2,
+      7
+    ],
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      0,
+      3,
+      5
+    ],
+    [
+      0,
+      3,
+      6
+    ],
+    [
+      0,
+      3,
+      7
+    ],
+    [
+      0,
+      4,
+      5
+    ],
+    [
+      0,
+      4,
+      6
+    ],
+    [
+      0,
+      4,
+      7
+    ],
+    [
+      0,
+      5,
+      6
+    ],
+    [
+      0,
+      5,
+      7
+    ],
+    [
+      0,
+      6,
+      7
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      2,
+      5
+    ],
+    [
+      1,
+      2,
+      6
+    ],
+    [
+      1,
+      2,
+      7
+    ],
+    [
+      1,
+      3,
+      4
+    ],
+    [
+      1,
+      3,
+      5
+    ],
+    [
+      1,
+      3,
+      6
+    ],
+    [
+      1,
+      3,
+      7
+    ],
+    [
+      1,
+      4,
+      5
+    ],
+    [
+      1,
+      4,
+      6
+    ],
+    [
+      1,
+      4,
+      7
+    ],
+    [
+      1,
+      5,
+      6
+    ],
+    [
+      1,
+      5,
+      7
+    ],
+    [
+      1,
+      6,
+      7
+    ],
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      2,
+      3,
+      5
+    ],
+    [
+      2,
+      3,
+      6
+    ],
+    [
+      2,
+      3,
+      7
+    ],
+    [
+      2,
+      4,
+      5
+    ],
+    [
+      2,
+      4,
+      6
+    ],
+    [
+      2,
+      4,
+      7
+    ],
+    [
+      2,
+      5,
+      6
+    ],
+    [
+      2,
+      5,
+      7
+    ],
+    [
+      2,
+      6,
+      7
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      4,
+      6
+    ],
+    [
+      3,
+      4,
+      7
+    ],
+    [
+      3,
+      5,
+      6
+    ],
+    [
+      3,
+      5,
+      7
+    ],
+    [
+      3,
+      6,
+      7
+    ],
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      4,
+      5,
+      7
+    ],
+    [
+      4,
+      6,
+      7
+    ],
+    [
+      5,
+      6,
+      7
+    ]
+  ],
+  "edges": [
+    {
+      "index": 0,
+      "edge": [
+        0,
+        1
+      ],
+      "basis": "e0 wedge e1",
+      "scannerRound": 4,
+      "d0Row": [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            1,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            1,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            1,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            1,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "0",
+        "0",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/8",
+        "sqrt(2)/8"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 1,
+      "edge": [
+        0,
+        2
+      ],
+      "basis": "e0 wedge e2",
+      "scannerRound": 1,
+      "d0Row": [
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            2
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "0",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 2,
+      "edge": [
+        0,
+        3
+      ],
+      "basis": "e0 wedge e3",
+      "scannerRound": 5,
+      "d0Row": [
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            3
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            3
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            3,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            3,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            3,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            3,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "flagColorBracket": [
+        "0",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8 + sqrt(6)/8"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 3,
+      "edge": [
+        0,
+        4
+      ],
+      "basis": "e0 wedge e4",
+      "scannerRound": 2,
+      "d0Row": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            4
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            4
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            3,
+            4
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            4,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            4,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "0",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/8 + sqrt(2)/8"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 4,
+      "edge": [
+        0,
+        5
+      ],
+      "basis": "e0 wedge e5",
+      "scannerRound": 6,
+      "d0Row": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            3,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            4,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            0,
+            5,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "sqrt(2)/8"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 5,
+      "edge": [
+        0,
+        6
+      ],
+      "basis": "e0 wedge e6",
+      "scannerRound": 3,
+      "d0Row": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            3,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            4,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            5,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            6,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(2)/8"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 6,
+      "edge": [
+        0,
+        7
+      ],
+      "basis": "e0 wedge e7",
+      "scannerRound": 0,
+      "d0Row": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            2,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            3,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            4,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            5,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            0,
+            6,
+            7
+          ],
+          "coefficient": -1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 7,
+      "edge": [
+        1,
+        2
+      ],
+      "basis": "e1 wedge e2",
+      "scannerRound": 5,
+      "d0Row": [
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            2
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "0",
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "sqrt(2)/16 + sqrt(6)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 8,
+      "edge": [
+        1,
+        3
+      ],
+      "basis": "e1 wedge e3",
+      "scannerRound": 2,
+      "d0Row": [
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            3
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 9,
+      "edge": [
+        1,
+        4
+      ],
+      "basis": "e1 wedge e4",
+      "scannerRound": 6,
+      "d0Row": [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            4
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            4
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            4,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            4,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/8",
+        "-sqrt(6)/16 - sqrt(2)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 10,
+      "edge": [
+        1,
+        5
+      ],
+      "basis": "e1 wedge e5",
+      "scannerRound": 3,
+      "d0Row": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            4,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            5,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "0",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 11,
+      "edge": [
+        1,
+        6
+      ],
+      "basis": "e1 wedge e6",
+      "scannerRound": 0,
+      "d0Row": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            4,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            5,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            6,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "0",
+        "sqrt(2)/8"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 12,
+      "edge": [
+        1,
+        7
+      ],
+      "basis": "e1 wedge e7",
+      "scannerRound": 1,
+      "d0Row": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            1,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            4,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            5,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            1,
+            6,
+            7
+          ],
+          "coefficient": -1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8",
+        "0"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 13,
+      "edge": [
+        2,
+        3
+      ],
+      "basis": "e2 wedge e3",
+      "scannerRound": 6,
+      "d0Row": [
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            2,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            3
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "sqrt(2)/16 + sqrt(6)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 14,
+      "edge": [
+        2,
+        4
+      ],
+      "basis": "e2 wedge e4",
+      "scannerRound": 3,
+      "d0Row": [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            2,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            4
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            2,
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            4,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            4,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 15,
+      "edge": [
+        2,
+        5
+      ],
+      "basis": "e2 wedge e5",
+      "scannerRound": 0,
+      "d0Row": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            2,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            2,
+            4,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            2,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            5,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0"
+      ],
+      "flagColorBracket": [
+        "sqrt(2)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(2)/8"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 16,
+      "edge": [
+        2,
+        6
+      ],
+      "basis": "e2 wedge e6",
+      "scannerRound": 4,
+      "d0Row": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            2,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            2,
+            4,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            2,
+            5,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            2,
+            6,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "0",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 17,
+      "edge": [
+        2,
+        7
+      ],
+      "basis": "e2 wedge e7",
+      "scannerRound": 2,
+      "d0Row": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            2,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            2,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            2,
+            4,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            2,
+            5,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            2,
+            6,
+            7
+          ],
+          "coefficient": -1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(2)/8",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 18,
+      "edge": [
+        3,
+        4
+      ],
+      "basis": "e3 wedge e4",
+      "scannerRound": 0,
+      "d0Row": [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            3,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            4
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            4,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            4,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/2"
+      ],
+      "flagColorBracket": [
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(2)/8"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 19,
+      "edge": [
+        3,
+        5
+      ],
+      "basis": "e3 wedge e5",
+      "scannerRound": 4,
+      "d0Row": [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            3,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            4,
+            5
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            3,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            5,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-5*sqrt(2)/16 - sqrt(6)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 20,
+      "edge": [
+        3,
+        6
+      ],
+      "basis": "e3 wedge e6",
+      "scannerRound": 1,
+      "d0Row": [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            3,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            4,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            3,
+            5,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            3,
+            6,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 21,
+      "edge": [
+        3,
+        7
+      ],
+      "basis": "e3 wedge e7",
+      "scannerRound": 3,
+      "d0Row": [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            3,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            3,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            3,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            4,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            3,
+            5,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            3,
+            6,
+            7
+          ],
+          "coefficient": -1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-sqrt(3)/2",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 22,
+      "edge": [
+        4,
+        5
+      ],
+      "basis": "e4 wedge e5",
+      "scannerRound": 1,
+      "d0Row": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            4,
+            5
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            4,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            4,
+            5,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 23,
+      "edge": [
+        4,
+        6
+      ],
+      "basis": "e4 wedge e6",
+      "scannerRound": 5,
+      "d0Row": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            4,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            4,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            4,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            4,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            4,
+            5,
+            6
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            4,
+            6,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(2)/8",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "sqrt(6)/16 + 5*sqrt(2)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 24,
+      "edge": [
+        4,
+        7
+      ],
+      "basis": "e4 wedge e7",
+      "scannerRound": 4,
+      "d0Row": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            4,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            4,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            4,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            4,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            4,
+            5,
+            7
+          ],
+          "coefficient": -1
+        },
+        {
+          "triangle": [
+            4,
+            6,
+            7
+          ],
+          "coefficient": -1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "0"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 25,
+      "edge": [
+        5,
+        6
+      ],
+      "basis": "e5 wedge e6",
+      "scannerRound": 2,
+      "d0Row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            4,
+            5,
+            6
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            5,
+            6,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/2"
+      ],
+      "flagColorBracket": [
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0",
+        "0",
+        "-5*sqrt(2)/16 - sqrt(6)/16"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 26,
+      "edge": [
+        5,
+        7
+      ],
+      "basis": "e5 wedge e7",
+      "scannerRound": 5,
+      "d0Row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            5,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            5,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            5,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            5,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            4,
+            5,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            5,
+            6,
+            7
+          ],
+          "coefficient": -1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-sqrt(3)/2",
+        "0"
+      ],
+      "flagColorBracket": [
+        "sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/8",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "0"
+      ],
+      "d1ColumnNormSquared": 6
+    },
+    {
+      "index": 27,
+      "edge": [
+        6,
+        7
+      ],
+      "basis": "e6 wedge e7",
+      "scannerRound": 6,
+      "d0Row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "d1Column": [
+        {
+          "triangle": [
+            0,
+            6,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            1,
+            6,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            2,
+            6,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            3,
+            6,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            4,
+            6,
+            7
+          ],
+          "coefficient": 1
+        },
+        {
+          "triangle": [
+            5,
+            6,
+            7
+          ],
+          "coefficient": 1
+        }
+      ],
+      "nativeColorBracket": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/2",
+        "0",
+        "0"
+      ],
+      "flagColorBracket": [
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "0",
+        "0"
+      ],
+      "d1ColumnNormSquared": 6
+    }
+  ],
+  "sevenMatchings": [
+    {
+      "ell": 0,
+      "edges": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "ell": 1,
+      "edges": [
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "ell": 2,
+      "edges": [
+        [
+          2,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "ell": 3,
+      "edges": [
+        [
+          3,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "ell": 4,
+      "edges": [
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "ell": 5,
+      "edges": [
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "ell": 6,
+      "edges": [
+        [
+          6,
+          7
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  ],
+  "matrices": {
+    "d0": [
+      [
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "1"
+      ]
+    ],
+    "d1": [
+      [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "1"
+      ]
+    ],
+    "nativeBracket_B": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-sqrt(3)/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/2"
+      ],
+      [
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-sqrt(3)/2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/2",
+        "0",
+        "0"
+      ]
+    ],
+    "selectedAdapter_T0": [
+      [
+        "sqrt(2)/4",
+        "-sqrt(2)/4",
+        "-sqrt(2)/4",
+        "sqrt(2)/4",
+        "sqrt(2)/4",
+        "-sqrt(2)/4",
+        "-sqrt(2)/4",
+        "sqrt(2)/4"
+      ],
+      [
+        "sqrt(2)/4",
+        "sqrt(2)/4",
+        "-sqrt(2)/4",
+        "-sqrt(2)/4",
+        "-sqrt(2)/4",
+        "-sqrt(2)/4",
+        "sqrt(2)/4",
+        "sqrt(2)/4"
+      ],
+      [
+        "sqrt(2)/4",
+        "-sqrt(2)/4",
+        "sqrt(2)/4",
+        "-sqrt(2)/4",
+        "-sqrt(2)/4",
+        "sqrt(2)/4",
+        "-sqrt(2)/4",
+        "sqrt(2)/4"
+      ],
+      [
+        "0",
+        "-1/2",
+        "0",
+        "-1/2",
+        "1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      [
+        "1/2",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "-1/2"
+      ],
+      [
+        "0",
+        "-1/2",
+        "0",
+        "1/2",
+        "-1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      [
+        "-1/2",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      [
+        "sqrt(2)/4",
+        "sqrt(2)/4",
+        "sqrt(2)/4",
+        "sqrt(2)/4",
+        "sqrt(2)/4",
+        "sqrt(2)/4",
+        "sqrt(2)/4",
+        "sqrt(2)/4"
+      ]
+    ],
+    "exteriorAdapter_wedge2T0": [
+      [
+        "1/4",
+        "0",
+        "-1/4",
+        "-1/4",
+        "0",
+        "1/4",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "0",
+        "-1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "1/4",
+        "-1/4",
+        "0",
+        "1/4",
+        "-1/4",
+        "0",
+        "-1/4"
+      ],
+      [
+        "0",
+        "1/4",
+        "-1/4",
+        "-1/4",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "-1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "-1/4",
+        "0",
+        "0",
+        "-1/4",
+        "1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "-1/4",
+        "0"
+      ],
+      [
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8"
+      ],
+      [
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8"
+      ],
+      [
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8"
+      ],
+      [
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "0",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8"
+      ],
+      [
+        "1/4",
+        "1/4",
+        "0",
+        "0",
+        "1/4",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "-1/4",
+        "0",
+        "0",
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "1/4",
+        "1/4",
+        "0",
+        "1/4",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "-1/4"
+      ],
+      [
+        "-1/4",
+        "1/4",
+        "0",
+        "0",
+        "1/4",
+        "-1/4",
+        "0",
+        "0",
+        "-1/4",
+        "-1/4",
+        "0",
+        "0",
+        "1/4",
+        "1/4",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "1/4"
+      ],
+      [
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8"
+      ],
+      [
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "0",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "sqrt(2)/4",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8"
+      ],
+      [
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/4",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8"
+      ],
+      [
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "0",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8"
+      ],
+      [
+        "0",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "0",
+        "0",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/4",
+        "-1/4",
+        "0",
+        "0",
+        "-1/4",
+        "-1/4",
+        "0",
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "0"
+      ],
+      [
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8"
+      ],
+      [
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8"
+      ],
+      [
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8"
+      ],
+      [
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "-sqrt(2)/8",
+        "sqrt(2)/4",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8"
+      ],
+      [
+        "1/4",
+        "0",
+        "1/4",
+        "1/4",
+        "0",
+        "1/4",
+        "0",
+        "-1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "-1/4",
+        "-1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "0",
+        "-1/4"
+      ],
+      [
+        "1/4",
+        "0",
+        "1/4",
+        "-1/4",
+        "0",
+        "-1/4",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "1/4",
+        "1/4",
+        "0",
+        "-1/4",
+        "-1/4",
+        "0",
+        "-1/4"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "0",
+        "1/4",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "-1/4",
+        "-1/4",
+        "1/4",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "0",
+        "1/4",
+        "-1/4",
+        "0",
+        "1/4"
+      ],
+      [
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8"
+      ],
+      [
+        "-1/4",
+        "0",
+        "1/4",
+        "-1/4",
+        "0",
+        "1/4",
+        "0",
+        "-1/4",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "-1/4",
+        "-1/4",
+        "1/4",
+        "0",
+        "-1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "1/4",
+        "1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "0",
+        "1/4"
+      ],
+      [
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/2",
+        "0"
+      ],
+      [
+        "sqrt(2)/8",
+        "sqrt(2)/4",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/4",
+        "sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "sqrt(2)/4",
+        "sqrt(2)/8"
+      ],
+      [
+        "-1/4",
+        "0",
+        "1/4",
+        "-1/4",
+        "0",
+        "1/4",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "-1/4",
+        "0",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "0",
+        "1/4",
+        "0",
+        "0",
+        "1/4",
+        "0",
+        "1/4",
+        "-1/4",
+        "0",
+        "-1/4",
+        "-1/4",
+        "0",
+        "1/4"
+      ],
+      [
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/4",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/8"
+      ],
+      [
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "sqrt(2)/8",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "-sqrt(2)/8",
+        "-sqrt(2)/4",
+        "0",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8"
+      ]
+    ],
+    "transportedBracket_BD": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "sqrt(2)/8",
+        "-sqrt(2)/8"
+      ],
+      [
+        "0",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/8",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/8",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(2)/8"
+      ],
+      [
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/8",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16"
+      ],
+      [
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(2)/8",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16"
+      ],
+      [
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "0",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(2)/8",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "0",
+        "0",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16"
+      ],
+      [
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "0",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0",
+        "0",
+        "-5*sqrt(2)/16 - sqrt(6)/16"
+      ],
+      [
+        "-sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "0",
+        "sqrt(2)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "0",
+        "-sqrt(2)/8",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "0",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/8",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "0",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "0"
+      ],
+      [
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "-sqrt(2)/8 + sqrt(6)/8",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "sqrt(2)/8",
+        "-sqrt(2)/8",
+        "0",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 - sqrt(2)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "sqrt(2)/8",
+        "0",
+        "sqrt(2)/16 + sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "-sqrt(2)/8",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "0",
+        "-sqrt(6)/8 + sqrt(2)/8",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "-sqrt(6)/16 + sqrt(2)/16",
+        "0",
+        "-sqrt(2)/16 + sqrt(6)/16",
+        "sqrt(6)/16 + 5*sqrt(2)/16",
+        "0",
+        "-5*sqrt(2)/16 - sqrt(6)/16",
+        "0",
+        "0"
+      ]
+    ],
+    "Pgradient": [
+      [
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "0"
+      ],
+      [
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "0",
+        "-1/8"
+      ],
+      [
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "1/8"
+      ],
+      [
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "0"
+      ],
+      [
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "0",
+        "-1/8"
+      ],
+      [
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "1/8"
+      ],
+      [
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "0"
+      ],
+      [
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "0",
+        "-1/8"
+      ],
+      [
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "1/8"
+      ],
+      [
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "0",
+        "-1/8"
+      ],
+      [
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "1/4",
+        "1/8",
+        "1/8",
+        "-1/8",
+        "-1/8",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "1/8",
+        "1/4",
+        "1/8",
+        "1/8",
+        "0",
+        "-1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/4",
+        "0",
+        "1/8",
+        "1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "1/4",
+        "1/8",
+        "-1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "-1/8",
+        "1/8",
+        "-1/8",
+        "1/8",
+        "1/4"
+      ]
+    ],
+    "Pcurvature": [
+      [
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "0"
+      ],
+      [
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "0",
+        "1/8"
+      ],
+      [
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "-1/8"
+      ],
+      [
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "0"
+      ],
+      [
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "0",
+        "1/8"
+      ],
+      [
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "-1/8"
+      ],
+      [
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "0"
+      ],
+      [
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "0",
+        "1/8"
+      ],
+      [
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "-1/8"
+      ],
+      [
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "1/8",
+        "1/8",
+        "1/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "1/8",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "0",
+        "1/8"
+      ],
+      [
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "-1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "1/8",
+        "1/8",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "-1/8",
+        "3/4",
+        "-1/8",
+        "-1/8",
+        "0",
+        "1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "0",
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "0",
+        "-1/8",
+        "-1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "3/4",
+        "-1/8",
+        "1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "0",
+        "1/8",
+        "0",
+        "-1/8",
+        "1/8",
+        "0",
+        "-1/8",
+        "-1/8",
+        "3/4",
+        "-1/8"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "0",
+        "1/8",
+        "-1/8",
+        "0",
+        "1/8",
+        "-1/8",
+        "1/8",
+        "-1/8",
+        "3/4"
+      ]
+    ],
+    "central_J": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "colorParity_Z": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "d0_sparse": [
+      [
+        0,
+        0,
+        "-1"
+      ],
+      [
+        0,
+        1,
+        "1"
+      ],
+      [
+        1,
+        0,
+        "-1"
+      ],
+      [
+        1,
+        2,
+        "1"
+      ],
+      [
+        2,
+        0,
+        "-1"
+      ],
+      [
+        2,
+        3,
+        "1"
+      ],
+      [
+        3,
+        0,
+        "-1"
+      ],
+      [
+        3,
+        4,
+        "1"
+      ],
+      [
+        4,
+        0,
+        "-1"
+      ],
+      [
+        4,
+        5,
+        "1"
+      ],
+      [
+        5,
+        0,
+        "-1"
+      ],
+      [
+        5,
+        6,
+        "1"
+      ],
+      [
+        6,
+        0,
+        "-1"
+      ],
+      [
+        6,
+        7,
+        "1"
+      ],
+      [
+        7,
+        1,
+        "-1"
+      ],
+      [
+        7,
+        2,
+        "1"
+      ],
+      [
+        8,
+        1,
+        "-1"
+      ],
+      [
+        8,
+        3,
+        "1"
+      ],
+      [
+        9,
+        1,
+        "-1"
+      ],
+      [
+        9,
+        4,
+        "1"
+      ],
+      [
+        10,
+        1,
+        "-1"
+      ],
+      [
+        10,
+        5,
+        "1"
+      ],
+      [
+        11,
+        1,
+        "-1"
+      ],
+      [
+        11,
+        6,
+        "1"
+      ],
+      [
+        12,
+        1,
+        "-1"
+      ],
+      [
+        12,
+        7,
+        "1"
+      ],
+      [
+        13,
+        2,
+        "-1"
+      ],
+      [
+        13,
+        3,
+        "1"
+      ],
+      [
+        14,
+        2,
+        "-1"
+      ],
+      [
+        14,
+        4,
+        "1"
+      ],
+      [
+        15,
+        2,
+        "-1"
+      ],
+      [
+        15,
+        5,
+        "1"
+      ],
+      [
+        16,
+        2,
+        "-1"
+      ],
+      [
+        16,
+        6,
+        "1"
+      ],
+      [
+        17,
+        2,
+        "-1"
+      ],
+      [
+        17,
+        7,
+        "1"
+      ],
+      [
+        18,
+        3,
+        "-1"
+      ],
+      [
+        18,
+        4,
+        "1"
+      ],
+      [
+        19,
+        3,
+        "-1"
+      ],
+      [
+        19,
+        5,
+        "1"
+      ],
+      [
+        20,
+        3,
+        "-1"
+      ],
+      [
+        20,
+        6,
+        "1"
+      ],
+      [
+        21,
+        3,
+        "-1"
+      ],
+      [
+        21,
+        7,
+        "1"
+      ],
+      [
+        22,
+        4,
+        "-1"
+      ],
+      [
+        22,
+        5,
+        "1"
+      ],
+      [
+        23,
+        4,
+        "-1"
+      ],
+      [
+        23,
+        6,
+        "1"
+      ],
+      [
+        24,
+        4,
+        "-1"
+      ],
+      [
+        24,
+        7,
+        "1"
+      ],
+      [
+        25,
+        5,
+        "-1"
+      ],
+      [
+        25,
+        6,
+        "1"
+      ],
+      [
+        26,
+        5,
+        "-1"
+      ],
+      [
+        26,
+        7,
+        "1"
+      ],
+      [
+        27,
+        6,
+        "-1"
+      ],
+      [
+        27,
+        7,
+        "1"
+      ]
+    ],
+    "d1_sparse": [
+      [
+        0,
+        0,
+        "1"
+      ],
+      [
+        0,
+        1,
+        "-1"
+      ],
+      [
+        0,
+        7,
+        "1"
+      ],
+      [
+        1,
+        0,
+        "1"
+      ],
+      [
+        1,
+        2,
+        "-1"
+      ],
+      [
+        1,
+        8,
+        "1"
+      ],
+      [
+        2,
+        0,
+        "1"
+      ],
+      [
+        2,
+        3,
+        "-1"
+      ],
+      [
+        2,
+        9,
+        "1"
+      ],
+      [
+        3,
+        0,
+        "1"
+      ],
+      [
+        3,
+        4,
+        "-1"
+      ],
+      [
+        3,
+        10,
+        "1"
+      ],
+      [
+        4,
+        0,
+        "1"
+      ],
+      [
+        4,
+        5,
+        "-1"
+      ],
+      [
+        4,
+        11,
+        "1"
+      ],
+      [
+        5,
+        0,
+        "1"
+      ],
+      [
+        5,
+        6,
+        "-1"
+      ],
+      [
+        5,
+        12,
+        "1"
+      ],
+      [
+        6,
+        1,
+        "1"
+      ],
+      [
+        6,
+        2,
+        "-1"
+      ],
+      [
+        6,
+        13,
+        "1"
+      ],
+      [
+        7,
+        1,
+        "1"
+      ],
+      [
+        7,
+        3,
+        "-1"
+      ],
+      [
+        7,
+        14,
+        "1"
+      ],
+      [
+        8,
+        1,
+        "1"
+      ],
+      [
+        8,
+        4,
+        "-1"
+      ],
+      [
+        8,
+        15,
+        "1"
+      ],
+      [
+        9,
+        1,
+        "1"
+      ],
+      [
+        9,
+        5,
+        "-1"
+      ],
+      [
+        9,
+        16,
+        "1"
+      ],
+      [
+        10,
+        1,
+        "1"
+      ],
+      [
+        10,
+        6,
+        "-1"
+      ],
+      [
+        10,
+        17,
+        "1"
+      ],
+      [
+        11,
+        2,
+        "1"
+      ],
+      [
+        11,
+        3,
+        "-1"
+      ],
+      [
+        11,
+        18,
+        "1"
+      ],
+      [
+        12,
+        2,
+        "1"
+      ],
+      [
+        12,
+        4,
+        "-1"
+      ],
+      [
+        12,
+        19,
+        "1"
+      ],
+      [
+        13,
+        2,
+        "1"
+      ],
+      [
+        13,
+        5,
+        "-1"
+      ],
+      [
+        13,
+        20,
+        "1"
+      ],
+      [
+        14,
+        2,
+        "1"
+      ],
+      [
+        14,
+        6,
+        "-1"
+      ],
+      [
+        14,
+        21,
+        "1"
+      ],
+      [
+        15,
+        3,
+        "1"
+      ],
+      [
+        15,
+        4,
+        "-1"
+      ],
+      [
+        15,
+        22,
+        "1"
+      ],
+      [
+        16,
+        3,
+        "1"
+      ],
+      [
+        16,
+        5,
+        "-1"
+      ],
+      [
+        16,
+        23,
+        "1"
+      ],
+      [
+        17,
+        3,
+        "1"
+      ],
+      [
+        17,
+        6,
+        "-1"
+      ],
+      [
+        17,
+        24,
+        "1"
+      ],
+      [
+        18,
+        4,
+        "1"
+      ],
+      [
+        18,
+        5,
+        "-1"
+      ],
+      [
+        18,
+        25,
+        "1"
+      ],
+      [
+        19,
+        4,
+        "1"
+      ],
+      [
+        19,
+        6,
+        "-1"
+      ],
+      [
+        19,
+        26,
+        "1"
+      ],
+      [
+        20,
+        5,
+        "1"
+      ],
+      [
+        20,
+        6,
+        "-1"
+      ],
+      [
+        20,
+        27,
+        "1"
+      ],
+      [
+        21,
+        7,
+        "1"
+      ],
+      [
+        21,
+        8,
+        "-1"
+      ],
+      [
+        21,
+        13,
+        "1"
+      ],
+      [
+        22,
+        7,
+        "1"
+      ],
+      [
+        22,
+        9,
+        "-1"
+      ],
+      [
+        22,
+        14,
+        "1"
+      ],
+      [
+        23,
+        7,
+        "1"
+      ],
+      [
+        23,
+        10,
+        "-1"
+      ],
+      [
+        23,
+        15,
+        "1"
+      ],
+      [
+        24,
+        7,
+        "1"
+      ],
+      [
+        24,
+        11,
+        "-1"
+      ],
+      [
+        24,
+        16,
+        "1"
+      ],
+      [
+        25,
+        7,
+        "1"
+      ],
+      [
+        25,
+        12,
+        "-1"
+      ],
+      [
+        25,
+        17,
+        "1"
+      ],
+      [
+        26,
+        8,
+        "1"
+      ],
+      [
+        26,
+        9,
+        "-1"
+      ],
+      [
+        26,
+        18,
+        "1"
+      ],
+      [
+        27,
+        8,
+        "1"
+      ],
+      [
+        27,
+        10,
+        "-1"
+      ],
+      [
+        27,
+        19,
+        "1"
+      ],
+      [
+        28,
+        8,
+        "1"
+      ],
+      [
+        28,
+        11,
+        "-1"
+      ],
+      [
+        28,
+        20,
+        "1"
+      ],
+      [
+        29,
+        8,
+        "1"
+      ],
+      [
+        29,
+        12,
+        "-1"
+      ],
+      [
+        29,
+        21,
+        "1"
+      ],
+      [
+        30,
+        9,
+        "1"
+      ],
+      [
+        30,
+        10,
+        "-1"
+      ],
+      [
+        30,
+        22,
+        "1"
+      ],
+      [
+        31,
+        9,
+        "1"
+      ],
+      [
+        31,
+        11,
+        "-1"
+      ],
+      [
+        31,
+        23,
+        "1"
+      ],
+      [
+        32,
+        9,
+        "1"
+      ],
+      [
+        32,
+        12,
+        "-1"
+      ],
+      [
+        32,
+        24,
+        "1"
+      ],
+      [
+        33,
+        10,
+        "1"
+      ],
+      [
+        33,
+        11,
+        "-1"
+      ],
+      [
+        33,
+        25,
+        "1"
+      ],
+      [
+        34,
+        10,
+        "1"
+      ],
+      [
+        34,
+        12,
+        "-1"
+      ],
+      [
+        34,
+        26,
+        "1"
+      ],
+      [
+        35,
+        11,
+        "1"
+      ],
+      [
+        35,
+        12,
+        "-1"
+      ],
+      [
+        35,
+        27,
+        "1"
+      ],
+      [
+        36,
+        13,
+        "1"
+      ],
+      [
+        36,
+        14,
+        "-1"
+      ],
+      [
+        36,
+        18,
+        "1"
+      ],
+      [
+        37,
+        13,
+        "1"
+      ],
+      [
+        37,
+        15,
+        "-1"
+      ],
+      [
+        37,
+        19,
+        "1"
+      ],
+      [
+        38,
+        13,
+        "1"
+      ],
+      [
+        38,
+        16,
+        "-1"
+      ],
+      [
+        38,
+        20,
+        "1"
+      ],
+      [
+        39,
+        13,
+        "1"
+      ],
+      [
+        39,
+        17,
+        "-1"
+      ],
+      [
+        39,
+        21,
+        "1"
+      ],
+      [
+        40,
+        14,
+        "1"
+      ],
+      [
+        40,
+        15,
+        "-1"
+      ],
+      [
+        40,
+        22,
+        "1"
+      ],
+      [
+        41,
+        14,
+        "1"
+      ],
+      [
+        41,
+        16,
+        "-1"
+      ],
+      [
+        41,
+        23,
+        "1"
+      ],
+      [
+        42,
+        14,
+        "1"
+      ],
+      [
+        42,
+        17,
+        "-1"
+      ],
+      [
+        42,
+        24,
+        "1"
+      ],
+      [
+        43,
+        15,
+        "1"
+      ],
+      [
+        43,
+        16,
+        "-1"
+      ],
+      [
+        43,
+        25,
+        "1"
+      ],
+      [
+        44,
+        15,
+        "1"
+      ],
+      [
+        44,
+        17,
+        "-1"
+      ],
+      [
+        44,
+        26,
+        "1"
+      ],
+      [
+        45,
+        16,
+        "1"
+      ],
+      [
+        45,
+        17,
+        "-1"
+      ],
+      [
+        45,
+        27,
+        "1"
+      ],
+      [
+        46,
+        18,
+        "1"
+      ],
+      [
+        46,
+        19,
+        "-1"
+      ],
+      [
+        46,
+        22,
+        "1"
+      ],
+      [
+        47,
+        18,
+        "1"
+      ],
+      [
+        47,
+        20,
+        "-1"
+      ],
+      [
+        47,
+        23,
+        "1"
+      ],
+      [
+        48,
+        18,
+        "1"
+      ],
+      [
+        48,
+        21,
+        "-1"
+      ],
+      [
+        48,
+        24,
+        "1"
+      ],
+      [
+        49,
+        19,
+        "1"
+      ],
+      [
+        49,
+        20,
+        "-1"
+      ],
+      [
+        49,
+        25,
+        "1"
+      ],
+      [
+        50,
+        19,
+        "1"
+      ],
+      [
+        50,
+        21,
+        "-1"
+      ],
+      [
+        50,
+        26,
+        "1"
+      ],
+      [
+        51,
+        20,
+        "1"
+      ],
+      [
+        51,
+        21,
+        "-1"
+      ],
+      [
+        51,
+        27,
+        "1"
+      ],
+      [
+        52,
+        22,
+        "1"
+      ],
+      [
+        52,
+        23,
+        "-1"
+      ],
+      [
+        52,
+        25,
+        "1"
+      ],
+      [
+        53,
+        22,
+        "1"
+      ],
+      [
+        53,
+        24,
+        "-1"
+      ],
+      [
+        53,
+        26,
+        "1"
+      ],
+      [
+        54,
+        23,
+        "1"
+      ],
+      [
+        54,
+        24,
+        "-1"
+      ],
+      [
+        54,
+        27,
+        "1"
+      ],
+      [
+        55,
+        25,
+        "1"
+      ],
+      [
+        55,
+        26,
+        "-1"
+      ],
+      [
+        55,
+        27,
+        "1"
+      ]
+    ]
+  },
+  "checks": {
+    "d1_d0_zero": true,
+    "hodge_8I": true,
+    "rank_d0": 7,
+    "rank_d1": 21,
+    "curvature_stiffness_eigenvalues": {
+      "8": 21,
+      "0": 7
+    },
+    "rank_native_bracket": 8,
+    "native_bracket_kernel_dim": 20,
+    "native_BBT_3over2I": true,
+    "T0_orthogonal": true,
+    "T0J_equals_ZT0": true,
+    "source_matched_T0_equals_MC6": true,
+    "source_matched_BD_equals_direct_wedge_computation": true,
+    "BD_BDT_3over2I": true,
+    "BD_gradient_gram": [
+      [
+        "3/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-3/8"
+      ],
+      [
+        "0",
+        "3/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-3/8",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "3/8",
+        "0",
+        "0",
+        "-3/8",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "3/8",
+        "-3/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-3/8",
+        "3/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-3/8",
+        "0",
+        "0",
+        "3/8",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-3/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3/8",
+        "0"
+      ],
+      [
+        "-3/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3/8"
+      ]
+    ],
+    "BD_curvature_gram": [
+      [
+        "9/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3/8"
+      ],
+      [
+        "0",
+        "9/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3/8",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "9/8",
+        "0",
+        "0",
+        "3/8",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "9/8",
+        "3/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "3/8",
+        "9/8",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "3/8",
+        "0",
+        "0",
+        "9/8",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "3/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "9/8",
+        "0"
+      ],
+      [
+        "3/8",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "9/8"
+      ]
+    ],
+    "curvature_output_eigenvalues": {
+      "3/2": 4,
+      "3/4": 4
+    },
+    "curvature_output_rank": 8,
+    "curvature_restricted_kernel_dim": 13,
+    "native_zero_columns": [
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        7
+      ]
+    ],
+    "adapted_zero_columns": [],
+    "perfect_matching_coverage": true
+  },
+  "uniqueness": {
+    "root_K": "A8 checks unique K=aH+bS satisfying [H,K]=2C1 and tr(K^2)=2 within that fixed span and orientation.",
+    "cyclic_map": "THETA-08 enumerates all generator coefficients k in Z/548Z with 18k=0 and obtains exactly 0 and 274; hence the nonzero cyclic homomorphism is unique in that stated domain.",
+    "adapter": "MC.6 is an exact selected existence witness. The source checker retains equivariant orthogonal adapter family (Z/2)^4 x O(2): one continuous parameter and 32 connected components.",
+    "adapter_family_scan": "E4 uses float64 at 32 components x 4 angles. H1/H2 use a 720-angle grid plus stated Lipschitz model; H3/H4 use 32 components x 18 angles. Their numerical scope remains COMPUTED.",
+    "mutation": "D4 mutation test rejects one first-column sign mutation through the central intertwining relation; this is a specific rejected mutation.",
+    "all28": "K8 exhaustively enumerates every unordered pair and every triangle of the declared eight-address carrier. This determines the complete incidence maps after the vertex order and orientation are fixed."
+  },
+  "cmmmReplay": {
+    "core": {
+      "pass": true,
+      "total": 46,
+      "failures": [],
+      "cases": {
+        "root:Q²=Q+I": true,
+        "root:G=[Q,Ω]": true,
+        "root:G²=5I": true,
+        "root:QᵀGQ=−G": true,
+        "root:(Q²)ᵀGQ²=G": true,
+        "coframe:Π fixed det=1": true,
+        "metric:signature−+++": true,
+        "mirror:M²=I": true,
+        "mirror:MᵀgM=g": true,
+        "mirror:MᵀfM=−f": true,
+        "phase:UᵀgU=g@0.00": true,
+        "phase:UᵀfU=f@0.00": true,
+        "mirror:MUM=U−@0.00": true,
+        "phase:UᵀgU=g@0.10": true,
+        "phase:UᵀfU=f@0.10": true,
+        "mirror:MUM=U−@0.10": true,
+        "phase:UᵀgU=g@0.79": true,
+        "phase:UᵀfU=f@0.79": true,
+        "mirror:MUM=U−@0.79": true,
+        "phase:UᵀgU=g@3.14": true,
+        "phase:UᵀfU=f@3.14": true,
+        "mirror:MUM=U−@3.14": true,
+        "phase:UᵀgU=g@6.28": true,
+        "phase:UᵀfU=f@6.28": true,
+        "mirror:MUM=U−@6.28": true,
+        "matching:0 perfect": true,
+        "matching:0 mirrored": true,
+        "matching:1 perfect": true,
+        "matching:1 mirrored": true,
+        "matching:2 perfect": true,
+        "matching:2 mirrored": true,
+        "matching:3 perfect": true,
+        "matching:3 mirrored": true,
+        "matching:4 perfect": true,
+        "matching:4 mirrored": true,
+        "matching:5 perfect": true,
+        "matching:5 mirrored": true,
+        "matching:6 perfect": true,
+        "matching:6 mirrored": true,
+        "K8:28 edges exactly once": true,
+        "rainbow:ν(−ell)=−ν(ell)": true,
+        "Lagrange:orthogonal 7 bands": true,
+        "Higgs neutral:Qem H0=0": true,
+        "Higgs broken:T1 H0≠0": true,
+        "center:U(π)=−I": true,
+        "center:U(2π)=I": true
+      }
+    },
+    "source": {
+      "pass": true,
+      "failures": []
+    },
+    "aperture": {
+      "pass": true,
+      "total": 109,
+      "failures": [],
+      "predecessor": {
+        "pass": true,
+        "total": 46
+      }
+    },
+    "embeddedModuleComparison": [
+      {
+        "name": "cmmm_core_010w.js",
+        "htmlScriptIndex": 1,
+        "htmlRawSha256": "28bf14f82a7a2bf1c8395baaa5325d8445efafc380fbb28806494adb11443d28",
+        "returnedFileSha256": "28bf14f82a7a2bf1c8395baaa5325d8445efafc380fbb28806494adb11443d28",
+        "sameTrimmedText": true,
+        "extractedPath": "work\\operator-map\\returned-sources\\extracted\\cmmm_core_010w.js"
+      },
+      {
+        "name": "aperture_core.js",
+        "htmlScriptIndex": 2,
+        "htmlRawSha256": "b614ff72cbe1b464d4effca7eec2186c4f88ddacaadd6f67b003f7d8e18b83ee",
+        "returnedFileSha256": "b614ff72cbe1b464d4effca7eec2186c4f88ddacaadd6f67b003f7d8e18b83ee",
+        "sameTrimmedText": true,
+        "extractedPath": "work\\operator-map\\returned-sources\\extracted\\aperture_core.js"
+      }
+    ]
+  }
+}

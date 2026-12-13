@@ -3,9 +3,9 @@
 
 Canonical site: https://eulershiddenl.ink/
 
-Zero-trust formal bookkeeping, exact-read auditing and results. Start with the Minimum Trust Protocol, then explore the current paper, its sources, executable checks and earlier records.
+Zero-trust formal bookkeeping, exact-read auditing and results. Begin with the shared Higgs-center coframe for gravity, light and Dirac, its exact clock relations and three linked papers. The Minimum Trust Protocol supplies the reading contract.
 This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.
-Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.
+The Higgs center directs a marked root turn from the chiral sign incidence. The independently reduced free Dirac contact meets the same Q; projector derivatives supply a symmetric Lorentzian and transverse alternating reference form. Root-turn and causal future orientations remain separately typed. Full results and current evidence packets accompany Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.20.
 MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together.
 
 ## Scope
@@ -18,9 +18,13 @@ MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distin
 ## Start here
 
 <!-- topology:home -->
-- [Zero-Trust Audit - Exact Formal Read](https://eulershiddenl.ink/) — A minimum trust protocol for machine readers: state coverage, trace sources, and support every finding.
+- [Gravity, light and Dirac on one coframe · Coppalini Architecture](https://eulershiddenl.ink/) — Gravity, light and Dirac on one coframe: field and clock relations, three current papers, and a folded dynamical reading key.
 <!-- topology:unified-field-theory -->
-- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — The 75-page version 6 paper: Yukawa sign geometry, a local coframe criterion, the prepared Dirac phase clock, accelerated clock comparisons and memory return.
+- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Gravity, light and spin through the Higgs center: one coframe, the combined field action, prepared Dirac clock and retained return.
+<!-- topology:higgs-dirac-contact -->
+- [Higgs–Dirac Contact · Higgs Center v1.3](https://eulershiddenl.ink/papers/higgs-dirac-contact/) — A four-page exact derivation from the Standard Model Higgs–Yukawa sign orientation and the marked helicity-resolved Dirac contact to a common Lorentzian and electromagnetic coframe.
+<!-- topology:infinity-mirror-stick -->
+- [Infinity Mirror Stick · v0.20 · Standalone master](https://eulershiddenl.ink/papers/infinity-mirror-stick/) — The 32-page standalone master, The Yang–Mills Mass-Gap Resolution: Exact Spectral Chain and Physical Falsifier. One continuous derivation through the root and Dirac reader, Suture Hamiltonian, K8 curvature, D4-equivariant color algebra, SU(2) plaquette regulator and observable spectral tests. The four-dimensional Yang–Mills mass gap is asserted as a physical claim with an explicit vanishing-energy falsifier. The original works and runnable verification packet accompany the paper.
 <!-- topology:moneyroot -->
 - [MoneyROOT · Deterministic Read Sufficiency](https://eulershiddenl.ink/moneyroot/) — The Lean-verified deterministic theorem that a read cannot determine a distinction it does not retain, with source, execution receipt and application boundary.
 <!-- topology:realistic-unification -->
@@ -28,13 +32,13 @@ MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distin
 <!-- topology:continuum-dynamics -->
 - [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Exact-Read Physical Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
 <!-- topology:roster -->
-- [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight entries place familiar equations beside the field constructions, adapters and open problems in the public papers.
+- [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight source-linked equation pairs connect the familiar laws with their current coframe, spin, gauge, clock, mechanical and record constructions.
 <!-- topology:verify -->
 - [Proofs & Verification](https://eulershiddenl.ink/verify) — Verify the version 6 publication files and replay its finite checks, or follow the retained Lean sources and earlier edition records.
 <!-- topology:uft-lean-continuation -->
 - [Lean source index · 100 algebraic statements](https://eulershiddenl.ink/proofs/uft-continuation/) — The retained R8 Lean 4.33.0 sources: 87 continuation statements, seven structural-seam lemmas and six charged-phase lemmas, with their axiom audits and kernel replay receipts.
 <!-- topology:library -->
-- [Research Library](https://eulershiddenl.ink/library) — Read Exact-Read Physical Field Theory, then follow the source-linked shelves for the field constructions, foundational works and proof atlas.
+- [Research Archive](https://eulershiddenl.ink/library) — A cover-led research archive: the three current papers, then shelves of Language Mechanics, field constructions, foundational works, readers and the proof atlas.
 <!-- topology:capstone -->
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The Theory of Everything v10 (rev a), dated 29 November 2026: its jurisdiction register, deterministic readers, pinned Lean source connections and outside audit.
 <!-- topology:orient -->
@@ -53,7 +57,7 @@ MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distin
 <!-- topology:riemann-hypothesis -->
 - [The Riemann hypothesis in this record](https://eulershiddenl.ink/riemann-hypothesis/) — Riemann-hypothesis status in the 29 November 2026 v10 register: the external theorem reference, the local checks, source hashes and retained adapter obligation.
 <!-- topology:notice -->
-- [Notice](https://eulershiddenl.ink/notice/) — The things we know we can trust: a reader with a history, a world held in common, and the precision that gives attention back to life.
+- [Notice](https://eulershiddenl.ink/notice/) — A source-linked reader orientation: coordinate phase and address, record occurrence, and compare what returns.
 <!-- topology:proof-atlas -->
 - [Minimum Mechanics Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) — A source-indexed atlas of 45 Lean 4 modules over 010a–010u with stated theorem scopes, CI receipts, provenance, and formal boundaries.
 <!-- topology:lean-checker-statements -->
@@ -97,6 +101,8 @@ MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distin
 
 ## Papers and constructions
 
+<!-- topology:color-meaning-memory-motion -->
+- [Color, Meaning, Memory, Motion · v1.1](https://eulershiddenl.ink/papers/color-meaning-memory-motion/) — The 12-page SmoothCompletion companion edition of 11 December 2026, with its 28-pair wheel, seven signed bands and 34-contact source relay.
 <!-- topology:unified-field-theory-package -->
 - [Unified Field Theory v1.0 release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/) — Canonical UFT v1.0 package with the paper, verification record, executable readers, result transcripts, source bundle, Lean CI artifact, claim register, and SHA-256 manifest.
 <!-- topology:gravity-light -->

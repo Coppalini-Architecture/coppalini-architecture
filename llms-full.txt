@@ -18,15 +18,15 @@ MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distin
 ## Start here
 
 <!-- topology:home -->
-### Zero-Trust Audit - Exact Formal Read
+### Gravity, light and Dirac on one coframe · Coppalini Architecture
 
 URL: https://eulershiddenl.ink/
 
-Summary: The homepage begins with a reusable exact-read request for machine audits. It asks the reader to accept or refuse the protocol, state the document or edition, sections read and checks performed, retain a ledger of definitions, dependencies, checks and results, and support each finding with a source passage and reasoning or calculation. Coverage levels C0, C1 and C2 bound the assessment.
+Summary: The homepage retains its house style, three-paper display, formal lineage, Gauge & Matter laboratory, roster and Minimum Trust Protocol. The Yukawa opening follows the paper display. A single central-construction walkthrough connects the sign record, minimum plane, shared coframe, Dirac lift, field action, spectral chain and calibrated return, with the earlier Suture carrier and exact Lean receipts in its source trail. A folded glyph card retains eight paired readings, with center charge π and contact frame Π.
 
 Formal basis: [The Condition of Trust](https://eulershiddenl.ink/exact/condition-of-trust-001/) · [Tool & Technique](https://eulershiddenl.ink/papers/ca_01_tool_and_technique_the_condition_of_enough_final.pdf)
 
-Source record: [Minimum Trust Protocol](https://eulershiddenl.ink/#minimum-trust-protocol)
+Source record: [Minimum Trust Protocol](https://eulershiddenl.ink/#minimum-trust-protocol) · [Higgs–Dirac Contact v1.3](https://eulershiddenl.ink/papers/higgs-dirac-contact/) · [Infinity Mirror Stick v0.20](https://eulershiddenl.ink/papers/infinity-mirror-stick/)
 
 Boundary: Coverage describes the reading actually completed. C0 is not assessed; C1 supports findings for assessed claims and traced dependencies; a whole-document assessment requires C2, with findings bounded by the source claim’s scope, hypotheses and recorded checks.
 
@@ -35,7 +35,7 @@ Boundary: Coverage describes the reading actually completed. C0 is not assessed;
 
 URL: https://eulershiddenl.ink/unified-field-theory/
 
-Summary: Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope. The approved PDF, TeX source and source/checks archive are identified by SHA-256; the release receipt records 26 register checks, 17 clarification checks and exact preservation of the preceding packet.
+Summary: Version 6 opens with its approved cover and concise physical map, followed by its field solutions, clock construction and source verification. The detailed coframe theorem remains in the manuscript. Earlier editions are a compact archive link row, with legacy section addresses retained.
 
 Formal basis: [Paper PDF](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf) · [TeX source](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.tex)
 
@@ -44,6 +44,36 @@ Source record: [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [GitH
 Check / record: [Source and checks archive](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip) · [Publication SHA-256 manifest](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/SHA256SUMS) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json)
 
 Boundary: The reader quotient applies to the specified two-component Dirac block and finite ensembles. The physical instrument, conditional update and occurrence channel remain separate construction obligations.
+
+<!-- topology:higgs-dirac-contact -->
+### Higgs–Dirac Contact · Higgs Center v1.3
+
+URL: https://eulershiddenl.ink/papers/higgs-dirac-contact/
+
+Summary: The central electroweak Higgs–Yukawa sign incidence gives Q with a marked Higgs turn; the free Dirac helicity block meets Q at the stated observer-relative mode. Quantum projector derivatives supply the symmetric Lorentzian and alternating transverse reference forms. Root turn orientation and the local coframe's causal future orientation have different typed offices. The paper carries a verified C2 evidence packet with primary Version 6 sources and a current 45/45 finite replay.
+
+Formal basis: [Published Version 6 field theory](https://eulershiddenl.ink/unified-field-theory/) · [Current Higgs–Dirac Contact PDF](https://eulershiddenl.ink/papers/higgs-dirac-contact/v1.3/Higgs_Dirac_Contact_Higgs_Center_v1_3.pdf)
+
+Source record: [Markdown reading edition](https://eulershiddenl.ink/papers/higgs-dirac-contact/v1.3/Higgs_Dirac_Contact_Higgs_Center_v1_3.md) · [LaTeX source](https://eulershiddenl.ink/papers/higgs-dirac-contact/v1.3/Higgs_Dirac_Contact_Higgs_Center_v1_3.tex)
+
+Check / record: [C2 current evidence packet](https://eulershiddenl.ink/papers/higgs-dirac-contact/v1.3/Higgs_Dirac_Contact_Higgs_Center_v1_3_C2_Evidence_Packet.zip) · [SHA256SUMS](https://eulershiddenl.ink/papers/higgs-dirac-contact/v1.3/SHA256SUMS)
+
+Boundary: The source-owned free Dirac helicity contact is observer-relative and PREP-01 / INST-01 remain physical realization and measurement interfaces. The declared coframe reads a selected simple non-null electromagnetic sector; all other sectors retain their native equations.
+
+<!-- topology:infinity-mirror-stick -->
+### Infinity Mirror Stick · v0.20 · Standalone master
+
+URL: https://eulershiddenl.ink/papers/infinity-mirror-stick/
+
+Summary: This source-integrated edition derives the required root, field, cochain, color and finite gauge relations in one self-contained text. The mass-gap proposition is the author's affirmative physical claim; its continuum falsification criterion is explicit. Exact finite proofs and conditional transfer statements retain their distinct certificates.
+
+Formal basis: [Published Version 6 field theory](https://eulershiddenl.ink/unified-field-theory/) · [Infinity Mirror Stick PDF](https://eulershiddenl.ink/papers/infinity-mirror-stick/v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf)
+
+Source record: [Markdown standalone master](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.md) · [LaTeX source](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.tex) · [GitHub release v0.20](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/infinity-mirror-stick-v0.20)
+
+Check / record: [Original forms and verification packet](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_v0_20_Publication_Verification_Packet.zip) · [SHA-256 manifest](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/SHA256SUMS)
+
+Boundary: The mass-gap proposition is the author's affirmative physical claim; its continuum falsification criterion is explicit. Exact finite proofs and conditional transfer statements retain their distinct certificates.
 
 <!-- topology:moneyroot -->
 ### MoneyROOT · Deterministic Read Sufficiency
@@ -80,7 +110,7 @@ Boundary: Reader orientation to the published construction. Each mathematical cl
 
 URL: https://eulershiddenl.ink/continuum-dynamics/
 
-Summary: The boost relating inertial and accelerated coframes preserves their metric and field read. In the accelerated chart the paper computes proper clock rates, local photon energy, the round-trip echo time, and the logarithmic null coordinate that advances at twice the rapidity rate. The edition checker reports 91 checks with zero failures.
+Summary: The boost relating inertial and accelerated coframes preserves their metric and field read. Clock-rate and photon-energy comparisons use the accelerated metric’s lapse; integration of the radial null equation gives the round-trip echo time and logarithmic coordinate, which advances at twice the rapidity rate. The edition checker reports 91 checks with zero failures.
 
 Formal basis: [Continuum Dynamics paper (PDF)](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/Continuum_Dynamics_v0_5_5_2026-12-04.pdf) · [Unified Field Theory v0.3.4](https://doi.org/10.5281/zenodo.24842498)
 
@@ -95,7 +125,7 @@ Boundary: The accelerated chart is flat. Shapiro delay and solar deflection requ
 
 URL: https://eulershiddenl.ink/roster/
 
-Summary: Twenty-eight rows give each theory’s familiar equation, its fit in the cited construction and a source route. The Einstein, Maxwell, Dirac and electroweak rows retain their edition-specific references; the current version 6 paper is linked separately. O-14 concerns the general recorded-source update, while the paper supplies its stated coupled-wave witness.
+Summary: Recognizable sentences and fit descriptions follow Exact-Read Physical Field Theory version 6 and Infinity Mirror Stick v0.20. The roster uses the source Dirac signature, sourced Maxwell form, neutral mass-squared matrix, prepared Q clock, observable gap criterion and selected-packet spin-two residue, with units and named continuum obligations retained.
 
 Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
 
@@ -132,11 +162,11 @@ Check / record: [100-statement axiom audit](https://eulershiddenl.ink/proofs/uft
 Boundary: Lean formalization of the coframe converse, complete field/action adapter and smooth dynamical proofs retains explicit obligations. Instrument construction and root-to-zeta zero data retain their stated open scopes.
 
 <!-- topology:library -->
-### Research Library
+### Research Archive
 
 URL: https://eulershiddenl.ink/library
 
-Summary: The library is the public reading index for selected sources and published work, retaining the historical catalog while linking active source paths.
+Summary: The Research Archive opens directly into its cover shelves. The Color Meaning Memory Motion record opens the 12-page SmoothCompletion companion edition v1.1, with its earlier edition, exact files and separate verification receipts retained.
 
 Formal basis: [Publication Records](https://eulershiddenl.ink/publication-records) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
 
@@ -236,9 +266,9 @@ Boundary: The set-level content is the external theorem's. The typing is this re
 
 URL: https://eulershiddenl.ink/notice/
 
-Summary: A continuous reading from individual origins through contact, recognition and practiced precision to shared reference and care. The version 6 field construction and Continuum Dynamics supply the physical map; source records and definitions remain available beneath the account of use.
+Summary: The Notice connects the Higgs–Yukawa root, coframe and prepared clock to the recording operation, native smooth-field closure and folded eight-office, 28-comparison Unity of Zero deck.
 
-Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Displacement of the Origin](https://eulershiddenl.ink/papers/displacement-of-origin/) · [Language Mechanics](https://eulershiddenl.ink/language-mechanics)
+Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Displacement of the Origin](https://eulershiddenl.ink/papers/displacement-of-origin/) · [Language Mechanics](https://eulershiddenl.ink/language-mechanics) · [Color Meaning Memory Motion v1.1](https://eulershiddenl.ink/papers/color-meaning-memory-motion/)
 
 Boundary: An account of common-sense use and continuation. Mathematical and physical claims retain the source records’ stated scopes.
 
@@ -328,7 +358,7 @@ Boundary: The reference ledger supplies citations; it does not extend the claims
 
 URL: https://eulershiddenl.ink/about
 
-Summary: A concise public chronology follows the inquiry into enduring mechanical use. Anthony P. Coppa’s T-chain has its canonical placement in the version 6 sequence register; current field, clock and reader constructions lead into the Notice.
+Summary: The inquiry into enduring mechanical use retains the marked Endurance of Motion white paper, NVC’s advice on quantification and the author’s form-and-fit insight. The personal correspondence gallery is pruned. Family lineage, research chronology and source conditions retain their existing records.
 
 Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [Research Library](https://eulershiddenl.ink/library) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 
@@ -448,6 +478,21 @@ Source record: [MOONLIGHT Lambda schema](https://eulershiddenl.ink/verification/
 Boundary: The Dome is a display-side finite reader with no phase-mirror writeback; it does not license an untyped feedback map.
 
 ## Papers and constructions
+
+<!-- topology:color-meaning-memory-motion -->
+### Color, Meaning, Memory, Motion · v1.1
+
+URL: https://eulershiddenl.ink/papers/color-meaning-memory-motion/
+
+Summary: The edition record links the frozen PDF, TeX, 010v finite module, 010w executable companion and exact eight-coordinate comparison. Native smooth-field closure and finite executable checks retain their own carriers and receipts.
+
+Formal basis: [Notice · 28 relations and unit zero](https://eulershiddenl.ink/notice/#reader-carriage) · [Native smooth-field construction](https://eulershiddenl.ink/proofs/smooth-completion/) · [Exact-Read Physical Field Theory v6](https://eulershiddenl.ink/unified-field-theory/)
+
+Source record: [Paper · PDF · 12 pages](https://eulershiddenl.ink/papers/color-meaning-memory-motion/v1.1/Color_Meaning_Memory_Motion_SmoothCompletion_v1_1.pdf) · [Frozen source and checks · ZIP](https://eulershiddenl.ink/papers/color-meaning-memory-motion/v1.1/CMMM_SmoothCompletion_010v_Package.zip) · [28-comparison derivation](https://eulershiddenl.ink/papers/color-meaning-memory-motion/v1.1/Twenty_Eight_Relations_Exact_Closure.md)
+
+Check / record: [Edition checksums](https://eulershiddenl.ink/papers/color-meaning-memory-motion/v1.1/SHA256SUMS) · [Exact comparison receipt](https://eulershiddenl.ink/papers/color-meaning-memory-motion/v1.1/TWENTY_EIGHT_COMPUTATION.json)
+
+Boundary: The finite 010v Lean proof-form source awaits kernel replay. The classical C∞ construction, conditional SmoothCompletion Lean theorem and individual cross-paper maps retain their stated conditions. The 28 pair values share a decomposable two-form; the eight-office basis map is declared.
 
 <!-- topology:unified-field-theory-package -->
 ### Unified Field Theory v1.0 release package

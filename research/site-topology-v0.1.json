@@ -266,6 +266,7 @@
       "id": "papers",
       "heading": "Papers and constructions",
       "routes": [
+        "color-meaning-memory-motion",
         "unified-field-theory-package",
         "gravity-light",
         "memory-motion",
@@ -833,7 +834,7 @@
       "title": "Einstein–Maxwell Field Closure on T³",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-11-27",
+      "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "proofs",
@@ -877,7 +878,7 @@
       "title": "Proofs & Verification",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "verify",
@@ -919,13 +920,13 @@
       "title": "Research Archive",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-11",
+      "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
       "group": "start",
       "summary": "A cover-led research archive: the three current papers, then shelves of Language Mechanics, field constructions, foundational works, readers and the proof atlas.",
-      "detail": "The Research Archive opens directly into its cover shelves. All 64 book records remain accessible by cover, with edition descriptions, sources and verification routes in expandable records across eleven shelves.",
+      "detail": "The Research Archive opens directly into its cover shelves. The Color Meaning Memory Motion record opens the 12-page SmoothCompletion companion edition v1.1, with its earlier edition, exact files and separate verification receipts retained.",
       "formal_basis": [
         {
           "label": "Publication Records",
@@ -975,13 +976,13 @@
       "title": "Notice",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "notice",
       "group": "discipline",
-      "summary": "The things we know we can trust: a reader with a history, a world held in common, and the precision that gives attention back to life.",
-      "detail": "A continuous reading from individual origins through contact, recognition and practiced precision to shared reference and care. The version 6 field construction and Continuum Dynamics supply the physical map; source records and definitions remain available beneath the account of use.",
+      "summary": "A source-linked reader orientation: coordinate phase and address, record occurrence, and compare what returns.",
+      "detail": "The Notice connects the Higgs–Yukawa root, coframe and prepared clock to the recording operation, native smooth-field closure and folded eight-office, 28-comparison Unity of Zero deck.",
       "formal_basis": [
         {
           "label": "Exact-Read Physical Field Theory",
@@ -998,6 +999,10 @@
         {
           "label": "Language Mechanics",
           "route": "/language-mechanics"
+        },
+        {
+          "label": "Color Meaning Memory Motion v1.1",
+          "route": "/papers/color-meaning-memory-motion/"
         }
       ],
       "boundary": "An account of common-sense use and continuation. Mathematical and physical claims retain the source records’ stated scopes."
@@ -1011,7 +1016,7 @@
       "title": "Orient: where this starts",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": null,
@@ -1123,7 +1128,7 @@
       "title": "Basis & Scope",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
@@ -1151,7 +1156,7 @@
       "title": "Language Mechanics",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
@@ -1883,7 +1888,7 @@
       "title": "Laboratory & Constructions",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
@@ -2874,6 +2879,62 @@
         }
       ],
       "boundary": "The mass-gap proposition is the author's affirmative physical claim; its continuum falsification criterion is explicit. Exact finite proofs and conditional transfer statements retain their distinct certificates."
+    },
+    {
+      "id": "color-meaning-memory-motion",
+      "route": "/papers/color-meaning-memory-motion/",
+      "source_files": [
+        "papers/color-meaning-memory-motion/index.html"
+      ],
+      "title": "Color, Meaning, Memory, Motion · v1.1",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-12",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": "library",
+      "group": "papers",
+      "summary": "The 12-page SmoothCompletion companion edition of 11 December 2026, with its 28-pair wheel, seven signed bands and 34-contact source relay.",
+      "detail": "The edition record links the frozen PDF, TeX, 010v finite module, 010w executable companion and exact eight-coordinate comparison. Native smooth-field closure and finite executable checks retain their own carriers and receipts.",
+      "formal_basis": [
+        {
+          "label": "Notice · 28 relations and unit zero",
+          "route": "/notice/#reader-carriage"
+        },
+        {
+          "label": "Native smooth-field construction",
+          "route": "/proofs/smooth-completion/"
+        },
+        {
+          "label": "Exact-Read Physical Field Theory v6",
+          "route": "/unified-field-theory/"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "Paper · PDF · 12 pages",
+          "route": "/papers/color-meaning-memory-motion/v1.1/Color_Meaning_Memory_Motion_SmoothCompletion_v1_1.pdf"
+        },
+        {
+          "label": "Frozen source and checks · ZIP",
+          "route": "/papers/color-meaning-memory-motion/v1.1/CMMM_SmoothCompletion_010v_Package.zip"
+        },
+        {
+          "label": "28-comparison derivation",
+          "route": "/papers/color-meaning-memory-motion/v1.1/Twenty_Eight_Relations_Exact_Closure.md"
+        }
+      ],
+      "check": [
+        {
+          "label": "Edition checksums",
+          "route": "/papers/color-meaning-memory-motion/v1.1/SHA256SUMS"
+        },
+        {
+          "label": "Exact comparison receipt",
+          "route": "/papers/color-meaning-memory-motion/v1.1/TWENTY_EIGHT_COMPUTATION.json"
+        }
+      ],
+      "boundary": "The finite 010v Lean proof-form source awaits kernel replay. The classical C∞ construction, conditional SmoothCompletion Lean theorem and individual cross-paper maps retain their stated conditions. The 28 pair values share a decomposable two-form; the eight-office basis map is declared."
     }
   ]
 }
