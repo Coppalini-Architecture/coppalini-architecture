@@ -1,0 +1,1261 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.62in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,mathtools,booktabs,tabularx,array,enumitem,needspace}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.42em}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+% ==============================================================================
+% SHEET 1: TRUE PAGE 0 (SOLITARY OPEN-APERTURE COVER)
+% ==============================================================================
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+{\large\bfseries\scshape Page Zero}\\[2.4em]
+{\Large
+\begin{tabular}{@{}r@{\hspace{1.15em}}l@{}}
+\textbf{0.} & $\pi$ \\[0.7em]
+\textbf{1.} & this is line $0$ \\[0.7em]
+\textbf{2.} & $\Phi$ \\[0.7em]
+\textbf{3.} & line $0 \perp 2$ \\[0.7em]
+\textbf{4.} & $i \perp \sqrt{5}$
+\end{tabular}}
+\end{center}
+\vspace*{\fill}
+
+\newpage
+
+
+\newcommand{\gaugehead}[2]{%
+  \thispagestyle{empty}\begin{center}{\large\bfseries Page Zero: The Gauge}\\[0.25em]
+  {\small\scshape Center Closes $\mid$ Scope Opens}\end{center}
+  \vspace{0.24em}\hrule\vspace{0.50em}
+  {\large\bfseries #1}\par\vspace{0.17em}{\small #2}\par\vspace{0.62em}}
+\newcommand{\gaugerow}[6]{%
+  \Needspace{5\baselineskip}%
+  \vspace{0.43em}\noindent\begin{minipage}{\linewidth}
+  {\large\bfseries #1.}\hspace{0.78em}{\bfseries #2}\par\vspace{0.16em}
+  {\normalsize #3}\par\vspace{0.15em}
+  {\footnotesize\textsc{Uses}\enspace #4\hspace{1.5em}\textsc{Source}\enspace #5
+  \hfill\textsc{Read}\enspace #6}\par
+  \end{minipage}\par\vspace{0.38em}}
+\newcommand{\gaugefoot}[1]{\vspace{1.0em}\hrule\vspace{0.30em}{\small\itshape #1}\par}
+\newpage
+\gaugehead{The origin and the marked step}{Six addresses carry the initial chart, cadence, sign incidence and recurrence.}
+\gaugerow{0}{This is line zero.}{Empty record $M_0=()$.}{---}{declared}{D}
+\gaugerow{1}{Line zero reference.}{Index origin $0$, unit $1$.}{0}{declared}{D}
+\gaugerow{2}{Line one is now centered.}{$(0+2)/2=1$.}{0, 1}{declared}{D}
+\gaugerow{3}{All four lines admit equal weight.}{$(\mathrm{Time},\zeta_{\Delta,M},\zeta_{\Delta,M},\mathrm{Time})$, each index once; S--W--W--S is delivery order.}{2}{CMMM Step~5 \S5}{S$\checkmark$}
+\gaugerow{4}{Four signs link two pairs.}{Path $e_R-s-\bar L_L-w$; incidence $A$ from $(2j,2T)$.}{input}{ER \S1.1}{C$\checkmark$\,S$\checkmark$}
+\gaugerow{5}{Equal degree fixes the step.}{$Q=A\alpha_*=\begin{psmallmatrix}1&1\\1&0\end{psmallmatrix}$, $Q^2=Q+I$, $\det Q=-1$.}{4}{ER \S1.1}{C$\checkmark$\,S$\checkmark$}
+\gaugefoot{For anything to be said or done, transport first must be survived.}
+
+\newpage
+\gaugehead{The turn, interval, and retained return}{The marked turn fixes the signed form; its readings and records preserve the reference.}
+\gaugerow{6}{Higgs mark fixes the turn.}{$P_{H,\mathrm{sign}}=\mathrm{diag}(0,1)$, $\Omega=[Q,P_{H,\mathrm{sign}}]$, $\Omega^2=-I$.}{5, input}{ER \S1.1}{C$\checkmark$\,S$\checkmark$}
+\gaugerow{7}{Turn commutator fixes the interval.}{$G=[Q,\Omega]$, $G^2=5I$; least $-\det$ among infinite-order roots.}{5, 6}{ER \S1.1}{C$\checkmark$\,S$\checkmark$}
+\gaugerow{8}{One coframe solders dual metrics.}{$\mathcal E^*g_i$ and $\mathcal E^*\eta_G$, $\eta_G=G/\sqrt5$, $C_1=-\Omega$.}{6, 7}{MMS, Solder}{C$\checkmark$\,S$\checkmark$}
+\gaugerow{9}{Scope rests at point i.}{$\mathrm{coord}(\mathrm{Scope})=i$ (declared); $i$ lies on $(x-\frac12)^2+y^2=\frac54$.}{5}{MMS, Scope}{C$\checkmark$\,S$\checkmark$}
+\gaugerow{10}{Quotient closes while cover lifts.}{$S=(2Q-I)/\sqrt5$, $S^2=I$; $\Lambda\sim\Lambda+2\log\Phi$; lift unbounded.}{5, 9}{MMS, Linear Infinity}{C$\checkmark$\,S$\checkmark$}
+\gaugerow{11}{Receipt seals the tail.}{$M_{n+1}=\mathrm{snoc}(M_n,r_{n+1})$; $M_{n+k}\ne M_n$, $k>0$.}{0}{IMS CP.1}{S$\checkmark$}
+\gaugefoot{Time keeps motion in order.}
+
+\newpage
+\gaugehead{Twenty-eight relations and an open horizon}{The pairwise form closes; the next contact remains available.}
+\gaugerow{12}{Eight addresses pair twenty-eight seams.}{Root $D_4=\langle H,S\rangle$ acts on $8$ flags; $\binom82=\dim\Lambda^2(\mathbb R^8)=28$ and $\bigsqcup_{\ell\in\mathbb Z_7}\mathsf M_\ell=E(K_8)$, seven matchings $\times\,4$.}{3, 6, 7}{MMS \S16; IMS MC.3--MC.4}{C$\checkmark$\,S$\checkmark$}
+\gaugerow{13}{Curvature locks the color floor.}{$d_1^*d_1=8P_{\mathrm{curv}}$; $D_4$-intertwiner $T_0$ gives $B_DP_{\mathrm{curv}}B_D^{\mathsf T}=\frac98I_8+\frac38J_z\succeq\frac34I_8$.}{7, 12}{IMS MC.6--MC.9, 13.2ac--ad}{C$\checkmark$\,S$\checkmark$}
+\gaugerow{14}{Honest fence guards the horizon.}{Gates below, in their owners' words. Twenty-eight relations close the pairwise form; the next contact remains open.}{---}{ER C.1; IMS}{S$\checkmark$}
+\gaugerow{15}{Return comes home to zero.}{Phase returns after $28$ reads; the record does not.}{3, 11, 12}{CMMM Step~5 \S5.7}{S$\checkmark$}
+
+
+\newpage
+\gaugehead{The governing reference}{Equations, gates, source status and coordinates.}
+\noindent\textbf{Reference.}\quad $(2j,2T)$: $L_L=(1,1)$, $e_R=(1,0)$, $h_{\mathrm{sign}}=(0,1)$.
+Every \textbf{C} step is computed directly from these or from the finite set it names.
+
+\vspace{0.55em}\noindent\textbf{Core loop.}\par
+Transport ($Q$) meets the Higgs mark and fixes the turn; the turn fixes the interval; a coframe reads it; the quotient returns while the record only grows; Time keeps motion in order.
+
+\vspace{0.85em}\noindent\textbf{Frame (Eq.~R)} $\checkmark$.
+\[
+g=\Pi^{\mathsf T}(G\oplus I_2)\Pi,\qquad
+f=\chi\,\Pi^{\mathsf T}(0\oplus C_1)\Pi.
+\]
+The transverse $I_2$ is declared. The simple branch obeys
+$f\wedge f=0$ and $\tfrac12 f_{\mu\nu}f^{\mu\nu}=\chi^2$.
+The electromagnetic identification is $F_{\mathrm{em}}=f$;
+the independent null wave is $F_{\mathrm{pp}}$.
+
+\vspace{0.82em}\noindent\textbf{Continuation.}\par\vspace{0.28em}
+\begin{description}[leftmargin=2.65cm,style=nextline,itemsep=0.18em,topsep=0.05em]
+\item[\texttt{H-03}] Closed: the massless self-sourced Einstein--Maxwell--Dirac null-wave witness.
+\item[\texttt{O-14}] Law deriving the next coupled source from a previous record.
+\item[\texttt{O-22}] Dirac stress in the root frame.
+\item[\texttt{O-25}] Higgs and gauge stress for nonconstant fields.
+\item[\texttt{O-27}] Neutrino mass carrier and transport.
+\item[\texttt{PREP-01}] Physical selection of the $k=1$ Dirac preparation.
+\item[\texttt{INST-01}] Instrument, state update and record channel.
+\item[\texttt{IMS-PHY-01}] Yang--Mills mass-gap target (\texttt{YM-GAP-01}).
+\end{description}
+
+\vspace{0.60em}\noindent\textbf{Reading.}\quad
+C $9/9$; S $13/13$; three declared. C: arithmetic checked.
+S: statement present in the source. D: declared, unmeasured.
+Construct and Verify retain their orthogonal offices.
+
+\vspace{0.64em}\noindent\textbf{Notation.}\quad
+$\pi$: center and half-turn, $U(\pi)=-I$;
+$\Pi$: four-dimensional coframe lift (Eq.~R).
+$\Phi=\frac{1+\sqrt5}{2}=1+\Phi^{-1}$, $\Psi=-\Phi^{-1}$:
+the signed directions; $\Phi^2=e^T$: recognition lift.
+$\Phi_H(\pi)$: the unit-zero contact, Silence.
+$H=G/\sqrt5$: golden mirror; $h_{\mathrm{sign}}=(0,1)$: Higgs sign mark.
+\newpage
+\thispagestyle{empty}
+\begin{center}{\large\bfseries Section I: Inside Constraint}\\[0.3em]
+{\small\scshape Dependency Chain, Lineage Coordinates \& Common-Sense Closure}\end{center}
+\vspace{0.32em}\hrule\vspace{0.45em}
+
+For anything to be said or done, transport first must be survived \textup{[Noether, 1918; Page Zero, 2026]}.
+
+Throughout this chain, \emph{admits} means that the preceding relation makes the next operation available under its stated conditions of transport and comparison.
+\vspace{0.55em}
+\begin{enumerate}[leftmargin=1.4em, itemsep=0.5em, topsep=0.25em]
+\item \textbf{The Coordinate \& Metric Chain ($0 \to \pi \to 1+1=2$).}
+Relation admits interaction. Interaction admits action \textup{[Maupertuis/Euler/Lagrange, 1744--1788]}. Action admits contact \textup{[Hertz, 1894; CP-01]}. Contact admits transport \textup{[Cartan, 1922]}. Transport admits memory \textup{[$\mathrm{snoc}$ / Return Transport Memory]}. Memory admits difference \textup{[Shannon, 1948]}.\par\vspace{0.28em}
+ Difference admits reference. Reference admits metric \textup{[Riemann, 1854]}. Metric admits minimum. Minimum admits limit \textup{[Cauchy/Weierstrass, 1821--1861]}.\par\vspace{0.28em}
+ Limit admits boundary \textup{[Stokes, 1854]}. Boundary admits infinity \textup{[Cantor, 1874]}. Infinity admits $+1$ \textup{[Peano, 1889]}.\par\vspace{0.28em}
+ $+1$ admits advance. Advance admits position. Position admits coordination \textup{[Descartes, 1637]}. Coordination admits the $0$ coordinate \textup{[Brahmagupta, 628]}. $0$ admits center.\par\vspace{0.28em}
+ Center admits the $\pi$ interval \textup{[Archimedes, c.\,250 BCE; Euler, 1748]}. Interval admits harmony \textup{[Pythagoras, c.\,500 BCE; Fourier, 1822]}. Harmony admits drift. Drift admits dual possibility. Dual possibility admits collapse and dissipation \textup{[Boltzmann, 1877; Born, 1926]}. Collapse and dissipation admit a mean. Meaning admits $1+1=2$ and refuses $1+1>2$ or $1+1<2$ \textup{[Russell \& Whitehead, 1910; IMS \S0]}.
+
+\item \textbf{The Orientation \& Coframe Seam (Gravity $\cdot$ Light $\cdot$ Silence).}
+Refusal of incoherence admits mirror relation \textup{[Galois, 1832; Weyl, 1929]}. Motion admits memory, and difference admits signal \textup{[Shannon, 1948]}. Signal admits inside/outside symmetry of difference.\par\vspace{0.28em}
+ Inside/outside symmetry admits orientation \textup{[M\"obius, 1858; Dirac, 1928]}. Orientation admits center weighting.\par\vspace{0.28em}
+ Center weighting admits frame relaxation \textup{[Einstein, 1907--1915]}. Frame relaxation admits gravity--light invariance \textup{[Einstein \& Minkowski, 1905--1908]}. Gravity–light invariance admits electromagnetic gluing \textup{[Maxwell, 1865; Weyl, 1918]}. Electromagnetic gluing admits the contact coframe \textup{[Cartan, 1922; Eq.\,R]}. The contact coframe admits a horizon-bend memory-return rotational seam. The contact seam admits horizon difference, and horizon difference admits memory reference.
+
+\newpage
+\noindent{\large\bfseries Section I: Inside Constraint}\par\vspace{0.2em}\hrule\vspace{0.65em}
+\item \textbf{The Golden Wheel \& Thermodynamic Floor ($\Phi \cdot \text{Zeroth Law} \cdot \text{Electroweak Split}$).}
+Memory and motion admit the minimum mirror wheel of dual form:
+\[
+\Phi = 1 + \frac{1}{\Phi} \qquad \textup{[}Q^2 = Q + I;\ \text{Leonardo of Pisa, 1202}\textup{]}.
+\]
+The minimum is a two-form identity: motion $\Phi$ is one unit plus its own memory $\Phi^{-1}$. $Q$ carries three offices of it: $\Phi$, motion; $\Psi=-\Phi^{-1}$, time, the one negative root, so a single step reverses the form ($Q^{\mathsf T}GQ=-G$, $\det Q=\Phi\Psi=-1$); and $\Phi^2=\Phi+1=e^{T}$, the recognition lift, the multiplier of one quotient period $T=2\log\Phi$ and the eigenvalue of $Q^2$ ($\Phi^2+\Phi^{-2}=\operatorname{tr}Q^2=3$) \textup{[MMS \S\S3, 7, 15, 24]}. That $\Psi$ is read as time and $\Phi^2$ as recognition is declared; the arithmetic is exact.
+
+Dual form admits the unit-zero symmetry break, and the unit-zero symmetry break admits $\Phi(\pi)$ silence. Silence admits the shadow of nothing: the non-zero vacuum minimum difference of an exact zero-noise read reference \textup{[Dirac, 1930; Eq.\,C]}. An exact zero-noise read reference admits the Zeroth Law thermodynamic equilibrium return-comparison operation \textup{[Fowler \& Guggenheim, 1939]}. The four laws of thermodynamics \textup{[Carnot, 1824; Clausius, 1850; Nernst, 1906]} admit one electroweak symmetry-break dual-form unit-zero operator function \textup{[Glashow, Salam \& Weinberg, 1961--1968; Exact-Read \S5]}.
+
+\item \textbf{The Operating Architecture (Riemann $\cdot$ Einstein $\cdot$ CMMM).}
+\begin{itemize}[leftmargin=1.2em, itemsep=0.28em, topsep=0.2em]
+\item \textbf{Metric $g$ \& Minimum Coordinate $\pi$:} Spacetime interval and compact angular turn \textup{[Minkowski, 1908; Eq.\,R]}.
+\item \textbf{3D/2D Dual-Form Lift \& $i$ Phase Center:} The coframe pullback and upper-half-plane anchor where imagination meets exact projection \textup{[Argand, 1806; Cartan, 1922; MMS \S3]}.
+\item \textbf{Field \& Harmonic Mirrors:} Albert Einstein proved that geometry and matter meet in a coupled field equation \textup{[Einstein, 1915]}. Bernhard Riemann proved that the harmonic spectrum of prime difference is carried by $\zeta(s)$ and its symmetric completion $\Xi(s)$ across the real-line reality scope \textup{[Riemann, 1859]}, with $\Xi$ serving as the minimum identity-return operator and coframe awareness gauge monitor \textup{[MMS \S7]}.
+\item \textbf{Color $\cdot$ Meaning $\cdot$ Memory $\cdot$ Motion (CMMM):} The three-dimensional recognizable computing and bookkeeping architecture carries the analytic $i$-machine into a readable color, meaning, memory and motion interface \textup{[Riemann, 1859; CMMM Step 5, 2026]}.
+\item \textbf{Class-4 Generator Algorithm:} Copy and swap ($Q$), turn ninety degrees ($\Omega$), reflect in the golden mirror ($H$), and stretch along the axis ($L_s=e^{sS}$): $Q\to\Omega\to H\to L_s$. The reflection axis of $H$ lies $45^\circ$ from that of $S$, which generates the stretch \textup{[MMS \S\S2, 5; ER-PFT \S1.1; IMS $L_s=e^{sS}$; finite executable form: \texttt{010v}; Coppalini, 2026]}.
+\end{itemize}
+\end{enumerate}
+
+\vspace{0.4em}\hrule\vspace{0.4em}
+\textbf{Common-Sense Closure.} Structure appears first; verification checks it on its own orthogonal axis. A clock face can return to zero while the receipt log only grows; a frame can read gravity and light at once while internal observer turns stay silent; and every finite proof stays bounded by the exact carrier on which it was derived. \textbf{Time keeps motion in order.}
+\clearpage
+\pagestyle{plain}
+\begin{center}
+{\large\bfseries Section II: The Carrier and Its Reader}\\[0.2em]
+{\small\scshape Contact \textbullet\ Transport \textbullet\ Reference \textbullet\ Return}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+For anything to be said or done, transport first must be survived. This is the entrance condition: two compared terms must remain available through the operation that brings them together. The reference determines which differences can be recognized on return.
+
+\subsection*{1. The minimum two-place relation}
+
+Let $L$ and $R$ denote the inside and outside positions of one declared contact. At the two-place counting resolution, their tagged union has cardinality two:
+\[
+\{L,R\}=\{(\mathrm{inside},1),(\mathrm{outside},1)\},
+\qquad |\{L,R\}|=1_L+1_R=2_{\mathrm{dual}}.
+\tag{2.1}
+\]
+The tags keep the identities recoverable. Here $+$ is disjoint composition and $=$ commits this counting read. The authored center name $\Phi_H(\pi)$ assigns the unit-zero symmetry-break contact its \emph{Silence} office. It is a typed center reading of (2.1), not an equation identifying a cardinal number with a Higgs scalar field. The slash in $L/R$ names the ordered operation \emph{through}: a difference is carried across the seam into a common comparison space.
+
+The first-sheet marks fix $\pi$ at the contact-center and two-form seam. Its half-turn returns $-I$; $\Pi$ lifts the contact into the four-dimensional coframe. The signed golden directions are $\Phi=(1+\sqrt5)/2$ and $\Psi=(1-\sqrt5)/2$. The compact turn closes exactly:
+\[
+C_1=-\Omega,\quad U(\alpha)=e^{\alpha C_1},\qquad
+U(\pi)=-I,\quad I+U(\pi)=0.
+\tag{2.2}
+\]
+The first sheet writes $i\perp\sqrt5$; on the real Euclidean plane $\mathbb C\cong\mathbb R^2$, this has the literal witness $\operatorname{Re}(i\overline{\sqrt5})=0$. The authored mark ``line $0\perp2$'' belongs to the line-index chart. A metric realization can assign these indexed lines to the two independent basis directions of $\mathbb R^2$, which are orthogonal; this assignment is a selected chart.
+
+\subsection*{2. Transport before comparison}
+
+Fix $J^*=J_{\mathrm{center}}\,\Lambda\,J_{\mathrm{here}}$ and $\Gamma=(\mathrm{Condition},\mathrm{Constraint},\mathrm{SourceAuthority},\mathrm{Namespace})$. The admission condition is $\mathsf{Ad}(x)\Rightarrow C_J(x)$. Transported terms are compared in one target space. For a local source/reference pair, this can be written
+\[
+\Delta B_{af}=B_{v'f}-\varepsilon_{v'v;f}\operatorname{Ad}_{\Gamma_a}B_{vf},
+\qquad
+\Delta q_a=q^{(v')}_{e(a)}-\pi_q(\Gamma_a)q^{(v)}_{e(a)}.
+\tag{2.3}
+\]
+These differences are well-typed because each right-hand term occupies the corresponding target carrier. Refinement $\iota_{\lambda\lambda'}$ retains transport and readout when both squares commute:
+\[
+\iota_{\lambda\lambda'}T_\lambda
+=T_{\lambda'}\iota_{\lambda\lambda'},\qquad
+\rho_{\lambda'}\iota_{\lambda\lambda'}
+=\bar\iota_{\lambda\lambda'}\rho_\lambda.
+\tag{2.4}
+\]
+A contact can be recognized through changed coordinates precisely at the resolution preserved by these maps. [Contact Recognition, pp.~2, 5, 7--12; R0.]
+
+\subsection*{3. Reconstruction theorem}
+
+Let $\mathcal H$ be a history space, $W:\mathcal H\to\mathcal S$ a storage map and $\pi_\rho:\mathcal H\to\mathcal R$ the promised read. An exact decoder exists on the stored image if and only if the read is constant on each storage fiber:
+\[
+\boxed{\begin{aligned}
+&\exists C:\operatorname{im}W\to\mathcal R:\ C\circ W=\pi_\rho\\[-0.1em]
+&\hspace{1em}\Longleftrightarrow\quad
+W(h_1)=W(h_2)\Rightarrow\pi_\rho(h_1)=\pi_\rho(h_2).
+\end{aligned}}
+\tag{2.5}
+\]
+\textbf{Proof.} If $C$ exists, equality under $W$ gives equality under $C\circ W$. Conversely, define $C(W(h)):=\pi_\rho(h)$. The fiber condition makes this independent of the chosen representative. $\square$
+
+The recoverable distinctions are determined by $\rho$. The record, the comparison and the original contact have separate types. \emph{Meaning}, in this operational read, is a recovered and addressable relation; the reader determines what is retained. [IMS C.1; R0.]
+
+\subsection*{4. Return with retained difference}
+
+For a transport $T$ and read $\rho$, the quotient $x\sim_\rho y\iff\rho(x)=\rho(y)$ closes a cycle when $\rho(T^kx)=\rho(x)$. Its cover can simultaneously advance. With a sufficient occurrence record, the closed-phase normal form is
+\[
+\boxed{\rho(T^kx)=\rho(x),\qquad
+\varepsilon_\rho(T^k;x)=0,\qquad
+\Delta_{\mathrm{carried}}\ \mathrm{addressable},\qquad
+M_{n+k}\ne M_n.}
+\tag{2.6}
+\]
+The carried difference remains available, whether its particular value is zero or nonzero. The cycle completes the comparison; the retained record preserves its place in sequence. [IMS CP-01; R0.]
+
+\clearpage
+\begin{center}
+{\large\bfseries Section III: The Marked Step and Turn}\\[0.2em]
+{\small\scshape Sign \textbullet\ Recurrence \textbullet\ Interval \textbullet\ Mirror}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{5. The ordered sign carrier}
+
+The electron Yukawa interaction carries $\mathcal L_{Y,e}=-y_e\bar L_L\mathcal H e_R+\mathrm{h.c.}$, with $L_L$ the left-chiral doublet, $e_R$ the right-chiral singlet and $\mathcal H$ the Higgs doublet. Under the full spatial spin turn $s$ and the weak center $w$, the sign-reversal incidence is
+\[
+\begin{array}{c|ccc}
+ &\bar L_L&\mathcal H&e_R\\ \hline
+s&1&0&1\\
+w&1&1&0
+\end{array}
+\quad(1=\mathrm{reversal}),\qquad
+A=\begin{pmatrix}1&1\\1&0\end{pmatrix}_{(\bar L_L,e_R)}^{(s,w)}.
+\tag{3.1}
+\]
+The fermion incidence graph is $e_R-s-\bar L_L-w$. Its unique side-exchanging graph automorphism pairs equal-degree vertices, $s\leftrightarrow\bar L_L$ and $w\leftrightarrow e_R$. Let $\alpha_*:V_{\mathrm{op}}\to V_{\mathrm f}$ be this degree-preserving identification. In the matched bases $\alpha_*=I$, so
+\[
+Q=A\alpha_*=
+\begin{pmatrix}1&1\\1&0\end{pmatrix},\quad
+Q^2=Q+I,\quad \det Q=-1,\quad
+Q(a,b)^{\mathsf T}=(a+b,a)^{\mathsf T}.
+\tag{3.2}
+\]
+The two components of each step retain a new leading value and the preceding leading value. The identification is part of the construction, rather than an arbitrary matrix reordering. [ER-PFT \S1.1; R1.]
+
+\subsection*{6. The marked quarter-turn}
+
+The Higgs central-sign coordinate is $h_{\mathrm{sign}}=(0,1)$, represented on operation space by $P_{H,\mathrm{sign}}=\mathrm{diag}(0,1)$. With $[X,Y]=XY-YX$,
+\[
+\Omega=[Q,P_{H,\mathrm{sign}}]
+=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+\Omega^2=-I,\qquad C_1:=-\Omega.
+\tag{3.3}
+\]
+Thus $C_1^4=I$ and $e^{\alpha C_1}=\cos\alpha\,I+\sin\alpha\,C_1$. The numerical half-turn gives $-I$; the full turn gives $I$. Each is a different stage of the same orientable passage.
+
+The order dependence of the step and turn gives
+\[
+\boxed{G=[Q,\Omega]
+=\begin{pmatrix}-2&1\\1&2\end{pmatrix},\quad
+G^2=5I,\quad\det G=-5,\quad Q^{\mathsf T}GQ=-G.}
+\tag{3.4}
+\]
+\textbf{Proof.} Multiply (3.2) and (3.3). The traceless symmetric commutator squares to five times the identity. A second multiplication gives the signed-form reversal. Then $(Q^2)^{\mathsf T}GQ^2=G$. $\square$
+
+\subsection*{7. The integer minimum}
+
+For any $B=\begin{psmallmatrix}a&b\\c&d\end{psmallmatrix}$,
+\[
+-\det[B,\Omega]=(a-d)^2+(b+c)^2
+=(\operatorname{tr}B)^2+(b-c)^2-4\det B.
+\tag{3.5}
+\]
+When $B$ is integral and $\det B=-1$, its characteristic equation is $B^2=(\operatorname{tr}B)B+I$. Trace zero makes $B^2=I$; nonzero trace gives infinite order. Hence, over the infinite-order class, $(\operatorname{tr}B)^2\ge1$ and $(b-c)^2\ge0$, so
+\[
+\boxed{\min_{\substack{B\in M_2(\mathbb Z),\ \det B=-1\\B\ \mathrm{infinite\ order}}}
+-\det[B,\Omega]=5.}
+\tag{3.6}
+\]
+At equality, $|\operatorname{tr}B|=1$, $b=c$ and $ad-b^2=-1$; the eight solutions form the orbit of $Q$ under overall sign and conjugation by $\Omega$ and $\mathrm{diag}(1,-1)$. The ordered sign marks select the displayed representative. [ER-PFT \S1.1, D.3 E1/E20.]
+
+\subsection*{8. The two golden directions}
+
+The characteristic roots of $Q$ are $\Phi=(1+\sqrt5)/2$ and $\Psi=(1-\sqrt5)/2$, with
+\[
+\Phi+\Psi=1,\qquad
+\Phi\Psi=-1,\qquad
+\Phi-\Psi=\sqrt5.
+\tag{3.7}
+\]
+For $v_\lambda=(\lambda,1)^{\mathsf T}$, $\lambda\in\{\Phi,\Psi\}$,
+\[
+Qv_\lambda=\lambda v_\lambda,\quad
+v_\lambda^{\mathsf T}Gv_\lambda=0,\quad
+v_\Phi^{\mathsf T}v_{\Psi}=0,\quad
+v_\Phi^{\mathsf T}Gv_{\Psi}=5.
+\tag{3.8}
+\]
+The two null directions of the signed metric are perpendicular under the positive Euclidean metric, while their cross-pairing carries the signed interval. Orthogonality and contact are simultaneous, with the choice of metric stated.
+
+\subsection*{9. Reflection and axial transport}
+
+Set $H=G/\sqrt5$ and $S=(2Q-I)/\sqrt5=\Omega H$. Then
+\[
+H^2=S^2=I,\qquad HS=-SH=C_1,\qquad
+S^{\mathsf T}G+GS=0.
+\tag{3.9}
+\]
+These two symmetric Euclidean reflections have axes separated by $45^\circ$. Their normalized positive-eigenline overlap has squared magnitude $1/2$. The axial transport and its inversion are exact:
+\[
+L_s=e^{sS}=\cosh s\,I+\sinh s\,S,\quad
+L_s^{\mathsf T}GL_s=G,\quad HL_sH=L_{-s}=L_s^{-1}.
+\tag{3.10}
+\]
+At $s=\log\Phi$,
+\[
+\boxed{L_{\mathrm{ax}}=e^{(\log\Phi)S}
+=\frac{Q+2I}{\sqrt5},\qquad
+L_{\mathrm{ax}}^2=Q^2.}
+\tag{3.11}
+\]
+\textbf{Proof.} Differentiate $L_s^{\mathsf T}GL_s$ and use $S^{\mathsf T}G+GS=0$. Conjugating $S$ by $H$ changes its sign, proving reversal. The hyperbolic values at $\log\Phi$ are $\cosh(\log\Phi)=\sqrt5/2$ and $\sinh(\log\Phi)=1/2$; substitution gives (3.11). $\square$
+
+The recurrence fixes the step; the turn fixes the signed interval; the mirror makes reversal explicit; the axial cover retains its advance.
+
+\clearpage
+\begin{center}
+{\large\bfseries Section IV: One Motion, Two Metric Reads}\\[0.2em]
+{\small\scshape Quotient \textbullet\ Cover \textbullet\ Frame \textbullet\ Light}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{10. The axial geodesic and its marked point}
+
+Let $\mathbb H=\{z=x+iy:y>0\}$. The projective action of (3.11) is
+\[
+L_{\mathrm{ax}}z=\frac{3z+1}{z+2},\quad
+\chi_{\mathrm{ax}}(z)=\frac{\Phi-z}{z-\Psi},\quad
+\chi_{\mathrm{ax}}(L_{\mathrm{ax}}z)=\Phi^{-2}\chi_{\mathrm{ax}}(z).
+\tag{4.1}
+\]
+Its invariant geodesic joins the two golden ideal endpoints:
+\[
+\mathcal A_{\sqrt5}=\left\{x+iy\in\mathbb H:
+\left(x-\tfrac12\right)^2+y^2=\tfrac54\right\}.
+\tag{4.2}
+\]
+The distinguished $i$ lies on this curve: $(-1/2)^2+1=5/4$. The selected chart has $\chi_{\mathrm{ax}}(i)=-i\Phi$. Define
+\[
+\Lambda(z)=\log\frac{\Phi}{|\chi_{\mathrm{ax}}(z)|},\qquad
+T:=2\log\Phi.
+\tag{4.3}
+\]
+Then $\Lambda(i)=0$ and $\Lambda(L_{\mathrm{ax}}z)=\Lambda(z)+T$. The real cover advances by $T$, while the quotient $\mathbb R/T\mathbb Z$ returns. The chosen Scope coordinate is $i$; the geometry fixes its placement. [MMS, Linear Infinity / Scope.]
+
+\subsection*{11. A harmonic return record}
+
+Write $w=\chi_{\mathrm{ax}}(z)=X+iY$ with $Y<0$ and set $\delta=\operatorname{arsinh}(X/(-Y))$. The hyperbolic metric and the axial motion are
+\[
+ds_{\mathbb H}^2=d\delta^2+\cosh^2\!\delta\,d\Lambda^2,
+\qquad (\delta,\Lambda)\mapsto(\delta,\Lambda+T).
+\tag{4.4}
+\]
+The differential $d\Lambda$ descends to a closed one-form $\bar\alpha_{\mathrm{ret}}$ on $\mathbb H/\langle L_{\mathrm{ax}}\rangle$. With orientation $d\delta\wedge d\Lambda$,
+\[
+*\,d\Lambda=-\operatorname{sech}\delta\,d\delta,
+\quad d(d\Lambda)=d(*\,d\Lambda)=0,
+\quad\oint_{\mathrm{core}}\bar\alpha_{\mathrm{ret}}=T.
+\tag{4.5}
+\]
+The nonzero period proves that the harmonic form is nonexact on the quotient. The same return is a closed phase and an advanced axial address. [MMS, \S\S7--9.]
+
+\subsection*{12. The two-dimensional solder}
+
+On the real root plane set $g_i(u,v)=u^{\mathsf T}v$ and $\eta_G(u,v)=u^{\mathsf T}Hv$. Choose a positive orthonormal frame $(e_0,e_1)$ satisfying $He_0=-e_0$, $He_1=e_1$. For $\ell_0>0$ use the two-dimensional coframe
+\[
+\mathcal E=\ell_0(e_1\,d\delta+e_0\cosh\delta\,d\Lambda).
+\tag{4.6}
+\]
+Its simultaneous pullbacks are
+\[
+\boxed{\begin{aligned}
+\mathcal E^*g_i&=\ell_0^2(d\delta^2+\cosh^2\!\delta\,d\Lambda^2),\\
+\mathcal E^*\eta_G&=\ell_0^2(d\delta^2-\cosh^2\!\delta\,d\Lambda^2).
+\end{aligned}}
+\tag{4.7}
+\]
+\textbf{Proof.} Expand both quadratic products in the eigenframe. Orthogonality kills the cross term, and the two eigenvalues of $H$ supply opposite signs for the $d\Lambda^2$ coefficient. $\square$
+
+The positive metric carries the projective quotient. The Lorentzian metric retains the unwrapped coordinate $\Lambda$ as a temporal direction: at fixed $\delta$, $ds^2=-\ell_0^2\cosh^2\!\delta\,d\Lambda^2<0$. This is the exact two-read division. [MMS, Solder.]
+
+\subsection*{13. The four-dimensional physical coframe}
+
+A separate invertible local coframe $\Pi$ on a four-dimensional manifold reads
+\[
+\widehat\eta=G\oplus I_2,\qquad
+\widehat C=0\oplus C_1,\qquad
+\boxed{g=\Pi^{\mathsf T}\widehat\eta\Pi,\quad
+f=\chi\Pi^{\mathsf T}\widehat C\Pi},\quad \chi\ne0.
+\tag{R}
+\]
+Here the added $I_2$ is the transverse Euclidean input; $f$ is the transverse alternating two-form. Its image has the exact local characterization
+\[
+\boxed{f\wedge f=0,\qquad
+\frac12 f_{\mu\nu}f^{\mu\nu}=\chi^2.}
+\tag{4.8}
+\]
+\textbf{Proof.} In the chosen coframe, $f$ occupies only the transverse two-plane, so it is decomposable, its wedge square vanishes, and its metric norm is $\chi^2$. Conversely, a nonzero decomposable two-form of positive norm determines a spacelike two-plane and oriented orthonormal area frame. Its Lorentzian orthogonal complement is a $(1,1)$ plane. Choose a coframe on that complement realizing $G$, then combine the two plane frames into an invertible $\Pi$. $\square$
+
+The joint frame stabilizer is
+\[
+\operatorname{Stab}(\widehat\eta,\widehat C)
+=O(1,1)\times SO(2).
+\tag{4.9}
+\]
+Coframes related by this group give the same $(g,f)$: their internal change is silent to that paired read. The signed two-plane has two null directions; the transverse plane retains Euclidean orientation. This is the local Maxwell--Einstein representation on the specified simple magnetic sector. The independent null field $F=dA$ in the coupled field witness below carries its own equations. [ER-PFT \S\S1.3--1.6; R3.]
+
+\clearpage
+\begin{center}
+{\large\bfseries Section V: The Prepared Clock}\\[0.2em]
+{\small\scshape Higgs Mass \textbullet\ Dirac Phase \textbullet\ Invariant Mean}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{14. The marked two-component generator}
+
+The neutral Higgs vacuum gives a Dirac mass $m=y_fv/\sqrt2>0$ for the selected Yukawa coupling. For the stated relative Weyl phase $\mathrm{diag}(1,i)$ and helicity $h=-1$, the prepared free two-component Hamiltonian is
+\[
+H_h=\begin{pmatrix}-hpc&mc^2\\mc^2&hpc\end{pmatrix},\qquad
+A_k=\frac{H_h-hpcI}{mc^2}
+=\begin{pmatrix}k&1\\1&0\end{pmatrix},\quad
+k=-\frac{2hp}{mc}.
+\tag{5.1}
+\]
+At observer momentum $p=mc/2$ with $h=-1$, $k=1$ and $A_1=Q$. The spinor preparation, scalar energy subtraction and rest-energy normalization are the input data making this equality exact. [ER-PFT \S5.3.1; R2.]
+
+\subsection*{15. Stationary center and two quadratures}
+
+Set $s=mc^2t/\hbar$ and $P_R=\mathrm{diag}(0,1)$. Its Heisenberg evolution is
+\[
+\boxed{P_R(s)=e^{isQ}P_Re^{-isQ}
+=P_c+\frac{G}{5}\cos(\sqrt5s)
++\frac{i\Omega}{\sqrt5}\sin(\sqrt5s),\quad
+P_c=\frac{3I-Q}{5}.}
+\tag{5.2}
+\]
+Differentiation gives the exact clock closure
+\[
+P_R''+5(P_R-P_c)=0,\quad
+P_R'(0)=i\Omega,\quad P_R''(0)=-G,
+\quad\operatorname{ad}_Q^3=5\operatorname{ad}_Q.
+\tag{5.3}
+\]
+\textbf{Proof.} $P_c$ commutes with $Q$ and $P_R-P_c=G/5$. The identities $[Q,G]=-5\Omega$ and $[Q,\Omega]=G$ give the first two derivatives of (5.2); a third returns $-5P_R'$. Since $Q$ has eigenvalue difference $\sqrt5$, the adjoint action has eigenvalues $0,\pm\sqrt5$ on $M_2(\mathbb C)$, proving its cubic identity. $\square$
+
+The average over a complete prepared period is exactly $P_c$. The stationary read
+\[
+\mathcal A_Q(X)=X-\tfrac15[Q,[Q,X]],\qquad
+\mathcal A_Q^2=\mathcal A_Q,\qquad
+\mathcal A_Q(P_R(s))=P_c
+\tag{5.4}
+\]
+returns the commutant component. Its residual $\|\mathcal A_Q(P_R(s))-P_c\|_{\rm HS}^2$ vanishes for every $s$, while the full projector continues to move. The oriented phase is
+\[
+W_D(P_R(s))=\tfrac12\operatorname{tr}(GP_R(s))
++i\tfrac{\sqrt5}{2}\operatorname{tr}((i\Omega)P_R(s))
+=e^{i\sqrt5s}.
+\tag{5.5}
+\]
+The inertial-frame period follows from the displayed phase:
+\[
+\boxed{\mathcal T_D=\frac{2\pi\hbar}{\sqrt5mc^2}.}
+\tag{5.6}
+\]
+The full projector retains both sine and cosine. Its population read retains the even component; its odd coherence changes sign under time reversal. These are separate read resolutions of one prepared unitary motion.
+
+\subsection*{16. The four-contact escapement}
+
+Let $F_{\rm esc}$ be the chosen four-contact phase/axial relay. A complete four-contact cycle returns the phase register and applies $L_{\rm ax}$ to its axial carrier:
+\[
+\boxed{F_{\rm esc}^{4m}(j,z)=(j,L_{\rm ax}^{m}z),\quad
+L_{\rm ax}^2=Q^2,\quad m\in\mathbb Z_{\ge0}.}
+\tag{5.7}
+\]
+On a selected future-oriented constant-proper-acceleration orbit, with $a>0$ and the appropriate observer read,
+\[
+\frac{a\Delta\tau_m}{c}=m\log\Phi,
+\qquad \mathcal T_a=\frac{c\log\Phi}{a}.
+\tag{5.8}
+\]
+Equation (5.8) is the acceleration-calibrated realization; (5.7) is the underlying exact carriage. A dial can return to its earlier phase while the carried state and occurrence index advance. [ER-PFT \S\S9.6.4--9.6.4a.]
+
+\subsection*{17. Neutral reference and the balance of quietness}
+
+For a neutral Higgs vacuum $\mathcal H_{\rm vac}$, $Q_{\rm em}\mathcal H_{\rm vac}=0$ and $e^{i\alpha Q_{\rm em}}\mathcal H_{\rm vac}=\mathcal H_{\rm vac}$. Its stationary electromagnetic charge read and the clock-average $P_c$ are exact quiet references under their respective actions. These are the physical and quantum realizations of a common operational fact: invariance is stated relative to the transformation and read that preserve it. [ER-PFT \S5.2; IMS (1.2)--(1.3).]
+
+The same center has a finite canonical-ensemble realization. Put $M=mc^2$, $\Psi=1-\Phi$, $\Delta_{\rm th}=\sqrt5M$, and $H_{\rm th}=M(Q-\Psi I)$. The two eigenenergies of $H_{\rm th}$ are $0$ and $\Delta_{\rm th}$. For inverse temperature $\beta>0$, its normalized Gibbs state is
+\[
+\gamma_\beta=\frac{e^{-\beta H_{\rm th}}}{\operatorname{tr}(e^{-\beta H_{\rm th}})}
+=\frac12\left[I-\tanh\!\left(\frac{\beta\Delta_{\rm th}}2\right)S\right].
+\tag{5.9}
+\]
+Because $\tanh(\log\Phi)=1/\sqrt5$, the prepared clock's stationary mean obeys the exact calibration
+\[
+\boxed{\begin{gathered}
+P_c=\gamma_{\beta_*}=\frac{L_{\rm ax}^{-1}}{\operatorname{tr}(L_{\rm ax}^{-1})}
+=\frac{L_{\rm ax}^{-1}}{\sqrt5},\\
+\beta_*\Delta_{\rm th}=2\log\Phi,\qquad
+L_{2\log\Phi}=Q^2.
+\end{gathered}}
+\tag{5.10}
+\]
+\textbf{Proof.} The spectral projections of $S$ are $(I\pm S)/2$, giving (5.9). Substitute $\tanh(\log\Phi)=1/\sqrt5$ and $S=(2Q-I)/\sqrt5$; the result is $(3I-Q)/5=P_c$. Equation (3.11) gives the positive-carriage expression and $L_{2\log\Phi}=Q^2$. $\square$ The Gibbs state, period-average and axial shift therefore share an exact two-state reference. Physical bath selection and temperature calibration retain their own inputs. [ER-PFT \S9.5; THERMAL-01.]
+
+\clearpage
+\begin{center}
+{\large\bfseries Section VI: Memory Is Recoverable Return}\\[0.2em]
+{\small\scshape Append \textbullet\ Invert \textbullet\ Compare \textbullet\ Continue}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{18. The occurrence constructor}
+
+For a finite sequence $M$ of typed receipts and a new receipt $r$, write
+\[
+M_{n+1}=\operatorname{snoc}(M_n,r_{n+1}),\qquad
+\operatorname{dropLast}(\operatorname{snoc}(M,r))=M,\quad
+\operatorname{last}(\operatorname{snoc}(M,r))=r.
+\tag{6.1}
+\]
+The two projections give a left inverse for the pair $(M,r)$: append is injective and all earlier records remain recoverable. If every cycle appends a receipt, $M_{n+k}$ has the strict predecessor $M_n$ for $k>0$. The phase can repeat without repeating its occurrence.
+
+An adequate receipt is a typed record
+\[
+r_n=(\mathrm{source},\mathrm{operation},\mathrm{reference},\mathrm{result},
+\mathrm{resolution},\mathrm{calibration},\mathrm{witnesses},n).
+\tag{6.2}
+\]
+Some fields can be carried by a declared uniform source authority rather than repeated in every printed row. Recovery of a promised read requires exactly the fields on which that read depends, by (2.5). [ER-PFT \S9.3.1; IMS CP-01.]
+
+\subsection*{19. The phase/record comparison}
+
+Let $\theta_n\in\mathbb R/2\pi\mathbb Z$ be the dial, $\Theta_n\in\mathbb R$ its unwrapped position and $M_n$ its history. A full turn may satisfy $\theta_{n+k}=\theta_n$ while $\Theta_{n+k}=\Theta_n+2\pi$ and $M_{n+k}\ne M_n$. The projections are
+\[
+\begin{array}{c|c}
+\mathrm{reader}&\mathrm{return\ or\ continuation}\;\\\hline
+\rho_{\rm phase}(\Theta)=e^{i\Theta}&\rho_{\rm phase}(\Theta+2\pi)=\rho_{\rm phase}(\Theta)\\
+\rho_{\rm lift}(\Theta)=\Theta&\rho_{\rm lift}(\Theta+2\pi)=\Theta+2\pi\\
+\rho_{\rm record}(M)=M&\rho_{\rm record}(M_{n+k})\ne\rho_{\rm record}(M_n)
+\end{array}
+\tag{6.3}
+\]
+The stationary return, lifted Difference and appended occurrence form one admissible comparison. Memory's office is phase/address; the reader coordinates it; the record retains its receipt.
+
+\subsection*{20. Operator order and the continuing gate}
+
+The four contacts of the minimum phase wheel are $1,i,-1,-i$. With the author's ordering, $L/R$ carries the directed diagonal passage; the read commits a value at its declared scope; $\operatorname{snoc}$ preserves the completed occurrence. The unit-zero keep $\varnothing(\pi)\varnothing$ and light-phase office $\Psi$ keep their authored coordinates. Bare $\varnothing$ is reserved for \textsc{Untypeable}; $\emptyset_{\rm set}$ denotes ordinary set emptiness.
+
+An admissibility policy $\mathrm{Adm}$ maps a judged comparison and its history to a set of allowed next transports. The gate tests the proposed continuation; the record carries the closed comparison. Its physical survival condition remains distinct from a gate verdict. This is the functional reading of
+\[
+\boxed{\text{CENTER CLOSES}\quad\mid\quad\text{SCOPE OPENS}.}
+\tag{6.4}
+\]
+
+\clearpage
+\begin{center}
+{\large\bfseries Section VII: The Twenty-Eight Relations}\\[0.2em]
+{\small\scshape Eight Offices \textbullet\ Seven Bands \textbullet\ Four Contacts}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{21. The complete pairwise carrier}
+
+Fix the eight named offices in the coordinate space $A_8=\mathbb R^8$:
+\[
+\mathcal O=(\mathrm{Gravity},\mathrm{Light},\mathrm{Memory},\mathrm{Motion},
+\mathrm{Color},\mathrm{Meaning},\mathrm{Recognition},\mathrm{Lift}).
+\tag{7.1}
+\]
+Every unordered pair has one exterior-coordinate address. Hence
+\[
+\boxed{\dim\Lambda^2A_8=\binom82=28.}
+\tag{7.2}
+\]
+This is the complete \emph{pair address space}. The 28 addresses can hold a general skew tensor; a single transported two-vector comparison occupies its decomposable subspace, with the additional relations shown below.
+
+\subsection*{22. One comparison in twenty-eight coordinates}
+
+For unit vectors $m,r\in A_8$, put
+\[
+a=m^{\mathsf T}r,\qquad
+D=mr^{\mathsf T}-rm^{\mathsf T},\qquad
+D_{ij}=m_ir_j-m_jr_i.
+\tag{7.3}
+\]
+The comparison has an exact reconstruction and norm balance:
+\[
+\boxed{r=am+D^{\mathsf T}m,\qquad
+a^2+\sum_{i<j}D_{ij}^2=1.}
+\tag{7.4}
+\]
+\textbf{Proof.} $D^{\mathsf T}m=r(m^{\mathsf T}m)-m(r^{\mathsf T}m)=r-am$. The exterior Lagrange identity gives $\sum_{i<j}D_{ij}^2=\|m\|^2\|r\|^2-(m^{\mathsf T}r)^2=1-a^2$. $\square$
+
+Since $D$ is a two-vector wedge, it has rank at most two and its coordinates satisfy all $\binom84=70$ Pl\"ucker relations
+\[
+D_{ij}D_{kl}-D_{ik}D_{jl}+D_{il}D_{jk}=0
+\qquad(i<j<k<l).
+\tag{7.5}
+\]
+For a supplied $D$ and a fixed unit reference $m$, the precise image test is
+\[
+D=mw^{\mathsf T}-wm^{\mathsf T},\qquad w=D^{\mathsf T}m,
+\qquad m^{\mathsf T}w=0.
+\tag{7.6}
+\]
+An arbitrary set of 28 stored differences therefore requires its own type test before it can be read as one two-vector comparison. The coordinates are complete; their realization carries its constraints.
+
+For example, choose $m=e_{\mathrm{Memory}}$ and $r=\cos\vartheta\,e_{\mathrm{Memory}}+\sin\vartheta\,e_{\mathrm{Motion}}$. Then $a=\cos\vartheta$, $D$ has the single pair component $D_{\mathrm{Memory},\mathrm{Motion}}=\sin\vartheta$ (in that ordering), and (7.4) is precisely $\cos^2\vartheta+\sin^2\vartheta=1$. The other 27 addresses remain available for other comparisons. [ER-PFT \S9.6.3; CMMM 010v.]
+
+\subsection*{23. The seven-round scanner}
+
+Let the eight flag addresses be $V=\{\infty\}\cup\mathbb Z_7$. For each $\ell\in\mathbb Z_7$ define the four-edge matching
+\[
+\boxed{\mathsf M_\ell=
+\{\{\infty,\ell\}\}\cup
+\{\{\ell+j,\ell-j\}:j=1,2,3\},\quad \bmod 7.}
+\tag{7.7}
+\]
+Every edge occurs once:
+\[
+\boxed{\bigsqcup_{\ell\in\mathbb Z_7}\mathsf M_\ell=E(K_8),
+\qquad |\mathsf M_\ell|=4,\quad 7\cdot4=28.}
+\tag{7.8}
+\]
+\textbf{Proof.} The infinity edge $\{\infty,\ell\}$ fixes its unique round. For finite distinct vertices $a,b\in\mathbb Z_7$, the round is determined uniquely by $2\ell=a+b\pmod7$, since 2 has an inverse modulo 7. The remaining vertices of each round form three disjoint pairs. Thus all 28 edges appear once. $\square$
+
+The address mirror fixes $\infty$ and sends $j\mapsto-j$ on $\mathbb Z_7$. Applied to (7.7), it carries $\mathsf M_\ell$ onto $\mathsf M_{-\ell}$ exactly. The source assigns opposite signed band scores to these reflected rounds, with band $0$ fixed.
+
+The root reflections $H,S$ generate the order-eight group $D_4=\{\pm I,\pm H,\pm S,\pm C_1\}$; its regular action supplies the eight flag positions. To display all office pairs in a human reading, choose the explicit chart $\infty\mapsto\mathrm{Motion}$ and $0,\ldots,6\mapsto(\mathrm{Gravity},\mathrm{Light},\mathrm{Memory},\mathrm{Color},\mathrm{Meaning},\mathrm{Recognition},\mathrm{Lift})$. This chart pairs office names with flag addresses; the $D_4$-equivariant color adapter has its own matrix below.
+
+\begin{center}
+\setlength{\tabcolsep}{4pt}
+{\footnotesize\begin{tabular}{@{}c p{0.87\linewidth}@{}}\toprule
+$\ell$&The four relations at the selected band\\\midrule
+0 & Motion--Gravity; Light--Lift; Memory--Recognition; Color--Meaning\\
+1 & Motion--Light; Memory--Gravity; Color--Lift; Meaning--Recognition\\
+2 & Motion--Memory; Color--Light; Meaning--Gravity; Recognition--Lift\\
+3 & Motion--Color; Meaning--Memory; Recognition--Light; Lift--Gravity\\
+4 & Motion--Meaning; Recognition--Color; Lift--Memory; Gravity--Light\\
+5 & Motion--Recognition; Lift--Meaning; Gravity--Color; Light--Memory\\
+6 & Motion--Lift; Gravity--Recognition; Light--Meaning; Memory--Color\\\bottomrule
+\end{tabular}}
+\end{center}
+
+The source's signed-band chart reads $(-3,-2,-1,0,1,2,3)$ as Red/$\Psi$, Orange/$\Theta$, Yellow/$\theta$, Green/$\pi$, Blue/$e$, Indigo/$\Phi$, Violet/$\Lambda$, with score reversal across the central green band. This is the seven-band source address, distinct from the older CMMM semantic-color codebook. The 28-pair partition itself is independent of the choice of visible colors. [IMS MC.4; MMS \S16; CMMM Step~5.]
+
+\subsection*{24. Four contacts per band}
+
+The four-beat cadence and its completed return read
+\[
+\boxed{\mathrm{Motion}_\Phi\to\mathrm{Gravity}_\Phi
+\to\mathrm{Light}_\Phi\to\mathrm{Memory}_\Phi
+\to\mathrm{Return},\qquad
+\sigma=(\mathrm{Strong},\mathrm{Weak},\mathrm{Weak},\mathrm{Strong}).}
+\tag{7.9}
+\]
+The source word is $(\mathrm{Time},\zeta_{\Delta,M},\zeta_{\Delta,M},\mathrm{Time})$. Motion and Memory hold the two stressed boundary positions; Gravity and Light supply the two interior comparison positions. Return closes the four contacts: Memory carries the read meaning into the next admissible turn. The four-operator cadence organizes seven rounds of four pair addresses each. Its \emph{sequential} delivery index $n\bmod4$ is distinct from the order-four \emph{subgroup} of the global phase registry, specified in the next section. [CMMM Step~5 v0.3, \S\S0.1, 5.1, 5.8.]
+
+\clearpage
+\begin{center}
+{\large\bfseries Section VIII: Curvature and Color}\\[0.2em]
+{\small\scshape Cochains \textbullet\ Brackets \textbullet\ Equivariance \textbullet\ Spectral Floor}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{25. The complete eight-vertex cochain complex}
+
+Take the complete eight-vertex two-skeleton with $8$ vertices, $28$ oriented edges and $56$ oriented triangles. On counting-inner-product cochains $C^0=\mathbb R^8$, $C^1=\mathbb R^{28}$ and $C^2=\mathbb R^{56}$ define
+\[
+(d_0s)_{ij}=s_j-s_i,\quad
+(d_1u)_{ijk}=u_{ij}+u_{jk}-u_{ik}\quad(i<j<k).
+\tag{8.1}
+\]
+The coboundary squares to zero, $d_1d_0=0$, and a direct coefficient computation gives
+\[
+\boxed{d_0d_0^{\mathsf T}+d_1^{\mathsf T}d_1=8I_{28},\qquad
+P_{\mathrm{grad}}=\tfrac18d_0d_0^{\mathsf T},\quad
+P_{\mathrm{curv}}=I-P_{\mathrm{grad}}.}
+\tag{8.2}
+\]
+\textbf{Proof.} On each oriented edge, the diagonal contribution of $d_0d_0^{\mathsf T}$ is 2 and that of $d_1^{\mathsf T}d_1$ is 6 (one for each other vertex). Off-diagonal edge pairs sharing a vertex have opposite incidence signs in the two operators and cancel. Disjoint edges give zero. The resulting matrix is $8I_{28}$. Since $d_0^{\mathsf T}d_0=8I_8-\mathbf1\mathbf1^{\mathsf T}$, $d_0$ has rank seven and $P_{\mathrm{grad}}$ is its orthogonal image projector. $\square$
+
+Consequently
+\[
+\boxed{d_1^{\mathsf T}d_1=8P_{\mathrm{curv}},\quad
+\dim\operatorname{im}P_{\mathrm{curv}}=21,\quad
+\operatorname{spec}(d_1^{\mathsf T}d_1)=\{0^{(7)},8^{(21)}\}.}
+\tag{8.3}
+\]
+Every one of the 28 seam positions has a finite curvature test, while the seven-gradient subspace carries its own null read. [IMS (13.2o)--(13.2p).]
+
+\subsection*{26. The eight-dimensional color bracket}
+
+Use $\mathfrak{su}(3)$ with orthonormal anti-Hermitian basis $C_a=-i\lambda_a/2$ and metric $\kappa(X,Y)=-2\operatorname{tr}(XY)$. Its bracket is $[C_a,C_b]=\sum_cf_{abc}C_c$. The independent nonzero ascending structure constants are
+\[
+\begin{gathered}
+f_{123}=1,\qquad
+f_{147}=f_{246}=f_{257}=f_{345}=\frac12,\\
+f_{156}=f_{367}=-\frac12,\qquad
+f_{458}=f_{678}=\frac{\sqrt3}{2};
+\end{gathered}
+\tag{8.4}
+\]
+all others follow from total antisymmetry. On the ordered edge basis $(i,j)$, $0\le i<j<8$, set $B_{c,(i,j)}=f_{i+1,j+1,c+1}$. Then the alternating bracket map
+\[
+b_c:\Lambda^2\mathfrak{su}(3)\longrightarrow\mathfrak{su}(3),
+\qquad b_c(X\wedge Y)=[X,Y]
+\tag{8.5}
+\]
+has rank eight and kernel dimension twenty. Jacobi follows from associativity of matrix multiplication; metric invariance follows from cyclicity of trace. The bracket therefore reads a complete eight-component color output from the 28-dimensional pair carrier. [IMS MC.1--MC.3.]
+
+\subsection*{27. One exact equivariant adapter}
+
+The regular $D_4$ flag module and the selected adjoint $D_4$ module in $\mathfrak{su}(3)$ have the same character. An explicit orthogonal intertwiner $T_0$ fixes their actual comparison. Put $s_0=\sqrt2/4$ and $h_0=1/2$; in the ordered Gell--Mann basis it is
+\[
+{\small T_0=\begin{pmatrix}
+s_0&-s_0&-s_0&s_0&s_0&-s_0&-s_0&s_0\\
+s_0&s_0&-s_0&-s_0&-s_0&-s_0&s_0&s_0\\
+s_0&-s_0&s_0&-s_0&-s_0&s_0&-s_0&s_0\\
+0&-h_0&0&-h_0&h_0&0&h_0&0\\
+h_0&0&-h_0&0&0&h_0&0&-h_0\\
+0&-h_0&0&h_0&-h_0&0&h_0&0\\
+-h_0&0&-h_0&0&0&h_0&0&h_0\\
+s_0&s_0&s_0&s_0&s_0&s_0&s_0&s_0
+\end{pmatrix}.}
+\tag{8.6}
+\]
+Direct row products give $T_0^{\mathsf T}T_0=I_8$; its columns are the orbit of the selected first column under the flag action, so $T_0\lambda(g)=\rho(g)T_0$ for $g\in D_4$. The induced exterior-square transport is
+\[
+(\Lambda^2T_0)_{(a,b),(i,j)}=T_{0,ai}T_{0,bj}-T_{0,aj}T_{0,bi},
+\quad
+B_D=T_0^{\mathsf T}B(\Lambda^2T_0).
+\tag{8.7}
+\]
+The chosen adapter connects the eight flags to the eight-dimensional color algebra while preserving metric and bracket. Its selection is part of the source datum. [IMS MC.6--MC.8.]
+
+\subsection*{28. The curvature--color floor}
+
+Let $(J_z)_{ij}=\delta_{i+j,7}$ in zero-based indices. The antipodal involution satisfies $J_z^2=I_8$ and $\operatorname{tr}J_z=0$. Substituting (8.4)--(8.7) gives two finite Gram identities:
+\[
+B_DB_D^{\mathsf T}=\frac32I_8,\qquad
+\frac18(B_Dd_0)(B_Dd_0)^{\mathsf T}=\frac38(I_8-J_z).
+\tag{8.8}
+\]
+The first follows from $\sum_{a,b}f_{cab}f_{dab}=3\delta_{cd}$ and the unordered-edge normalization. For the second, each column of $B_Dd_0$ is obtained from the bracket with $\sigma=\sum_{j=0}^7T_0e_j$; the nine structure constants (8.4) and eight columns (8.6) give the displayed Gram product by exact arithmetic.
+
+Subtracting the gradient projector from the full bracket Gram yields
+\[
+\boxed{\begin{aligned}
+B_DP_{\mathrm{grad}}B_D^{\mathsf T}&=\frac38(I_8-J_z),\\
+B_DP_{\mathrm{curv}}B_D^{\mathsf T}&=\frac98I_8+\frac38J_z
+\succeq\frac34I_8.
+\end{aligned}}
+\tag{8.9}
+\]
+Since $J_z$ has four positive and four negative eigenvalues,
+\[
+\boxed{\operatorname{spec}(B_DP_{\mathrm{curv}}B_D^{\mathsf T})
+=\{(3/2)^{(4)},(3/4)^{(4)}\},\quad
+\operatorname{rank}(B_D|_{\operatorname{im}P_{\mathrm{curv}}})=8,\quad
+\dim\ker=13.}
+\tag{8.10}
+\]
+This is the exact positive curvature--color floor on the finite chosen cochain carrier. All matrix entries needed to replay it are present in (8.1), (8.4), (8.6), and (8.7). Its eigenvalues are properties of that finite color map. [IMS MC.8--MC.9, (13.2ac)--(13.2ad).]
+
+\clearpage
+\begin{center}
+{\large\bfseries Section IX: The Four-Beat Reader}\\[0.2em]
+{\small\scshape Motion \textbullet\ Gravity \textbullet\ Light \textbullet\ Memory \textbullet\ Return}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{29. Two coordinates on the same 28-position wheel}
+
+The nominal cyclic address space is $\mathbb Z_{28}$, and its Chinese-remainder coordinates are
+\[
+\boxed{\mathbb Z_{28}\cong\mathbb Z_4\times\mathbb Z_7.}
+\tag{9.1}
+\]
+Its four-phase subgroup has addresses $0,7,14,21\leftrightarrow1,i,-1,-i$; its seven-position subgroup is generated by $4$. Sequential delivery uses $p=n\bmod4$ to select the stress pattern $\sigma_p$ from (7.9). These are two simultaneous, separately defined readings of the finite registry.
+
+For the nominal angle $\Theta_n^\circ$, and a realized angle $\widetilde\Theta_n$, the turn law is
+\[
+\Theta_{n+1}^\circ=\Theta_n^\circ+\frac{\pi}{14},\qquad
+\widetilde\Theta_{n+1}=\widetilde\Theta_n+
+\frac{\pi}{14}+\eta_n,
+\tag{9.2}
+\]
+where $|\eta_n|\le\beta_{\sigma_{n\bmod4}}$ under the declared timing policy and the increment remains positive. The angular read is modulo $2\pi$. One nominal circuit therefore gives
+\[
+\boxed{\Theta_{n+28}^\circ=\Theta_n^\circ+2\pi,
+\quad\theta_{n+28}^\circ=\theta_n^\circ,\quad
+\widetilde\Theta_{n+28}-\widetilde\Theta_n
+=2\pi+\sum_{k=0}^{27}\eta_{n+k}.}
+\tag{9.3}
+\]
+The realized return is exact if the perturbations sum to zero. A certified bounded return keeps the bound $|\sum\eta|\le\varepsilon_M^\Theta$ as its own evidence. The nominal return is exact by construction. [CMMM Step~5 v0.3, \S\S5.1, 5.6--5.7.]
+
+\subsection*{30. A model supplies the difference reader}
+
+A declared model $M$ fixes word space $W_M$, returned-observation space $Y_M$, total maps $\operatorname{Return}_M,\operatorname{Reference}_M:W_M\times\mathbb R^2\to Y_M$, and a comparison
+\[
+\zeta_{\Delta,M}:Y_M\times Y_M\to\mathbb R_{\ge0},\qquad
+\varepsilon_M:W_M\to\mathbb R_{\ge0}.
+\tag{9.4}
+\]
+For the selected word $w_n$ and the Fibonacci lift $v_{n+1}=Qv_n$, the local residual is
+\[
+\boxed{d_n=\zeta_{\Delta,M}\!\left(
+\operatorname{Return}_M(w_n,Qv_n),
+\operatorname{Reference}_M(w_n,v_n)\right).}
+\tag{9.5}
+\]
+The $\zeta_{\Delta,M}$ notation belongs to this comparison model. The analytic Riemann $\zeta$ has a different input and codomain, supplied later in Section~X. A particular physical measurement requires its own model port.
+
+\subsection*{31. The four-result comparison type}
+
+The admitted result has one of four distinct constructors:
+\[
+\mathsf{Closure}_M(d_n)=
+\begin{cases}
+\mathsf{Exact}(0), & d_n=0,\\
+\mathsf{Bounded}(d_n,\varepsilon_M,e_n), & 0<d_n\le\varepsilon_M,\ \text{with witness }e_n,\\
+\mathsf{Refused}(d_n,\rho_n), & \rho_n\text{ refutes the requested certificate},\\
+\mathsf{Unknown}(d_n), & \text{the requested decision remains undecided}.
+\end{cases}
+\tag{9.6}
+\]
+This sum type separates a zero residual, a certified tolerance, a witnessed refusal and an incomplete decision. It gives a definite place to each comparison without borrowing authority from another result. A cadence-timing certificate is carried on its own axis.
+
+\subsection*{32. One pure read/write step}
+
+A state consists of $A_n=(v_n,\Theta_n^\circ,\widetilde\Theta_n,\mathcal H_n)$ together with declared model and policy data. The read/write map first evaluates (9.5), constructs the typed result (9.6), and emits
+\[
+\begin{aligned}
+&v_{n+1}=Qv_n,\quad
+\Theta_{n+1}^\circ=\Theta_n^\circ+\pi/14,\\
+&\widetilde\Theta_{n+1}=\widetilde\Theta_n+\pi/14+\eta_n,\\
+&\mathcal H_{n+1}=\operatorname{snoc}(\mathcal H_n,r_n),\\
+&\mathcal U_{n+1}=\operatorname{Adm}_M(\mathsf{Closure}_M(d_n),\mathcal H_{n+1}).
+\end{aligned}
+\tag{9.7}
+\]
+Here $r_n$ includes the addressed angles, stress position, word, evidence, comparison, result and occurrence index. $\mathcal U_{n+1}$ is the set of proposed admissible next transports. The pure reader produces that set; an executing controller requires its separately declared placement. The returned evidence constrains which move can be admitted next. [CMMM Step~5 v0.3, \S\S5.2--5.4, 5.8.]
+
+\subsection*{33. The exact 28-step lift}
+
+For $v_0=(1,0)^{\mathsf T}$ the integer recurrence gives
+\[
+\boxed{Q^{28}v_0=(514229,317811)^{\mathsf T},\qquad
+(Q^{28})^{\mathsf T}GQ^{28}=G.}
+\tag{9.8}
+\]
+The first identity follows by the recurrence $Q(a,b)=(a+b,a)$; the second follows from $Q^{\mathsf T}GQ=-G$ and the even exponent. Combined with (9.3) and (6.1):
+\[
+\boxed{\theta_{n+28}^\circ=\theta_n^\circ,\qquad
+\mathcal H_n\prec\mathcal H_{n+28},\qquad
+\Delta_{\mathrm{carried}}\ \mathrm{addressable}.}
+\tag{9.9}
+\]
+The phase and signed interval return at their declared resolutions. The integer state and receipt history retain the intervening 28 steps. This is the complete finite Step-5 return form. [CMMM Step-5 August closure audit; IMS CP-01.]
+
+\subsection*{34. Color, meaning, memory, motion in one transaction}
+
+Motion carries $Qv_n$ forward. Gravity tests the seam; Light reads the difference; Memory retains the phase, address, and occurrence. Color carries the 28 pair addresses and seven-band schedule, including the curvature--bracket read (8.9); Recognition reads the result, and Lift carries its continuation. Return combines the meaning retained in Memory with the next admissible turn. The receipt endures.
+
+\clearpage
+\begin{center}
+{\large\bfseries Section X: The Analytic and Physical Readers}\\[0.2em]
+{\small\scshape Parallel Carriers \textbullet\ Named Junctions \textbullet\ One Receipt}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{35. The theta--Mellin phase reader}
+
+On the root phase plane, $C_1^2=-I$ and $\rho_t(\lambda)=e^{t\lambda C_1/2}$. With the theta series $\psi(x)=\sum_{n\ge1}e^{-\pi n^2x}$, define the fixed Riemann weight
+\[
+K_R(\lambda)=8e^{-\lambda/4}\frac{d}{d\lambda}
+\left(e^{3\lambda/2}\psi'(e^\lambda)\right).
+\tag{10.1}
+\]
+Its operator-valued phase integral is
+\[
+\boxed{\mathcal Z(t)=\int_0^\infty K_R(\lambda)e^{t\lambda C_1/2}\,d\lambda
+=A(t)I+B(t)C_1.}
+\tag{10.2}
+\]
+Taking the trace and the oriented phase coefficient gives
+\[
+\begin{aligned}
+A(t)&=\int_0^\infty K_R(\lambda)\cos(t\lambda/2)\,d\lambda
+=\xi(\tfrac12+it),\\
+B(t)&=\int_0^\infty K_R(\lambda)\sin(t\lambda/2)\,d\lambda.
+\end{aligned}
+\tag{10.3}
+\]
+The scalar identity uses the stated completed-function normalization of the Riemann theta--Mellin formula. The root turn supplies the second, oriented coordinate. The positive phase-plane metric is
+\[
+\frac12\operatorname{tr}(\mathcal Z(t)^{\mathsf T}\mathcal Z(t))=A(t)^2+B(t)^2.
+\tag{10.4}
+\]
+Reflection $t\mapsto-t$ preserves $A$ and reverses $B$; the full phase reader retains both quadratures. The analytic variable $t$ is spectral, $\lambda$ is logarithmic integration position, and $s=mc^2t_{\rm phys}/\hbar$ in the prepared Dirac clock retains its different physical parameter. [ER-PFT \S8.5.1.]
+
+\subsection*{36. Golden cells in the analytic carrier}
+
+The axial step provides a cell length $T=2\log\Phi$. Decompose $\lambda=kT+v$, $k\ge0$ and $0\le v<T$, and put $\mathcal H_t=e^{tTC_1/2}$. Then
+\[
+\boxed{\mathcal Z(t)=\sum_{k=0}^\infty\int_0^T
+K_R(v+kT)\,\rho_t(v)\mathcal H_t^k\,dv.}
+\tag{10.5}
+\]
+This is the interval decomposition of (10.2), with the phase multiplication $\rho_t(v+kT)=\rho_t(v)\mathcal H_t^k$. It is an exact analytic use of the same golden axial carriage length. The completed function $\xi$, the root operator $C_1$ and the physical coframe $\Pi$ retain their distinct carriers. The integral can be recorded beside the field and cadence reads without identifying their unrelated codomains.
+
+\subsection*{37. The charged-coordinate phase adapter}
+
+Let $\rho_{\rm ph}(x,y)=x+iy$, $\iota_+(z)=(z,0)^{\mathsf T}$ and $U_\theta^{\mathcal H}=\mathrm{diag}(e^{i\theta},1)$ on a declared Higgs doublet coordinate chart. The intertwining identity is
+\[
+\iota_+\rho_{\rm ph}(\mathcal Z(t)v)
+=\int_0^\infty K_R(\lambda)
+U^{\mathcal H}_{t\lambda/2}\,\iota_+\rho_{\rm ph}(v)\,d\lambda.
+\tag{10.6}
+\]
+At $v=(1,0)^{\mathsf T}$, the upper complex component is $A(t)+iB(t)$. Every phase turn $U_\theta^{\mathcal H}$ fixes the neutral Higgs-vacuum direction. This is a defined coordinate intertwiner; a spacetime gauge connection or optical holonomy enters through its own field map. [ER-PFT \S\S5.5, 8.5.1.]
+
+\subsection*{38. Finite phase and scope addresses}
+
+The separate four-phase and 137-address registers combine by coprime arithmetic:
+\[
+\mathbb Z_4\times\mathbb Z_{137}\cong\mathbb Z_{548},
+\quad (p,s)\mapsto137p+4s\pmod{548}.
+\tag{10.7}
+\]
+The inverse reads $p\equiv n\pmod4$ and $s\equiv103n\pmod{137}$, since $4\cdot103\equiv1\pmod{137}$. This is an exact finite address chart. Its occurrence count remains separate from the cyclic label and from the CMMM 28-position cadence. [MMS, Finite Address; ER-PFT \S8.1.]
+
+\clearpage
+\begin{center}
+{\large\bfseries Section XI: Matter, Field, and Feedback}\\[0.2em]
+{\small\scshape Coframe \textbullet\ Source \textbullet\ Equation \textbullet\ Witness}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{39. The action and its independent variations}
+
+On a Lorentzian four-manifold, with invertible coframe $\Pi$, the supplied gravity--matter action has the standard form
+\[
+\mathcal S=\int_M\sqrt{-g}\,d^4x\,
+\left[\frac{R-2\Lambda_e}{2\kappa}
+-\frac14F_{\mu\nu}F^{\mu\nu}
++\mathcal L_{\rm Dirac}+\mathcal L_{\rm gauge,Higgs,Yukawa}\right],
+\tag{11.1}
+\]
+where the source convention fixes the Clifford matrices, chiral representations, gauge connections, Higgs potential and Yukawa couplings. The four-dimensional metric is read through (R), and gauge connections vary independently. A constrained $F=f(\Pi)$ branch uses its explicit multiplier construction; the independent null-wave witness below uses $F=dA$.
+
+For a symmetric metric perturbation $h$, the coframe admits the exact right inverse
+\[
+\boxed{\delta\Pi=\frac12\Pi g^{-1}h\qquad\Longrightarrow\qquad\delta g=h.}
+\tag{11.2}
+\]
+\textbf{Proof.} Differentiate $g=\Pi^{\mathsf T}\widehat\eta\Pi$ and substitute $\delta\Pi$:
+\[
+\delta g=\tfrac12h^{\mathsf T}g^{-1}g+\tfrac12g g^{-1}h=h.
+\]
+Thus the full coframe variation spans every symmetric metric variation. On the matter equations, with the induced Levi--Civita spin-connection and boundary variations included, its Euler equation is equivalent to Einstein--matter balance
+\[
+R^{\mu\nu}-\tfrac12 Rg^{\mu\nu}+\Lambda_e g^{\mu\nu}
+=\kappa T^{\mu\nu}.
+\tag{11.3}
+\]
+The gauge field equations follow from their independent variations, and the matter equations determine the corresponding sources. [ER-PFT \S7.1.1; CFEQ-01 16/0.]
+\subsection*{40. A regular constrained witness}
+
+On its specified regular simple-magnetic branch, the IMS Suture constraint map has a rank-16 Jacobian and an explicit nonzero selected minor:
+\[
+\operatorname{rank}D\mathcal S=16,\qquad
+\det(\mathrm{selected\ minor})=368640\ne0.
+\tag{11.4}
+\]
+Its constrained action reduces to Einstein--Maxwell with the specified ADM and $U(1)$ generators. Its local phase-space count gives
+\[
+\boxed{\frac12\bigl[124-2(26)-64\bigr]=4}
+\tag{11.5}
+\]
+physical degrees of freedom on that branch. The nonzero minor certifies the regularity required by this finite reduction. [IMS Suture \S\S5--6, (MS.1)--(MS.8).]
+
+\subsection*{41. An explicit self-sourced wave}
+
+For $\kappa,q>0$ and $m=\Lambda_e=0$, use coordinates $(u,v,x,y)$. Fix the source's $(-+++)$ Clifford convention by
+\[
+\beta=\operatorname{diag}(I_2,-I_2),\qquad
+\alpha_k=\begin{pmatrix}0&\sigma_k\\\sigma_k&0\end{pmatrix},\qquad
+\gamma^0=i\beta,\quad\gamma^k=i\beta\alpha_k,
+\tag{11.5a}
+\]
+where $\sigma_1,\sigma_2,\sigma_3$ are the standard Pauli matrices. The exact Einstein--Maxwell--Dirac data are:
+\[
+\begin{aligned}
+\mathcal H_{\rm pp}(x)&=-\kappa\left(x^2+\tfrac14x^4\right),\\
+g&=-2\,du\,dv+dx^2+dy^2+\mathcal H_{\rm pp}(x)\,du^2,\\
+A&=\tfrac12x^2\,du,\qquad F=dA,\\
+\psi&=\frac{e^{-iqu}}{\sqrt{2\sqrt2q}}(1,0,1,0)^{\mathsf T}.
+\end{aligned}
+\tag{11.6}
+\]
+The source's explicit spin connection and spinor basis give
+\[
+\gamma^\mu D_\mu\psi=0,\qquad
+\nabla_\mu F^{\mu\nu}=j^\nu,
+\quad j^\nu=iq\bar\psi\gamma^\nu\psi,\quad j^v=-1.
+\tag{11.7}
+\]
+The nonzero null stress components are
+\[
+T_{uu}^{\psi}=1+\frac{x^2}{2},\qquad
+T_{uu}^{\rm EM}=x^2,
+\qquad
+R_{uu}=\kappa\left(1+\frac32x^2\right)
+=\kappa(T_{uu}^{\psi}+T_{uu}^{\rm EM}),\quad R=0.
+\tag{11.8}
+\]
+The field-side calculation uses $F=x\,dx\wedge du$ and $\sqrt{-\det g}=1$; hence $\nabla_\mu F^{\mu v}=-1$. The Brinkmann curvature is
+\[
+R_{uu}=-\tfrac12(\partial_x^2+\partial_y^2)\mathcal H_{\rm pp}
+=\kappa(1+\tfrac32 x^2).
+\tag{11.8a}
+\]
+The displayed coframe, Clifford basis, spinor, and induced Levi--Civita spin connection supply the Dirac equation and its source stress in (11.7)--(11.8). The Maxwell current comes from the spinor; the curvature comes from both stress tensors. Thus an explicit \emph{self-sourced massless} coupled witness exists: \texttt{H-03} is closed. The independently defined null $F=dA$ occupies its own field branch. The general law taking a previous record into an arbitrary next coupled source retains the separate \texttt{O-14} address. [ER-PFT \S9.3.1; SEAM-01 61/0.]
+
+One global coframe for this particular wave is
+\[
+\begin{aligned}
+e^0&=\bigl[(1-\mathcal H_{\rm pp}/2)du+dv\bigr]/\sqrt2,&e^1&=dx,\\
+e^3&=\bigl[(-1-\mathcal H_{\rm pp}/2)du+dv\bigr]/\sqrt2,&e^2&=dy.
+\end{aligned}
+\qquad g=-(e^0)^2+(e^1)^2+(e^2)^2+(e^3)^2.
+\tag{11.9}
+\]
+Choose a positive sampling step $h_s$ and compare ambient components at $u=nh_s$, identifying frames by translation. Let $x_n$ retain $(g,A,F,\psi,j,T^{\rm EM},T^\psi)$ on that slice. All source components are translation-invariant except the carried spinor phase:
+\[
+\boxed{\begin{aligned}
+\psi_{n+1}&=e^{-iqh_s}\psi_n,\\
+\Theta_n&=(n,[n]_{18},[n]_{548}),\\
+r_n&=(\Theta_n,x_n),\qquad R_{n+1}=\operatorname{snoc}(R_n,r_n).
+\end{aligned}}
+\tag{11.10}
+\]
+This is a fully specified source-addressed recurrence \emph{on the explicit wave}. Translation supplies its transport; the phase identifies the changed spinor; the split append retains every sampled occurrence. The law assigning a next coupled field solution to arbitrary recorded prior data remains at \texttt{O-14}. [ER-PFT \S9.3.1.]
+
+\subsection*{42. Coupling to the physical reader}
+
+The contact/coframe branch supplies $g$, a specified electromagnetic field placement, local spin data and the admissibility of field comparisons. The prepared clock supplies a phase; the analytic branch supplies $A(t)$ and $B(t)$; the CMMM transaction supplies a local read and an appendable receipt. Their common junction is a \emph{typed payload} that retains each source, transport and calibration. A physical assertion uses the field equations and their own source data. An analytic assertion uses its completed-function reader. A finite ledger assertion uses its exact 28-address carrier.
+
+\clearpage
+\begin{center}
+{\large\bfseries Section XII: Color and the Spectral Read}\\[0.2em]
+{\small\scshape Finite Floor \textbullet\ Observable Return \textbullet\ Conditional Transfer}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{43. The observable vacuum-sector reader}
+
+For a gauge theory $G$, assume a self-adjoint Hamiltonian $H_G\ge0$, a unique normalized vacuum $\Omega_G$ with $H_G\Omega_G=0$, nonzero excitation space, and a unital bounded gauge-invariant observable $*$-algebra $\mathfrak A_G$ cyclic on $\Omega_G$. Put
+\[
+\omega_G(A)=\langle\Omega_G,A\Omega_G\rangle,\qquad
+B_A=A-\omega_G(A)I,\qquad
+\Delta_G^*=\inf\operatorname{spec}(H_G|_{\Omega_G^\perp}).
+\tag{12.1}
+\]
+The complete normalized read is
+\[
+\boxed{\begin{aligned}
+q_G(\tau)
+&=\sup_{\substack{A\in\mathfrak A_G\\B_A\Omega_G\ne0}}
+\frac{\langle B_A\Omega_G,e^{-\tau H_G}B_A\Omega_G\rangle}
+{\|B_A\Omega_G\|^2}\\
+&=e^{-\tau\Delta_G^*},\qquad \tau>0.
+\end{aligned}}
+\tag{12.2}
+\]
+\textbf{Proof.} Centered observable vectors are orthogonal to $\Omega_G$ and dense in the excitation subspace by vacuum cyclicity. Their normalized quadratic forms have supremum equal to the operator norm of the positive semigroup on that space. The spectral theorem gives $\|e^{-\tau H_G}|_{\Omega_G^\perp}\|=e^{-\tau\inf\operatorname{spec}(H_G|_{\Omega_G^\perp})}$. $\square$
+
+The gap criterion and its fixed positive energy calibration follow:
+\[
+\boxed{\Delta_G^*>0\iff q_G(\tau_0)<1,\quad\tau_0>0;
+\qquad q_G(s/E_*)=e^{-s\Delta_G^*/E_*},\ E_*>0.}
+\tag{12.3}
+\]
+This is a complete spectral equivalence on the stipulated physical sector. [IMS C.4--C.8d; R5.]
+
+\subsection*{44. A fixed-lattice witness}
+
+For a Gauss-reduced $SU(2)$ plaquette at fixed lattice spacing $a>0$ and coupling $g>0$, the source operator is
+\[
+H_{\square}=\frac{g^2}{2a}\operatorname{diag}_{n\ge0}[n(n+2)]
++\frac{2I-S_{\rm shift}-S_{\rm shift}^*}{ag^2}.
+\tag{12.4}
+\]
+Here $S_{\rm shift}$ is the unilateral sequence shift; it is distinct from the root generator $S$. Gauss reduction on the four-link square gives the physical class-function space $L^2(SU(2))^{\rm Ad}$ with orthonormal characters $|n\rangle=\chi_{n/2}$, $n\ge0$. Its electric Casimir is $4j(j+1)=n(n+2)$, and the fundamental-character multiplication rule is
+\[
+\chi_{1/2}\chi_{n/2}=\chi_{(n+1)/2}+\chi_{(n-1)/2},
+\qquad \chi_{-1/2}=0.
+\tag{12.4a}
+\]
+Consequently the magnetic potential $[2-\chi_{1/2}]/(ag^2)$ is exactly $[2I-S_{\rm shift}-S_{\rm shift}^*]/(ag^2)$ on that basis. This derives (12.4) from the finite plaquette's character and Casimir data.
+
+For $P_N=\sum_{n=0}^N|n\rangle\langle n|$, set $S_N=P_NS_{\rm shift}P_N$. Retain the electric diagonal on the common $\ell^2$ space, and replace the hopping by $S_N+S_N^*$. These bounded operators converge strongly to $S_{\rm shift}+S_{\rm shift}^*$. The electric diagonal has compact resolvent; bounded perturbation preserves compactness. The resolvent identity then gives
+\[
+\bigl\|(H_N-i)^{-1}-(H_\square-i)^{-1}\bigr\|
+\le\bigl\|(H_N-i)^{-1}\bigr\|\,
+\bigl\|(V_N-V)(H_\square-i)^{-1}\bigr\|\longrightarrow0.
+\tag{12.4b}
+\]
+The last norm tends to zero because a uniformly bounded strongly convergent operator sequence acts uniformly on the compact image of a unit ball. The tridiagonal irreducible blocks have simple lowest eigenvalues; the limiting Jacobi operator has a simple ground state. Norm-resolvent convergence gives a common positive gap for the vacuum-shifted finite-cutoff family at each fixed $a,g>0$. [IMS (13.2u)--(13.2w), (ML.1)--(ML.2); R5.]
+
+\subsection*{45. A positive gap through a limit}
+
+On one common physical Hilbert and energy reference, suppose $\widehat H_\lambda\ge0$ are self-adjoint with unique zero-energy vacua and rank-one projections $P_{0,\lambda}$. Assume
+\[
+\widehat H_\lambda\xrightarrow{\mathrm{strong\ resolvent}}H_G,
+\quad P_{0,\lambda}\xrightarrow{\mathrm{strong}}P_{0,G},\quad
+\widehat H_\lambda\succeq\delta(I-P_{0,\lambda}),\ \delta>0.
+\tag{12.5}
+\]
+Then
+\[
+\boxed{H_G\succeq\delta(I-P_{0,G}),
+\qquad q_G(\tau)\le e^{-\tau\delta}<1.}
+\tag{12.6}
+\]
+\textbf{Proof.} Functional calculus gives
+\[
+e^{-\tau\widehat H_\lambda}
+\preceq P_{0,\lambda}+e^{-\tau\delta}(I-P_{0,\lambda}).
+\]
+Strong-resolvent convergence implies strong convergence of the bounded semigroups. Passing the quadratic-form inequality to the limit using strong convergence of $P_{0,\lambda}$ gives the same estimate for $e^{-\tau H_G}$. The spectral theorem then yields $H_G\succeq\delta(I-P_{0,G})$, and (12.2) supplies the stated bound. $\square$
+
+The finite color curvature bound (8.9), the fixed plaquette (12.4), and this transfer theorem each close at their stated carriers. The universal four-dimensional continuum Yang--Mills construction and a uniform positive physical estimate for every compact simple group retain the source's \texttt{IMS-PHY-01}/\texttt{YM-GAP-01} prediction and application requirement. [IMS (13.2k), FM.1; R5.]
+
+\clearpage
+\begin{center}
+{\large\bfseries Section XIII: The Single Read}\\[0.2em]
+{\small\scshape Recoverable Comparison \textbullet\ Retained Source \textbullet\ Next Pickup}
+\end{center}
+\vspace{0.4em}\hrule\vspace{0.7em}
+
+\subsection*{46. The four-branch receipt}
+
+A complete CMMM transaction carries the minimum root; a mirror/axial transport; the physical coframe and its selected fields; the analytic phase reader; and the four-contact/28-position cadence. Those branches have different input types. A single occurrence can retain them without erasing their native carriers by storing the specified source-addressed tuple
+\[
+\begin{aligned}
+r_n=(&J^*,\Gamma,n,\mathrm{reference},\mathrm{transport},
+\rho,\mathrm{comparison},\\[-0.2em]
+&\mathrm{root\ witness},\mathrm{frame\ witness},
+\mathrm{analytic\ witness},\mathrm{phase\ witness},
+\mathrm{admissibility}).
+\end{aligned}
+\tag{13.1}
+\]
+The tuple's type requires every claimed comparison to specify the map under which its two terms share a target. It retains the conditional physical data and the exact finite data under the same rule: their references survive storage.
+
+The parallel branches combine by a product read on their declared input spaces:
+\[
+\rho_{\mathcal P}=\rho_{\rm field}\times\rho_{\rm analytic}\times\rho_{\rm cadence}:\quad
+X_{\rm field}\times X_{\rm analytic}\times X_{\rm cadence}\longrightarrow
+Y_{\rm field}\times Y_{\rm analytic}\times Y_{\rm cadence}.
+\tag{13.1a}
+\]
+Each component keeps its transport and readout map; the product is evaluated only on the jointly admitted record. A paired output is a product receipt, with no imposed dependence of one branch on another.
+
+The compositor is the split append
+\[
+(M_n,r_n)\xrightarrow{\ \operatorname{snoc}\ }M_{n+1},
+\qquad
+(\operatorname{dropLast},\operatorname{last})(M_{n+1})=(M_n,r_n).
+\tag{13.2}
+\]
+Thus every statement can return to its source through a declared reader. Its corrected successor can be appended without overwriting the earlier record. With a closed phase and retained occurrence the natural conclusion is exactly (2.6).
+
+\subsection*{47. Claim, condition, source, continuation}
+
+The finite spine comprises the marked incidence (3.1)--(3.3), the root and minimum (3.4)--(3.11), the quotient and solder (4.1)--(4.7), the coframe image (R), the prepared clock (5.1)--(5.6), the inverse record (6.1), the 28 relations (7.2)--(7.8), the finite curvature/color floor (8.3)--(8.10), and the 28-turn registry (9.1)--(9.9). Each is derived at its stated carrier and resolution.
+
+The physical carrier has its own exact conditional and witness statements: local coframe representation (4.8), action variation (11.2)--(11.3), regular Suture (11.4)--(11.5), self-sourced null wave (11.6)--(11.8), and spectral equivalence and transfer (12.1)--(12.6). Their field preparation, instrument, global regularity and continuum conditions travel with the formulas.
+
+The source-named continuations are $\texttt{PREP-01}$ for physical selection of the Dirac preparation; $\texttt{INST-01}$ for the physical instrument, state update and recorded measurement; $\texttt{O-14}$ for the general record-to-next-coupled-source law; $\texttt{O-22}$ for the remaining root-frame Dirac-stress descent; $\texttt{O-25}$ for nonconstant Higgs/gauge root-frame stresses; $\texttt{O-27}$ for neutrino mass/flavor carrier; and $\texttt{IMS-PHY-01}$ for the target continuum Yang--Mills construction and uniform estimate. The explicit self-sourced massless EMD existence witness is already closed under $\texttt{H-03}$.
+
+\subsection*{48. The four lineage chains in Section I}
+
+The Coordinate and Metric chain is realized by contact/recovery (2.3)--(2.6), the ordered sign and interval (3.1)--(3.8), and split append (6.1). The Orientation and Coframe chain is realized by the mirror and axial transport (3.9)--(3.11), the dual-metric solder (4.6)--(4.7), and the four-dimensional image (R). The Golden Wheel chain is realized by the prepared projector and its quiet center (5.1)--(5.6) together with the four-contact relay (5.7). The Operating Architecture is realized by the 28-pair map (7.2)--(7.8), the finite color bracket (8.4)--(8.10), the Step-5 reader (9.1)--(9.9), and the parallel analytic/field reads (10.1)--(12.6). Each ``admits'' in the opening chronology locates its operation through these displayed forms.
+
+\subsection*{49. One exact finite transaction}
+
+Choose the seven matchings (7.7), ordering the four edges of each by $\{\infty,\ell\}$ followed by $j=1,2,3$. For $n=4\ell+j$, $0\le\ell<7$ and $0\le j<4$, write the selected edge as $\{u_n,v_n\}$, with the coordinate-order convention $u_n<v_n$. Thus the map $n\mapsto\{u_n,v_n\}$ visits every one of the 28 office pairs exactly once. On the corresponding two-coordinate plane, set
+\[
+\begin{aligned}
+m_n&=e_{u_n},\qquad
+r_n=\cos\!\left(\frac{\pi n}{14}\right)e_{u_n}
++\sin\!\left(\frac{\pi n}{14}\right)e_{v_n},\\
+a_n&=m_n^{\mathsf T}r_n,\qquad
+D_n=m_nr_n^{\mathsf T}-r_nm_n^{\mathsf T}.
+\end{aligned}
+\tag{13.3}
+\]
+Each read reconstructs its compared vector by (7.4), with $a_n^2+\sum_{u<v}D_{n,uv}^2=1$. Its only possibly nonzero exterior coordinate is $D_{n,u_nv_n}=\sin(\pi n/14)$. The address records which relation was visited even when that difference reads zero.
+
+Run the independent integer lift $v_{n+1}=Qv_n$ from $v_0=(1,0)^{\mathsf T}$. Let $\Theta_n^\circ=\pi n/14$ and $\sigma_{n\bmod4}$ be the four-beat stress word. Record each selected comparison by
+\[
+\boxed{\begin{gathered}
+\varpi_n=(n,\{u_n,v_n\},\sigma_{n\bmod4},\Theta_n^\circ,
+ v_{n+1},a_n,D_n),\\
+M_0=(),\qquad M_{n+1}=\operatorname{snoc}(M_n,\varpi_n),\\
+\Theta_{28}^\circ=\Theta_0^\circ+2\pi,\quad
+v_{28}=(514229,317811)^{\mathsf T},\quad M_{28}\ne M_0.
+\end{gathered}}
+\tag{13.4}
+\]
+\textbf{Proof.} Equation (7.7) visits each edge once. Equation (7.4) proves every comparison and its norm balance. The angle advances through 28 equal nominal positions; (9.8) supplies the carried integer endpoint, while the split append (6.1) preserves all 28 indexed occurrences. $\square$
+
+The selected edge supplies the color/address; the comparison $a_n,D_n$ supplies its meaning at that reference; $Q$ supplies ordered motion; $\operatorname{snoc}$ supplies recoverable memory. All four operations have one explicit finite run. The physical coframe and analytic readers attach through the separately typed product (13.1a), carrying their own source and conditions.
+
+\newpage
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+$\displaystyle \binom82=28,\qquad
+\bigsqcup_{\ell\in\mathbb Z_7}\mathsf M_\ell=E(K_8).$\\[2.2em]
+\textbf{The center closes. The next contact remains available.}\\[0.9em]
+\textsc{Time keeps motion in order.}
+\end{center}
+\vspace*{\fill}
+
+\end{document}
