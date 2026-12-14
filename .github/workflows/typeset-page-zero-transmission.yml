@@ -1,0 +1,63 @@
+name: Typeset Page Zero transmission
+
+on:
+  push:
+    branches: [page-zero-transmission-2026-12-14]
+    paths:
+      - 'papers/page-zero/2026-12-14/**'
+      - '.github/workflows/typeset-page-zero-transmission.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  typeset:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Install TeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq latexmk texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-science lmodern poppler-utils
+      - name: Build each exact reading surface
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd papers/page-zero/2026-12-14
+          mkdir -p _build
+          for stem in Page_Zero_Standalone_Clean_Pullback Inside_Constraint_Outside_Reference_Historical_Pullback_v2 Page_Zero_Reader_Guide_v2; do
+            latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error -outdir=_build "$stem.tex"
+            cp "_build/$stem.pdf" "$stem.pdf"
+            pdfinfo "$stem.pdf" | grep '^Pages:'
+          done
+      - name: Preserve compiled PDFs and checksum receipt on publication branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add papers/page-zero/2026-12-14/*.pdf
+          python3 - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          root=Path('papers/page-zero/2026-12-14')
+          files=[Path('.github/workflows/typeset-page-zero-transmission.yml')]
+          files += list(root.glob('*.tex')) + list(root.glob('*.pdf')) + [root/'README.md']
+          ledger=Path('SHA256SUMS')
+          lines=ledger.read_text().splitlines()
+          names={str(x) for x in files}
+          lines=[line for line in lines if not any(line.endswith('  '+name) for name in names)]
+          for f in files:
+              lines.append(f"{sha256(f.read_bytes()).hexdigest()}  {f}")
+          ledger.write_text('\n'.join(lines)+'\n')
+          PY
+          git add SHA256SUMS
+          if git diff --cached --quiet; then
+            echo "Already up to date."
+            exit 0
+          fi
+          git commit -m "Publish Page Zero built PDFs with exact checksum receipt"
+          git push origin HEAD:page-zero-transmission-2026-12-14
