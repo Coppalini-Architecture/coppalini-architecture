@@ -1,0 +1,143 @@
+<!-- Generated from research/site-topology-v0.1.json; do not hand-edit. -->
+# Coppalini Architecture — source-indexed public record
+
+Canonical site: https://eulershiddenl.ink/
+
+Zero-trust formal bookkeeping, exact-read auditing and results. Begin with the shared Higgs-center coframe for gravity, light and Dirac, its exact clock relations and three linked papers. The Minimum Trust Protocol supplies the reading contract.
+This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.
+The Higgs center directs a marked root turn from the chiral sign incidence. The independently reduced free Dirac contact meets the same Q; projector derivatives supply a symmetric Lorentzian and transverse alternating reference form. Root-turn and causal future orientations remain separately typed. Full results and current evidence packets accompany Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.20.
+MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together.
+
+## Scope
+
+- A finite identity, field construction, conditional theorem, and measurement are distinct kinds of result.
+- Formal Correspondence is an annotation map beside source records; it is not a proof substitute.
+- This site does not derive or locally replay the external Riemann-Hypothesis theorem. It does not publish, link, or distribute the EARR-001 packet.
+- Development, draft receipt work, and held candidates are excluded from this sitemap and LLM discovery index.
+
+## Start here
+
+<!-- topology:home -->
+- [Gravity, light and Dirac on one coframe · Coppalini Architecture](https://eulershiddenl.ink/) — Gravity, light and Dirac on one coframe: field and clock relations, three current papers, and a folded dynamical reading key.
+<!-- topology:unified-field-theory -->
+- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Gravity, light and spin through the Higgs center: one coframe, the combined field action, prepared Dirac clock and retained return.
+<!-- topology:higgs-dirac-contact -->
+- [Higgs–Dirac Contact · Higgs Center v1.3](https://eulershiddenl.ink/papers/higgs-dirac-contact/) — A four-page exact derivation from the Standard Model Higgs–Yukawa sign orientation and the marked helicity-resolved Dirac contact to a common Lorentzian and electromagnetic coframe.
+<!-- topology:infinity-mirror-stick -->
+- [Infinity Mirror Stick · v0.20 · Standalone master](https://eulershiddenl.ink/papers/infinity-mirror-stick/) — The 32-page standalone master, The Yang–Mills Mass-Gap Resolution: Exact Spectral Chain and Physical Falsifier. One continuous derivation through the root and Dirac reader, Suture Hamiltonian, K8 curvature, D4-equivariant color algebra, SU(2) plaquette regulator and observable spectral tests. The four-dimensional Yang–Mills mass gap is asserted as a physical claim with an explicit vanishing-energy falsifier. The original works and runnable verification packet accompany the paper.
+<!-- topology:moneyroot -->
+- [MoneyROOT · Deterministic Read Sufficiency](https://eulershiddenl.ink/moneyroot/) — The Lean-verified deterministic theorem that a read cannot determine a distinction it does not retain, with source, execution receipt and application boundary.
+<!-- topology:realistic-unification -->
+- [Realistic Unification · Law, Field, and Record](https://eulershiddenl.ink/orientation/) — A standalone orientation to Exact-Read Physical Field Theory: realistic unification, field formalism, and the relation of law, field, and record.
+<!-- topology:continuum-dynamics -->
+- [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Exact-Read Physical Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
+<!-- topology:roster -->
+- [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight source-linked equation pairs connect the familiar laws with their current coframe, spin, gauge, clock, mechanical and record constructions.
+<!-- topology:verify -->
+- [Proofs & Verification](https://eulershiddenl.ink/verify) — Verify the version 6 publication files and replay its finite checks, or follow the retained Lean sources and earlier edition records.
+<!-- topology:uft-lean-continuation -->
+- [Lean source index · 100 algebraic statements](https://eulershiddenl.ink/proofs/uft-continuation/) — The retained R8 Lean 4.33.0 sources: 87 continuation statements, seven structural-seam lemmas and six charged-phase lemmas, with their axiom audits and kernel replay receipts.
+<!-- topology:library -->
+- [Research Archive](https://eulershiddenl.ink/library) — A cover-led research archive: the three current papers, then shelves of Language Mechanics, field constructions, foundational works, readers and the proof atlas.
+<!-- topology:capstone -->
+- [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The Theory of Everything v10 (rev a), dated 29 November 2026: its jurisdiction register, deterministic readers, pinned Lean source connections and outside audit.
+<!-- topology:orient -->
+- [Orient: where this starts](https://eulershiddenl.ink/orient/) — Formal lineage and reading guide for the 29 November 2026 register: operations, equations, conditions, sources, and routes to the current field theory.
+<!-- topology:lean-checker -->
+- [Lean Checker Release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html) — One commit of the 011 root-to-physics Lean chain as a git bundle, a git archive, 72 plain-text sources with hashes, a typed claims ledger, and a CI receipt.
+<!-- topology:metric-minimum -->
+- [Metric Minimum](https://eulershiddenl.ink/papers/symmetric-minimum/) — An exactly typed coframe-to-metric-and-flux map, its regular Einstein–Maxwell reduction, and a signed 2×2 coordinate reader inside the field carrier.
+<!-- topology:smooth-completion -->
+- [Einstein–Maxwell Field Closure on T³](https://eulershiddenl.ink/proofs/smooth-completion/) — A real C∞ Einstein–Maxwell field construction on compact boundaryless T³ with seven named roles, six secondary brackets, and a separate Lean boundary.
+
+## Scope, source, and reference
+
+<!-- topology:formal-correspondence -->
+- [Formal Correspondence Ledger](https://eulershiddenl.ink/formal-correspondence/) — A correspondence ledger connecting public formal sources, Coppalini constructions, exact receipts, and named conditions.
+<!-- topology:riemann-hypothesis -->
+- [The Riemann hypothesis in this record](https://eulershiddenl.ink/riemann-hypothesis/) — Riemann-hypothesis status in the 29 November 2026 v10 register: the external theorem reference, the local checks, source hashes and retained adapter obligation.
+<!-- topology:notice -->
+- [Notice](https://eulershiddenl.ink/notice/) — A source-linked reader orientation: coordinate phase and address, record occurrence, and compare what returns.
+<!-- topology:proof-atlas -->
+- [Minimum Mechanics Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) — A source-indexed atlas of 45 Lean 4 modules over 010a–010u with stated theorem scopes, CI receipts, provenance, and formal boundaries.
+<!-- topology:lean-checker-statements -->
+- [Lean Checker Claims and Statements](https://eulershiddenl.ink/proofs/checker/statements.html) — Twenty typed claims with Lean declarations, carriers, origin tags, hypotheses, scope, and explicit non-claims.
+<!-- topology:uft-v1-replay -->
+- [UFT proof lineage and original v1.0 replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) — A proof-lineage entry linking the 100-statement R8 continuation and the original UFT v1.0 package, each with its own replay records.
+<!-- topology:formalism -->
+- [Basis & Scope](https://eulershiddenl.ink/formalism) — The stated formal basis for jurisdiction, reference, typed difference, Gate, Survival, readable evidence, and future horizon F.
+<!-- topology:language-mechanics -->
+- [Language Mechanics](https://eulershiddenl.ink/language-mechanics) — A formal grammar for readable reference, pattern recognition, and lawful reuse inside declared constraint.
+<!-- topology:ledger -->
+- [Construction Cards](https://eulershiddenl.ink/ledger) — Formal construction cards for addresses, witnesses, dependent constructions, field instances, and lineage sources.
+<!-- topology:references -->
+- [Language Mechanics Reference Ledger](https://eulershiddenl.ink/references) — The complete reference ledger for Language Mechanics: Axiomatic Closure.
+<!-- topology:about -->
+- [About the Research](https://eulershiddenl.ink/about) — The question of enduring pattern: condition and constraint, form, fit and function, family lineage, and two papers within Einstein’s spacetime architecture.
+
+## Exact readers and finite checks
+
+<!-- topology:exact-reader -->
+- [Exact Reader](https://eulershiddenl.ink/exact/) — A source-indexed reader for declared claims: source edition, inputs, procedure, result, receipt, and boundary.
+<!-- topology:recompute-kernel -->
+- [Recompute Kernel v0.2](https://eulershiddenl.ink/exact/recompute-kernel/) — A small public exact-integer reading surface for the Coppalini Architecture 2×2 root algebra.
+<!-- topology:matrix-root -->
+- [CA-ALG-001](https://eulershiddenl.ink/exact/matrix-root-g-001/) — A direct integer calculation of the stated finite matrix root.
+<!-- topology:condition-trust -->
+- [COT-001](https://eulershiddenl.ink/exact/condition-of-trust-001/) — The finite verifier and declared scope for The Condition Of Trust.
+<!-- topology:three-body-exact -->
+- [TBM-001](https://eulershiddenl.ink/exact/three-body-mirror-001/) — Symbolic and independent verification records for The 3 Body Mirror.
+<!-- topology:relational-metrology -->
+- [Relational Metrology](https://eulershiddenl.ink/relational-metrology/) — A browser-local exact relation reader for literal inputs, finite decimal arithmetic, and observable outcomes.
+
+## MOONLIGHT readers
+
+<!-- topology:moonlight -->
+- [MOONLIGHT Minimum Wheel v0.8.4](https://eulershiddenl.ink/moonlight/) — A public redacted computational reference reader for Return, Memory, Transport, eight-address matching, and continuous phase.
+<!-- topology:moonlight-manual -->
+- [MOONLIGHT User Manual](https://eulershiddenl.ink/moonlight/manual/) — A manual for the A8 phase reader, 548-address register, axial Lambda lift, and Riemann’s i-machine calculators.
+<!-- topology:iris-dome -->
+- [MOONLIGHT Iris Dome](https://eulershiddenl.ink/moonlight/dome/) — An exact 4 by 137 CRT address surface for the 548-address finite register.
+
+## Papers and constructions
+
+<!-- topology:color-meaning-memory-motion -->
+- [Color, Meaning, Memory, Motion · v1.1](https://eulershiddenl.ink/papers/color-meaning-memory-motion/) — The 12-page SmoothCompletion companion edition of 11 December 2026, with its 28-pair wheel, seven signed bands and 34-contact source relay.
+<!-- topology:unified-field-theory-package -->
+- [Unified Field Theory v1.0 release package](https://eulershiddenl.ink/papers/unified-field-theory/v1/) — Canonical UFT v1.0 package with the paper, verification record, executable readers, result transcripts, source bundle, Lean CI artifact, claim register, and SHA-256 manifest.
+<!-- topology:gravity-light -->
+- [Gravity Light](https://eulershiddenl.ink/papers/four-dual-forms/gravity-light) — A Four Dual Forms paper on metric invariance and fixed null directions, with source, finite verifier, receipt, and declared boundary.
+<!-- topology:memory-motion -->
+- [Memory Motion](https://eulershiddenl.ink/papers/four-dual-forms/memory-motion) — A Four Dual Forms paper on return, mirror transfer, and relative phase, with source, finite verifier, receipt, and declared boundary.
+<!-- topology:time-scope -->
+- [Time Scope](https://eulershiddenl.ink/papers/four-dual-forms/time-scope) — A Four Dual Forms paper on local phase and projective return, with source, finite verifier, receipt, and declared boundary.
+<!-- topology:horizon-silence -->
+- [Horizon Silence](https://eulershiddenl.ink/papers/four-dual-forms/horizon-silence) — A Four Dual Forms paper on recognition at the boundary of type, with source, finite verifier, receipt, and declared boundary.
+<!-- topology:infinity-one-zero-lift -->
+- [Infinity One Zero Lift](https://eulershiddenl.ink/papers/infinity-one-zero-lift) — An exact normal form for projective return with retained occurrence: four-phase lift, eight addresses, 28 comparisons, and an explicit state decoder.
+<!-- topology:language-mechanics-closure -->
+- [Language Mechanics 012: Axiomatic Closure](https://eulershiddenl.ink/papers/language-mechanics-axiomatic-closure) — Axiomatic Closure on written reference, embodied reading, return, carried occurrence, and the finite twenty-eight-seam reader.
+<!-- topology:displacement-origin -->
+- [The Displacement of the Origin](https://eulershiddenl.ink/papers/displacement-of-origin/) — A refusal wall and exact readable-reality closure in reference, Difference, memory, return, stopping, and the eight-address wheel.
+<!-- topology:physical-reality -->
+- [Physical Reality Inside Constraint](https://eulershiddenl.ink/physical-reality-inside-constraint/) — Paper, source, exact verifier, finite K8 gate witness, receipts, and checksum ledger for Physical Reality Inside Constraint.
+<!-- topology:publication-records -->
+- [Publication Records](https://eulershiddenl.ink/publication-records) — Version 6 and preceding field-theory editions, alongside the dated November publication inventory, with exact DOI identities and source routes.
+
+## Laboratories and models
+
+<!-- topology:architecture -->
+- [Laboratory & Constructions](https://eulershiddenl.ink/architecture) — Laboratories and computational instruments for gauge and matter field readers, root geometry, finite models, and source-aware verification tools.
+<!-- topology:native-engine -->
+- [Clear Onyx Native Engine v0.2](https://eulershiddenl.ink/models/view/clear-onyx-native-engine-v0.2.html) — A source-indexed browser laboratory with declared model inputs, measurements, and scope.
+<!-- topology:gauge-matter-lab -->
+- [Gauge & Matter Laboratory](https://eulershiddenl.ink/models/view/clear-onyx-gauge-laboratory-v0.5.9) — One declared 2D signal language for gauge, matter, atomic, molecular, and Phi4 field studies.
+<!-- topology:nop-workbench -->
+- [NOP Return / Memory Workbench](https://eulershiddenl.ink/nop/) — A local research audit of paired oxygen and redox observations, with exact rational arithmetic and explicit assay bounds.
+<!-- topology:nop-demonstration -->
+- [NOP Return / Memory Demonstration](https://eulershiddenl.ink/nop/demonstration) — A synthetic exact-rational demonstration of the NOP workbench with stated assay and biological-fit boundaries.
+
+## External record
+
+<!-- topology:external-formalization -->
+- [External Formalization Reader](https://eulershiddenl.ink/external-formalization/) — A source-indexed reader for the public Riemann-Hypothesis Lean formalization record: theorem carrier, artifacts, reported checks, caveats, and replay route.

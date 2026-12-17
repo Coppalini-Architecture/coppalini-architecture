@@ -1,0 +1,31 @@
+{
+  "closure_checks_each_mode": 68,
+  "contact_checks_each_mode": 86,
+  "duplicate_writes": 0,
+  "exports": 7,
+  "four_office_checks_each_mode": 25,
+  "holonomy_checks_each_mode": 71,
+  "journal_events": 84,
+  "members": 85,
+  "packet_sha256": "9111bf68a9483f7489cc85bf8bdeedf638b9add02a8eb3373011a581471e6adf",
+  "pages": 67,
+  "predecessor_sha256": "a5459a4c98dcc5457bc8837de12299488513b71ff347143789c85b0d48d4c380",
+  "preserved_SD_displays": 53,
+  "preserved_displays": 213,
+  "preserved_legacy_public_references": 66,
+  "preserved_prior_public_references": 68,
+  "public_named_entries": 68,
+  "reader_pages": 11,
+  "refusal_receipts": 1,
+  "restarts": 2,
+  "scope": "complete member integrity, retained mathematical displays and source addresses, all five checker replays, and read-only journal recovery; physical and historical scopes retain their printed premises",
+  "scope_policy": {
+    "declaration_receipt": 2,
+    "declaration_sha256": "e9e2e2e2d354443013525061034f074a01324fd8ec1cb0224f45b9ee09bd44b7",
+    "namespace": "Mach28.Scope.Tetrahedral.v1",
+    "validator_sha256": "f17620adb4f3bc9334f480c2d81a36e97081d01d5d05881e5194d0884cbcb8b5"
+  },
+  "silence_thermal_checks_each_mode": 22,
+  "transport_receipts": 15,
+  "verification": "PASS"
+}

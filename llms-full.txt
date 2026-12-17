@@ -3,32 +3,109 @@
 
 Canonical site: https://eulershiddenl.ink/
 
-Coppalini Architecture publishes mathematical and physical constructions with their source equations, conditions and verification records. Exact finite identities, field constructions, conditional formal theorems and measurements keep their own scopes.
-The entries below are discovery annotations. The linked pages and their cited records own the mathematical statements, source pins, DOI identities and result statuses.
-Version 6 of Exact-Read Physical Field Theory starts from the electron Yukawa sign table and the stated identification fixing Q. The separately marked Higgs sign and ordered commutators fix Ω and G. Its local coframe criterion, prepared phase clock, accelerated clock comparisons and memory-return data each retain their source and verification scope.
-MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together.
+The two principal works are Condition & Constraint and Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian. The first declares address, admissible continuation and retained distinction; the second derives transport, comparison and readout maps from their named field equations.
+Version 1.0 supplies a 67-page paper, an 11-page Reader Edition and a joint source/verification packet. Existing paper downloads, proof source pins and receipts retain their own editions.
+Read each claim through its hypotheses, source address and map. Mathematical derivations, executable checks, Lean statements, measured inputs and independent review are distinct evidence records.
 
 ## Scope
 
-- A finite identity, field construction, conditional theorem, and measurement are distinct kinds of result.
-- Formal Correspondence is an annotation map beside source records; it is not a proof substitute.
-- This site does not derive or locally replay the external Riemann-Hypothesis theorem. It does not publish, link, or distribute the EARR-001 packet.
-- Development, draft receipt work, and held candidates are excluded from this sitemap and LLM discovery index.
+- The color-read kernel (21 to 8, dimension 13) and regular Suture differential kernel (32 to 16, dimension 16) belong to distinct maps.
+- Exact return can close a phase/address while transport and occurrence records continue. The acoustic Mach ratio and 28-contact schedule retain separate calibrations.
+- The Yang–Mills spectral equivalence and conditional continuum-transfer results retain their printed hypotheses. The universal continuum construction and uniform estimate retain IMS-PHY-01 / YM-GAP-01 status.
+- A verification receipt reports its actual source version and checks. Overlapping suites are not added into an aggregate physical proof.
 
 ## Start here
 
 <!-- topology:home -->
-### Gravity, light and Dirac on one coframe · Coppalini Architecture
+### Condition, Constraint and Field Mechanics
 
 URL: https://eulershiddenl.ink/
 
-Summary: The homepage retains its house style, three-paper display, formal lineage, Gauge & Matter laboratory, roster and Minimum Trust Protocol. The Yukawa opening follows the paper display. A single central-construction walkthrough connects the sign record, minimum plane, shared coframe, Dirac lift, field action, spectral chain and calibrated return, with the earlier Suture carrier and exact Lean receipts in its source trail. A folded glyph card retains eight paired readings, with center charge π and contact frame Π.
+Summary: Two principal works, their published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.
 
-Formal basis: [The Condition of Trust](https://eulershiddenl.ink/exact/condition-of-trust-001/) · [Tool & Technique](https://eulershiddenl.ink/papers/ca_01_tool_and_technique_the_condition_of_enough_final.pdf)
+Formal basis: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/)
 
-Source record: [Minimum Trust Protocol](https://eulershiddenl.ink/#minimum-trust-protocol) · [Higgs–Dirac Contact v1.3](https://eulershiddenl.ink/papers/higgs-dirac-contact/) · [Infinity Mirror Stick v0.20](https://eulershiddenl.ink/papers/infinity-mirror-stick/)
+Source record: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Proper Time · Version 1.0](https://eulershiddenl.ink/proper-time/) · [Exact-read calibration](https://eulershiddenl.ink/#minimum-trust-protocol)
 
-Boundary: Coverage describes the reading actually completed. C0 is not assessed; C1 supports findings for assessed claims and traced dependencies; a whole-document assessment requires C2, with findings bounded by the source claim’s scope, hypotheses and recorded checks.
+Boundary: The principal works and published source editions retain their stated premises and receipt scopes.
+
+<!-- topology:condition-constraint -->
+### Condition & Constraint
+
+URL: https://eulershiddenl.ink/condition-constraint/
+
+Summary: Canonical Language Mechanics: declared office, admissible continuation, recognition and retained distinction.
+
+Source record: [Published source](https://eulershiddenl.ink/papers/condition-and-constraint-001-v0.2.pdf)
+
+Boundary: The cited edition and its stated premises determine each result.
+
+<!-- topology:proper-time -->
+### Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian · Version 1.0
+
+URL: https://eulershiddenl.ink/proper-time/
+
+Summary: Version 1.0 supplies the 67-page canonical paper, 11-page Reader Edition, LaTeX sources and a source-bound verification packet. The regular Suture branch reduces to Einstein-Maxwell with four physical degrees of freedom. Both kernel maps, continuous clock evolution, discrete contact returns and continuum proof obligations retain their exact offices.
+
+Source record: [Paper PDF](https://eulershiddenl.ink/papers/proper-time/v1.0/Proper_Time_Gauge_Transport_and_the_Einstein_Maxwell_Hamiltonian.pdf) · [Reader PDF](https://eulershiddenl.ink/papers/proper-time/v1.0/Unified_Readers_Orientation_Dossier_and_Glossary.pdf) · [Source and verification packet](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/proper-time-gauge-transport-v1.0/Proper_Time_Gauge_Transport_and_the_Einstein_Maxwell_Hamiltonian_Packet.zip)
+
+Check / record: [Packet receipt](https://eulershiddenl.ink/papers/proper-time/v1.0/Proper_Time_Gauge_Transport_and_the_Einstein_Maxwell_Hamiltonian_Packet_Verification.json) · [SHA-256 manifest](https://eulershiddenl.ink/papers/proper-time/v1.0/SHA256SUMS)
+
+Boundary: The published theorem premises and physical calibration define each result. Appendix G supplies formal and philosophical witnesses to the readable horizon after the physical closure.
+
+<!-- topology:library -->
+### Research Archive
+
+URL: https://eulershiddenl.ink/library
+
+Summary: Principal works, published field lineage and folded supporting shelves retain dated editions and source files.
+
+Source record: [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/)
+
+Boundary: Source definitions, theorem hypotheses and receipt coverage specify each result.
+
+<!-- topology:roster -->
+### Back of the card: where the recognizable theories fit and how
+
+URL: https://eulershiddenl.ink/roster/
+
+Summary: Recognizable sentences and fit descriptions follow Exact-Read Physical Field Theory version 6 and Infinity Mirror Stick v0.20. The roster uses the source Dirac signature, sourced Maxwell form, neutral mass-squared matrix, prepared Q clock, observable gap criterion and selected-packet spin-two residue, with units and named continuum obligations retained.
+
+Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
+
+Source record: [Pinned CHSH proof](https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean)
+
+Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
+
+Boundary: A fit is a statement about this record's relation to a theory, and each theory keeps its own domain and sources. Continuum interacting dynamics, the spectral-gap obligation, whole-root action and flow, and observable transport remain separate obligations; the Riemann adapter entry is open.
+
+<!-- topology:verify -->
+### Verification routes
+
+URL: https://eulershiddenl.ink/verify
+
+Summary: Derivations, executable receipts, Lean statements and hash custody are indexed at their source editions.
+
+Source record: [Current reading routes](https://eulershiddenl.ink/verify) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/)
+
+Check / record: [Version 6 files and verification](https://eulershiddenl.ink/unified-field-theory/#release-files) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json) · [Earlier R8 verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R8_VERIFICATION.json)
+
+Boundary: Source definitions, theorem hypotheses and receipt coverage specify each result.
+
+<!-- topology:uft-lean-continuation -->
+### Lean sources and coverage
+
+URL: https://eulershiddenl.ink/proofs/uft-continuation/
+
+Summary: 100 named Lean 4.33.0 algebraic theorems with source pins, hypothesis and axiom audit, fresh replay and separate field formalization coverage.
+
+Source record: [Current reading routes](https://eulershiddenl.ink/verify) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/)
+
+Check / record: [100-statement axiom audit](https://eulershiddenl.ink/proofs/uft-continuation/r8/aggregate/Audit.log) · [Aggregate kernel replay](https://eulershiddenl.ink/proofs/uft-continuation/r8/aggregate/KERNEL_REPLAY.log)
+
+Boundary: Source definitions, theorem hypotheses and receipt coverage specify each result.
+
+## Published field lineage and supporting constructions
 
 <!-- topology:unified-field-theory -->
 ### Exact-Read Physical Field Theory
@@ -119,58 +196,6 @@ Source record: [Markdown source](https://eulershiddenl.ink/papers/continuum-dyna
 Check / record: [CD v0.5.5 receipt bundle](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/CD_Receipt_Bundle_v0_5_5.zip) · [CD v0.5.5 publication manifest](https://eulershiddenl.ink/papers/continuum-dynamics/v0.5.5/CD_Publication_Manifest_v0_5_5.sha256)
 
 Boundary: The accelerated chart is flat. Shapiro delay and solar deflection require a source of curvature. The neutrino phase calculation uses a declared energy convention and a leading-order mass approximation.
-
-<!-- topology:roster -->
-### Back of the card: where the recognizable theories fit and how
-
-URL: https://eulershiddenl.ink/roster/
-
-Summary: Recognizable sentences and fit descriptions follow Exact-Read Physical Field Theory version 6 and Infinity Mirror Stick v0.20. The roster uses the source Dirac signature, sourced Maxwell form, neutral mass-squared matrix, prepared Q clock, observable gap criterion and selected-packet spin-two residue, with units and named continuum obligations retained.
-
-Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
-
-Source record: [Pinned CHSH proof](https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean)
-
-Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
-
-Boundary: A fit is a statement about this record's relation to a theory, and each theory keeps its own domain and sources. Continuum interacting dynamics, the spectral-gap obligation, whole-root action and flow, and observable transport remain separate obligations; the Riemann adapter entry is open.
-
-<!-- topology:verify -->
-### Proofs & Verification
-
-URL: https://eulershiddenl.ink/verify
-
-Summary: The verification index starts with version 6 checksums and its replay receipt, followed by R8, R7, the original UFT package and the earlier proof atlas. Every result retains its named source and check scope.
-
-Formal basis: [Proof Atlas](https://eulershiddenl.ink/proofs/minimum-mechanics/) · [External Formalization Reader](https://eulershiddenl.ink/external-formalization/)
-
-Check / record: [Version 6 files and verification](https://eulershiddenl.ink/unified-field-theory/#release-files) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json) · [Earlier R8 verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R8_VERIFICATION.json)
-
-Boundary: Reported checks and runnable finite verifiers establish only their named carrier and scope; the current closure record separates certified regular segments from the retained whole-root and observable tail.
-
-<!-- topology:uft-lean-continuation -->
-### Lean source index · 100 algebraic statements
-
-URL: https://eulershiddenl.ink/proofs/uft-continuation/
-
-Summary: The source index names all 100 algebraic statements and links the R8 aggregate audit alongside earlier per-tranche records. Version 6 carries these historical proof records with their original scopes.
-
-Source record: [Publication receipt](https://eulershiddenl.ink/proofs/uft-continuation/publication.json) · [Compilation receipt](https://eulershiddenl.ink/proofs/uft-continuation/COMPILATION_RECEIPT.json) · [R8 aggregate compilation receipt](https://eulershiddenl.ink/proofs/uft-continuation/r8/aggregate/COMPILATION_RECEIPT.json)
-
-Check / record: [100-statement axiom audit](https://eulershiddenl.ink/proofs/uft-continuation/r8/aggregate/Audit.log) · [Aggregate kernel replay](https://eulershiddenl.ink/proofs/uft-continuation/r8/aggregate/KERNEL_REPLAY.log)
-
-Boundary: Lean formalization of the coframe converse, complete field/action adapter and smooth dynamical proofs retains explicit obligations. Instrument construction and root-to-zeta zero data retain their stated open scopes.
-
-<!-- topology:library -->
-### Research Archive
-
-URL: https://eulershiddenl.ink/library
-
-Summary: The Research Archive opens directly into its cover shelves. The Color Meaning Memory Motion record opens the 12-page SmoothCompletion companion edition v1.1, with its earlier edition, exact files and separate verification receipts retained.
-
-Formal basis: [Publication Records](https://eulershiddenl.ink/publication-records) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
-
-Boundary: Library inclusion is a reading and source index, not a replacement for a work’s own result, version, or verification record.
 
 <!-- topology:capstone -->
 ### The Theory of Everything, v10
@@ -266,7 +291,7 @@ Boundary: The set-level content is the external theorem's. The typing is this re
 
 URL: https://eulershiddenl.ink/notice/
 
-Summary: The Notice connects the Higgs–Yukawa root, coframe and prepared clock to the recording operation, native smooth-field closure and folded eight-office, 28-comparison Unity of Zero deck.
+Summary: The Notice connects the Higgs–Yukawa root, coframe and spinor-selected clock to the recording operation, native smooth-field closure and folded eight-office, 28-comparison Unity of Zero deck.
 
 Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Displacement of the Origin](https://eulershiddenl.ink/papers/displacement-of-origin/) · [Language Mechanics](https://eulershiddenl.ink/language-mechanics) · [Color Meaning Memory Motion v1.1](https://eulershiddenl.ink/papers/color-meaning-memory-motion/)
 
@@ -354,11 +379,11 @@ Formal basis: [Language Mechanics](https://eulershiddenl.ink/language-mechanics)
 Boundary: The reference ledger supplies citations; it does not extend the claims of the works it lists.
 
 <!-- topology:about -->
-### About the Research
+### About Coppalini Architecture
 
 URL: https://eulershiddenl.ink/about
 
-Summary: The inquiry into enduring mechanical use retains the marked Endurance of Motion white paper, NVC’s advice on quantification and the author’s form-and-fit insight. The personal correspondence gallery is pruned. Family lineage, research chronology and source conditions retain their existing records.
+Summary: Condition & Constraint and the incoming field-mechanics book, with published lineage and the retained author record.
 
 Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [Research Library](https://eulershiddenl.ink/library) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 

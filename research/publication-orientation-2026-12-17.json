@@ -1,0 +1,69 @@
+{
+  "schema": "CoppaliniArchitecture.PublicationOrientation/v1",
+  "date": "2026-12-17",
+  "source_branch": "site-r57",
+  "source_commit": "bbdb541b4775a48de665172f67b43627a95f3e24",
+  "principal_routes": [
+    "/condition-constraint/",
+    "/proper-time/"
+  ],
+  "incoming_manuscript_status": "Version 1.0 release candidate; public state commits only after publication approval",
+  "preserved_files": {
+    "index.html": "44d1367960d0cd99bbbfee9a2451adac7a471c1f10688887ccc01790c4ea1cf7",
+    "library.html": "615ffae5907425040f8027af25c0f13d0d6b4ac6ab2731f32ef82750e960b541",
+    "verify.html": "32ef5c749bd768ee2260c88e4ec4d9bc83271562771ca798b1a33cb295b544b9",
+    "proofs/uft-continuation/index.html": "337befc1c66423d9856a94ed6ef4eaf4fbe99aa1e8764ff2f7fd899b4156cb1e",
+    "about.html": "fead13793ae46386fa28296e1ce5475356f70aeeabb51628c80abc7a75e21b83",
+    "language-mechanics.html": "d812125642bd32833dce9943a52ed76b91654fd709d086956be4ca376ee22740",
+    "formalism.html": "220f4f4349ae559295d2f1972cbbc3fda4161d033c21533604e0cfe76cf0dbb6",
+    "unified-field-theory/index.html": "ace26c51a5c3098f6de5fdf1ea4addb6d87c1ea56917f09d836c43779ba2abe7",
+    "architecture.html": "bf90df1cecc4750baf6ad68a953034e26dc7b385390126761bd212945eff1743",
+    "site-information.html": "4417208e644f35cec2810707c8efc9b630deb326fb9a892765c12fef6dcba709",
+    "llms.txt": "c5b03a4c02eb658f7701f6699558f1b6201485c4a52f654ff57ad5059898a7f1",
+    "llms-full.txt": "6bf4b11a899cdc515c79bec4eab263a210ee3ebbd7f7cdec005d93aa0a44e5a8"
+  },
+  "historical_page_routes": {
+    "index.html": "/archive/2026-12-13-site/index.html",
+    "library.html": "/archive/2026-12-13-site/library.html",
+    "verify.html": "/archive/2026-12-13-site/verify.html",
+    "proofs/uft-continuation/index.html": "/archive/2026-12-13-site/proofs/uft-continuation/index.html",
+    "about.html": "/archive/2026-12-13-site/about.html",
+    "language-mechanics.html": "/archive/2026-12-13-site/language-mechanics.html",
+    "formalism.html": "/archive/2026-12-13-site/formalism.html",
+    "unified-field-theory/index.html": "/archive/2026-12-13-site/unified-field-theory/index.html",
+    "architecture.html": "/archive/2026-12-13-site/architecture.html",
+    "site-information.html": "/archive/2026-12-13-site/site-information.html",
+    "llms.txt": "/archive/2026-12-13-site/llms.txt",
+    "llms-full.txt": "/archive/2026-12-13-site/llms-full.txt"
+  },
+  "invariants": [
+    "All original tracked artifacts remain tracked.",
+    "Lineage data, cards, program and integrity receipt retain their original bytes.",
+    "Published source and verification artifacts retain their original bytes.",
+    "Permanent homepage site-description remains outside main, directly below header."
+  ],
+  "deployment": "Prepared locally; not published.",
+  "review_pages": [
+    "index.html",
+    "library.html",
+    "verify.html",
+    "proofs/uft-continuation/index.html",
+    "condition-constraint/index.html",
+    "proper-time/index.html",
+    "about.html",
+    "language-mechanics.html",
+    "formalism.html",
+    "unified-field-theory/index.html",
+    "architecture.html",
+    "site-information.html"
+  ],
+  "release": {
+    "tag": "proper-time-gauge-transport-v1.0",
+    "version": "1.0",
+    "canonical_pages": 67,
+    "reader_pages": 11,
+    "packet_sha256": "9111bf68a9483f7489cc85bf8bdeedf638b9add02a8eb3373011a581471e6adf",
+    "paper_pdf_sha256": "4d3dce35f8e7f538d9938fdc26728e345e0c0e258f6d12db4479f9f655ba9fd6",
+    "reader_pdf_sha256": "688cb2948593d6db2d6a24af458e5cd5432d26da54aced1a4b37f7deab3e47ec"
+  }
+}

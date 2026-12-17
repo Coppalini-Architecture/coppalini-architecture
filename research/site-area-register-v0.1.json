@@ -118,6 +118,22 @@
       "source_records": [
         "/archive/r59-library.html"
       ]
+    },
+    {
+      "id": "condition-constraint",
+      "area": "locked",
+      "route": "/condition-constraint/",
+      "source_records": [
+        "/papers/condition-and-constraint-001-v0.2.pdf"
+      ]
+    },
+    {
+      "id": "proper-time-overview",
+      "area": "locked",
+      "route": "/proper-time/",
+      "source_records": [
+        "/unified-field-theory/"
+      ]
     }
   ]
 }

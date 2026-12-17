@@ -1,0 +1,52 @@
+/* Current-facing reading routes. Source cards and historical records retain their own styles. */
+.current-edition h1 {max-width: 24ch; font-size: clamp(2.3rem,5.4vw,4.8rem); line-height:1.07; letter-spacing:-.035em;}
+.site-description {width:min(70rem,calc(100% - 2rem)); margin:1rem auto 0; font-size:.65rem; font-weight:700; letter-spacing:.10em; color:var(--muted);}
+.opening {padding:clamp(2.6rem,6vw,5rem) 0 2.5rem; border-bottom:1px solid var(--line);}
+.lead {font:1.25rem/1.55 ui-serif,Georgia,serif; max-width:53rem; color:var(--muted);}
+.principal-grid {display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin:2.5rem 0 1.5rem;}
+.principal-card {min-width:0; border-top:3px solid var(--ink); padding:1.35rem 1.4rem 1.5rem; background:var(--surface); display:flex; flex-direction:column;}
+.principal-card:nth-child(2) {border-color:var(--blue);}
+.principal-card h2 {font-size:clamp(1.5rem,2.5vw,2.2rem); line-height:1.17; margin:.2rem 0 .7rem; max-width:29ch;}
+.principal-card h2 a {text-decoration:none;}
+.principal-card p {font-size:.95rem;}
+.principal-card .eyebrow {font-size:.64rem;}
+.subtitle {font-family:Georgia,serif; font-style:italic; margin:0; color:var(--muted);}
+.edition,.source-line,.lineage-note {font-size:.8rem; color:var(--muted);}
+.actions {display:flex; flex-wrap:wrap; gap:.6rem 1.2rem; font-size:.85rem; font-weight:650; margin-top:auto; padding-top:.75rem;}
+.current-section {padding:2.6rem 0; border-bottom:1px solid var(--line);}
+.current-section h2 {font-size:clamp(1.65rem,3vw,2.3rem); max-width:34ch;}
+.current-section p {max-width:57rem;}
+.current-edition table {width:100%; border-collapse:collapse; font-size:.9rem;}
+.current-edition th,.current-edition td {text-align:left; vertical-align:top; padding:.85rem .75rem; border-bottom:1px solid var(--line); overflow-wrap:anywhere;}
+.current-edition th {font-size:.72rem; text-transform:uppercase; letter-spacing:.05em;}
+.equation {font:1.2rem/1.8 Georgia,serif; overflow-wrap:anywhere;}
+.status-note,.current-context {padding:1rem 1.2rem; border-left:3px solid var(--blue); background:var(--surface); font-size:.9rem;}
+.current-context {max-width:65rem; margin:1.5rem auto;}
+.reader-tuning-copy {font:inherit; font-size:.85rem; padding:.7rem 1rem; border:1px solid var(--ink); background:var(--ink);color:var(--surface);cursor:pointer;}
+.reader-tuning-status {font-size:.8rem; margin-left:.8rem;}
+#reader-protocol {margin-top:1.1rem;}
+#reader-protocol-text {white-space:pre-wrap; overflow-wrap:anywhere; font: .87rem/1.65 ui-monospace,Consolas,monospace; padding:1.25rem; background:var(--surface);}
+summary {cursor:pointer;}
+.instrument-grid {display:grid;grid-template-columns:1fr 1fr;gap:2rem;}
+.instrument-grid article {border-top:1px solid var(--line);padding-top:1rem;}
+.instrument-grid h3 {font-size:1.2rem;}
+.portal-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:0 1.8rem;}
+.portal-grid>a {padding:1.25rem 0;border-bottom:1px solid var(--line);text-decoration:none;}
+.portal-grid strong,.portal-grid span {display:block;}
+.portal-grid span {color:var(--muted);font-size:.85rem;margin-top:.4rem;}
+.archive-shelf {padding:1.2rem 0;border-bottom:1px solid var(--line);}
+.archive-shelf>summary {font:1.18rem/1.4 Georgia,serif;}
+.archive-shelf>.shelf-section {padding-top:2rem;border:0;}
+.historical-route {margin:2rem 0;font-size:.8rem;color:var(--muted);}
+.anchor-alias {display:block;scroll-margin-top:2rem;}
+.site-footer nav {flex-wrap:wrap;}
+.current-edition .lineage {margin-top:0;padding:2.6rem 0;}
+.current-edition .current-papers-shelf .book-grid {grid-template-columns:repeat(3,minmax(0,1fr));}
+.current-edition .current-papers-shelf .cover {max-width:15rem;}
+:focus-visible {outline:2px solid var(--blue);outline-offset:4px;}
+@media(max-width:48rem){.principal-grid,.instrument-grid {grid-template-columns:1fr;}.portal-grid {grid-template-columns:repeat(2,1fr);}.principal-card {padding:1.2rem;}.current-edition th,.current-edition td {padding:.65rem .35rem;font-size:.8rem;}.current-edition .current-papers-shelf .book-grid {grid-template-columns:1fr 1fr;}}
+@media(max-width:27rem){.portal-grid {grid-template-columns:1fr;}.current-edition .current-papers-shelf .book-grid {grid-template-columns:1fr;}.current-edition h1 {font-size:2.2rem;}.site-description {font-size:.57rem;}.reader-tuning-status {display:block;margin:.6rem 0;}}
+@media(prefers-reduced-motion:reduce){html {scroll-behavior:auto!important;}}
+
+.digest {overflow-wrap:anywhere;word-break:break-word;font-size:.75rem;}
+.replay-command {white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem;padding:1rem;background:var(--surface);}

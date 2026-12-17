@@ -1,4 +1,4 @@
-name: R59 proof-led site integrity
+name: Publication source and site integrity
 
 on:
   push:
@@ -51,6 +51,9 @@ on:
       - 'llms*.txt'
       - 'sitemap.xml'
       - 'tools/verify_r59_publication.py'
+      - 'tools/verify_publication_orientation.py'
+      - 'assets/current-work.css'
+      - 'research/publication-*.json'
       - 'tools/verify_checker_release.py'
       - 'tools/build_checker_release.py'
       - 'tools/checker_claims_v9.json'
@@ -121,6 +124,9 @@ on:
       - 'sitemap.xml'
       - 'llms*.txt'
       - 'tools/verify_r59_publication.py'
+      - 'tools/verify_publication_orientation.py'
+      - 'assets/current-work.css'
+      - 'research/publication-*.json'
       - 'tools/verify_checker_release.py'
       - 'tools/build_checker_release.py'
       - 'tools/checker_claims_v9.json'
@@ -157,12 +163,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Audit the R59 public content, links and provenance
+      - name: Audit current reading routes, retained artifacts and provenance
         run: |
           set -euo pipefail
           python3 -I verification/root28/check_root28.py --self-test
           python3 -I verification/zenodo-publication-registry/check_zenodo_publication_registry.py
-          python3 tools/verify_r59_publication.py
+          python3 -I tools/verify_publication_orientation.py
           python3 -I tools/verify_checker_release.py --deep
           python3 -I tools/verify_uft_v1_release.py
           python3 -I tools/verify_moonlight_receipts.py

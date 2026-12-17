@@ -3,22 +3,37 @@
 
 Canonical site: https://eulershiddenl.ink/
 
-Zero-trust formal bookkeeping, exact-read auditing and results. Begin with the shared Higgs-center coframe for gravity, light and Dirac, its exact clock relations and three linked papers. The Minimum Trust Protocol supplies the reading contract.
-This index links the public reading pages. The full index adds each page’s source records, verification routes and scope.
-The Higgs center directs a marked root turn from the chiral sign incidence. The independently reduced free Dirac contact meets the same Q; projector derivatives supply a symmetric Lorentzian and transverse alternating reference form. Root-turn and causal future orientations remain separately typed. Full results and current evidence packets accompany Higgs–Dirac Contact v1.3 and Infinity Mirror Stick v0.20.
-MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distinction it does not retain; the source, execution receipt and application gate are published together.
+Coppalini Architecture: zero-trust formal bookkeeping, exact-read auditing and results.
+Begin with Condition & Constraint, the published Language Mechanics construction, and Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian, the standalone field-mechanics publication.
+The homepage links the formal lineage deck, exact-read LLM calibration, Gauge & Matter Library and source portals. Exact-Read Physical Field Theory v6 and Infinity Mirror Stick v0.20 form the published field lineage.
+The external formalization page does not publish, link, or distribute the EARR-001 packet.
 
 ## Scope
 
-- A finite identity, field construction, conditional theorem, and measurement are distinct kinds of result.
-- Formal Correspondence is an annotation map beside source records; it is not a proof substitute.
-- This site does not derive or locally replay the external Riemann-Hypothesis theorem. It does not publish, link, or distribute the EARR-001 packet.
-- Development, draft receipt work, and held candidates are excluded from this sitemap and LLM discovery index.
+- The color-read kernel (21 to 8, dimension 13) and regular Suture differential kernel (32 to 16, dimension 16) belong to distinct maps.
+- Exact return can close a phase/address while transport and occurrence records continue. The acoustic Mach ratio and 28-contact schedule retain separate calibrations.
+- The Yang–Mills spectral equivalence and conditional continuum-transfer results retain their printed hypotheses. The universal continuum construction and uniform estimate retain IMS-PHY-01 / YM-GAP-01 status.
+- A verification receipt reports its actual source version and checks. Overlapping suites are not added into an aggregate physical proof.
 
 ## Start here
 
 <!-- topology:home -->
-- [Gravity, light and Dirac on one coframe · Coppalini Architecture](https://eulershiddenl.ink/) — Gravity, light and Dirac on one coframe: field and clock relations, three current papers, and a folded dynamical reading key.
+- [Condition, Constraint and Field Mechanics](https://eulershiddenl.ink/) — Two principal works, their published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.
+<!-- topology:condition-constraint -->
+- [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) — Canonical Language Mechanics: declared office, admissible continuation, recognition and retained distinction.
+<!-- topology:proper-time -->
+- [Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian · Version 1.0](https://eulershiddenl.ink/proper-time/) — Standalone field mechanics: exact return, regular Suture reduction and admitted execution, with both source editions and verification.
+<!-- topology:library -->
+- [Research Archive](https://eulershiddenl.ink/library) — Principal works, published field lineage and folded supporting shelves retain dated editions and source files.
+<!-- topology:roster -->
+- [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight source-linked equation pairs connect the familiar laws with their current coframe, spin, gauge, clock, mechanical and record constructions.
+<!-- topology:verify -->
+- [Verification routes](https://eulershiddenl.ink/verify) — Derivations, executable receipts, Lean statements and hash custody are indexed at their source editions.
+<!-- topology:uft-lean-continuation -->
+- [Lean sources and coverage](https://eulershiddenl.ink/proofs/uft-continuation/) — 100 named Lean 4.33.0 algebraic theorems with source pins, hypothesis and axiom audit, fresh replay and separate field formalization coverage.
+
+## Published field lineage and supporting constructions
+
 <!-- topology:unified-field-theory -->
 - [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Gravity, light and spin through the Higgs center: one coframe, the combined field action, prepared Dirac clock and retained return.
 <!-- topology:higgs-dirac-contact -->
@@ -31,14 +46,6 @@ MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distin
 - [Realistic Unification · Law, Field, and Record](https://eulershiddenl.ink/orientation/) — A standalone orientation to Exact-Read Physical Field Theory: realistic unification, field formalism, and the relation of law, field, and record.
 <!-- topology:continuum-dynamics -->
 - [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) — Apply the Exact-Read Physical Field Theory coframe to a uniformly accelerated chart. A reflected photon returns to the sender with its emitted energy. The sender’s clock measures different echo times for equally distant mirrors above and below.
-<!-- topology:roster -->
-- [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight source-linked equation pairs connect the familiar laws with their current coframe, spin, gauge, clock, mechanical and record constructions.
-<!-- topology:verify -->
-- [Proofs & Verification](https://eulershiddenl.ink/verify) — Verify the version 6 publication files and replay its finite checks, or follow the retained Lean sources and earlier edition records.
-<!-- topology:uft-lean-continuation -->
-- [Lean source index · 100 algebraic statements](https://eulershiddenl.ink/proofs/uft-continuation/) — The retained R8 Lean 4.33.0 sources: 87 continuation statements, seven structural-seam lemmas and six charged-phase lemmas, with their axiom audits and kernel replay receipts.
-<!-- topology:library -->
-- [Research Archive](https://eulershiddenl.ink/library) — A cover-led research archive: the three current papers, then shelves of Language Mechanics, field constructions, foundational works, readers and the proof atlas.
 <!-- topology:capstone -->
 - [The Theory of Everything, v10](https://eulershiddenl.ink/theory-of-everything/) — The Theory of Everything v10 (rev a), dated 29 November 2026: its jurisdiction register, deterministic readers, pinned Lean source connections and outside audit.
 <!-- topology:orient -->
@@ -73,7 +80,7 @@ MoneyROOT v0.3 adds the deterministic boundary: a read cannot determine a distin
 <!-- topology:references -->
 - [Language Mechanics Reference Ledger](https://eulershiddenl.ink/references) — The complete reference ledger for Language Mechanics: Axiomatic Closure.
 <!-- topology:about -->
-- [About the Research](https://eulershiddenl.ink/about) — The question of enduring pattern: condition and constraint, form, fit and function, family lineage, and two papers within Einstein’s spacetime architecture.
+- [About Coppalini Architecture](https://eulershiddenl.ink/about) — Condition & Constraint and the incoming field-mechanics book, with published lineage and the retained author record.
 
 ## Exact readers and finite checks
 

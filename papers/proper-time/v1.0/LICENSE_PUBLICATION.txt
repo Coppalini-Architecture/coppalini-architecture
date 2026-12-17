@@ -1,0 +1,11 @@
+Publication licence — Version 1.0, 17 December 2026
+
+Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian
+Reader's Orientation Dossier & Glossary (Reader Edition)
+
+Copyright © 2026 Anthony Vito Coppa.
+
+The new manuscript texts and their editable LaTeX/Markdown sources are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Bundled historical documents, executable code and third-party material retain their accompanying copyright notices and licence terms. The manuscript licence does not replace those terms.
