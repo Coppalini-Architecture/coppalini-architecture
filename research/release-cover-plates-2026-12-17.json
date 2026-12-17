@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-17",
+  "scope": "Approved cover plates on the homepage and Library; LM 001 shelf cover updated.",
+  "style_reference": "Mirror Recognition; the source covers of Exact-Read v6 and Infinity Mirror Stick.",
+  "plates": [
+    {
+      "title": "Condition & Constraint",
+      "path": "art/covers/mirror-recognition/condition-constraint-spectral.svg",
+      "svg_sha256": "5cd9242c079c2ad8a05df21a240f941ffe282a2261596412747b1147f95b041f",
+      "approved_image_sha256": "181ea4f283a57357631de309675d92b1a43dfc4288326e5520c1adce3bf2f11d",
+      "image_pixels": [
+        1094,
+        1438
+      ],
+      "frame": [
+        800,
+        1050
+      ],
+      "treatment": "Approved generated image embedded unchanged in the existing SVG plate format."
+    },
+    {
+      "title": "Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian",
+      "path": "art/covers/mirror-recognition/proper-time-gauge-transport-v1.svg",
+      "svg_sha256": "75e3a839c4727b930fac2202b3e16a482a4e8d2facebca970d50d0cb70c82b90",
+      "approved_image_sha256": "4a37f2863bcc4d0d74a8a06f6b64dba8d17c29b9dc4c64ed9605b34dd0521c16",
+      "image_pixels": [
+        1095,
+        1437
+      ],
+      "frame": [
+        800,
+        1050
+      ],
+      "treatment": "Approved generated image embedded unchanged in the existing SVG plate format."
+    }
+  ],
+  "historical_artwork": "Retained at its existing paths and hashes.",
+  "publication_files": "PDFs, TeX, verification packet, source references and receipts unchanged."
+}
