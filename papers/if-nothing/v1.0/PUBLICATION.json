@@ -1,0 +1,79 @@
+{
+  "schema": "coppalini-publication/1.0",
+  "identifier": "if-nothing-then-this-v1.0",
+  "version": "1.0",
+  "date": "2026-12-19",
+  "title": "If nothing then this",
+  "subtitle": "Empty mirror, silent phase, directed return",
+  "authors": [
+    {
+      "name": "Anthony Vito Coppa",
+      "given_name": "Anthony Vito",
+      "family_name": "Coppa",
+      "affiliation": "Coppalini Architecture"
+    }
+  ],
+  "abstract": "This research artifact develops an explicit construction of recoverable comparison, phase return, and a directed analytic read. On a finite connected graph, the empty and full binary configurations share a zero edge-difference read, while one retained vertex value recovers the configuration. A declared two-dimensional complex amplitude carrier identifies balanced pure states with a circle of relative phases fixed projectively by an anti-linear mirror. An oriented basis change transports that circle to the null circle of a specified root form, and a normalized reciprocal chart carries it to the projective completion of Re s = 1/2. A source-defined four-state escapement returns its phase while advancing a recoverable axial and occurrence address. Positive winding modes with declared Mellin weights define a one-form whose period and positive spectral trace equal zeta(s) on Re s > 1. Classical theta reciprocity gives the analytic continuation and the real, even completed read Xi(t). Appending this scalar read preserves the inverse of the retained source normal form. The accompanying Constitution of the Contact Record specifies source, namespace, conditions, status, dependencies, revisions, and evidence custody. Written proofs, exact symbolic checks, finite examples, numerical corroboration, and structural record admission are documented with their respective scopes.",
+  "language": "en",
+  "keywords": [
+    "Recoverable comparison",
+    "Projective geometry",
+    "Relative phase",
+    "Anti-linear involution",
+    "Winding current",
+    "Mellin transform",
+    "Riemann zeta function",
+    "Theta reciprocity",
+    "Provenance",
+    "Record integrity"
+  ],
+  "canonical_url": "https://eulershiddenl.ink/if-nothing/",
+  "repository": "https://github.com/Coppalini-Architecture/coppalini-architecture",
+  "repository_branch": "site-r57",
+  "artifact_base_url": "https://eulershiddenl.ink/papers/if-nothing/v1.0/",
+  "rights": {
+    "copyright": "Copyright 2026 Anthony Vito Coppa",
+    "licence": "No new blanket reuse licence is granted in this release. Third-party font terms are included in the source archive."
+  },
+  "preservation": {
+    "mathematical_body_sha256": "61dae955db3963a9a971d896958751c2fc4ce1983affed3c2c45410151ca5744",
+    "constitution_source_sha256": "6e494fd5243d161a5d37e5953ad213e890fb11d4927f45ce4fdeb52584ceee48"
+  },
+  "artifacts": [
+    {
+      "name": "If_Nothing_Then_This.pdf",
+      "bytes": 115323,
+      "sha256": "8d4f72d7da8a7a4fdf08c7aa30ac046dd92004fb10a47d3d792cb267c7893e16"
+    },
+    {
+      "name": "If_Nothing_Then_This.md",
+      "bytes": 25289,
+      "sha256": "46edcf23e458091ba933118225dad4d6ebbf6329b11feef2b16590f8d3b068fe"
+    },
+    {
+      "name": "Constitution_of_the_Contact_Record.pdf",
+      "bytes": 37893,
+      "sha256": "1c616ff6ae6682ac8215fe4480fb0ddcaaaf063a5a7150359d8794102e0b9352"
+    },
+    {
+      "name": "Operating_Constitution.md",
+      "bytes": 6744,
+      "sha256": "6e494fd5243d161a5d37e5953ad213e890fb11d4927f45ce4fdeb52584ceee48"
+    },
+    {
+      "name": "If_Nothing_Then_This_v1_0_Source.zip",
+      "bytes": 2213152,
+      "sha256": "d1af992a1287a22842f75ddc2500eb4c010c1294d79e71f56388f677c4e5ca08"
+    }
+  ],
+  "cover": {
+    "url": "https://eulershiddenl.ink/assets/plates/if-nothing-then-this-plate.svg",
+    "sha256": "e8f19604b7ff88523265dd2d99252f7d08f43c452e1178e9deae7672c262ef82"
+  },
+  "source_projection": {
+    "manifest": "PUBLIC_PROJECTION.json inside the source archive",
+    "private_source_records": "Retained separately; public projection carries explicit omissions and source identities.",
+    "mathematical_body_changed": false,
+    "constitution_wording_changed": false
+  }
+}

@@ -5,6 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 Coppalini Architecture: zero-trust formal bookkeeping, exact-read auditing and results.
 Begin with Condition & Constraint, the published Language Mechanics construction, and Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian, the standalone field-mechanics publication.
+If nothing then this: Empty mirror, silent phase, directed return is a standalone first edition with its Constitution of the Contact Record, editable sources and checks.
 The homepage links the formal lineage deck, exact-read LLM calibration, Gauge & Matter Library and source portals. Exact-Read Physical Field Theory v6 and Infinity Mirror Stick v0.20 form the published field lineage.
 The external formalization page does not publish, link, or distribute the EARR-001 packet.
 
@@ -18,13 +19,15 @@ The external formalization page does not publish, link, or distribute the EARR-0
 ## Start here
 
 <!-- topology:home -->
-- [Condition, Constraint and Field Mechanics](https://eulershiddenl.ink/) — Two principal works, their published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.
+- [Condition, Constraint and Field Mechanics](https://eulershiddenl.ink/) — Principal works and the standalone If nothing then this edition, published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.
 <!-- topology:condition-constraint -->
 - [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) — Canonical Language Mechanics: declared office, admissible continuation, recognition and retained distinction.
 <!-- topology:proper-time -->
 - [Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian · Version 1.0](https://eulershiddenl.ink/proper-time/) — Standalone field mechanics: exact return, regular Suture reduction and admitted execution, with both source editions and verification.
+<!-- topology:if-nothing -->
+- [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) — Empty mirror, silent phase, directed return: an 11-page paper, a 3-page constitution companion, editable sources and checks.
 <!-- topology:library -->
-- [Research Archive](https://eulershiddenl.ink/library) — Principal works, published field lineage and folded supporting shelves retain dated editions and source files.
+- [Research Archive](https://eulershiddenl.ink/library) — Standalone works, published field lineage and folded supporting shelves retain dated editions, source files and constitution companions.
 <!-- topology:roster -->
 - [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight source-linked equation pairs connect the familiar laws with their current coframe, spin, gauge, clock, mechanical and record constructions.
 <!-- topology:verify -->

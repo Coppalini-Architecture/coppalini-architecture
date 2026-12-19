@@ -134,6 +134,17 @@
       "source_records": [
         "/unified-field-theory/"
       ]
+    },
+    {
+      "id": "if-nothing-first-edition",
+      "area": "locked",
+      "route": "/if-nothing/",
+      "source_records": [
+        "/papers/if-nothing/v1.0/If_Nothing_Then_This.pdf",
+        "/papers/if-nothing/v1.0/Constitution_of_the_Contact_Record.pdf",
+        "/papers/if-nothing/v1.0/SHA256SUMS.txt",
+        "/papers/if-nothing/v1.0/PUBLICATION.json"
+      ]
     }
   ]
 }

@@ -5,6 +5,7 @@ Canonical site: https://eulershiddenl.ink/
 
 The two principal works are Condition & Constraint and Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian. The first declares address, admissible continuation and retained distinction; the second derives transport, comparison and readout maps from their named field equations.
 Version 1.0 supplies a 67-page paper, an 11-page Reader Edition and a joint source/verification packet. Existing paper downloads, proof source pins and receipts retain their own editions.
+If nothing then this, first edition 1.0, carries a zero difference read through retained reference, balanced relative phase, a projective mirror chart, counted return and a directed winding current. Its 11-page paper and 3-page constitution companion retain their source and verification scopes.
 Read each claim through its hypotheses, source address and map. Mathematical derivations, executable checks, Lean statements, measured inputs and independent review are distinct evidence records.
 
 ## Scope
@@ -21,11 +22,11 @@ Read each claim through its hypotheses, source address and map. Mathematical der
 
 URL: https://eulershiddenl.ink/
 
-Summary: Two principal works, their published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.
+Summary: Principal works and the standalone If nothing then this edition, published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.
 
 Formal basis: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/)
 
-Source record: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Proper Time · Version 1.0](https://eulershiddenl.ink/proper-time/) · [Exact-read calibration](https://eulershiddenl.ink/#minimum-trust-protocol)
+Source record: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Proper Time · Version 1.0](https://eulershiddenl.ink/proper-time/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) · [Exact-read calibration](https://eulershiddenl.ink/#minimum-trust-protocol)
 
 Boundary: The principal works and published source editions retain their stated premises and receipt scopes.
 
@@ -53,14 +54,29 @@ Check / record: [Packet receipt](https://eulershiddenl.ink/papers/proper-time/v1
 
 Boundary: The published theorem premises and physical calibration define each result. Appendix G supplies formal and philosophical witnesses to the readable horizon after the physical closure.
 
+<!-- topology:if-nothing -->
+### If nothing then this · First edition 1.0
+
+URL: https://eulershiddenl.ink/if-nothing/
+
+Summary: An explicit construction carries a zero difference read through retained reference, balanced relative phase, a projective mirror chart, counted return and a directed winding current. With the stated positive spectrum and Mellin weights, its period is ζ(s) for Re s > 1; classical theta reciprocity supplies the completed analytic read. The retained occurrence and comparison record remain exactly recoverable.
+
+Formal basis: [Infinity One Zero Lift · public citation edition 0.2](https://eulershiddenl.ink/papers/infinity-one-zero-lift)
+
+Source record: [Paper PDF](https://eulershiddenl.ink/papers/if-nothing/v1.0/If_Nothing_Then_This.pdf) · [Constitution PDF](https://eulershiddenl.ink/papers/if-nothing/v1.0/Constitution_of_the_Contact_Record.pdf) · [Paper Markdown](https://eulershiddenl.ink/papers/if-nothing/v1.0/If_Nothing_Then_This.md) · [Constitution Markdown](https://eulershiddenl.ink/papers/if-nothing/v1.0/Operating_Constitution.md) · [Source and checks](https://eulershiddenl.ink/papers/if-nothing/v1.0/If_Nothing_Then_This_v1_0_Source.zip)
+
+Check / record: [SHA-256 manifest](https://eulershiddenl.ink/papers/if-nothing/v1.0/SHA256SUMS.txt) · [Release manifest](https://eulershiddenl.ink/papers/if-nothing/v1.0/PUBLICATION.json)
+
+Boundary: Written proofs carry universal statements under their stated hypotheses. The 55 exact symbolic or finite adapter checks, 17 numerical corroborations and runtime structural admission retain their distinct scopes.
+
 <!-- topology:library -->
 ### Research Archive
 
 URL: https://eulershiddenl.ink/library
 
-Summary: Principal works, published field lineage and folded supporting shelves retain dated editions and source files.
+Summary: Standalone works, published field lineage and folded supporting shelves retain dated editions, source files and constitution companions.
 
-Source record: [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/)
+Source record: [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/)
 
 Boundary: Source definitions, theorem hypotheses and receipt coverage specify each result.
 

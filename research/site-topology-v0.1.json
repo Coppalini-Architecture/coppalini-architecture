@@ -5,12 +5,14 @@
     "short_intro": [
       "Coppalini Architecture: zero-trust formal bookkeeping, exact-read auditing and results.",
       "Begin with Condition & Constraint, the published Language Mechanics construction, and Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian, the standalone field-mechanics publication.",
+      "If nothing then this: Empty mirror, silent phase, directed return is a standalone first edition with its Constitution of the Contact Record, editable sources and checks.",
       "The homepage links the formal lineage deck, exact-read LLM calibration, Gauge & Matter Library and source portals. Exact-Read Physical Field Theory v6 and Infinity Mirror Stick v0.20 form the published field lineage.",
       "The external formalization page does not publish, link, or distribute the EARR-001 packet."
     ],
     "full_intro": [
       "The two principal works are Condition & Constraint and Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian. The first declares address, admissible continuation and retained distinction; the second derives transport, comparison and readout maps from their named field equations.",
       "Version 1.0 supplies a 67-page paper, an 11-page Reader Edition and a joint source/verification packet. Existing paper downloads, proof source pins and receipts retain their own editions.",
+      "If nothing then this, first edition 1.0, carries a zero difference read through retained reference, balanced relative phase, a projective mirror chart, counted return and a directed winding current. Its 11-page paper and 3-page constitution companion retain their source and verification scopes.",
       "Read each claim through its hypotheses, source address and map. Mathematical derivations, executable checks, Lean statements, measured inputs and independent review are distinct evidence records."
     ],
     "disclosures": [
@@ -179,6 +181,7 @@
         "home",
         "condition-constraint",
         "proper-time",
+        "if-nothing",
         "library",
         "roster",
         "verify",
@@ -286,13 +289,13 @@
       "title": "Condition, Constraint and Field Mechanics",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-19",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "home",
       "group": "start",
-      "summary": "Two principal works, their published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.",
-      "detail": "Two principal works, their published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.",
+      "summary": "Principal works and the standalone If nothing then this edition, published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.",
+      "detail": "Principal works and the standalone If nothing then this edition, published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.",
       "formal_basis": [
         {
           "label": "Condition & Constraint",
@@ -307,6 +310,10 @@
         {
           "label": "Proper Time · Version 1.0",
           "route": "/proper-time/"
+        },
+        {
+          "label": "If nothing then this · First edition 1.0",
+          "route": "/if-nothing/"
         },
         {
           "label": "Exact-read calibration",
@@ -890,13 +897,13 @@
       "title": "Research Archive",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-17",
+      "lastmod": "2026-12-19",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
       "group": "start",
-      "summary": "Principal works, published field lineage and folded supporting shelves retain dated editions and source files.",
-      "detail": "Principal works, published field lineage and folded supporting shelves retain dated editions and source files.",
+      "summary": "Standalone works, published field lineage and folded supporting shelves retain dated editions, source files and constitution companions.",
+      "detail": "Standalone works, published field lineage and folded supporting shelves retain dated editions, source files and constitution companions.",
       "boundary": "Source definitions, theorem hypotheses and receipt coverage specify each result.",
       "source_records": [
         {
@@ -906,6 +913,10 @@
         {
           "label": "Published field lineage",
           "route": "/unified-field-theory/"
+        },
+        {
+          "label": "If nothing then this · First edition 1.0",
+          "route": "/if-nothing/"
         }
       ]
     },
@@ -3024,6 +3035,62 @@
         {
           "label": "SHA-256 manifest",
           "route": "/papers/proper-time/v1.0/SHA256SUMS"
+        }
+      ]
+    },
+    {
+      "id": "if-nothing",
+      "route": "/if-nothing/",
+      "source_files": [
+        "if-nothing/index.html"
+      ],
+      "title": "If nothing then this · First edition 1.0",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-19",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": "library",
+      "group": "start",
+      "summary": "Empty mirror, silent phase, directed return: an 11-page paper, a 3-page constitution companion, editable sources and checks.",
+      "detail": "An explicit construction carries a zero difference read through retained reference, balanced relative phase, a projective mirror chart, counted return and a directed winding current. With the stated positive spectrum and Mellin weights, its period is ζ(s) for Re s > 1; classical theta reciprocity supplies the completed analytic read. The retained occurrence and comparison record remain exactly recoverable.",
+      "formal_basis": [
+        {
+          "label": "Infinity One Zero Lift · public citation edition 0.2",
+          "route": "/papers/infinity-one-zero-lift"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "Paper PDF",
+          "route": "/papers/if-nothing/v1.0/If_Nothing_Then_This.pdf"
+        },
+        {
+          "label": "Constitution PDF",
+          "route": "/papers/if-nothing/v1.0/Constitution_of_the_Contact_Record.pdf"
+        },
+        {
+          "label": "Paper Markdown",
+          "route": "/papers/if-nothing/v1.0/If_Nothing_Then_This.md"
+        },
+        {
+          "label": "Constitution Markdown",
+          "route": "/papers/if-nothing/v1.0/Operating_Constitution.md"
+        },
+        {
+          "label": "Source and checks",
+          "route": "/papers/if-nothing/v1.0/If_Nothing_Then_This_v1_0_Source.zip"
+        }
+      ],
+      "boundary": "Written proofs carry universal statements under their stated hypotheses. The 55 exact symbolic or finite adapter checks, 17 numerical corroborations and runtime structural admission retain their distinct scopes.",
+      "check": [
+        {
+          "label": "SHA-256 manifest",
+          "route": "/papers/if-nothing/v1.0/SHA256SUMS.txt"
+        },
+        {
+          "label": "Release manifest",
+          "route": "/papers/if-nothing/v1.0/PUBLICATION.json"
         }
       ]
     }

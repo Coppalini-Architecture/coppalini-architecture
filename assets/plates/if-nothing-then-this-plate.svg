@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1050" viewBox="0 0 800 1050" role="img" aria-labelledby="plate-title plate-description">
+  <title id="plate-title">If nothing then this — Anthony Vito Coppa</title>
+  <desc id="plate-description">The established Coppalini publication frame surrounds the root circle already displayed in Empty Mirror, Silent Phase, Directed Return. The drawing uses the exact affine layout map z to (400 + 128(Re z - 1/2), 560 - 128 Im z). Its radius is 64 square root of 5. The marked source points are psi, phi, i, minus i, and 1+i. The outer rings and ticks are publication ornament. Source text and mathematical claims remain in the manuscript.</desc>
+  <rect width="800" height="1050" fill="#F8F5ED"/>
+  <g fill="#203D37" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="400" y="143" font-size="42">If nothing</text>
+    <text x="400" y="192" font-size="42">then this</text>
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#A69168" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter">
+    <circle cx="400" cy="560" r="202" />
+    <circle cx="400" cy="560" r="185" opacity=".5" />
+    <path d="M605,560 L616,560" opacity=".5" />
+    <path d="M599.86022,605.61679 L604.73486,606.7294" opacity=".5" />
+    <path d="M584.69862,648.94617 L589.20346,651.11559" opacity=".5" />
+    <path d="M560.27545,687.81541 L564.18461,690.93286" opacity=".5" />
+    <path d="M527.81541,720.27545 L530.93286,724.18461" opacity=".5" />
+    <path d="M488.94617,744.69862 L491.11559,749.20346" opacity=".5" />
+    <path d="M445.61679,759.86022 L446.7294,764.73486" opacity=".5" />
+    <path d="M400,765 L400,776" opacity=".5" />
+    <path d="M354.38321,759.86022 L353.2706,764.73486" opacity=".5" />
+    <path d="M311.05383,744.69862 L308.88441,749.20346" opacity=".5" />
+    <path d="M272.18459,720.27545 L269.06714,724.18461" opacity=".5" />
+    <path d="M239.72455,687.81541 L235.81539,690.93286" opacity=".5" />
+    <path d="M215.30138,648.94617 L210.79654,651.11559" opacity=".5" />
+    <path d="M200.13978,605.61679 L195.26514,606.7294" opacity=".5" />
+    <path d="M195,560 L184,560" opacity=".5" />
+    <path d="M200.13978,514.38321 L195.26514,513.2706" opacity=".5" />
+    <path d="M215.30138,471.05383 L210.79654,468.88441" opacity=".5" />
+    <path d="M239.72455,432.18459 L235.81539,429.06714" opacity=".5" />
+    <path d="M272.18459,399.72455 L269.06714,395.81539" opacity=".5" />
+    <path d="M311.05383,375.30138 L308.88441,370.79654" opacity=".5" />
+    <path d="M354.38321,360.13978 L353.2706,355.26514" opacity=".5" />
+    <path d="M400,355 L400,344" opacity=".5" />
+    <path d="M445.61679,360.13978 L446.7294,355.26514" opacity=".5" />
+    <path d="M488.94617,375.30138 L491.11559,370.79654" opacity=".5" />
+    <path d="M527.81541,399.72455 L530.93286,395.81539" opacity=".5" />
+    <path d="M560.27545,432.18459 L564.18461,429.06714" opacity=".5" />
+    <path d="M584.69862,471.05383 L589.20346,468.88441" opacity=".5" />
+    <path d="M599.86022,514.38321 L604.73486,513.2706" opacity=".5" />
+    <path d="M400,344 L400,375" opacity=".65" />
+    <path d="M400,745 L400,776" opacity=".65" />
+    <path d="M184,560 L215,560" opacity=".65" />
+    <path d="M585,560 L616,560" opacity=".65" />
+    </g>
+  
+  <g id="source-root-circle" data-source="contact_constitution/manuscript/draw_mirror_chart.py, left panel" data-map="z -> (400 + 128(Re z - 1/2), 560 - 128 Im z)" fill="none" stroke-linecap="round">
+    <path d="M240 560H560M336 390V730" stroke="#203D37" stroke-width="0.7" opacity="0.22"/>
+    <path d="M256.891649440 560 A143.108350560 143.108350560 0 0 1 543.108350560 560" stroke="#203D37" stroke-width="2"/>
+    <path d="M256.891649440 560 A143.108350560 143.108350560 0 0 0 543.108350560 560" stroke="#A69168" stroke-width="2"/>
+    <circle cx="256.891649440" cy="560.000000000" r="3.7" fill="#203D37" data-source-point="psi"/>
+<circle cx="543.108350560" cy="560.000000000" r="3.7" fill="#203D37" data-source-point="phi"/>
+<circle cx="336.000000000" cy="432.000000000" r="3.7" fill="#203D37" data-source-point="i"/>
+<circle cx="336.000000000" cy="688.000000000" r="3.7" fill="#203D37" data-source-point="minus-i"/>
+<circle cx="464.000000000" cy="432.000000000" r="3.7" fill="#203D37" data-source-point="one-plus-i"/>
+  </g>
+  <g fill="#203D37" font-family="Georgia, 'Times New Roman', serif" font-size="18" text-anchor="middle" font-style="italic">
+    <text x="243.891649440" y="583">ψ</text>
+    <text x="554.108350560" y="583">φ</text>
+    <text x="320" y="427">i</text>
+    <text x="315" y="711">−i</text>
+    <text x="493" y="422">1+i</text>
+  </g>
+  <text x="400" y="836" fill="#203D37" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle" font-size="16">Empty mirror, silent phase, directed return</text>
+  <g fill="#626962" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="400" y="932" font-size="11" letter-spacing="2.2">ANTHONY VITO COPPA</text>
+    <text x="400" y="956" font-size="9" letter-spacing="1.7">COPPALINI ARCHITECTURE</text>
+  </g>
+</svg>
