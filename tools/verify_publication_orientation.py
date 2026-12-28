@@ -57,7 +57,7 @@ def verify(root):
             if candidate.is_file():return candidate
         if path in redirects:return resolve(redirects[path],seen|{path})
         return None
-    changed=orientation['review_pages']
+    changed=orientation['review_pages']+['minimum-formal-architecture/index.html','minimum-formal-architecture/quick-start/index.html']
     documents={}
     refs=0
     for rel in changed:
@@ -79,23 +79,34 @@ def verify(root):
                 t=Page(target.read_text(encoding='utf-8'))
                 require(unquote(u.fragment) in t.ids,f'{rel}: missing fragment {href}')
     home=(root/'index.html').read_text(encoding='utf-8')
-    require(bool(re.search(r'</header>\s*<p class="site-description">ZERO-TRUST FORMAL BOOKKEEPING, EXACT-READ AUDITING &amp; RESULTS</p>\s*<main',home)), 'Homepage permanent description must stay directly after header, outside main')
+    overview_path='minimum-formal-architecture/quick-start/index.html'
+    overview=(root/overview_path).read_text(encoding='utf-8')
+    require(bool(re.search(r'</header>\s*<div class="eq-band"[^>]*>\s*<div class="eq-gradient"></div>\s*<div class="eq-ruler"></div>\s*</div>\s*<p class="site-description">ZERO-TRUST FORMAL BOOKKEEPING, EXACT-READ AUDITING &amp; RESULTS</p>\s*<main',home)), 'Homepage must retain spectral band, ruler and permanent description ahead of main')
     section_ids=re.findall(r'<section[^>]*\bid="([^"]+)"',home)
-    require(section_ids[:5]==['current-work','formal-lineage','minimum-trust-protocol','gauge-matter','around'],'Homepage reading order changed')
-    for route in orientation['principal_routes']:require(route in home,'Missing principal homepage route: '+route)
-    require('src="/assets/lineage-1028.js"' in home,'Missing lineage controller')
+    require(section_ids[:2]==['current-work','around'],'Homepage result-first reading order changed')
+    require('/minimum-formal-architecture/quick-start/' in documents['index.html'].links,'Homepage lacks overview route')
+    require('/minimum-formal-architecture/' in documents['index.html'].links,'Homepage lacks canonical publication route')
+    sections=re.findall(r'<section[^>]*\bid="([^"]+)"',overview)
+    lineage_order=['minimum-formal-architecture','formal-lineage','minimum-trust-protocol','gauge-matter']
+    require([x for x in sections if x in lineage_order]==lineage_order,'Overview research reading order changed')
+    for route in orientation['principal_routes']:require(route in overview,'Missing principal research route: '+route)
+    for script in ['lineage-1028.js','reader-tuning.js']:
+        require('src="/assets/'+script+'"' in overview,'Missing overview controller: '+script)
     data=json.loads((root/'assets/lineage-1028/lineage-data.json').read_text(encoding='utf-8'))
     records=data if isinstance(data,list) else data.get('records',data.get('cards',[]))
     require(len(records)==24,'Expected all 24 lineage records')
-    for id in ['lineage-track','lineage-dialog','lineage-close','lineage-position','reader-protocol','reader-protocol-text']:
-        require(id in documents['index.html'].ids,'Missing reader/deck control: '+id)
+    for id in ['lineage-track','lineage-dialog','lineage-close','lineage-position','reader-protocol','reader-protocol-text','lineage-prev','lineage-next','lineage-inspection-art','lineage-dialog-title','lineage-operation','lineage-equation','lineage-equation-text','lineage-construction','lineage-scope','lineage-source','lineage-download','lineage-dialog-prev','lineage-dialog-next']:
+        require(id in documents[overview_path].ids,'Missing overview reader/deck control: '+id)
+    require(bool(re.search(r'<dialog[^>]*id="lineage-dialog"',overview)),'Missing functional overview dialog')
     oldhome=Page((root/'archive/2026-12-13-site/index.html').read_text(encoding='utf-8'))
     require(set(oldhome.ids)<=set(documents['index.html'].ids),'Retired homepage anchor lacks compatibility address')
-    # Every archive download and source link remains reachable from the library.
+    # Preserve all former library links; the historical source-tree link belongs in About.
     library=documents['library.html']
     old=Page((root/'archive/2026-12-13-site/library.html').read_text(encoding='utf-8'))
     required={x for x in old.links if x.startswith(('/papers/','/downloads/','https://github.com/','https://doi.org/'))}
-    require(required<=set(library.links),'An archive source/download link was dropped: '+str(sorted(required-set(library.links))))
+    relocated={'https://github.com/Coppalini-Architecture/coppalini-architecture/tree/6996eea6255d109f7c281755c557c74360039e32'}
+    require((required-relocated)<=set(library.links),'An archive source/download link was dropped: '+str(sorted((required-relocated)-set(library.links))))
+    require(relocated<=set(documents['about.html'].links),'Historical source-tree link missing from About')
     for snapshot in orientation['historical_page_routes'].values():
         if snapshot.endswith('.html'):
             t=(root/snapshot.lstrip('/')).read_text(encoding='utf-8')

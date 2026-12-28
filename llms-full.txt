@@ -3,7 +3,8 @@
 
 Canonical site: https://eulershiddenl.ink/
 
-The two principal works are Condition & Constraint and Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian. The first declares address, admissible continuation and retained distinction; the second derives transport, comparison and readout maps from their named field equations.
+The formal relation between physical reality and what can be known about it is established through a common mathematical architecture of motion, time, measurement and information. The marked minimum integer algebra, coupled field equations, exact self-sourced wave, and fixed-spacing SU(2) plaquette gap are explicit results. The continuum Yang–Mills mass gap remains open.
+The earlier principal works include Condition & Constraint and Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian. The first declares address, admissible continuation and retained distinction; the second derives transport, comparison and readout maps from their named field equations.
 Version 1.0 supplies a 67-page paper, an 11-page Reader Edition and a joint source/verification packet. Existing paper downloads, proof source pins and receipts retain their own editions.
 If nothing then this, first edition 1.0, carries a zero difference read through retained reference, balanced relative phase, a projective mirror chart, counted return and a directed winding current. Its 11-page paper and 3-page constitution companion retain their source and verification scopes.
 Read each claim through its hypotheses, source address and map. Mathematical derivations, executable checks, Lean statements, measured inputs and independent review are distinct evidence records.
@@ -14,21 +15,52 @@ Read each claim through its hypotheses, source address and map. Mathematical der
 - Exact return can close a phase/address while transport and occurrence records continue. The acoustic Mach ratio and 28-contact schedule retain separate calibrations.
 - The Yang–Mills spectral equivalence and conditional continuum-transfer results retain their printed hypotheses. The universal continuum construction and uniform estimate retain IMS-PHY-01 / YM-GAP-01 status.
 - A verification receipt reports its actual source version and checks. Overlapping suites are not added into an aggregate physical proof.
+- Recoverability is relative to the promised distinction and measurement resolution. The paired publication reports the announced continuum existence result and retains the positive continuum Yang–Mills mass gap as open; earlier IMS claims retain their historical scope.
 
 ## Start here
 
 <!-- topology:home -->
-### Condition, Constraint and Field Mechanics
+### Measurement, knowledge and physical law
 
 URL: https://eulershiddenl.ink/
 
-Summary: Principal works and the standalone If nothing then this edition, published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.
+Summary: The formal relation between physical reality and what can be known about it: motion, time, measurement and information; exact metric return, Dirac clock, coupled field equations and fixed-lattice gap. The continuum Yang–Mills mass gap remains open.
 
 Formal basis: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/)
 
-Source record: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Proper Time · Version 1.0](https://eulershiddenl.ink/proper-time/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) · [Exact-read calibration](https://eulershiddenl.ink/#minimum-trust-protocol)
+Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Proper Time · Version 1.0](https://eulershiddenl.ink/proper-time/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) · [Exact-read calibration](https://eulershiddenl.ink/minimum-formal-architecture/quick-start/#minimum-trust-protocol)
 
 Boundary: The principal works and published source editions retain their stated premises and receipt scopes.
+
+<!-- topology:minimum-formal-architecture -->
+### The Minimum Formal Architecture: Measurement and the Yang–Mills Mass Gap — Kernel Reader Edition and Companion
+
+URL: https://eulershiddenl.ink/minimum-formal-architecture/
+
+Summary: Recoverable distinction, exact finite algebra and specified physical realizations, spectral equivalence, fixed-spacing plaquette gap and conditional transfer. The continuum Yang–Mills mass gap remains open.
+
+Formal basis: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Infinity Mirror Stick](https://eulershiddenl.ink/papers/infinity-mirror-stick/)
+
+Source record: [Version DOI](https://doi.org/10.5281/zenodo.25701171) · [All versions DOI](https://doi.org/10.5281/zenodo.25701170) · [Canonical PDF](https://zenodo.org/records/25701171/files/The_Minimum_Formal_Architecture_Kernel_Reader_Release.pdf?download=1) · [Canonical LaTeX](https://zenodo.org/records/25701171/files/The_Minimum_Formal_Architecture_Kernel_Reader_Release.tex?download=1) · [Companion PDF](https://zenodo.org/records/25701171/files/What_Remains_Through_Change_Release.pdf?download=1) · [Companion LaTeX](https://zenodo.org/records/25701171/files/What_Remains_Through_Change_Release.tex?download=1)
+
+Check / record: [Four-file publication custody](https://eulershiddenl.ink/research/minimum-formal-architecture-2026-12-27.json) · [Verification scope](https://eulershiddenl.ink/verify#minimum-formal-architecture)
+
+Boundary: Preprint; exact finite, specified realizations, spectral-calculus and fixed-spacing results remain distinct from conditional continuum transfer. The reported continuum existence result is not a proof of the positive continuum mass gap.
+
+<!-- topology:minimum-formal-architecture-quick-start -->
+### Quick-start overview and historical context
+
+URL: https://eulershiddenl.ink/minimum-formal-architecture/quick-start/
+
+Summary: An explicit comparison of selected scopes, with antecedent sources, field-level counts and the present results; counts are not an overall historical ranking.
+
+Formal basis: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Infinity Mirror Stick](https://eulershiddenl.ink/papers/infinity-mirror-stick/)
+
+Source record: [Version DOI](https://doi.org/10.5281/zenodo.25701171) · [All versions DOI](https://doi.org/10.5281/zenodo.25701170) · [Canonical PDF](https://zenodo.org/records/25701171/files/The_Minimum_Formal_Architecture_Kernel_Reader_Release.pdf?download=1) · [Canonical LaTeX](https://zenodo.org/records/25701171/files/The_Minimum_Formal_Architecture_Kernel_Reader_Release.tex?download=1) · [Companion PDF](https://zenodo.org/records/25701171/files/What_Remains_Through_Change_Release.pdf?download=1) · [Companion LaTeX](https://zenodo.org/records/25701171/files/What_Remains_Through_Change_Release.tex?download=1)
+
+Check / record: [Four-file publication custody](https://eulershiddenl.ink/research/minimum-formal-architecture-2026-12-27.json) · [Verification scope](https://eulershiddenl.ink/verify#minimum-formal-architecture)
+
+Boundary: Preprint; exact finite, specified realizations, spectral-calculus and fixed-spacing results remain distinct from conditional continuum transfer. The reported continuum existence result is not a proof of the positive continuum mass gap.
 
 <!-- topology:condition-constraint -->
 ### Condition & Constraint
@@ -70,13 +102,13 @@ Check / record: [SHA-256 manifest](https://eulershiddenl.ink/papers/if-nothing/v
 Boundary: Written proofs carry universal statements under their stated hypotheses. The 55 exact symbolic or finite adapter checks, 17 numerical corroborations and runtime structural admission retain their distinct scopes.
 
 <!-- topology:library -->
-### Research Archive
+### Library
 
 URL: https://eulershiddenl.ink/library
 
-Summary: Standalone works, published field lineage and folded supporting shelves retain dated editions, source files and constitution companions.
+Summary: Sixty-eight cover placements on twelve shelves, with editions and linked source routes. The continuum Yang–Mills mass gap remains open.
 
-Source record: [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/)
+Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/)
 
 Boundary: Source definitions, theorem hypotheses and receipt coverage specify each result.
 
@@ -100,9 +132,9 @@ Boundary: A fit is a statement about this record's relation to a theory, and eac
 
 URL: https://eulershiddenl.ink/verify
 
-Summary: Derivations, executable receipts, Lean statements and hash custody are indexed at their source editions.
+Summary: Derivations, executable receipts, Lean statements and hash custody are indexed at their source editions. The new paired publication is linked at its fixed edition.
 
-Source record: [Current reading routes](https://eulershiddenl.ink/verify) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/)
+Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Current reading routes](https://eulershiddenl.ink/verify) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/)
 
 Check / record: [Version 6 files and verification](https://eulershiddenl.ink/unified-field-theory/#release-files) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json) · [Earlier R8 verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R8_VERIFICATION.json)
 
@@ -128,11 +160,11 @@ Boundary: Source definitions, theorem hypotheses and receipt coverage specify ea
 
 URL: https://eulershiddenl.ink/unified-field-theory/
 
-Summary: Version 6 opens with its approved cover and concise physical map, followed by its field solutions, clock construction and source verification. The detailed coframe theorem remains in the manuscript. Earlier editions are a compact archive link row, with legacy section addresses retained.
+Summary: Version 6 opens with its approved cover and concise physical map, followed by its field solutions, clock construction and source verification. The detailed coframe theorem remains in the manuscript. Earlier editions are a compact archive link row, with legacy section addresses retained. The new paired publication is linked at its fixed edition.
 
 Formal basis: [Paper PDF](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf) · [TeX source](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.tex)
 
-Source record: [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [GitHub version 6 release](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/exact-read-physical-field-theory-v6) · [Version 6 release note](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_RELEASE.md) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [All versions DOI](https://doi.org/10.5281/zenodo.24771231) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049) · [Earlier version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [MoneyROOT deterministic read-sufficiency theorem](https://eulershiddenl.ink/moneyroot/)
+Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [GitHub version 6 release](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/exact-read-physical-field-theory-v6) · [Version 6 release note](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_RELEASE.md) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [All versions DOI](https://doi.org/10.5281/zenodo.24771231) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049) · [Earlier version 4.0 record](https://doi.org/10.5281/zenodo.24848425) · [Earlier UFT v1.0 Lean replay](https://eulershiddenl.ink/proofs/uft-v1/START_HERE.html) · [MoneyROOT deterministic read-sufficiency theorem](https://eulershiddenl.ink/moneyroot/)
 
 Check / record: [Source and checks archive](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory_Source_and_Checks.zip) · [Publication SHA-256 manifest](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/SHA256SUMS) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json)
 
@@ -158,11 +190,11 @@ Boundary: The source-owned free Dirac helicity contact is observer-relative and 
 
 URL: https://eulershiddenl.ink/papers/infinity-mirror-stick/
 
-Summary: This source-integrated edition derives the required root, field, cochain, color and finite gauge relations in one self-contained text. The mass-gap proposition is the author's affirmative physical claim; its continuum falsification criterion is explicit. Exact finite proofs and conditional transfer statements retain their distinct certificates.
+Summary: This source-integrated edition derives the required root, field, cochain, color and finite gauge relations in one self-contained text. The mass-gap proposition is the author's affirmative physical claim; its continuum falsification criterion is explicit. Exact finite proofs and conditional transfer statements retain their distinct certificates. The new paired publication is linked at its fixed edition.
 
 Formal basis: [Published Version 6 field theory](https://eulershiddenl.ink/unified-field-theory/) · [Infinity Mirror Stick PDF](https://eulershiddenl.ink/papers/infinity-mirror-stick/v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.pdf)
 
-Source record: [Markdown standalone master](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.md) · [LaTeX source](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.tex) · [GitHub release v0.20](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/infinity-mirror-stick-v0.20)
+Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Markdown standalone master](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.md) · [LaTeX source](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_Standalone_Master_v0_20.tex) · [GitHub release v0.20](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/tag/infinity-mirror-stick-v0.20)
 
 Check / record: [Original forms and verification packet](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/Infinity_Mirror_Stick_v0_20_Publication_Verification_Packet.zip) · [SHA-256 manifest](https://github.com/Coppalini-Architecture/coppalini-architecture/releases/download/infinity-mirror-stick-v0.20/SHA256SUMS)
 
@@ -399,9 +431,11 @@ Boundary: The reference ledger supplies citations; it does not extend the claims
 
 URL: https://eulershiddenl.ink/about
 
-Summary: Condition & Constraint and the incoming field-mechanics book, with published lineage and the retained author record.
+Summary: The architecture of reference, change, contact and recoverable distinction; chronology, research records and verification.
 
 Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [Research Library](https://eulershiddenl.ink/library) · [Proofs & Verification](https://eulershiddenl.ink/verify)
+
+Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/)
 
 Boundary: The chronology and provenance identify sources and lineage; each result retains its own stated carrier, evidence, and boundary.
 
@@ -645,11 +679,11 @@ Boundary: The page’s finite witness and receipts remain subject to the stated 
 
 URL: https://eulershiddenl.ink/publication-records
 
-Summary: The publication index distinguishes the version 6 citation from the all-versions DOI, retains earlier field-theory editions at their own sections, and preserves the fourteen-entry November inventory at its recorded date.
+Summary: The new paired release and earlier dated editions, with exact DOI identities and source routes.
 
 Formal basis: [Research Library](https://eulershiddenl.ink/library) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
 
-Source record: [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [All field-theory versions](https://doi.org/10.5281/zenodo.24771231) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049)
+Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [All field-theory versions](https://doi.org/10.5281/zenodo.24771231) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049)
 
 Boundary: A publication listing records the release and reading form; each release retains its own version, DOI, and claims.
 

@@ -3,7 +3,8 @@
 
 Canonical site: https://eulershiddenl.ink/
 
-Coppalini Architecture: zero-trust formal bookkeeping, exact-read auditing and results.
+Coppalini Architecture: measurement, knowledge and physical law.
+Start with The Minimum Formal Architecture: Measurement and the Yang–Mills Mass Gap and its companion What Remains Through Change, a paired CC BY 4.0 preprint release dated 27 December 2026.
 Begin with Condition & Constraint, the published Language Mechanics construction, and Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian, the standalone field-mechanics publication.
 If nothing then this: Empty mirror, silent phase, directed return is a standalone first edition with its Constitution of the Contact Record, editable sources and checks.
 The homepage links the formal lineage deck, exact-read LLM calibration, Gauge & Matter Library and source portals. Exact-Read Physical Field Theory v6 and Infinity Mirror Stick v0.20 form the published field lineage.
@@ -15,11 +16,16 @@ The external formalization page does not publish, link, or distribute the EARR-0
 - Exact return can close a phase/address while transport and occurrence records continue. The acoustic Mach ratio and 28-contact schedule retain separate calibrations.
 - The Yang–Mills spectral equivalence and conditional continuum-transfer results retain their printed hypotheses. The universal continuum construction and uniform estimate retain IMS-PHY-01 / YM-GAP-01 status.
 - A verification receipt reports its actual source version and checks. Overlapping suites are not added into an aggregate physical proof.
+- Recoverability is relative to the promised distinction and measurement resolution. The paired publication reports the announced continuum existence result and retains the positive continuum Yang–Mills mass gap as open; earlier IMS claims retain their historical scope.
 
 ## Start here
 
 <!-- topology:home -->
-- [Condition, Constraint and Field Mechanics](https://eulershiddenl.ink/) — Principal works and the standalone If nothing then this edition, published field lineage, formal lineage deck, exact-read calibration, instruments and source portals.
+- [Measurement, knowledge and physical law](https://eulershiddenl.ink/) — The formal relation between physical reality and what can be known about it: motion, time, measurement and information; exact metric return, Dirac clock, coupled field equations and fixed-lattice gap. The continuum Yang–Mills mass gap remains open.
+<!-- topology:minimum-formal-architecture -->
+- [The Minimum Formal Architecture: Measurement and the Yang–Mills Mass Gap — Kernel Reader Edition and Companion](https://eulershiddenl.ink/minimum-formal-architecture/) — Recoverable distinction, exact finite algebra and specified physical realizations, spectral equivalence, fixed-spacing plaquette gap and conditional transfer. The continuum Yang–Mills mass gap remains open.
+<!-- topology:minimum-formal-architecture-quick-start -->
+- [Quick-start overview and historical context](https://eulershiddenl.ink/minimum-formal-architecture/quick-start/) — A first reading of the construction and measured historical comparison of selected field-level advances.
 <!-- topology:condition-constraint -->
 - [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) — Canonical Language Mechanics: declared office, admissible continuation, recognition and retained distinction.
 <!-- topology:proper-time -->
@@ -27,22 +33,22 @@ The external formalization page does not publish, link, or distribute the EARR-0
 <!-- topology:if-nothing -->
 - [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) — Empty mirror, silent phase, directed return: an 11-page paper, a 3-page constitution companion, editable sources and checks.
 <!-- topology:library -->
-- [Research Archive](https://eulershiddenl.ink/library) — Standalone works, published field lineage and folded supporting shelves retain dated editions, source files and constitution companions.
+- [Library](https://eulershiddenl.ink/library) — Sixty-eight cover placements on twelve shelves, with editions and linked source routes. The continuum Yang–Mills mass gap remains open.
 <!-- topology:roster -->
 - [Back of the card: where the recognizable theories fit and how](https://eulershiddenl.ink/roster/) — Twenty-eight source-linked equation pairs connect the familiar laws with their current coframe, spin, gauge, clock, mechanical and record constructions.
 <!-- topology:verify -->
-- [Verification routes](https://eulershiddenl.ink/verify) — Derivations, executable receipts, Lean statements and hash custody are indexed at their source editions.
+- [Verification routes](https://eulershiddenl.ink/verify) — Derivations, executable receipts, Lean statements and hash custody are indexed at their source editions. The new paired publication is linked at its fixed edition.
 <!-- topology:uft-lean-continuation -->
 - [Lean sources and coverage](https://eulershiddenl.ink/proofs/uft-continuation/) — 100 named Lean 4.33.0 algebraic theorems with source pins, hypothesis and axiom audit, fresh replay and separate field formalization coverage.
 
 ## Published field lineage and supporting constructions
 
 <!-- topology:unified-field-theory -->
-- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Gravity, light and spin through the Higgs center: one coframe, the combined field action, prepared Dirac clock and retained return.
+- [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) — Gravity, light and spin through the Higgs center: one coframe, the combined field action, prepared Dirac clock and retained return. The new paired publication is linked at its fixed edition.
 <!-- topology:higgs-dirac-contact -->
 - [Higgs–Dirac Contact · Higgs Center v1.3](https://eulershiddenl.ink/papers/higgs-dirac-contact/) — A four-page exact derivation from the Standard Model Higgs–Yukawa sign orientation and the marked helicity-resolved Dirac contact to a common Lorentzian and electromagnetic coframe.
 <!-- topology:infinity-mirror-stick -->
-- [Infinity Mirror Stick · v0.20 · Standalone master](https://eulershiddenl.ink/papers/infinity-mirror-stick/) — The 32-page standalone master, The Yang–Mills Mass-Gap Resolution: Exact Spectral Chain and Physical Falsifier. One continuous derivation through the root and Dirac reader, Suture Hamiltonian, K8 curvature, D4-equivariant color algebra, SU(2) plaquette regulator and observable spectral tests. The four-dimensional Yang–Mills mass gap is asserted as a physical claim with an explicit vanishing-energy falsifier. The original works and runnable verification packet accompany the paper.
+- [Infinity Mirror Stick · v0.20 · Standalone master](https://eulershiddenl.ink/papers/infinity-mirror-stick/) — The 32-page standalone master, The Yang–Mills Mass-Gap Resolution: Exact Spectral Chain and Physical Falsifier. One continuous derivation through the root and Dirac reader, Suture Hamiltonian, K8 curvature, D4-equivariant color algebra, SU(2) plaquette regulator and observable spectral tests. The four-dimensional Yang–Mills mass gap is asserted as a physical claim with an explicit vanishing-energy falsifier. The original works and runnable verification packet accompany the paper. The new paired publication is linked at its fixed edition.
 <!-- topology:moneyroot -->
 - [MoneyROOT · Deterministic Read Sufficiency](https://eulershiddenl.ink/moneyroot/) — The Lean-verified deterministic theorem that a read cannot determine a distinction it does not retain, with source, execution receipt and application boundary.
 <!-- topology:realistic-unification -->
@@ -83,7 +89,7 @@ The external formalization page does not publish, link, or distribute the EARR-0
 <!-- topology:references -->
 - [Language Mechanics Reference Ledger](https://eulershiddenl.ink/references) — The complete reference ledger for Language Mechanics: Axiomatic Closure.
 <!-- topology:about -->
-- [About Coppalini Architecture](https://eulershiddenl.ink/about) — Condition & Constraint and the incoming field-mechanics book, with published lineage and the retained author record.
+- [About Coppalini Architecture](https://eulershiddenl.ink/about) — The architecture of reference, change, contact and recoverable distinction; chronology, research records and verification.
 
 ## Exact readers and finite checks
 
@@ -132,7 +138,7 @@ The external formalization page does not publish, link, or distribute the EARR-0
 <!-- topology:physical-reality -->
 - [Physical Reality Inside Constraint](https://eulershiddenl.ink/physical-reality-inside-constraint/) — Paper, source, exact verifier, finite K8 gate witness, receipts, and checksum ledger for Physical Reality Inside Constraint.
 <!-- topology:publication-records -->
-- [Publication Records](https://eulershiddenl.ink/publication-records) — Version 6 and preceding field-theory editions, alongside the dated November publication inventory, with exact DOI identities and source routes.
+- [Publication Records](https://eulershiddenl.ink/publication-records) — The new paired release and earlier dated editions, with exact DOI identities and source routes.
 
 ## Laboratories and models
 

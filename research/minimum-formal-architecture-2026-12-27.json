@@ -1,0 +1,56 @@
+{
+  "title": "The Minimum Formal Architecture: Measurement and the Yang–Mills Mass Gap — Kernel Reader Edition and Companion",
+  "creators": [
+    {
+      "family_name": "Coppa",
+      "given_name": "Anthony Vito",
+      "affiliation": "Coppalini Architecture"
+    }
+  ],
+  "publication_date": "2026-12-27",
+  "version": "2026-12-27",
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "access": "public",
+  "record_type": "publication/preprint",
+  "record_url": "https://zenodo.org/records/25701171",
+  "version_doi": "10.5281/zenodo.25701171",
+  "concept_doi": "10.5281/zenodo.25701170",
+  "files": [
+    {
+      "filename": "The_Minimum_Formal_Architecture_Kernel_Reader_Release.pdf",
+      "bytes": 457804,
+      "sha256": "d373aa8bba7bf5956d831e823a2236a513f7a37cc03f6b837afe12e001a61cf5",
+      "zenodo_md5": "eb114334e6cb2c28550a6e01d4f2db37",
+      "integrity": "MATCH"
+    },
+    {
+      "filename": "The_Minimum_Formal_Architecture_Kernel_Reader_Release.tex",
+      "bytes": 81531,
+      "sha256": "536ea7c147d6493ed42107569a93ae664bdb7fc7efcee2534429376e737ceabf",
+      "zenodo_md5": "c007f5e852bcca677fc72e071310c905",
+      "integrity": "MATCH"
+    },
+    {
+      "filename": "What_Remains_Through_Change_Release.pdf",
+      "bytes": 245922,
+      "sha256": "ca9910c1e662e3eab03f33235fbdbde56903d3a05af974f6f78cd0c127d9c0b7",
+      "zenodo_md5": "7168e84a45414d5571b48eb1d3d43f49",
+      "integrity": "MATCH"
+    },
+    {
+      "filename": "What_Remains_Through_Change_Release.tex",
+      "bytes": 23992,
+      "sha256": "22b4561818891f758aebba9ed6e89c27f1bed2942b710df2a1b29961036389b0",
+      "zenodo_md5": "bacc1f843ef44617075b8d7555ca9b51",
+      "integrity": "MATCH"
+    }
+  ],
+  "verification": "Public record observed after publication. Title, creator, publication date, version, description, keywords, preprint classification, CC BY 4.0 license, four file names and all four MD5 checksums agree with the approved payload. Canonical PDF preview reports 28 pages.",
+  "release_changes": "Canonical: only edition label added to title page; source body otherwise preserved. Companion: draft labels removed and author responsibility disclosure aligned. Both compiled successfully, 28 and 8 pages respectively. Section 17 of canonical paper preserved as printed.",
+  "note": "No ORCID, related DOI, funding or competing-interests declaration supplied. Published date is December 27, 2026; Zenodo technical creation date is December 28, 2026. Publication is a preprint archive deposit, not independent peer review; continuum mass gap remains open.",
+  "scope": "Publication and byte identity; not independent peer review or a proof of the continuum mass gap."
+}
