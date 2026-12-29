@@ -39,7 +39,7 @@
       },
       {
         "id": "roster",
-        "label": "Roster",
+        "label": "Deck",
         "route": "/roster/"
       },
       {
@@ -875,16 +875,16 @@
       "source_files": [
         "roster/index.html"
       ],
-      "title": "Back of the card: where the recognizable theories fit and how",
+      "title": "Deck",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-11",
+      "lastmod": "2026-12-29",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "roster",
       "group": "start",
-      "summary": "Twenty-eight source-linked equation pairs connect the familiar laws with their current coframe, spin, gauge, clock, mechanical and record constructions.",
-      "detail": "Recognizable sentences and fit descriptions follow Exact-Read Physical Field Theory version 6 and Infinity Mirror Stick v0.20. The roster uses the source Dirac signature, sourced Maxwell form, neutral mass-squared matrix, prepared Q clock, observable gap criterion and selected-packet spin-two residue, with units and named continuum obligations retained.",
+      "summary": "Real field equations and the Formal Reference Deck: 28 equation pairs, 122 dated references and 33 roster addresses.",
+      "detail": "Each existing equation pair retains its native carrier, exact fit, source conditions and MathML. The dated Reference Deck links its 122 entries to 33 roster addresses, including five additional reference-only rows.",
       "formal_basis": [
         {
           "label": "Exact-Read Physical Field Theory",
@@ -907,6 +907,14 @@
         {
           "label": "Pinned CHSH proof",
           "route": "/proofs/checker/sources/CHSH.lean"
+        },
+        {
+          "label": "Reference Deck · PDF",
+          "route": "/papers/reference-deck/2026-12-29/Reference_Deck.pdf"
+        },
+        {
+          "label": "Reference Deck · TeX",
+          "route": "/papers/reference-deck/2026-12-29/Reference_Deck.tex"
         }
       ],
       "check": [

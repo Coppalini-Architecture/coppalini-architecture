@@ -83,14 +83,20 @@ def verify(root):
     overview=(root/overview_path).read_text(encoding='utf-8')
     require(bool(re.search(r'</header>\s*<div class="eq-band"[^>]*>\s*<div class="eq-gradient"></div>\s*<div class="eq-ruler"></div>\s*</div>\s*<p class="site-description">ZERO-TRUST FORMAL BOOKKEEPING, EXACT-READ AUDITING &amp; RESULTS</p>\s*<main',home)), 'Homepage must retain spectral band, ruler and permanent description ahead of main')
     section_ids=re.findall(r'<section[^>]*\bid="([^"]+)"',home)
-    require(section_ids[:2]==['current-work','around'],'Homepage result-first reading order changed')
+    require(section_ids[:4]==['current-work','formal-lineage','gauge-matter','around'],'Homepage result-first reading order changed')
+    for script in ['lineage-1028-v0.1.1.js','home-lab-landing.js']:
+        require('src="/assets/'+script+'"' in home,'Missing homepage controller: '+script)
+    require('data-lab-src="/models/view/clear-onyx-gauge-laboratory-v0.5.9?embed=1"' in home,'Missing running homepage laboratory')
+    for id in ['lineage-track','lineage-dialog','lineage-prev','lineage-next','lineage-download','lab-landing']:
+        require(id in documents['index.html'].ids,'Missing homepage reader/laboratory control: '+id)
+    require(bool(re.search(r'<dialog[^>]*id="lineage-dialog"',home)),'Missing functional homepage dialog')
     require('/minimum-formal-architecture/quick-start/' in documents['index.html'].links,'Homepage lacks overview route')
     require('/minimum-formal-architecture/' in documents['index.html'].links,'Homepage lacks canonical publication route')
     sections=re.findall(r'<section[^>]*\bid="([^"]+)"',overview)
     lineage_order=['minimum-formal-architecture','formal-lineage','minimum-trust-protocol','gauge-matter']
     require([x for x in sections if x in lineage_order]==lineage_order,'Overview research reading order changed')
     for route in orientation['principal_routes']:require(route in overview,'Missing principal research route: '+route)
-    for script in ['lineage-1028.js','reader-tuning.js']:
+    for script in ['lineage-1028-v0.1.1.js','reader-tuning.js']:
         require('src="/assets/'+script+'"' in overview,'Missing overview controller: '+script)
     data=json.loads((root/'assets/lineage-1028/lineage-data.json').read_text(encoding='utf-8'))
     records=data if isinstance(data,list) else data.get('records',data.get('cards',[]))
@@ -98,6 +104,17 @@ def verify(root):
     for id in ['lineage-track','lineage-dialog','lineage-close','lineage-position','reader-protocol','reader-protocol-text','lineage-prev','lineage-next','lineage-inspection-art','lineage-dialog-title','lineage-operation','lineage-equation','lineage-equation-text','lineage-construction','lineage-scope','lineage-source','lineage-download','lineage-dialog-prev','lineage-dialog-next']:
         require(id in documents[overview_path].ids,'Missing overview reader/deck control: '+id)
     require(bool(re.search(r'<dialog[^>]*id="lineage-dialog"',overview)),'Missing functional overview dialog')
+    deck_text=(root/'roster/index.html').read_text(encoding='utf-8')
+    deck_page=Page(deck_text)
+    require('<h1 id="roster-title">Deck</h1>' in deck_text,'Deck title changed')
+    require(len(re.findall(r'<tr id="[^"]+">',deck_text))==28,'Expected 28 real-field equation pairs')
+    require([int(x) for x in re.findall(r'<article class="reference-card" id="d(\d+)"',deck_text)]==list(range(1,123)),'Expected 122 chronological reference cards')
+    require(all('reference-n'+str(n) in deck_page.ids for n in range(1,6)),'Missing additional reference address')
+    require('src="/assets/reference-deck-20261229.js"' in deck_text,'Missing reference deck filter')
+    require(any(x.get('id')=='roster' and x.get('label')=='Deck' for x in topology['nav_profiles']['primary']),'Primary navigation must name Deck')
+    for filename,digest in [('Reference_Deck.pdf','5892fd4d876e37c304d5a0f7fa2cab15a86e3461d1ee6944a5f255328301aa9b'),('Reference_Deck.tex','4a3c78f39d6f4228dbc294809d8e6bf5502c14a445361d06297624586562c65e')]:
+        p=root/'papers/reference-deck/2026-12-29'/filename
+        require(p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==digest,'Reference Deck source identity mismatch: '+filename)
     oldhome=Page((root/'archive/2026-12-13-site/index.html').read_text(encoding='utf-8'))
     require(set(oldhome.ids)<=set(documents['index.html'].ids),'Retired homepage anchor lacks compatibility address')
     # Preserve all former library links; the historical source-tree link belongs in About.
