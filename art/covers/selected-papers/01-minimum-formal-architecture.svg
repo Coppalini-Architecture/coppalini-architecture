@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1050" viewBox="0 0 800 1050" role="img" aria-labelledby="cover-title cover-description"><title id="cover-title">The Minimum Formal Architecture — Anthony Vito Coppa</title><desc id="cover-description">The canonical upper-half-plane arcs D(0): (x+2)^2+y^2=5 and D(2): (x−1/2)^2+y^2=5/4 meet orthogonally at i. The exact drawing map is (400+50(x+1.3090169943749475),630−50y); the rim is the inherited publication frame. Equations below record the finite metric root and the common Lorentzian metric/magnetic-type two-form coframe; f is not the independent null Maxwell field. Library display plate; only the paper ground is changed.</desc><rect width="800" height="1050" fill="#ffe6e4"/><text x="400" y="143" fill="#262522" font-family="Georgia, Times New Roman, serif" font-size="42" text-anchor="middle">The Minimum</text><text x="400" y="192" fill="#262522" font-family="Georgia, Times New Roman, serif" font-size="42" text-anchor="middle">Formal Architecture</text><text x="400" y="235" fill="#625d52" font-family="Georgia, Times New Roman, serif" font-size="16" text-anchor="middle">Measurement and the Yang–Mills Mass Gap</text><g fill="none" stroke="#b38d4e" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter">
+    <circle cx="400" cy="560" r="202"/>
+    <circle cx="400" cy="560" r="185" opacity=".5"/>
+    <path d="M605,560 L616,560" opacity=".5"/>
+    <path d="M599.86022,605.61679 L604.73486,606.7294" opacity=".5"/>
+    <path d="M584.69862,648.94617 L589.20346,651.11559" opacity=".5"/>
+    <path d="M560.27545,687.81541 L564.18461,690.93286" opacity=".5"/>
+    <path d="M527.81541,720.27545 L530.93286,724.18461" opacity=".5"/>
+    <path d="M488.94617,744.69862 L491.11559,749.20346" opacity=".5"/>
+    <path d="M445.61679,759.86022 L446.7294,764.73486" opacity=".5"/>
+    <path d="M400,765 L400,776" opacity=".5"/>
+    <path d="M354.38321,759.86022 L353.2706,764.73486" opacity=".5"/>
+    <path d="M311.05383,744.69862 L308.88441,749.20346" opacity=".5"/>
+    <path d="M272.18459,720.27545 L269.06714,724.18461" opacity=".5"/>
+    <path d="M239.72455,687.81541 L235.81539,690.93286" opacity=".5"/>
+    <path d="M215.30138,648.94617 L210.79654,651.11559" opacity=".5"/>
+    <path d="M200.13978,605.61679 L195.26514,606.7294" opacity=".5"/>
+    <path d="M195,560 L184,560" opacity=".5"/>
+    <path d="M200.13978,514.38321 L195.26514,513.2706" opacity=".5"/>
+    <path d="M215.30138,471.05383 L210.79654,468.88441" opacity=".5"/>
+    <path d="M239.72455,432.18459 L235.81539,429.06714" opacity=".5"/>
+    <path d="M272.18459,399.72455 L269.06714,395.81539" opacity=".5"/>
+    <path d="M311.05383,375.30138 L308.88441,370.79654" opacity=".5"/>
+    <path d="M354.38321,360.13978 L353.2706,355.26514" opacity=".5"/>
+    <path d="M400,355 L400,344" opacity=".5"/>
+    <path d="M445.61679,360.13978 L446.7294,355.26514" opacity=".5"/>
+    <path d="M488.94617,375.30138 L491.11559,370.79654" opacity=".5"/>
+    <path d="M527.81541,399.72455 L530.93286,395.81539" opacity=".5"/>
+    <path d="M560.27545,432.18459 L564.18461,429.06714" opacity=".5"/>
+    <path d="M584.69862,471.05383 L589.20346,468.88441" opacity=".5"/>
+    <path d="M599.86022,514.38321 L604.73486,513.2706" opacity=".5"/>
+    <path d="M400,344 L400,375" opacity=".65"/>
+    <path d="M400,745 L400,776" opacity=".65"/>
+    <path d="M184,560 L215,560" opacity=".65"/>
+    <path d="M585,560 L616,560" opacity=".65"/>
+    <path d="M335.28415,397.40584 A175 175 0 0 1 464.71585,397.40584" stroke="#a4bfae" stroke-width="6" opacity=".7"/>
+    <path d="M486.77156,408.02732 A175 175 0 0 1 567.4709,509.22109" stroke="#a2b4cd" stroke-width="6" opacity=".7"/>
+    <path d="M572.91821,533.08732 A175 175 0 0 1 544.11695,659.27389" stroke="#a6a4c5" stroke-width="6" opacity=".7"/>
+    <path d="M528.85392,678.41312 A175 175 0 0 1 412.24,734.57143" stroke="#b9a8bf" stroke-width="6" opacity=".7"/>
+    <path d="M387.76,734.57143 A175 175 0 0 1 271.14608,678.41312" stroke="#d8a6a3" stroke-width="6" opacity=".7"/>
+    <path d="M255.88305,659.27389 A175 175 0 0 1 227.08179,533.08732" stroke="#e1bc9b" stroke-width="6" opacity=".7"/>
+    <path d="M232.5291,509.22109 A175 175 0 0 1 313.22844,408.02732" stroke="#d9d09e" stroke-width="6" opacity=".7"/>
+  </g>
+  <g id="source-orthogonal-circles" fill="none" stroke-linecap="round" data-source="Kernel Reader Edition p. 2, sections 10–13" data-map="(x,y) -&gt; (400+50(x+1.3090169943749475),630-50y)"><line x1="248.6474508437579" y1="630" x2="551.352549156242" y2="630" stroke="#948c7b" stroke-width=".9"/><path d="M253.647450844 630.000000000 A111.803398875 111.803398875 0 0 1 477.254248594 630.000000000" stroke="#34665e" stroke-width="2.1"/><path d="M434.549150281 630.000000000 A55.901699437 55.901699437 0 0 1 546.352549156 630.000000000" stroke="#526f91" stroke-width="2.1"/><circle cx="253.6474508437579" cy="630" r="2.8" fill="#6f6b61"/><circle cx="477.25424859373686" cy="630" r="2.8" fill="#6f6b61"/><circle cx="434.54915028125265" cy="630" r="2.8" fill="#6f6b61"/><circle cx="546.352549156242" cy="630" r="2.8" fill="#6f6b61"/><circle cx="465.45084971874735" cy="580" r="4" fill="#203D37"/><path d="M470.3701993 589.8386991 L480.2088984 584.9193496 L475.2895488 575.0806504" stroke="#a88c55" stroke-width="1.25"/><text x="365.45084971874735" y="506.1966011250105" fill="#34665e" font-family="Georgia, Times New Roman, serif" font-size="17" text-anchor="middle">D(0)</text><text x="505.45084971874735" y="562.0983005625053" fill="#526f91" font-family="Georgia, Times New Roman, serif" font-size="17" text-anchor="middle">D(2)</text><text x="451.45084971874735" y="572" fill="#203D37" font-family="Georgia, Times New Roman, serif" font-size="20" text-anchor="middle" font-style="italic">i</text><text x="434.54915028125265" y="653" fill="#203D37" font-family="Georgia, Times New Roman, serif" font-size="19" text-anchor="middle" font-style="italic">ψ</text><text x="546.352549156242" y="653" fill="#203D37" font-family="Georgia, Times New Roman, serif" font-size="19" text-anchor="middle" font-style="italic">φ</text></g><text x="400" y="702" fill="#625d52" font-family="Georgia, Times New Roman, serif" font-size="17" text-anchor="middle">D(0) ⟂ D(2) at i</text><text x="400" y="808" fill="#203D37" font-family="Georgia, Times New Roman, serif" font-size="26" text-anchor="middle">G = [Q, Ω],   G² = 5I</text><text x="400" y="849" fill="#203D37" font-family="Georgia, Times New Roman, serif" font-size="25" text-anchor="middle">g = Πᵀ(G ⊕ I₂)Π</text><text x="400" y="883" fill="#203D37" font-family="Georgia, Times New Roman, serif" font-size="25" text-anchor="middle">f = χΠᵀ(0₂ ⊕ (−Ω))Π</text><g fill="#777065" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="400" y="932" font-size="11" letter-spacing="2.2">ANTHONY VITO COPPA</text>
+    <text x="400" y="956" font-size="9" letter-spacing="1.7">COPPALINI ARCHITECTURE</text>
+  </g>
+  <metadata id="cover-provenance">{
+  "status": "staged website cover plate",
+  "house_reference": "art/covers/mirror-recognition/infinity-mirror-stick.svg at 1e5e2cfb2be4b51b6004552e8bf043c4971b0e61",
+  "house_frame": "800 × 1050; exact outer two circles, tick paths and seven muted spectral arcs copied from house template; typography and footer anchors retained",
+  "source": "The Minimum Formal Architecture, Kernel Reader Edition, 27 Dec 2026, p. 2 and §§10–13, DOI 10.5281/zenodo.25701171",
+  "diagram": "D(0) and D(2) upper-half-plane arcs; orthogonal at i; f is paired magnetic-type two-form, not independent Maxwell F.",
+  "equations": [
+    "G=[Q,Ω], G²=5I",
+    "g=Πᵀ(G⊕I₂)Π",
+    "f=χΠᵀ(0₂⊕(−Ω))Π"
+  ],
+  "publication_scope": "Website cover artwork only; published PDF and TeX bytes unchanged."
+}</metadata><metadata id="display-plate-provenance">{
+  "title": "The Minimum Formal Architecture",
+  "hue": "red",
+  "ground": "#ffe6e4",
+  "source": "art/covers/mirror-recognition/minimum-formal-architecture-kernel.svg",
+  "diagram": "Existing approved orthogonal upper-half-plane arcs and equations; only ground changed.",
+  "edition": "Website display plate · 30 December 2026"
+}</metadata></svg>

@@ -30,6 +30,8 @@ The external formalization page does not publish, link, or distribute the EARR-0
 - [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) — Field geometry and the endurance of motion, from center to scope horizon.
 <!-- topology:euler-identity-in-the-electromagnetic-prism -->
 - [Euler’s Identity in the Electromagnetic Prism](https://eulershiddenl.ink/euler-identity-in-the-electromagnetic-prism/) — Three electromagnetic phase planes, one invariant stress tensor.
+<!-- topology:riemann-processor -->
+- [The Riemann Processor](https://eulershiddenl.ink/riemann-processor/) — Finite-scope Poisson reading, angular counting and exact record recovery.
 <!-- topology:endurance-of-motion -->
 - [The Endurance of Motion — An Open Letter to Uncle Nick](https://eulershiddenl.ink/endurance-of-motion/) — An eleven-entry dependency map of the endurance of motion, with 32 exact Deck addresses.
 <!-- topology:condition-constraint -->
@@ -39,7 +41,7 @@ The external formalization page does not publish, link, or distribute the EARR-0
 <!-- topology:if-nothing -->
 - [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) — Empty mirror, silent phase, directed return: an 11-page paper, a 3-page constitution companion, editable sources and checks.
 <!-- topology:library -->
-- [Library](https://eulershiddenl.ink/library) — Sixty-eight cover placements on twelve shelves, with editions and linked source routes. The continuum Yang–Mills mass gap remains open.
+- [Library](https://eulershiddenl.ink/library) — Selected papers and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.
 <!-- topology:equations -->
 - [Equations](https://eulershiddenl.ink/equations/) — 28 familiar field-equation pairs, their mechanical minima, stated fits and sources.
 <!-- topology:roster -->

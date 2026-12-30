@@ -92,6 +92,19 @@ Check / record: [Symbolic verifier](https://eulershiddenl.ink/papers/euler-ident
 
 Boundary: Standard Hodge duality and Rainich reconstruction, explicitly realized in the marked coframe. Pointwise phase invariance does not assert arbitrary sourced dynamical duality.
 
+<!-- topology:riemann-processor -->
+### The Riemann Processor
+
+URL: https://eulershiddenl.ink/riemann-processor/
+
+Summary: The positive Radon measure read with the Poisson kernel conserves each occurrence weight, composes under scope widening, returns the boundary measure and uniquely determines the measure from an exact read on a nonempty open interval at one positive scope.
+
+Formal basis: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Riemann hypothesis source record](https://eulershiddenl.ink/riemann-hypothesis/)
+
+Source record: [Published v1.0.1 preprint](https://doi.org/10.5281/zenodo.25729520) · [Paper PDF](https://zenodo.org/records/25729520/files/Riemann_Processor_v1_0_1.pdf?download=1) · [TeX, verifier and receipts](https://zenodo.org/records/25729520/files/Riemann_Processor_v1_0_1_Publication_Package.zip?download=1)
+
+Boundary: Poisson recovery holds for positive measures with the stated weighted finiteness; the critical-line assertion is an input to the xi phase identification. Exact uniqueness is not stable noisy inversion.
+
 <!-- topology:endurance-of-motion -->
 ### The Endurance of Motion — An Open Letter to Uncle Nick
 
@@ -151,9 +164,9 @@ Boundary: Written proofs carry universal statements under their stated hypothese
 
 URL: https://eulershiddenl.ink/library
 
-Summary: Sixty-eight cover placements on twelve shelves, with editions and linked source routes. The continuum Yang–Mills mass gap remains open.
+Summary: Selected papers and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.
 
-Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/)
+Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) · [The Riemann Processor](https://eulershiddenl.ink/riemann-processor/)
 
 Boundary: Source definitions, theorem hypotheses and receipt coverage specify each result.
 

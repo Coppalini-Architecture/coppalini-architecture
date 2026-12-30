@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1050" viewBox="0 0 800 1050" role="img" aria-labelledby="cover-title cover-description">
+  <title id="cover-title">The Geometry of Reference — Anthony Vito Coppa</title>
+  <desc id="cover-description">Two golden null covector directions cross at the center. A gold diamond denotes the independent transverse plane in a schematic projection. The formula is the null coframe expression of the Lorentzian metric.</desc>
+  <rect width="800" height="1050" fill="#ffe8d6"/>
+  <text x="400" y="143" fill="#262522" stroke="none" font-family="Georgia, Times New Roman, serif" text-anchor="middle" font-size="42">The Geometry</text>
+  <text x="400" y="192" fill="#262522" stroke="none" font-family="Georgia, Times New Roman, serif" text-anchor="middle" font-size="42">of Reference</text>
+  <text x="400" y="233" fill="#625d52" font-family="Georgia, Times New Roman, serif" font-size="16" text-anchor="middle">Field geometry and the endurance of motion</text>
+  <g fill="none" stroke="#b38d4e" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter">
+    <circle cx="400" cy="560" r="202"/>
+    <circle cx="400" cy="560" r="185" opacity=".5"/>
+    <path d="M605,560 L616,560" opacity=".5"/>
+    <path d="M599.86022,605.61679 L604.73486,606.7294" opacity=".5"/>
+    <path d="M584.69862,648.94617 L589.20346,651.11559" opacity=".5"/>
+    <path d="M560.27545,687.81541 L564.18461,690.93286" opacity=".5"/>
+    <path d="M527.81541,720.27545 L530.93286,724.18461" opacity=".5"/>
+    <path d="M488.94617,744.69862 L491.11559,749.20346" opacity=".5"/>
+    <path d="M445.61679,759.86022 L446.7294,764.73486" opacity=".5"/>
+    <path d="M400,765 L400,776" opacity=".5"/>
+    <path d="M354.38321,759.86022 L353.2706,764.73486" opacity=".5"/>
+    <path d="M311.05383,744.69862 L308.88441,749.20346" opacity=".5"/>
+    <path d="M272.18459,720.27545 L269.06714,724.18461" opacity=".5"/>
+    <path d="M239.72455,687.81541 L235.81539,690.93286" opacity=".5"/>
+    <path d="M215.30138,648.94617 L210.79654,651.11559" opacity=".5"/>
+    <path d="M200.13978,605.61679 L195.26514,606.7294" opacity=".5"/>
+    <path d="M195,560 L184,560" opacity=".5"/>
+    <path d="M200.13978,514.38321 L195.26514,513.2706" opacity=".5"/>
+    <path d="M215.30138,471.05383 L210.79654,468.88441" opacity=".5"/>
+    <path d="M239.72455,432.18459 L235.81539,429.06714" opacity=".5"/>
+    <path d="M272.18459,399.72455 L269.06714,395.81539" opacity=".5"/>
+    <path d="M311.05383,375.30138 L308.88441,370.79654" opacity=".5"/>
+    <path d="M354.38321,360.13978 L353.2706,355.26514" opacity=".5"/>
+    <path d="M400,355 L400,344" opacity=".5"/>
+    <path d="M445.61679,360.13978 L446.7294,355.26514" opacity=".5"/>
+    <path d="M488.94617,375.30138 L491.11559,370.79654" opacity=".5"/>
+    <path d="M527.81541,399.72455 L530.93286,395.81539" opacity=".5"/>
+    <path d="M560.27545,432.18459 L564.18461,429.06714" opacity=".5"/>
+    <path d="M584.69862,471.05383 L589.20346,468.88441" opacity=".5"/>
+    <path d="M599.86022,514.38321 L604.73486,513.2706" opacity=".5"/>
+    <path d="M400,344 L400,375" opacity=".65"/>
+    <path d="M400,745 L400,776" opacity=".65"/>
+    <path d="M184,560 L215,560" opacity=".65"/>
+    <path d="M585,560 L616,560" opacity=".65"/>
+    <path d="M335.28415,397.40584 A175 175 0 0 1 464.71585,397.40584" stroke="#a4bfae" stroke-width="6" opacity=".7"/>
+    <path d="M486.77156,408.02732 A175 175 0 0 1 567.4709,509.22109" stroke="#a2b4cd" stroke-width="6" opacity=".7"/>
+    <path d="M572.91821,533.08732 A175 175 0 0 1 544.11695,659.27389" stroke="#a6a4c5" stroke-width="6" opacity=".7"/>
+    <path d="M528.85392,678.41312 A175 175 0 0 1 412.24,734.57143" stroke="#b9a8bf" stroke-width="6" opacity=".7"/>
+    <path d="M387.76,734.57143 A175 175 0 0 1 271.14608,678.41312" stroke="#d8a6a3" stroke-width="6" opacity=".7"/>
+    <path d="M255.88305,659.27389 A175 175 0 0 1 227.08179,533.08732" stroke="#e1bc9b" stroke-width="6" opacity=".7"/>
+    <path d="M232.5291,509.22109 A175 175 0 0 1 313.22844,408.02732" stroke="#d9d09e" stroke-width="6" opacity=".7"/>
+  </g>
+  <g id="verified-diagram" data-center="400,560" data-max-content-radius="169">
+    <path d="M 267,560 L 400,511 L 533,560 L 400,609 Z" fill="#b38d4e" stroke="#b38d4e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.36"/>
+    <line x1="267" y1="560" x2="533" y2="560" stroke="#b38d4e" stroke-width="0.8" opacity="0.65" stroke-dasharray="4 4"/>
+    <line x1="400" y1="511" x2="400" y2="609" stroke="#b38d4e" stroke-width="0.8" opacity="0.65" stroke-dasharray="4 4"/>
+    <text x="544" y="565" fill="#876b37" font-family="Georgia, Times New Roman, serif" font-size="16" text-anchor="start" font-style="italic">θ²</text>
+    <text x="400" y="503" fill="#876b37" font-family="Georgia, Times New Roman, serif" font-size="16" text-anchor="middle" font-style="italic">θ³</text>
+    <line x1="276.6556327889542" y1="636.2310112572743" x2="523.3443672110458" y2="483.76898874272564" stroke="#35665d" stroke-width="2.3" opacity="1"/>
+    <circle cx="523.3443672110458" cy="483.76898874272564" r="3.4" stroke="#35665d" stroke-width="1" fill="#ffe8d6" opacity="1"/>
+    <text x="529.5115855715981" y="469.9574381798619" fill="#35665d" font-family="Georgia, Times New Roman, serif" font-size="19" text-anchor="middle" font-style="italic">ℓ₊</text>
+    <line x1="476.23101125727436" y1="683.3443672110458" x2="323.76898874272564" y2="436.6556327889542" stroke="#587b9d" stroke-width="2.3" opacity="1"/>
+    <circle cx="323.76898874272564" cy="436.6556327889542" r="3.4" stroke="#587b9d" stroke-width="1" fill="#ffe8d6" opacity="1"/>
+    <text x="319.9574381798619" y="420.48841442840194" fill="#587b9d" font-family="Georgia, Times New Roman, serif" font-size="19" text-anchor="middle" font-style="italic">ℓ₋</text>
+    <circle cx="400" cy="560" r="3.6" stroke="#b38d4e" stroke-width="1" fill="#b38d4e" opacity="1"/>
+  </g>
+  <g id="equation" data-center="400,836">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" width="331.2" height="33.349999999999994" viewBox="0 0 288 29" version="1.1" x="234.4" y="819.325">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-30T13:56:32.588462</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="text_1">
+   <!-- $g=2\ell_+\ell_-+(\theta^2)^2+(\theta^3)^2$ -->
+   <g style="fill: #293d44" transform="translate(0 23) scale(0.27 -0.27)">
+    <defs>
+     <path id="STIXGeneral-Italic-67" d="M 3014 2342  L 2701 2342  Q 2758 2227 2758 2016  Q 2758 1613 2390 1289  Q 2022 966 1574 966  Q 1459 966 1376 986  Q 1357 992 1331 992  Q 1248 992 1174 909  Q 1101 826 1101 730  Q 1101 576 1555 461  Q 2464 243 2464 -352  Q 2464 -781 2105 -1049  Q 1747 -1318 1120 -1318  Q 621 -1318 336 -1142  Q 51 -966 51 -627  Q 51 -378 195 -202  Q 339 -26 800 250  Q 627 352 627 499  Q 627 806 1120 1037  Q 614 1216 614 1728  Q 614 2202 1004 2512  Q 1395 2822 1901 2822  Q 2272 2822 2528 2643  Q 2598 2592 2630 2592  L 3014 2592  L 3014 2342  z M 2253 2227  Q 2253 2477 2166 2579  Q 2080 2682 1894 2682  Q 1587 2682 1350 2362  Q 1114 2042 1114 1581  Q 1114 1357 1216 1229  Q 1318 1101 1498 1101  Q 1818 1101 2042 1478  Q 2253 1837 2253 2227  z M 2080 -576  Q 2080 -352 1878 -201  Q 1677 -51 1165 109  Q 1011 154 947 179  Q 902 179 752 57  Q 602 -64 531 -154  Q 403 -314 403 -525  Q 403 -1178 1216 -1178  Q 1594 -1178 1837 -1002  Q 2080 -826 2080 -576  z " transform="scale(0.015625)"/>
+     <path id="STIXGeneral-Regular-3d" d="M 4077 2048  L 307 2048  L 307 2470  L 4077 2470  L 4077 2048  z M 4077 768  L 307 768  L 307 1190  L 4077 1190  L 4077 768  z " transform="scale(0.015625)"/>
+     <path id="STIXGeneral-Regular-32" d="M 3034 877  L 2688 0  L 186 0  L 186 77  L 1325 1286  Q 1773 1754 1965 2144  Q 2157 2534 2157 2950  Q 2157 3379 1920 3616  Q 1683 3853 1267 3853  Q 922 3853 720 3673  Q 518 3494 326 3021  L 192 3053  Q 301 3648 630 3987  Q 960 4326 1523 4326  Q 2054 4326 2380 4006  Q 2707 3686 2707 3200  Q 2707 2477 1888 1613  L 832 486  L 2330 486  Q 2541 486 2665 569  Q 2790 653 2944 915  L 3034 877  z " transform="scale(0.015625)"/>
+     <path id="STIXGeneral-Italic-2113" d="M 493 2490  L 582 2656  Q 813 2496 1184 2496  Q 1728 3296 2301 3846  Q 2874 4397 3245 4397  Q 3654 4397 3654 3968  Q 3654 3450 3036 2938  Q 2419 2426 1594 2304  Q 678 826 678 397  Q 678 122 909 122  Q 1120 122 1398 365  Q 1677 608 2182 1190  L 2317 1082  Q 1773 448 1462 189  Q 1152 -70 864 -70  Q 627 -70 467 74  Q 307 218 307 486  Q 307 1024 800 1882  Q 877 2022 1056 2304  Q 742 2317 493 2490  z M 1715 2534  L 1722 2528  Q 2470 2694 2966 3113  Q 3462 3533 3462 3994  Q 3462 4192 3238 4192  Q 3002 4192 2714 3891  Q 2342 3514 1715 2534  z " transform="scale(0.015625)"/>
+     <path id="STIXGeneral-Regular-2b" d="M 4070 1408  L 2400 1408  L 2400 -262  L 1978 -262  L 1978 1408  L 307 1408  L 307 1830  L 1978 1830  L 1978 3501  L 2400 3501  L 2400 1830  L 4070 1830  L 4070 1408  z " transform="scale(0.015625)"/>
+     <path id="STIXGeneral-Regular-2212" d="M 3974 1408  L 410 1408  L 410 1830  L 3974 1830  L 3974 1408  z " transform="scale(0.015625)"/>
+     <path id="STIXGeneral-Regular-28" d="M 1946 -1030  L 1869 -1133  Q 1126 -710 716 32  Q 307 774 307 1613  Q 307 3386 1888 4326  L 1946 4224  Q 1293 3667 1075 3126  Q 858 2586 858 1632  Q 858 685 1082 96  Q 1306 -493 1946 -1030  z " transform="scale(0.015625)"/>
+     <path id="STIXGeneral-Italic-3b8" d="M 3162 3270  Q 3162 2534 2925 1862  Q 2688 1190 2304 678  Q 1741 -70 992 -70  Q 608 -70 390 224  Q 173 518 173 1030  Q 173 1997 592 2813  Q 1011 3629 1594 4070  Q 1952 4339 2374 4339  Q 2733 4339 2947 4076  Q 3162 3814 3162 3270  z M 941 2221  L 2432 2221  Q 2624 2874 2624 3533  Q 2624 4205 2285 4205  Q 2029 4205 1728 3814  Q 1427 3424 1232 2992  Q 1037 2560 941 2221  z M 2387 2016  L 896 2016  Q 710 1530 710 960  Q 710 64 1069 64  Q 1286 64 1510 275  Q 1734 486 1904 806  Q 2074 1126 2198 1440  Q 2323 1754 2387 2016  z " transform="scale(0.015625)"/>
+     <path id="STIXGeneral-Regular-29" d="M 186 4224  L 262 4326  Q 992 3891 1408 3148  Q 1824 2406 1824 1581  Q 1824 -166 243 -1133  L 186 -1030  Q 845 -486 1059 54  Q 1274 595 1274 1562  Q 1274 2534 1059 3120  Q 845 3706 186 4224  z " transform="scale(0.015625)"/>
+     <path id="STIXGeneral-Regular-33" d="M 390 3264  L 288 3290  Q 435 3770 748 4048  Q 1062 4326 1542 4326  Q 1990 4326 2265 4083  Q 2541 3840 2541 3450  Q 2541 2925 1946 2566  Q 2298 2413 2477 2227  Q 2758 1914 2758 1402  Q 2758 890 2464 506  Q 2246 211 1840 60  Q 1434 -90 979 -90  Q 262 -90 262 275  Q 262 378 339 442  Q 416 506 525 506  Q 685 506 915 339  Q 1197 141 1466 141  Q 1818 141 2058 425  Q 2298 710 2298 1120  Q 2298 1856 1632 2048  Q 1434 2112 979 2112  L 979 2202  Q 1338 2323 1517 2432  Q 2035 2726 2035 3290  Q 2035 3610 1852 3776  Q 1670 3942 1344 3942  Q 768 3942 390 3264  z " transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#STIXGeneral-Italic-67" transform="translate(0 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-3d" transform="translate(64.439981 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-32" transform="translate(147.379962 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Italic-2113" transform="translate(197.379947 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-2b" transform="translate(265.387938 -12.81875) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Italic-2113" transform="translate(327.8553 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-2212" transform="translate(395.863291 -12.81875) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-2b" transform="translate(472.770649 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-28" transform="translate(555.71063 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Italic-3b8" transform="translate(589.010618 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-32" transform="translate(648.161384 35.684375) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-29" transform="translate(687.570749 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-32" transform="translate(722.414018 35.684375) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-2b" transform="translate(776.263378 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-28" transform="translate(859.203359 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Italic-3b8" transform="translate(892.503347 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-33" transform="translate(951.654113 35.684375) scale(0.7)"/>
+    <use xlink:href="#STIXGeneral-Regular-29" transform="translate(991.063477 0.409375)"/>
+    <use xlink:href="#STIXGeneral-Regular-32" transform="translate(1025.906747 35.684375) scale(0.7)"/>
+   </g>
+  </g>
+ </g>
+</svg>
+  </g>
+  <g fill="#777065" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="400" y="932" font-size="11" letter-spacing="2.2">ANTHONY VITO COPPA</text>
+    <text x="400" y="956" font-size="9" letter-spacing="1.7">COPPALINI ARCHITECTURE</text>
+  </g>
+  <metadata id="display-plate-provenance">{
+  "title": "The Geometry of Reference",
+  "hue": "orange",
+  "ground": "#ffe8d6",
+  "source": "The Geometry of Reference, §2 (null lines), §3 (coframe and three sectors), equations (6–10)",
+  "diagram": "Null covectors represented with exact normalized coefficient directions (Φ,1), (−1/Φ,1); transverse diamond is a schematic independent plane.",
+  "formula": "g=2\\ell_+\\ell_-+(\\theta^2)^2+(\\theta^3)^2",
+  "frame": "papers/infinity-one-zero-lift-v0.2/verification/geometry_audit/COPPALINI_COVER_FRAME.svg",
+  "frame_sha256": "cca541de2294366cf1e9790d3a465be81d1ee2bd08d153d5990950eaffa03a6b",
+  "edition": "Website display plate · 30 December 2026"
+}</metadata>
+</svg>

@@ -181,6 +181,7 @@
         "minimum-formal-architecture-quick-start",
         "geometry-of-reference",
         "euler-identity-in-the-electromagnetic-prism",
+        "riemann-processor",
         "endurance-of-motion",
         "condition-constraint",
         "proper-time",
@@ -593,6 +594,48 @@
         }
       ],
       "boundary": "Standard Hodge duality and Rainich reconstruction, explicitly realized in the marked coframe. Pointwise phase invariance does not assert arbitrary sourced dynamical duality."
+    },
+    {
+      "id": "riemann-processor",
+      "route": "/riemann-processor/",
+      "source_files": [
+        "riemann-processor/index.html"
+      ],
+      "title": "The Riemann Processor",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-30",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": "library",
+      "group": "start",
+      "summary": "Finite-scope Poisson reading, angular counting and exact record recovery.",
+      "detail": "The positive Radon measure read with the Poisson kernel conserves each occurrence weight, composes under scope widening, returns the boundary measure and uniquely determines the measure from an exact read on a nonempty open interval at one positive scope.",
+      "formal_basis": [
+        {
+          "label": "The Geometry of Reference",
+          "route": "/geometry-of-reference/"
+        },
+        {
+          "label": "Riemann hypothesis source record",
+          "route": "/riemann-hypothesis/"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "Published v1.0.1 preprint",
+          "route": "https://doi.org/10.5281/zenodo.25729520"
+        },
+        {
+          "label": "Paper PDF",
+          "route": "https://zenodo.org/records/25729520/files/Riemann_Processor_v1_0_1.pdf?download=1"
+        },
+        {
+          "label": "TeX, verifier and receipts",
+          "route": "https://zenodo.org/records/25729520/files/Riemann_Processor_v1_0_1_Publication_Package.zip?download=1"
+        }
+      ],
+      "boundary": "Poisson recovery holds for positive measures with the stated weighted finiteness; the critical-line assertion is an input to the xi phase identification. Exact uniqueness is not stable noisy inversion."
     },
     {
       "id": "endurance-of-motion",
@@ -1314,8 +1357,8 @@
       "nav_profile": "primary",
       "nav_active": "library",
       "group": "start",
-      "summary": "Sixty-eight cover placements on twelve shelves, with editions and linked source routes. The continuum Yang–Mills mass gap remains open.",
-      "detail": "Sixty-eight cover placements on twelve shelves, with editions and linked source routes. The continuum Yang–Mills mass gap remains open.",
+      "summary": "Selected papers and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.",
+      "detail": "Selected papers and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.",
       "boundary": "Source definitions, theorem hypotheses and receipt coverage specify each result.",
       "source_records": [
         {
@@ -1337,6 +1380,10 @@
         {
           "label": "If nothing then this · First edition 1.0",
           "route": "/if-nothing/"
+        },
+        {
+          "label": "The Riemann Processor",
+          "route": "/riemann-processor/"
         }
       ]
     },
