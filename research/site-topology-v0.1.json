@@ -33,19 +33,14 @@
         "route": "/"
       },
       {
+        "id": "roster",
+        "label": "Equations",
+        "route": "/equations/"
+      },
+      {
         "id": "library",
         "label": "Library",
         "route": "/library"
-      },
-      {
-        "id": "roster",
-        "label": "Deck",
-        "route": "/roster/"
-      },
-      {
-        "id": "proofs",
-        "label": "Lean",
-        "route": "/proofs/uft-continuation/"
       },
       {
         "id": "verify",
@@ -189,6 +184,7 @@
         "proper-time",
         "if-nothing",
         "library",
+        "equations",
         "roster",
         "verify",
         "uft-lean-continuation"
@@ -292,10 +288,10 @@
       "source_files": [
         "index.html"
       ],
-      "title": "Measurement, knowledge and physical law",
+      "title": "Gravity and electromagnetism from one geometric field",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-27",
+      "lastmod": "2026-12-30",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "home",
@@ -625,13 +621,13 @@
       "title": "Exact-Read Physical Field Theory",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-27",
+      "lastmod": "2026-12-30",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": null,
       "group": "field-lineage",
       "summary": "Gravity, light and spin through the Higgs center: one coframe, the combined field action, prepared Dirac clock and retained return. The new paired publication is linked at its fixed edition.",
-      "detail": "Version 6 opens with its approved cover and concise physical map, followed by its field solutions, clock construction and source verification. The detailed coframe theorem remains in the manuscript. Earlier editions are a compact archive link row, with legacy section addresses retained. The new paired publication is linked at its fixed edition.",
+      "detail": "The current field paper, Version 6, opens with its approved cover and concise physical map, followed by its field solutions, clock construction and source verification. The detailed coframe theorem remains in the manuscript. Earlier editions are a compact archive link row, with legacy section addresses retained. The new paired publication is linked at its fixed edition.",
       "formal_basis": [
         {
           "label": "Paper PDF",
@@ -860,7 +856,7 @@
       "lastmod": "2026-12-07",
       "canonical": "required",
       "nav_profile": "primary",
-      "nav_active": "proofs",
+      "nav_active": "verify",
       "group": "discipline",
       "summary": "A proof-lineage entry linking the 100-statement R8 continuation and the original UFT v1.0 package, each with its own replay records.",
       "detail": "The upper section points to the R8 algebraic continuation. The original v1.0 section retains its source bundle, deterministic reader, CI receipt and kernel-replay commands.",
@@ -900,7 +896,7 @@
       "lastmod": "2026-12-17",
       "canonical": "required",
       "nav_profile": "primary",
-      "nav_active": "proofs",
+      "nav_active": "verify",
       "group": "start",
       "summary": "100 named Lean 4.33.0 algebraic theorems with source pins, hypothesis and axiom audit, fresh replay and separate field formalization coverage.",
       "detail": "100 named Lean 4.33.0 algebraic theorems with source pins, hypothesis and axiom audit, fresh replay and separate field formalization coverage.",
@@ -932,17 +928,81 @@
       "source_files": [
         "roster/index.html"
       ],
-      "title": "Deck",
+      "title": "Formal Reference Deck",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-29",
+      "lastmod": "2026-12-30",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "roster",
       "group": "start",
-      "summary": "Real field equations and the Formal Reference Deck: 28 equation pairs, 122 dated references and 33 roster addresses.",
-      "detail": "Each existing equation pair retains its native carrier, exact fit, source conditions and MathML. The dated Reference Deck links its 122 entries to 33 roster addresses, including five additional reference-only rows.",
+      "summary": "122 chronological references and 33 stable equation and reference-row addresses.",
+      "detail": "The original d1–d122 public citation addresses remain native to this reference library. Equation links connect to the dedicated Equations reader.",
       "formal_basis": [
+        {
+          "label": "Equations",
+          "route": "/equations/"
+        },
+        {
+          "label": "Exact-Read Physical Field Theory",
+          "route": "/unified-field-theory/"
+        },
+        {
+          "label": "Continuum Dynamics",
+          "route": "/continuum-dynamics/"
+        },
+        {
+          "label": "The Theory of Everything v10",
+          "route": "/theory-of-everything/"
+        },
+        {
+          "label": "Lean checker release v9",
+          "route": "/proofs/checker/START_HERE.html"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "Pinned CHSH proof",
+          "route": "/proofs/checker/sources/CHSH.lean"
+        },
+        {
+          "label": "Reference Deck · PDF",
+          "route": "/papers/reference-deck/2026-12-29/Reference_Deck.pdf"
+        },
+        {
+          "label": "Reference Deck · TeX",
+          "route": "/papers/reference-deck/2026-12-29/Reference_Deck.tex"
+        }
+      ],
+      "check": [
+        {
+          "label": "Proofs & Verification",
+          "route": "/verify"
+        }
+      ],
+      "boundary": "A fit is a statement about this record's relation to a theory, and each theory keeps its own domain and sources. Continuum interacting dynamics, the spectral-gap obligation, whole-root action and flow, and observable transport remain separate obligations; the Riemann adapter entry is open."
+    },
+    {
+      "id": "equations",
+      "route": "/equations/",
+      "source_files": [
+        "equations/index.html"
+      ],
+      "title": "Equations",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-30",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": "roster",
+      "group": "start",
+      "summary": "28 familiar field-equation pairs, their mechanical minima, stated fits and sources.",
+      "detail": "Equation rows retain their native equations, carrier, conditions and stable addresses, with expandable fit and reference evidence.",
+      "formal_basis": [
+        {
+          "label": "Formal Reference Deck",
+          "route": "/roster/"
+        },
         {
           "label": "Exact-Read Physical Field Theory",
           "route": "/unified-field-theory/"
@@ -1028,7 +1088,7 @@
       "lastmod": "2026-12-12",
       "canonical": "required",
       "nav_profile": "primary",
-      "nav_active": "proofs",
+      "nav_active": "verify",
       "group": "field-lineage",
       "summary": "A real C∞ Einstein–Maxwell field construction on compact boundaryless T³ with seven named roles, six secondary brackets, and a separate Lean boundary.",
       "detail": "The construction records its seven field roles and six canonical secondary brackets, then separates the closed classical carrier from the conditional Lean theorem, finite prime/address layer, certified regular bridge, and retained whole-root/observable tail.",
@@ -1069,7 +1129,7 @@
       "title": "Verification routes",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-27",
+      "lastmod": "2026-12-30",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "verify",
@@ -1115,7 +1175,7 @@
       "title": "Library",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-27",
+      "lastmod": "2026-12-30",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
@@ -1250,7 +1310,7 @@
       "lastmod": "2026-11-27",
       "canonical": "required",
       "nav_profile": "primary",
-      "nav_active": "proofs",
+      "nav_active": "verify",
       "group": "discipline",
       "summary": "A source-indexed atlas of 45 Lean 4 modules over 010a–010u with stated theorem scopes, CI receipts, provenance, and formal boundaries.",
       "detail": "The Proof Atlas identifies Lean source modules, reported compiler evidence, theorem scope, and unresolved boundaries rather than presenting one undifferentiated proof claim.",
@@ -1443,7 +1503,7 @@
       "title": "About Coppalini Architecture",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-27",
+      "lastmod": "2026-12-30",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "about",
