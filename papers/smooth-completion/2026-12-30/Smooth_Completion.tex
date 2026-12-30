@@ -1,0 +1,663 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,graphicx,booktabs,array,tabularx,longtable,microtype,xcolor,tikz,geometry,hyperref}
+\usetikzlibrary{calc,arrows.meta}
+\geometry{margin=0.86in}
+\input{glyphtounicode}
+\pdfmapfile{+lm.map}
+\pdfgentounicode=1
+\definecolor{ink}{HTML}{20292B}
+\definecolor{gold}{HTML}{B69A62}
+\definecolor{paper}{HTML}{FAF8F3}
+\definecolor{redband}{HTML}{B56460}
+\definecolor{orangeband}{HTML}{C38D55}
+\definecolor{yellowband}{HTML}{CDBD70}
+\definecolor{greenband}{HTML}{8EA99A}
+\definecolor{blueband}{HTML}{89A8BE}
+\definecolor{indigoband}{HTML}{8E92B8}
+\definecolor{violetband}{HTML}{B09AB9}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,pdftitle={Smooth Completion: The Geometry and Dynamics of Endurance},pdfauthor={Anthony Vito Coppa}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\ph}{\phi}
+\newcommand{\band}[2]{\clearpage\noindent\textcolor{#1}{\rule{\linewidth}{2pt}}\par\section{#2}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{document}
+\pagenumbering{roman}
+\begin{titlepage}
+\pagecolor{paper}\color{ink}\centering
+\vspace*{0.6in}
+{\Large\scshape Coppalini Architecture\par}
+\vspace{0.65in}
+{\Huge Smooth Completion\par}
+\vspace{0.18in}
+{\Large The Geometry and Dynamics of Endurance\par}
+\vspace{0.55in}
+\begin{tikzpicture}[scale=1.18]
+\draw[gold,thin] (0,0) circle (2.6);
+\draw[gold!65,thin] (0,0) circle (2.44);
+\foreach \i/\c in {0/greenband,1/blueband,2/indigoband,3/violetband,4/redband,5/orangeband,6/yellowband}{
+\draw[\c,line width=3pt] ({90+360*\i/7+3}:2.29) arc ({90+360*\i/7+3}:{90+360*(\i+1)/7-3}:2.29);
+}
+\foreach \i in {0,...,7}{
+\foreach \j in {0,...,7}{\ifnum\i<\j
+\draw[gold!55,line width=.35pt] ({90+45*\i}:1.73)--({90+45*\j}:1.73);
+\fi}
+\fill[ink] ({90+45*\i}:1.73) circle (1.8pt);}
+\fill[paper] (0,0) circle (.39);
+\draw[gold] (0,0) circle (.39);
+\node at (0,0) {$\pi$};
+\foreach \i in {0,...,27}{\draw[gold!75,thin] ({\i*360/28}:2.6)--({\i*360/28}:2.67);}
+\end{tikzpicture}
+\vspace{0.24in}
+\[
+\binom{8}{2}=28,\qquad G=[Q,\Omega],\qquad G^2=5I
+\]
+\vfill
+{\large Anthony Vito Coppa\par}
+\vspace{0.13in}
+{\small Standalone edition v1.0 $\cdot$ 30 December 2026\par}
+{\small Source-bound synthesis $\cdot$ Coppalini Architecture\par}
+\end{titlepage}
+\nopagecolor
+\pagenumbering{arabic}
+\section*{Opening: from center to scope horizon}
+\addcontentsline{toc}{section}{Opening: from center to scope horizon}
+Geometry is the form of difference under transport. A reference is established at contact; ordered transport can return a difference even when a pairing is preserved. The original Coppalini geometric constructions give this statement a precise formal architecture: a marked two-state matrix, a quarter-turn, an indefinite pairing, a finite wheel of comparisons, a Lorentzian prism, and a record whose finite-scope read determines its boundary.
+
+This volume collects the seven capstones into one sequence of proofs. Its organizing question is what returns, what changes, and what must be supplied to make a return exact. The finite register, relativistic field equations, and analytic record each carry their own mathematical type. The connecting maps are explicit wherever an identity is established. The classical smooth completion is exhibited on a three-torus; the analytic completion concerns uniqueness of a Poisson read; the spectral completion concerns an observable gap criterion. These closures have different hypotheses.
+
+\textbf{Center closes. Scope opens.} An invariant may return while the address of its occurrence advances. The same distinction prevents the loss of a sign under projective read, the loss of a phase under stress read, or the confusion of exact analytic uniqueness with noise-stable recovery.
+
+\paragraph{Reading order.} Seven colors index the seven published families, with Exact-Read Physical Field Theory occupying the established yellow slot. The original seven-band comparison wheel has its own assignments; its mathematical labels are kept intact. White is the cover of this collective edition. Each chapter states the carrier and the identity it owns; axioms, preparations and remaining open steps are identified at the point they enter.
+
+\clearpage
+{\small\tableofcontents}
+\band{redband}{Minimum formal architecture}
+\textit{Red --- The Minimum Formal Architecture \cite{minimum}; recoverable contact, the marked root, and the spectral reader.}
+
+\subsection{Contact and the recovery criterion}
+Let a declared domain carry states $x\in X$, a read $\rho:X\to Y$, and a record $W:X\to Z$. A comparison at separated locations uses a transport $T_\gamma$ into the same target fiber before the pairing is evaluated. In a vector bundle with metric $g$ and compatible connection $\nabla g=0$, parallel transport gives
+\begin{equation}
+g_q(T_\gamma v,T_\gamma w)=g_p(v,w).
+\end{equation}
+This follows by differentiating the pairing along the path. It gives pathwise equivalence, while transport around a loop can still rotate the vectors.
+
+\begin{theorem}[Recoverable read]
+A target read $d:X\to Y$ factors as $d=C\circ W$ for a map $C:\operatorname{im}W\to Y$ precisely when $W(x)=W(x')$ implies $d(x)=d(x')$.
+\end{theorem}
+\begin{proof}
+A factorization implies equality on each fiber. Conversely define $C(z)=d(x)$ for any $x$ with $W(x)=z$. The hypothesis makes the value independent of the representative; surjectivity onto the image gives uniqueness.
+\end{proof}
+A quotient read may discard a sign or orientation; a complementary read can distinguish the fibers. A list of occurrences can be appended without modifying its preceding entries:
+\[
+\operatorname{dropLast}(\operatorname{snoc}(M,r))=M,\quad
+\operatorname{last}(\operatorname{snoc}(M,r))=r.
+\]
+If $\rho(T^kx)=\rho(x)$ and a nonempty receipt is appended each step, the read returns and the list length advances by $k$. This supplies the distinct offices of reference and occurrence.
+
+\subsection{The marked two-state minimum}
+Set the Higgs-marked projector $P=\operatorname{diag}(0,1)$ and use the source's ordered degree-matched two-state sign table:
+\begin{equation}
+ Q=\begin{pmatrix}1&1\\1&0\end{pmatrix},\qquad
+ \Omega=[Q,P]=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+ G=[Q,\Omega]=\begin{pmatrix}-2&1\\1&2\end{pmatrix}.
+ \label{root}
+\end{equation}
+The particular mark and prepared physics enter separately in Section~\ref{sec:clock}. The algebra gives
+\[
+Q^2=Q+I,\quad \Omega^2=-I,\quad G^2=5I,\quad Q^TGQ=-G.
+\]
+Put $H=G/\sqrt5$, $S=(2Q-I)/\sqrt5$, and $\phi=(1+\sqrt5)/2$. Direct multiplication gives
+\begin{equation}
+H^2=S^2=I,\quad HQH=I-Q=-Q^{-1},\quad HS=-SH,\quad S^TG+GS=0.
+\end{equation}
+For $L_s=e^{sS}=\cosh s\,I+\sinh s\,S$, these yield
+\begin{equation}
+L_s^TGL_s=G,\qquad HL_sH=L_{-s},\qquad
+Q=SL_{\log\phi},\qquad Q^2=L_{2\log\phi}.
+\label{axial}
+\end{equation}
+Consequently odd integer steps reverse the pairing sign, even steps preserve it, and the continuous axial group preserves it. The eigendirections of $Q$ are null for $G$: if $Qv=\lambda v$ then $(\lambda^2+1)v^TGv=0$. They carry eigenvalues $\phi,-1/\phi$.
+
+\begin{theorem}[Marked integral minimum]
+For any infinite-order $A=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\in M_2(\Z)$ with $\det A=-1$,
+\[
+-\det[A,\Omega]=(\tr A)^2+(b-c)^2+4\ge 5.
+\]
+At equality the eight matrices have $\tr A=\pm1$, $b=c=\pm1$, and diagonal entries $0,\tr A$ in either order.
+\end{theorem}
+\begin{proof}
+Expansion gives the determinant identity. Trace zero would imply $A^2=I$ by Cayley--Hamilton, contradicting infinite order. Equality requires trace $\pm1$ and $b=c$; the determinant condition gives $a(\pm1-a)=b^2-1$. For integer $a$ the left side is nonpositive, so $b^2\le1$; $b=0$ would require $a,d$ to be integers with $ad=-1$ and trace $\pm1$, impossible. The remaining solutions have $ad=0$. Each has an eigenvalue of modulus exceeding one and is infinite order.
+\end{proof}
+The lower bound is tied to the stated integral class and fixed turn; it does not determine any measured coupling or mass.
+
+\subsection{The two readers and the four-turn register}
+For $v_0=(1,1)^T$, $v_k=\Omega^kv_0$ and
+\[
+ A=\begin{pmatrix}1&1\\1&-1\end{pmatrix},\quad
+ A^2=2I,\qquad A\Omega A^{-1}=-\Omega,
+\]
+the paired reads $Av_k$ recover the original carrier. Specifically $z_k=((Av_k)_1+i(Av_k)_2)/2=i^k$ gives $1,i,-1,-i,1$. A zero of either projection does not imply a zero carrier. The exact transition $(k,z)\mapsto(k+1,iz)$ gives $(k+4,z)$ after a full turn; the address has advanced.
+
+\subsection{The observable spectral reader}
+Let $H_G\ge0$ be self-adjoint on a Hilbert space with a unique normalized vacuum $\Omega_G$, $H_G\Omega_G=0$, and nonzero orthogonal excitation space. Assume a bounded unital gauge-invariant observable $*$-algebra cyclic on the vacuum. Define $B_A=A-\langle\Omega_G,A\Omega_G\rangle I$ and
+\begin{equation}
+q_G(\tau)=\sup_{B_A\Omega_G\ne0}
+\frac{\langle B_A\Omega_G,e^{-\tau H_G}B_A\Omega_G\rangle}
+{\|B_A\Omega_G\|^2},\qquad \tau>0.
+\end{equation}
+Cyclicity implies the centered vectors are dense in the excitation space. The spectral theorem gives, by the norm of the positive restricted semigroup,
+\begin{equation}
+q_G(\tau)=e^{-\tau\Delta_G},\qquad
+\Delta_G=\inf\sigma(H_G|_{\Omega_G^\perp}).
+\label{gap}
+\end{equation}
+Thus a gap is equivalent to $q_G(\tau)<1$ at any positive scope. A gapless theory yields $q_G=1$; positivity of each individual excitation is insufficient for a positive infimum.
+
+For a fixed $SU(2)$ plaquette at lattice scale $a>0$, coupling $g>0$, the supplied character-basis operator acts on $\ell^2(\mathbb N_0)$ as
+\[
+H=D+2bI-b(S_++S_+^*),\quad
+D_{nn}=\kappa_e n(n+2),\quad
+\kappa_e=g^2/(2a),\ b=1/(ag^2),
+\]
+where $S_+$ is the unilateral shift. The diverging diagonal yields compact resolvent under bounded perturbation; the nonzero off-diagonal recurrence makes eigenspaces one-dimensional. Hence the two lowest eigenvalues are separated. The min--max principle gives a useful bound $E_1-E_0\ge3\kappa_e-2b$ (the ground trial $e_0$ gives $E_0\le2b$ and $H\ge D$).
+Truncating the bounded hopping to $P_NVP_N$ while keeping the full diagonal gives norm-resolvent convergence: the bounded hopping compressions converge strongly and multiplication by a compact resolvent upgrades this convergence to norm. The isolated eigenvalues and vacuum projections converge; all finite cutoffs of dimension at least two have simple spectrum, yielding a uniform positive gap at fixed $a,g$ across this cutoff.
+
+For continuum transfer one needs a common physical Hilbert/energy reference, strong-resolvent convergence of $\widehat H_\lambda\ge0$, strong convergence of the rank-one vacuum projections to a rank-one vacuum, and
+\[
+\widehat H_\lambda\ge\delta(I-P_{0,\lambda}),\qquad \delta>0
+\]
+with the same $\delta$. Functional calculus then bounds $e^{-\tau\widehat H}$ on the limiting excitation space by $e^{-\tau\delta}$. The universal four-dimensional interacting continuum construction and the scale-uniform estimate remain open in this record. Equation~\eqref{gap} measures the gap; it does not supply the estimate.
+
+\band{orangeband}{The geometry of reference}
+\textit{Orange --- The Geometry of Reference \cite{geometry}; curvature, original mirror geometry, and the comparison wheel.}
+\subsection{Ordered remainder}
+For a connection $\nabla$, the curvature operator is
+\[
+R(X,Y)=[\nabla_X,\nabla_Y]-\nabla_{[X,Y]}.
+\]
+For a gauge derivative $D_\mu=\partial_\mu+A_\mu$ in a local coordinate frame, $[D_\mu,D_\nu]=\partial_\mu A_\nu-\partial_\nu A_\mu+[A_\mu,A_\nu]$. Electromagnetic $U(1)$ curvature uses the abelian version. Parallel transport can preserve the local metric while a loop retains a nonzero ordered remainder. This is the connection between contact and curved geometry. The matrix commutator in \eqref{root} is an algebraic instance; a specific connection is needed to identify its curvature with a physical field.
+
+\subsection{Two circles and a common reference}
+The earlier metric-mirror drawing has upper half-plane circles
+\begin{equation}
+D_0:x^2+y^2+4x-1=0,\qquad D_2:x^2+y^2-x-1=0.
+\end{equation}
+Both contain $(0,1)$; their normals $(4,2)$ and $(-1,2)$ are orthogonal there. Their real endpoints are $-2\pm\sqrt5$ and $(1\pm\sqrt5)/2$. The drawing exhibits the distinction between circle centers, a shared comparison point and the endpoints of a diameter. The complex coordinate $i$ marks the common point in this chart.
+\begin{center}
+\begin{minipage}{.58\linewidth}\centering
+\begin{tikzpicture}[scale=.85,>=Latex]
+\draw[gray!60,->] (-4.55,0)--(2.05,0) node[right] {$x$};
+\draw[gray!60,->] (0,0)--(0,2.6) node[above] {$y$};
+\draw[greenband,very thick] ({-2+sqrt(5)},0) arc (0:180:{sqrt(5)});
+\draw[blueband,very thick] ({.5+sqrt(5)/2},0) arc (0:180:{sqrt(5)/2});
+\fill[ink] (0,1) circle (2pt);
+\node[fill=white,inner sep=1pt] at (-.28,1.16) {$i$};
+\node[greenband] at (-2,2.48) {$D_0$};
+\node[blueband] at (1.12,1.36) {$D_2$};
+\draw[gold,->] (0,1)--(.52,1.26);
+\draw[gold,->] (0,1)--(-.26,1.52);
+\end{tikzpicture}
+
+\small Exact upper half-plane construction at $i$.
+\end{minipage}\hfill
+\begin{minipage}{.35\linewidth}\centering
+\includegraphics[width=\linewidth]{plates/metric-mirror-symmetry.pdf}
+
+\small Original axial mirror plate.
+\end{minipage}
+\end{center}
+\textit{The circle chart displays the two gradients at their contact; the original Metric Mirror Symmetry plate records the complementary axial group \eqref{axial}.}
+
+\clearpage
+\subsection{Eight offices, twenty-eight comparisons}
+Let $m,r\in\R^8$ be unit vectors representing two declared eight-component reads. Let $a=m^Tr$ and $D=mr^T-rm^T$. The 28 independent entries of the alternating matrix record the ordered pairwise differences.
+\begin{theorem}[Exact eight-component reconstruction]
+\begin{equation}
+r=am+D^Tm,\qquad a^2+\sum_{i<j}D_{ij}^2=1.
+\label{lagrange}
+\end{equation}
+For each $i<j<k<l$ the Pl\"ucker relation is
+\[
+ D_{ij}D_{kl}-D_{ik}D_{jl}+D_{il}D_{jk}=0.
+\]
+\end{theorem}
+\begin{proof}
+$D^Tm=r-am$. Expanding the sum of squares yields $\|m\|^2\|r\|^2-(m^Tr)^2$. The four-index relation follows by expanding the entries of $m\wedge r$, equivalently $(m\wedge r)\wedge(m\wedge r)=0$.
+\end{proof}
+The 28 entries are not independent degrees of freedom for a decomposable two-form: they obey these 70 relations. Together with the scalar and reference they recover the second unit read exactly. For an explicit fully nonzero pairwise witness take
+\[
+m=(1,2,3,4,5,6,7,8)/\sqrt{204},\quad
+r=(8,-7,6,-5,4,-3,2,-1)/\sqrt{204}.
+\]
+Here $a=0$ and all 28 entries are nonzero.
+
+Label the eight offices by $\infty$ (Gravity) and $\Z/7$ (Light, Memory, Motion, Color, Meaning, Recognition, Lift). Define
+\begin{equation}
+M_\ell=\{\{\infty,\ell\}\}\cup
+\{\{\ell+j,\ell-j\}:j=1,2,3\},
+\quad \ell\in\Z/7.
+\label{bands}
+\end{equation}
+Each matching covers every vertex once. Each finite edge $\{x,y\}$ occurs in the unique matching $\ell=(x+y)/2$ modulo seven; an edge incident to infinity occurs in its finite endpoint's matching. This proves a partition into seven bands of four contacts.
+
+\begin{center}
+\begin{tikzpicture}[scale=.94]
+\foreach \i in {0,...,6}{\coordinate (v\i) at ({90+360*\i/7}:2.5);}
+\coordinate (v7) at (0,0);
+\foreach \l/\c in {0/greenband,1/blueband,2/indigoband,3/violetband,4/redband,5/orangeband,6/yellowband}{
+\draw[\c,line width=1.15pt] (v7)--(v\l);
+\foreach \j in {1,2,3}{
+\pgfmathtruncatemacro{\a}{mod(\l+\j,7)}
+\pgfmathtruncatemacro{\b}{mod(\l-\j+7,7)}
+\draw[\c,line width=1.15pt] (v\a)--(v\b);
+}}
+\foreach \i/\lab in {0/Light,1/Memory,2/Motion,3/Color,4/Meaning,5/Recognition,6/Lift}{
+\fill[ink] (v\i) circle (2.4pt);
+\node[fill=white,inner sep=1pt] at ({90+360*\i/7}:3.03) {\small \lab};}
+\fill[white] (v7) circle (.41);
+\draw[gold] (v7) circle (.41);
+\node at (v7) {\small $\infty$};
+\end{tikzpicture}
+\end{center}
+Each color supplies one matching, independent of the selected publication cover colors.
+Let $W_\ell$ project coordinatewise onto its four unoriented pair addresses. Then $W_\ell W_h=\delta_{\ell h}W_\ell$ and $\sum W_\ell=I_{28}$. Mirror $j\mapsto-j$ fixes $\infty$ and takes $M_\ell$ to $M_{-\ell}$. With signed weights $c=(0,1,2,3,-3,-2,-1)$, $R=\sum c_\ell W_\ell$ satisfies $JRJ=-R$ for the induced involution $J$. These are exact address and comparison relations; the physical meaning of each office is supplied by its own carrier.
+
+\band{yellowband}{Exact-read physical field theory}
+\textit{Yellow --- Exact-Read Physical Field Theory, version 6 \cite{field}; the coframe and the smooth Hamiltonian closure.}
+
+\subsection{The Lorentzian coframe}
+For an invertible local coframe matrix $\Pi$, write
+\begin{equation}
+ g=\Pi^T(G\oplus I_2)\Pi,\qquad
+ f=\chi\Pi^T(0_2\oplus(-\Omega))\Pi,\quad\chi\ne0.
+\label{coframe}
+\end{equation}
+The metric has signature $(-,+,+,+)$. The restricted pair $(g,f)$ satisfies
+$f\wedge f=0$ and $\frac12 f_{\mu\nu}f^{\mu\nu}=\chi^2$. Conversely under these conditions, the nonzero simple two-form spans a positive definite two-plane: the determinant of the Gram matrix of its two covectors is positive and index one excludes a two-dimensional negative plane. Choose an orthonormal ordered basis there and a Lorentz basis in its orthogonal complement; a change of basis takes the latter Lorentz form to $G$. This gives the stated representation and stabilizer $O(1,1)\times SO(2)$ for the ordered nonzero two-form. The general Maxwell field is an independent two-form, introduced in Section~\ref{sec:prism}.
+
+There is no restriction to a fixed spacetime geometry from the constant block: the variable frame carries it. Indeed any symmetric variation $h$ of $g$ is induced by
+\begin{equation}
+\delta\Pi=\tfrac12\Pi g^{-1}h,\qquad \delta g=h.
+\end{equation}
+Consequently for an Einstein--matter action with independent gauge connection and matter equations imposed, full coframe stationarity implies the metric Einstein equation. Antisymmetric tetrad directions are local Lorentz directions of the covariant tetrad action. The regular Suture reduction in the owning source has the nonzero minor $368640$ and four physical configuration degrees of freedom on its stated branch; this edition preserves that source boundary.
+
+\subsection{The real smooth carrier}
+On $\Sigma=\mathbb T^3$, with no boundary and a trivialized $U(1)$ bundle, take real smooth initial variables $(\gamma_{ij},\pi^{ij};A_i,E^i)$, with $\gamma$ a positive metric and the momenta tensor densities. The weak canonical symplectic form is
+\[
+\omega(X,Y)=\int_\Sigma(X\gamma_{ij}Y\pi^{ij}-Y\gamma_{ij}X\pi^{ij}
++XA_iYE^i-YA_iXE^i).
+\]
+For regular functionals with smooth derivatives the canonical bracket is
+\[
+\{F,K\}=\int_\Sigma(F_\gamma K_\pi-F_\pi K_\gamma+F_A K_E-F_E K_A),
+\]
+using full tensor contractions. In the normalization $ab=1$, with $F=\dd A$, the original smooth completion \cite{smooth} uses
+\begin{align}
+\mathcal H={}&\frac a{\sqrt\gamma}(\pi^{ij}\pi_{ij}-\tfrac12\pi^2)
+-b\sqrt\gamma(R[\gamma]-2\Lambda)\notag\\
+&+\frac{\mu_0}{2\sqrt\gamma}\gamma_{ij}E^iE^j
++\frac{\sqrt\gamma}{4\mu_0}F_{ij}F^{ij},\
+\end{align}
+\begin{align}
+H[N]={}&\int_\Sigma N\mathcal H,\
+G_{\rm EM}[\alpha]={}&\int_\Sigma E^i\partial_i\alpha,\
+D[v]={}&\int_\Sigma\bigl(\pi^{ij}\mathcal L_v\gamma_{ij}
++E^i\mathcal L_vA_i\bigr).
+\end{align}
+Here $\sqrt\gamma=\sqrt{\det\gamma_{ij}}$ and $\pi=\gamma_{ij}\pi^{ij}$ in this ADM formula, not the center marker. The gauge-improved momentum functional is
+\[
+D[v]-G_{\rm EM}[v^iA_i]
+=\int_\Sigma v^i(-2\gamma_{ij}\nabla_k\pi^{kj}+E^jF_{ij}).
+\]
+This is compact Stokes transfer and Cartan's identity $\mathcal L_vA=\iota_v F+\dd(\iota_v A)$.
+
+\begin{theorem}[Classical six-bracket completion]
+On the stated smooth carrier, for smooth smearings,
+\begin{align}
+\{G_{\rm EM}[\alpha],G_{\rm EM}[\beta]\}&=0,\\
+\{G_{\rm EM}[\alpha],H[N]\}&=0,\
+\{D[v],G_{\rm EM}[\alpha]\}&=G_{\rm EM}[\mathcal L_v\alpha],\\
+\{D[u],D[v]\}&=D[[u,v]],\
+\{D[v],H[N]\}&=H[\mathcal L_vN],\\
+\{H[N],H[M]\}&=D[w]-G_{\rm EM}[w^iA_i],
+\label{brackets}
+\end{align}
+where $w^i=\gamma^{ij}(N\partial_jM-M\partial_jN)$.
+\end{theorem}
+\begin{proof}
+The Gauss functional generates $\delta A=\dd\alpha$, $\delta F=0$; hence the first two brackets. The spatial functional generates the cotangent lift of $\mathcal L_v$ on the metric and potential, with dual Lie derivatives on the momentum densities. Lie differentiation commutes with $\dd$, Lie derivatives compose by their commutator, and $\mathcal H$ transforms as a density. Integration by parts on the boundaryless slice then gives the third, fourth and fifth brackets in the displayed convention.
+
+For the last bracket, the relevant derivatives are
+\begin{align*}
+H[N]_{\pi^{ij}}&=aN(2\pi_{ij}-\pi\gamma_{ij})/\sqrt\gamma,\\
+H[N]_{\gamma_{ij}}&=NU^{ij}
++b\sqrt\gamma(\nabla^i\nabla^j(-N)+\gamma^{ij}\nabla^2 N),\\
+H[N]_{E^i}&=\mu_0N\gamma_{ij}E^j/\sqrt\gamma,\\
+H[N]_{A_i}&=-\partial_j(N\sqrt\gamma F^{ji}/\mu_0).
+\end{align*}
+All ultralocal terms proportional to $NM$ cancel. The derivative terms of the gravitational bracket, using $ab=1$, give
+\[
+2\int\pi^{ij}(N\nabla_i\nabla_jM-M\nabla_i\nabla_jN)
+=-2\int w^i\gamma_{ij}\nabla_k\pi^{kj}.
+\]
+The Maxwell derivative terms give $\int w^i E^j F_{ij}$. Sum and use the gauge-improved momentum identity. Compactness supplies the vanishing boundary terms.
+\end{proof}
+
+\paragraph{The seven premise roles.}
+Density covariance; gauge invariance; covariance of the Gauss smearing; compact Hamiltonian boundary transfer; the two-lapse derivative identity; identification with the momentum address; compact normal-bracket boundary transfer. The proof supplies these at the declared classical smooth level. The original \texttt{FunctionalClosure010o.SmoothCompletion} interface is integer-valued and its compiled six-bracket theorem is conditional on a supplied carrier. The current closure-status record \cite{status} distinguishes four results: the closed finite prime/rational floor, the real classical smooth proof above, the conditional integer theorem, and the certified regular G,C-to-Suture differential, Euler reduction and finite joint basis segment (regular rank 16 and $b(g,F)<|\chi|$). A separately typed real smooth formalization and a general whole-root action/flow intertwiner, matter coupling, calibration, and refinement/observable transport remain to be supplied. The six classical brackets are not obtained by counting the six additional finite receipts.
+
+\band{greenband}{The endurance of motion}
+\textit{Green --- The Endurance of Motion \cite{endurance}; physical propagation and invariant return.}
+\subsection{An exact coupled wave}
+Here the common frame supports matter and light with gravity. In units used by the source, set $\kappa,q>0$, $m=\Lambda=0$, and choose
+\begin{align}
+g&=-2\dd u\dd v+\dd x^2+\dd y^2+h(x)\dd u^2,
+h(x)&=-\kappa(x^2+x^4/4),\
+A&=\tfrac12 x^2\dd u,\\
+F&=x\dd x\wedge\dd u,\
+\psi&=\frac{e^{-iqu}}{\sqrt{2\sqrt2 q}}(1,0,1,0)^T.
+\label{wave}
+\end{align}
+Let $n=\dd v-\tfrac12h\dd u$, and take orthonormal coframe
+$((\dd u+n)/\sqrt2,\dd x,\dd y,(-\dd u+n)/\sqrt2)$.
+Use the source's mostly-positive convention $\gamma^0=i\beta$, $\gamma^j=i\beta\alpha_j$ with standard Dirac matrices $\beta=\operatorname{diag}(I_2,-I_2)$, $\alpha_j=\left(\begin{smallmatrix}0&\sigma_j\\\sigma_j&0\end{smallmatrix}\right)$, and $\bar\psi=\psi^\dagger\beta$. The covariant derivative is $D=\nabla-iqA$. In these conventions the Dirac and Maxwell equations are $\gamma^\mu D_\mu\psi=0$ and $\nabla_\mu F^{\mu\nu}=iq\bar\psi\gamma^\nu\psi$.
+
+\begin{proposition}[Source balance]
+The fields in \eqref{wave} solve the massless Einstein--Maxwell--Dirac equations with the specified constants and spinor normalization.
+\end{proposition}
+\begin{proof}
+The inverse metric has $g^{uv}=-1$, $g^{vv}=-h$, $g^{uu}=0$, $g^{xx}=g^{yy}=1$ and determinant $-1$. $F^{xv}=-x$; hence its divergence has only $v$ component $-1$. The spinor current has that same component, and all others vanish by multiplication of the above matrices. The $u$ derivative and the gauge term are proportional to $\gamma^u\psi=0$; the contracted connection term of this null coframe vanishes on the same spinor. Thus the Dirac equation holds. With the source's symmetric spinor stress convention
+\[
+T^D_{\mu\nu}=-\tfrac14[\bar\psi\gamma_\mu D_\nu\psi+
+\bar\psi\gamma_\nu D_\mu\psi-(D_\mu\bar\psi)\gamma_\nu\psi
+-(D_\nu\bar\psi)\gamma_\mu\psi],
+\]
+the Maxwell and spinor stresses have only the $uu$ component,
+\[
+ T^{\rm EM}_{uu}=x^2,\qquad T^D_{uu}=1+x^2/2.
+\]
+For example $D_u\psi$ has scalar phase derivative $-iq(1+x^2/2)\psi$; the null Clifford projection and the given normalization give the spinor entry above. The connection contribution has zero symmetric stress (the full component computation is replayed in the inherited Geometry of Reference verifier).
+The nonzero curvature entries up to symmetries are
+\[
+R_{uiuj}=-\tfrac12\partial_i\partial_jh,\qquad
+R_{uu}=-\tfrac12(\partial_x^2+\partial_y^2)h
+=\kappa(1+3x^2/2),
+\]
+and the scalar curvature vanishes. This equals $\kappa(T^{\rm EM}_{uu}+T^D_{uu})$, componentwise.
+\end{proof}
+At $x=0$ the Maxwell field vanishes and the spinor stress still gives $R_{uu}=\kappa$. Einstein's equation fixes the transverse Laplacian of $h$ in this ansatz; the displayed polynomial is one smooth choice. The full transverse Hessian is tidal data. For this choice the $y$ tidal entry is zero.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1,>=Latex]
+\draw[gold,fill=yellowband!12] (-2,-.8)--(1.1,-.8)--(2,1)--(-1.1,1)--cycle;
+\draw[blueband,very thick,->] (-1.3,-1.35)--(1.6,1.45) node[right] {$\dd u$};
+\draw[redband,very thick,->] (1.3,-1.35)--(-1.6,1.45) node[left] {$-n$};
+\draw[ink,->] (0,0)--(2.3,0) node[right] {$\dd x$};
+\draw[ink,->] (0,0)--(-.85,.68) node[above] {$\dd y$};
+\node[below] at (0,-1.55) {Transverse plane and paired null edges};
+\end{tikzpicture}
+\end{center}
+With $\theta^0=(\dd u+n)/\sqrt5$ and $\theta^1=(\phi^{-1}\dd u-\phi n)/\sqrt5$, the golden covectors are $\ell_+=\phi\theta^0+\theta^1=\dd u$ and $\ell_-=-\phi^{-1}\theta^0+\theta^1=-n$. Then $g=2\ell_+\ell_-+\dd x^2+\dd y^2$. \textbf{Light rides one edge and shapes the other:} the profile $h$ sits in $n$, and the curvature it produces is along $\dd u$. Both stresses supply the source. A co-propagating null generator is straight; a geodesic with $\dot u\ne0$ has $\ddot x=\frac12 h'(x)\dot u^2$, directed toward the symmetry plane for nonzero $x$.
+
+\subsection{Invariant read and occurrence}
+For a ray in a Hilbert space the overall phase is omitted by the rank-one projector. For a nonzero vector $v$ under $U(\alpha)=e^{-\alpha\Omega}$, the half-turn yields $U(\pi)v=-v$, but $[v]=[-v]$ as projective points. The carrier difference $-2v$ remains available to a signed reader; a full turn restores the signed carrier. The first positive $\alpha$ preserving $G$ in this rotation subgroup is $\pi$: a symmetric traceless invertible form is conjugated by angle $2\alpha$. There is no loss of occurrence address if an independent counter advances. This is the precise finite meaning of center return with scope lift, distinct from the dynamical stress equation.
+
+\band{blueband}{Proper time and gauge transport}\label{sec:clock}
+\textit{Blue --- Proper Time, Gauge Transport and the Einstein--Maxwell Hamiltonian \cite{proper}; What Remains Through Change \cite{remains}; the prepared Dirac clock.}
+\subsection{The sign mark and physical preparation}
+In the supplied Yukawa sign bookkeeping the two sign triples $(-,+,-)$ and $(-,-,+)$ have product $+1$. The ordered, degree-matched incidence relation supplies $Q$ and marks the second coordinate. This is a choice of identified algebraic carrier. In a specific free massive Dirac helicity block there is an independent physical realization: take $m=y_f v_H/\sqrt2>0$, helicity $-1$, $|p|=mc/2$ in the stated Weyl convention. After the stated scalar subtraction, the Hamiltonian is
+\begin{equation}
+\mathcal H_D=mc^2\begin{pmatrix}1/2&1\\1&-1/2\end{pmatrix}
+=mc^2(Q-I/2),\qquad s=mc^2t/\hbar.
+\end{equation}
+The Yukawa input and chosen momentum set the scale; the normalized matrix fixes the shape of the clock on this preparation.
+
+The state evolutor and Heisenberg projector are
+\[
+V(s)=e^{-is(Q-I/2)}=\cos(\sqrt5s/2)I-i\sin(\sqrt5s/2)S,
+\quad
+P_R(s)=V(s)^\dagger P V(s).
+\]
+$V(2\pi/\sqrt5)=-I$; the projector returns and the traceless lift has acquired a sign. The full traceless lift returns after twice that time. In physical time the projector period is $2\pi\hbar/(\sqrt5mc^2)$ for this inertial observer.
+\begin{theorem}[Exact prepared clock]
+With $P_c=(3I-Q)/5$,
+\begin{equation}
+P_R'(0)=i\Omega,\quad P_R''(0)=-G,\quad
+P_R''+5(P_R-P_c)=0.
+\end{equation}
+The Schrödinger read $\rho(s)=V(s)PV(s)^\dagger$ has the opposite first derivative, the same second derivative, and
+\begin{equation}
+\rho_{11}(s)=\tfrac45\sin^2(\sqrt5s/2),\quad
+\|P_c\|_{HS}^2=\tfrac35,\quad
+\|\rho-P_c\|_{HS}^2=\tfrac25.
+\end{equation}
+\end{theorem}
+\begin{proof}
+Diagonalize $Q$; the commutator operator has eigenvalues $0,\pm\sqrt5$, hence $\ad_Q^3=5\ad_Q$. Its central projection of $P$ is $P_c$, which commutes with $Q$ and is the period average. Differentiating conjugation gives the two initial derivatives and the harmonic equation. Expanding $V P V^\dagger$ gives the probability, while orthogonal Hilbert--Schmidt decomposition into central and oscillatory terms yields the weights.
+\end{proof}
+The same two-state table therefore supports integer Fibonacci transport, axial Lorentz transport, and a compact unitary clock, through different generators and group parameters (\eqref{axial} and the equation above). Each metric or norm is stated on its own carrier.
+
+\subsection{Two address scales}
+The original phase/address wheel declares $q_4\in\Z/4$ and $s_{137}\in\Z/137$ with
+\[
+\vartheta=2\pi(q_4/4+s_{137}/137).
+\]
+The residue $137q_4+4s_{137}$ modulo $548$ is injective by the Chinese remainder theorem. Both addresses return after their combined cycle. This arithmetic fixes a declared register size, not an empirical determination of the electromagnetic fine-structure constant. Likewise the marked 28-step Fibonacci carrier sends $(1,0)^T$ to $(514229,317811)^T$; the quarter-turn at the same occurrence has returned. A rotation and an integer growth step are separately typed.
+
+\band{indigoband}{The Riemann processor}
+\textit{Indigo --- The Riemann Processor \cite{riemann}; finite-scope evolution and exact recognition.}
+\subsection{An unconditional boundary model}
+Let $\nu$ be a positive Radon measure on $\R$ with
+$\int(1+t^2)^{-1}\dd\nu(t)<\infty$. For $r>0$ define
+\begin{equation}
+P_r(t)=\frac{1}{\pi}\frac{r}{r^2+t^2},\qquad
+K_r(t)=\pi(P_r*\nu)(t).
+\end{equation}
+This is a well-defined harmonic read in the upper half-plane $r>0$, real analytic there. For the discrete record $\nu=\sum_\gamma\delta_\gamma$ (multiplicity included), the window read has the exact form
+\begin{equation}
+\int_a^b K_r(t)\,\dd t
+=\sum_\gamma\left[\arctan\frac{b-\gamma}{r}-
+\arctan\frac{a-\gamma}{r}\right].
+\label{window}
+\end{equation}
+The integrand of each summand is positive. The tails converge by the weighted hypothesis; Tonelli's theorem gives the equality. The angle is the window subtended from distance $r$ across from the point $\gamma$. As $r\downarrow0$, the count divided by $\pi$ becomes the interior multiplicity plus half the multiplicity at each endpoint. Local finiteness controls the near part; distant tails are bounded by a constant times $r\int(1+t^2)^{-1}\dd\nu$.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1,>=Latex]
+\draw[ink,->] (-3,0)--(3,0) node[right] {$t$};
+\draw[blueband,very thick] (-2,0)--(2,0);
+\draw[dashed,gold] (.35,0)--(.35,1.65) node[above] {$(\gamma,r)$};
+\draw[gold,thick] (-2,0)--(.35,1.65)--(2,0);
+\fill[ink] (.35,0) circle (1.6pt) node[below] {$\gamma$};
+\node[below] at (-2,0) {$a$};\node[below] at (2,0) {$b$};
+\node[right] at (.45,.7) {$r$};
+\end{tikzpicture}
+\end{center}
+The exact laws are
+\[
+\int_\R P_r(t-\gamma)\dd t=1,\qquad P_s*P_r=P_{s+r}.
+\]
+Windows add, and scopes accumulate by convolution. The unit weight per occurrence is conserved, including half weights at a shared boundary in the sharp limit. The semigroup identity follows from the Fourier multiplier $e^{-r|\omega|}$; Tonelli extends the composition to the positive measure. Widening proceeds by the semigroup; sharpening uses boundary recovery.
+
+\begin{theorem}[Recognition from one finite scope]
+If two such measures give equal reads on a nonempty open interval at a common positive width $r_0$, the measures agree.
+\end{theorem}
+\begin{proof}
+At fixed $r_0$ real analyticity extends equality to the line (the weighted integral and its local analytic derivatives converge on compact subsets). Poisson composition extends it to $r>r_0$. Harmonic uniqueness on the connected half-plane then extends it to all positive $r$. Finally $P_r*\nu\to\nu$ distributionally as $r\downarrow0$: against compactly supported smooth tests, convolution tends to the test pointwise and is bounded by a constant times $(1+t^2)^{-1}$ for $0<r\le1$. Dominated convergence gives equality of the original measures.
+\end{proof}
+This is exact uniqueness. At a fixed $r$, the distinct $delta_0$ and $\delta_\epsilon$ have distance two in total variation but their reads differ in sup norm by at most $\pi|\epsilon|\|P_r'\|_\infty$. Finite measurement error alone cannot justify an exact recovered record without further restrictions.
+
+\subsection{Application to the critical-line record}
+Let $\xi(s)=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s)$. If all its zeros lie on $\Re s=1/2$, their ordinates form a discrete measure of the above type (by the classical zero counting bound). The even completed function and its paired order-one Hadamard product then yield, for $x\ne0$ and a continuous local argument,
+\begin{equation}
+\partial_t\arg\xi(1/2+x+it)
+=\Re\frac{\xi'}{\xi}(1/2+x+it)
+=\sum_\gamma\frac{x}{x^2+(t-\gamma)^2}.
+\end{equation}
+The functional equation removes the linear exponential in the centered paired product; convergence is locally uniform off the zero line. By Cauchy--Riemann this also equals $\partial_x\log|\xi|$. The phase turns with sign $\operatorname{sgn}x$, and the modulus increases away from the critical line. Boundary phase steps carry multiplicity. The Poisson result is independent of the critical-line hypothesis; its identification with the full $\xi$ phase uses it. This work does not independently establish the status of an external proof of RH. The Euler prime series for $\zeta'/\zeta$ in $\Re s>1$ is a separate series representation and is not substituted into the critical strip termwise.
+
+\band{violetband}{Euler's identity in the electromagnetic prism}\label{sec:prism}
+\textit{Violet --- Euler's Identity in the Electromagnetic Prism \cite{euler}; null placement, duality and stress recovery.}
+\subsection{One frame and six field components}
+In the golden coframe of \eqref{coframe}, let
+\[
+\ell_+=\phi\theta^0+\theta^1,\quad
+\ell_-=-\phi^{-1}\theta^0+\theta^1,\quad e_2=\theta^2,\ e_3=\theta^3.
+\]
+Since $G^{-1}=G/5$, the null covectors have inverse-metric pairing $1$ with each other, and zero with themselves. Their wedge is $\sqrt5\theta^0\wedge\theta^1$. Consequently the metric volume is $\vol_g=\ell_+\wedge\ell_-\wedge e_2\wedge e_3$ with this orientation. A general real two-form is
+\begin{equation}
+F=E\ell_+\wedge\ell_-+B e_2\wedge e_3
++\ell_+\wedge(ae_2+be_3)+\ell_-\wedge(ce_2+de_3).
+\label{prism}
+\end{equation}
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}lXr@{}}
+\toprule
+Sector & Placement & Components\\\midrule
+Electric & edge with edge & 1\\
+Mixed & edge with transverse & 4\\
+Magnetic & transverse with transverse & 1\\\bottomrule
+\end{tabularx}
+\end{center}
+The invariants, with $J$ defined by $F\wedge F=2J\vol_g$, are
+\begin{equation}
+I_F=\tfrac12F_{\mu\nu}F^{\mu\nu}=B^2-E^2+2(ac+bd),
+\qquad J=EB-ad+bc.
+\end{equation}
+The six components cover every field in any such frame. In an adapted frame a nonzero null field has one null direction and can be written $\ell_+\wedge e$ for transverse $e$; both mixed edges can produce non-null fields, as the invariant formula shows. A non-null field admits an adapted Lorentz frame with parallel electric and magnetic vectors. Indeed in an orthonormal frame with energy density $w=(|\mathbf E|^2+|\mathbf B|^2)/2$ and Poynting vector $\mathbf S=\mathbf E\times\mathbf B$, $w^2-|\mathbf S|^2>0$ precisely in the non-null case. The boost parallel to $\mathbf S$ with velocity $\mathbf S/(w+\sqrt{w^2-|\mathbf S|^2})$ sets the transformed Poynting vector to zero. In the null case $\mathbf E\perp\mathbf B$ and their equal nonzero magnitudes give the single directed null wave. The adapted coframe is pointwise, or locally smooth on suitable constant-type patches; a global frame is an additional condition.
+
+\subsection{The complex structure of electromagnetic duality}
+The metric and orientation define the Hodge operator on real two-forms with $\star^2=-I$. Put $U=\ell_+\wedge\ell_-$, $V=e_2\wedge e_3$, $A=\ell_+\wedge e_2$, $B'=\ell_+\wedge e_3$, $C=\ell_-\wedge e_2$, $D'=\ell_-\wedge e_3$. Directly from $\alpha\wedge\star\beta=\langle\alpha,\beta\rangle\vol_g$,
+\[
+\star U=-V,\quad \star V=U,\quad
+\star A=B',\quad \star B'=-A,\quad
+\star C=-D',\quad \star D'=C.
+\]
+In the ordered pairs $(U,V),(A,-B'),(C,D')$, the matrix is $\Omega\oplus\Omega\oplus\Omega$. This identifies the particular geometric placements realizing the abstract complex structure.
+\begin{theorem}[Euler duality]
+On this real six-dimensional space,
+\begin{equation}
+e^{\vartheta\star}=\cos\vartheta\,I+\sin\vartheta\,\star,
+\qquad e^{\pi\star}=-I,\qquad e^{2\pi\star}=I.
+\end{equation}
+The invariants obey
+$(I_F+2iJ)\mapsto e^{2i\vartheta}(I_F+2iJ)$.
+\end{theorem}
+\begin{proof}
+Separate even and odd powers in the exponential. The Hodge pairing identities $I_{\star F}=-I_F$, $\langle F,\star F\rangle=-2J$ and the corresponding wedge relations give the double-angle rotation with the stated orientation.
+\end{proof}
+The golden ratio fixes the coordinates of the two null edges; the pairing and orientation alone give the duality structure. Equation~\eqref{prism} is the coframe-specific prism, with electric, mixed, and magnetic sectors. Its two complementary organizations are $1+4+1=2+2+2=6$. As an exterior-field example, model a stationary alpha particle far from its nucleus as a point charge $+2e$. Its radial electric field occupies the time--radial plane, $F=E(r)U$. The mathematical orbit $E(r)(U\cos\vartheta-V\sin\vartheta)$ preserves stress; the electric source and boundary conditions select the physical representative. Euler's identity supplies its quarter-turn algebra, not an independent field equation.
+
+\subsection{What stress retains}
+For real electromagnetic $F$ the Maxwell stress is
+\[
+T_{\mu\nu}=\tfrac12\left(F_{\mu\alpha}F_\nu{}^\alpha
++(\star F)_{\mu\alpha}(\star F)_\nu{}^\alpha\right).
+\]
+Rotation by $e^{\vartheta\star}$ preserves it. The converse is exact pointwise: choose an oriented orthonormal observer frame and put $z=\mathbf E+i\mathbf B$ with a consistent sign convention for $\mathbf B$. The $00$ entry gives $w$; the spatial stress gives $\Re(zz^\dagger)_{ij}=w\delta_{ij}-T_{ij}$; the Poynting vector gives its imaginary skew part via the three-dimensional epsilon tensor. Thus $T$ determines $zz^\dagger$. If $z\ne0$ this rank-one positive matrix determines $z$ up to a unit complex scalar, since the range and norm are fixed. Zero stress gives $z=0$. By the recovery criterion of Chapter 1, stress is the exact read of this duality quotient, while a field phase needs a complementary address.
+In source-free Maxwell theory a constant duality rotation preserves both equations. If $\dd F=0,\dd\star F=J_e$ instead, a varying angle obeys
+\[
+\dd F_\vartheta=\sin\vartheta J_e+\dd\vartheta\wedge\star F_\vartheta,\quad
+\dd\star F_\vartheta=\cos\vartheta J_e-\dd\vartheta\wedge F_\vartheta.
+\]
+Same stress is therefore a pointwise equivalence, not a general equivalence of sourced field histories. In the wave of Chapter 4 the null field occupies one edge, with its independent Maxwell equation checked together with the spinor and metric.
+
+\clearpage
+\section{The original construction register}
+The finite construction and the native smooth field construction are retained in parallel with the seven capstones. The original CMMM register \cite{cmmm} assigns 28 pair contacts and six further source contacts. Its finite completion is a replayable order/receipt rule. The source's notation $28+6\Delta=\Phi^2$ names that register; its cardinal number is $34$. It is not an arithmetic equation about the golden ratio squared.
+
+{\small\renewcommand{\arraystretch}{.95}
+\begin{longtable}{@{}rll@{}}
+\toprule
+& Source office & Contact \\ \midrule\endhead
+1&Einstein&Seam\\2&Cartan&Solder\\3&Lorentz&Glide\\4&Riemann&Bend\\
+5&Bianchi&Close\\6&ADM&Lift\\7&Hodge&Dual\\8&Maxwell&Propagate\\
+9&Stokes&Bound\\10&Aharonov--Bohm&Wind\\11&Schrödinger&Evolve\\12&Klein--Gordon&Mode\\
+13&Dirac&Spin\\14&Weyl&Split\\15&Higgs&Fit\\16&Yang--Mills&Curve\\
+17&Noether&Keep\\18&Klein&Fold\\19&Jacobi&Invert\\20&Mellin&Transform\\
+21&Riemann $\xi$&Return\\22&Cartan--Dirac&Solder\\23&Connection curvature&Jump\\
+24&Higgs--Yukawa&Glue\\25&Spin--gauge holonomy&Wind\\26&Exterior algebra&Unfold\\
+27&Completed mirror&Return\\28&Fourier&Resolve\\\midrule
+29&Stone&Generate\\30&Spectral theorem&Separate\\31&Lichnerowicz&Square\\
+32&Chern--Weil&Quantize\\33&Atiyah--Singer&Index\\34&Källén--Lehmann&Drift\\\bottomrule
+\end{longtable}}
+The offices identify source-owned constructions. Completion of the ordered register is exact at the finite address level: after 28 quarter-turns the phase returns, with 28 pair addresses visited; after 34 steps the receipt sequence has 34 entries. This does not imply that invoking these names is a proof of their cross-domain composition. The native classical six-bracket completion is established separately in Chapter 3.
+
+\clearpage
+\section{Original geometric plates}
+\textit{The following plates preserve the original figures. Their labels belong to their source editions; this volume's numbered equations supply the conditions for the current reading.}
+\begin{center}
+\includegraphics[height=6.5in,keepaspectratio]{plates/contact-recognition.pdf}
+\end{center}
+\textbf{Contact Recognition.} The comparison and the frame establish the reference before the read.
+
+\clearpage
+\begin{center}
+\includegraphics[height=6.5in,keepaspectratio]{plates/mirror-recognition.pdf}
+\end{center}
+\textbf{Mirror Recognition.} Orientation and the recovered representative are distinct from an invariant quotient.
+\clearpage
+\begin{center}
+\includegraphics[height=6.5in,keepaspectratio]{plates/four-phase-eight-state.pdf}
+\end{center}
+\textbf{Four-Phase Addressing and Eight-State Relations.} The phase and the comparison addresses have separate finite structure.
+\clearpage
+\begin{center}
+\includegraphics[height=6.5in,keepaspectratio]{plates/conserved-transport.pdf}
+\end{center}
+\textbf{Conserved Transport and Return.} The transport and recovery conditions govern what survives.
+\begin{center}
+\includegraphics[height=6.5in,keepaspectratio]{plates/structure-of-survival.pdf}
+\end{center}
+\textbf{The Structure of Survival.} An original formal-geometry plate, carried as a source illustration.
+
+\clearpage
+\section{Completion ledger}
+\begin{tabularx}{\linewidth}{@{}p{.24\linewidth}XX@{}}
+\toprule
+Carrier & Closure in this edition & Dependency held explicit\\\midrule
+Recoverable comparison & Fiber criterion, lifted occurrence & Declared transport and sufficient record\\
+Marked algebra & Eight minimizers; $G$-preserving axial group & Integral class; fixed turn and mark\\
+Finite register & 28 pairs, 7 matchings, 34 sequential receipts & Address completion; independent source physics\\
+Prepared Dirac block & Projector oscillator, weights and period & Mass, momentum, helicity, convention\\
+Metric / Maxwell prism & Coframe representation, Hodge rotation, stress quotient & Signature, orientation, adapted frames\\
+Physical endurance & Smooth coupled wave; classical six-bracket carrier & Given action, field ansatz and constants; smooth compact slice\\
+Spectral reader & Gap equivalence and fixed-plaquette cutoff convergence & Scale-uniform continuum estimate open\\
+Analytic reader & Poisson uniqueness and boundary limit & Weighted measure; RH for identification with all $\xi$ zeros\\\bottomrule
+\end{tabularx}
+
+\paragraph{Exact interfaces.} Metric compatibility transports pairings. The finite marked root supplies a fixed matrix template to the coframe and a prepared clock. Exterior algebra lifts the coframe to two-form geometry. The covariant action supplies the coupled equations, and the canonical phase space supplies the ADM bracket. The spectral reader extracts the bottom of the excitation spectrum under its observable and vacuum hypotheses. The analytic reader recovers a boundary measure from finite-scope data. Each identity is proved on its own space; any further equivalence between these spaces requires a typed map preserving the specified read.
+
+\paragraph{Verification companion.} The accompanying Python program checks finite and symbolic identities using exact arithmetic, and replays the inherited geometry and prism scripts. The original C++ and Lean finite register sources and the Geometry of Reference Lean companion are retained. The receipt identifies exactly which suites were run, with hashes and build information. Analytic uniqueness and the infinite-dimensional smooth bracket are mathematical proofs in the text; sample computations are not substitutes for these proofs. A real smooth Lean formalization is a distinct task from the integer interface. The analytic inverse has no general stability guarantee, and the universal interacting continuum Yang--Mills gap is open in this edition.
+
+\paragraph{Editorial endpoint.} The center is the reference of a comparison; a scope is the declared carrier and resolution in which it is made. Contact sets the comparison, transport carries it, and ordered difference registers its remainder. The exact sense of endurance is that an invariant read can survive these changes while the field, representation or occurrence acquires its own address.
+
+\begin{thebibliography}{99}
+\bibitem{minimum} A. V. Coppa, \emph{The Minimum Formal Architecture: Measurement and the Yang--Mills Mass Gap}, Kernel Reader Edition, 27 December 2026. \href{https://doi.org/10.5281/zenodo.25701171}{DOI 10.5281/zenodo.25701171}.
+\bibitem{geometry} A. V. Coppa, \emph{The Geometry of Reference}, 30 December 2026, equations (1)--(15), Coppalini Architecture.
+\bibitem{field} A. V. Coppa, \emph{Exact-Read Physical Field Theory}, Version 6, 8 December 2026, especially \S\S9.3--9.6. \href{https://doi.org/10.5281/zenodo.24992022}{DOI 10.5281/zenodo.24992022}.
+\bibitem{endurance} A. V. Coppa, \emph{The Endurance of Motion: An Open Letter to Uncle Nick}, 29 December 2026, equations (E1)--(E11).
+\bibitem{proper} A. V. Coppa, \emph{Proper Time, Gauge Transport and the Einstein--Maxwell Hamiltonian}, 17 December 2026.
+\bibitem{remains} A. V. Coppa, \emph{What Remains Through Change}, 27 December 2026.
+\bibitem{riemann} A. V. Coppa, \emph{The Riemann Processor}, December 2026. \href{https://doi.org/10.5281/zenodo.25729520}{DOI 10.5281/zenodo.25729520}.
+\bibitem{euler} A. V. Coppa, \emph{Euler's Identity in the Electromagnetic Prism}, 30 December 2026, equations (1)--(13).
+\bibitem{cmmm} A. V. Coppa, \emph{Color, Meaning, Memory, Motion: Smooth Completion}, v1.1; \emph{Twenty-Eight Relations: Exact Closure}; CMMM 010v finite C++/Lean sources, 11 December 2026.
+\bibitem{smooth} A. V. Coppa, \emph{010t --- Classical Smooth Field Completion on $\mathbb T^3$}, 20 November 2026, and 010p/010o source interfaces.
+\bibitem{status} A. V. Coppa, \emph{Cross-carrier Closure Status v0.1}, 27 November 2026, pinned Lean source and CI receipts, public research record.
+\bibitem{deck} A. V. Coppa, \emph{Formal Reference Deck}, 29 December 2026. Chronological historical references retained by the separate public reference library. Euler [5], Maxwell [16], Einstein [26], Rainich [32], Hodge [52]; see the complete 122-entry deck and the 32-entry source-indexed Endurance citation map in the companion.
+\end{thebibliography}
+\end{document}

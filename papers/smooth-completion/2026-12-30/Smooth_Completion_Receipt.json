@@ -1,0 +1,140 @@
+{
+  "edition": "Smooth Completion: The Geometry and Dynamics of Endurance \u2014 website edition v1.0",
+  "date": "2026-12-30",
+  "build": {
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26; LaTeX2e 2024-11-01 patch 2",
+    "pages": 26,
+    "pdf_sha256": "2986f28b8edddfb6c7e6405b03fba620f9065b3a8e9a5c6fe2de4deb8684df0f",
+    "tex_sha256": "52b0f632e68633ea00fb3666c5649b2fc0278256fa977ab20b1c0381dff76a57",
+    "overfull_boxes_final_log": 0,
+    "undefined_references_final_log": 0,
+    "visual_review": "review edition contact sheet and targeted pages; public cover edition-label update",
+    "text_extraction": "Greek xi, prime and Pluecker verified"
+  },
+  "symbolic": {
+    "checks": 196,
+    "failed": 0,
+    "verifier_sha256": "6253e81bca43ae9a2c851297631e854f02cc80bfd84d99d7c3168c9447e0a49c",
+    "suites": {
+      "geometry": {
+        "status": "PASS",
+        "checks": 83,
+        "source_sha256": "51c5555b45b3639bac284644aec4f5cd11182a566bce502ab897a5ef85c919a3",
+        "stdout_sha256": "74c6a5296235eb0d4867b94f4c2e204af80bdf4e88d7282350633533ec0e423f"
+      },
+      "prism": {
+        "status": "PASS",
+        "checks": 35,
+        "source_sha256": "84984da531502a0688eddfc82e1ad0e4b027226aff8eb3dc3a2616399beecffe",
+        "stdout_sha256": "4e39ab76b54f1629c18c589831a87345af1dccd780fe7b7bdb49215158f73811"
+      },
+      "endurance": {
+        "status": "PASS",
+        "checks": 88,
+        "source_sha256": "321e6d4a979c42fceacc32a8789878a2ca3b81db133064e9fc0fe4feee4983ca",
+        "stdout_sha256": "52580666298bd8f6738b00223823c38a6869ff12e38697ecab67e19a90ac0083"
+      },
+      "cmmm_cpp": {
+        "status": "PASS",
+        "source_sha256": "e32b6caa56ea69a5796fd13c3afe1174c99ca1594c092943890e0ce2f1b7d75e",
+        "receipt_sha256": "7da78b01d6d32261eee537f222d524508f8572b669e531c4d09f14dd13ccdeac",
+        "contacts": 34
+      }
+    }
+  },
+  "lean": {
+    "toolchain": "Lean 4.33.0 / Mathlib v4.33.0, source pin db584cd6d46c92f209a44c0f1c829460d327499d",
+    "geometry": {
+      "status": "PASS",
+      "theorems": 49,
+      "source_sha256": "62451e92ca18e0a370d8a63b9ea837a8d28791d4be6fa15c2f7e060dde482236",
+      "log_sha256": "0885e5fb6f78b23c90bcd39b8cddc79ed19b0a6a46d0eab0fc10bdbcca96d899",
+      "standard_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "cmmm": {
+      "status": "PASS on replay copy",
+      "theorems": 5,
+      "original_sha256": "0d6319f80b9b24ea856c94e3baea3dbbe977dd156f0a80931f8c703e51510519",
+      "replay_sha256": "9090a896a5e8364a846020ec8c967bc5412ae0da60fdf9eb23f692bbc9164bb1",
+      "header_change": "module doc comment converted to ordinary comment; aggregate import expanded to available modules; declaration body byte-identical",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "provenance": {
+    "site_repository": "Coppalini-Architecture/coppalini-architecture",
+    "site_snapshot_commit": "3f1b5db6ba4b4be21503166e95f8238bf32b1b85",
+    "public_source_records": [
+      {
+        "title": "The Minimum Formal Architecture",
+        "doi": "10.5281/zenodo.25701171",
+        "custody": "read source text, no new file hash asserted"
+      },
+      {
+        "title": "The Riemann Processor",
+        "doi": "10.5281/zenodo.25729520",
+        "custody": "read source text, no new file hash asserted"
+      }
+    ],
+    "editorial_delta": "Only edition labels and one prose reference to this work replace private review language; mathematical content is unchanged. The verifier and inherited replay files are unchanged."
+  },
+  "boundaries": [
+    "source-bound exact results and explicit preparations",
+    "real smooth classical six-bracket proof separate from integer conditional interface",
+    "whole-root transport adapter open beyond certified regular Suture segment",
+    "universal YM continuum and scale-uniform gap estimate open",
+    "Poisson result unconditional; xi-phase identification requires critical-line hypothesis; external proof status not independently established",
+    "verification suites overlap; no combined count"
+  ],
+  "files": {
+    "README.md": "5cbe0f9dd242a23acde26de0b6cf07cd624d9a591f1c5a098a04bf6db088e905",
+    "Smooth_Completion.pdf": "2986f28b8edddfb6c7e6405b03fba620f9065b3a8e9a5c6fe2de4deb8684df0f",
+    "Smooth_Completion.tex": "52b0f632e68633ea00fb3666c5649b2fc0278256fa977ab20b1c0381dff76a57",
+    "plates/conserved-transport.pdf": "71446a4802c5656e10c44b14fd673c26e801b017239bf047d010616157e3eeaf",
+    "plates/conserved-transport.svg": "f1495494a0df160ac295d35fbb64e789b41875707c74a84e20ea09fdeedecca3",
+    "plates/contact-recognition.pdf": "cc2d567ee1805d5fc03d47eca4a6709215b84fc92d5ad0fa630462f714838f9c",
+    "plates/contact-recognition.svg": "560924b2592958d5e348dbc98ed5ecadfd71ea03f4842e41c78873c44897190f",
+    "plates/four-phase-eight-state.pdf": "140adce9649457de681343b162f21bd32a41d11c5eff0949689bf5c2174576c4",
+    "plates/four-phase-eight-state.svg": "a71009b00728fab6782b02a198bccb0b223dce1bbf1a00b3eb5ac3fc3daddbe6",
+    "plates/metric-mirror-symmetry.pdf": "7e7a4161531703cd7574af01d1127fb80ed7162dfdfa28323fca122fcf6b0012",
+    "plates/metric-mirror-symmetry.svg": "a5c69998270fac4f31b4e52a053cb02b6101059adf38f613464017b2664b1572",
+    "plates/mirror-recognition.pdf": "e97c9d5a1e2cb5bc6f6cdde35f2940aeb067f2afd768b974c07a14be0bfb858e",
+    "plates/mirror-recognition.svg": "c6e6a843a7ab07d24781dd44ac36f9a0f8fd502ca4919a929f3878a09685186d",
+    "plates/structure-of-survival.pdf": "85f5af3c9a124580d6fd29e10799068e8a717a4bb74cedfbaf42bfcbe202cef9",
+    "plates/structure-of-survival.svg": "1a4abc60e078623348f4e011d27fbcabc0beb30f966fbc19332f4754fe3f2fea",
+    "receipts/cmmm-lean.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipts/cmmm.json": "7da78b01d6d32261eee537f222d524508f8572b669e531c4d09f14dd13ccdeac",
+    "receipts/consolidated.json": "e819008afa877f61d4ce3882d11a580d3e6a8530764a59500a0d7db4a73a48d1",
+    "receipts/geometry-lean.log": "0885e5fb6f78b23c90bcd39b8cddc79ed19b0a6a46d0eab0fc10bdbcca96d899",
+    "sources/CMMM_010v_receipt.json": "7da78b01d6d32261eee537f222d524508f8572b669e531c4d09f14dd13ccdeac",
+    "sources/Color_Meaning_Memory_Motion_SmoothCompletion_v1_1.tex": "5841bf6f1f890c7b2d85e600543004b4d668097b7529b5a81ed47765a5c188fb",
+    "sources/Euler_Identity_in_the_Electromagnetic_Prism.tex": "c7928da8ea1092759a72b22ddae1f7ea78f7dcd8077f515a68fb73cc86eecaf7",
+    "sources/Exact_Read_Physical_Field_Theory.tex": "c6aa2fce48a5f79865538b702fe56498e90064ec67dfc17da9070a9b5b64f620",
+    "sources/Proper_Time_Gauge_Transport_and_the_Einstein_Maxwell_Hamiltonian.tex": "2e20f8471757c0ea8f35c2d72ec626db7c68596f2be9b78b7fca3388f71f77a8",
+    "sources/The_Geometry_of_Reference.md": "91c32577df8cec90eb3c3b993a20d74d565d6cc26c770cd1c476971ff4a94635",
+    "sources/Twenty_Eight_Relations_Exact_Closure.md": "c98a15a625ca24b661f94b0b00fbbd44f5087bc83f6141290f4d36cbda559030",
+    "sources/closure-status-v0.1.json": "389740e55a1199ce00031d5181e0f0f2f75b817ea3837d4a846a1201e2a9a940",
+    "sources/closure-status-v0.1.md": "817f658f33ab7ae4490f967647b002bacf64ce2e9981f39b5a922d19d5be0b07",
+    "sources/minimum-formal-architecture-2026-12-27.json": "e1fb2978e50b9cfbb6a6ef46dbc63f44cde9efe3f5054546d31ac4a2137014be",
+    "sources/smooth-completion-cinf-t3-v0.1.md": "18f72e2c9de53b92cbbadfdfbf6c3d752307193427e2ec6e91214e73d33d9d78",
+    "verification/CMMM_SmoothCompletion_010v.cpp": "e32b6caa56ea69a5796fd13c3afe1174c99ca1594c092943890e0ce2f1b7d75e",
+    "verification/CMMM_SmoothCompletion_010v.lean": "0d6319f80b9b24ea856c94e3baea3dbbe977dd156f0a80931f8c703e51510519",
+    "verification/CMMM_SmoothCompletion_010v_Replay.lean": "9090a896a5e8364a846020ec8c967bc5412ae0da60fdf9eb23f692bbc9164bb1",
+    "verification/Endurance_of_Motion_Open_Letter.tex": "c984d358a33354bbede625272b3280c82f3db4d5d402cb65b103822b05747ac3",
+    "verification/GeometryOfReference.lean": "62451e92ca18e0a370d8a63b9ea837a8d28791d4be6fa15c2f7e060dde482236",
+    "verification/GeometryOfReference_Lean_Receipt.json": "c5c12bcce760aef1db397f23f164bafcd2745da9ee65d74b28c26108dd6eaa27",
+    "verification/Lineage.json": "60f86715e5226a994a538ec233686f09af38a2834d3e110816d56d7b1191e060",
+    "verification/Reference_Deck.pdf": "5892fd4d876e37c304d5a0f7fa2cab15a86e3461d1ee6944a5f255328301aa9b",
+    "verification/Reference_Deck.tex": "4a3c78f39d6f4228dbc294809d8e6bf5502c14a445361d06297624586562c65e",
+    "verification/verify_endurance.py": "321e6d4a979c42fceacc32a8789878a2ca3b81db133064e9fc0fe4feee4983ca",
+    "verification/verify_euler_prism.py": "84984da531502a0688eddfc82e1ad0e4b027226aff8eb3dc3a2616399beecffe",
+    "verification/verify_geometry_of_reference.py": "51c5555b45b3639bac284644aec4f5cd11182a566bce502ab897a5ef85c919a3",
+    "verification/verify_smooth_completion.py": "6253e81bca43ae9a2c851297631e854f02cc80bfd84d99d7c3168c9447e0a49c"
+  },
+  "publication_channel": "Coppalini Architecture website",
+  "publication_version": "1.0",
+  "disposition": "Prepared for website publication; the deployment receipt is separate."
+}

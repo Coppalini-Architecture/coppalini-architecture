@@ -1,0 +1,18 @@
+/* Smooth Completion — collected volume, separate from the seven selected plates. */
+.smooth-volume-feature{display:grid;grid-template-columns:minmax(100px,155px) minmax(0,1fr);gap:clamp(1rem,3vw,2rem);align-items:center;border-top:1px solid #c7bfb0;padding:1.5rem 0;margin:1.5rem 0 0}
+.smooth-volume-feature>a{display:block;max-width:155px}
+.smooth-volume-feature img{display:block;width:100%;height:auto;border:1px solid #aaa393;box-shadow:2px 3px 4px rgba(40,35,25,.1)}
+.smooth-volume-feature h2{font:400 clamp(1.55rem,3vw,2.15rem)/1.15 Georgia,serif;margin:0 0 .45rem;max-width:none}
+.smooth-volume-feature h2 a{color:var(--ink,#202830);text-decoration:none}
+.smooth-volume-feature h2 a:hover{text-decoration:underline}
+.smooth-volume-feature p{margin:.35rem 0;max-width:42rem}
+.smooth-volume-feature .smooth-files{display:flex;gap:.6rem 1.1rem;flex-wrap:wrap;margin:.7rem 0 0;font:500 .92rem/1.4 system-ui,sans-serif}
+.smooth-volume-feature .smooth-meta{font:400 .86rem/1.5 system-ui,sans-serif;color:#625d55}
+.consolidated-library .smooth-volume-feature{margin-top:0}
+.smooth-chapters{list-style:none;margin:0;padding:0;display:grid;gap:.1rem}
+.smooth-chapters li{border-left:4px solid var(--chapter);border-bottom:1px solid #ded9cf;padding:.85rem 1rem}
+.smooth-chapters a{font:600 1.12rem/1.35 Georgia,serif;color:var(--ink,#202830)}
+.smooth-chapters span{display:block;font:.89rem/1.45 system-ui,sans-serif;margin-top:.24rem;color:#55514a}
+.smooth-red{--chapter:#B56460}.smooth-orange{--chapter:#C38D55}.smooth-yellow{--chapter:#CDBD70}.smooth-green{--chapter:#8EA99A}.smooth-blue{--chapter:#89A8BE}.smooth-indigo{--chapter:#8E92B8}.smooth-violet{--chapter:#B09AB9}
+.smooth-evidence td:last-child,.smooth-evidence th:last-child{text-align:right;white-space:nowrap}
+@media(max-width:480px){.smooth-volume-feature{grid-template-columns:90px minmax(0,1fr);gap:.8rem;align-items:start}.smooth-volume-feature h2{font-size:1.5rem}.smooth-volume-feature p{font-size:.91rem}.smooth-volume-feature .smooth-meta{font-size:.78rem}}

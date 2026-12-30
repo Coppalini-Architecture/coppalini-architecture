@@ -32,6 +32,21 @@ Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of
 
 Boundary: The principal works and published source editions retain their stated premises and receipt scopes.
 
+<!-- topology:smooth-completion-volume -->
+### Smooth Completion: The Geometry and Dynamics of Endurance
+
+URL: https://eulershiddenl.ink/smooth-completion/
+
+Summary: 28 comparison addresses, seven matchings, 34 contact receipts, classical real smooth Einstein–Maxwell constraint algebra, prepared clock, finite-scope Poisson recovery and electromagnetic duality.
+
+Formal basis: [The Minimum Formal Architecture](https://eulershiddenl.ink/minimum-formal-architecture/) · [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [The Endurance of Motion](https://eulershiddenl.ink/endurance-of-motion/) · [Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian](https://eulershiddenl.ink/proper-time/) · [The Riemann Processor](https://eulershiddenl.ink/riemann-processor/) · [Euler’s Identity in the Electromagnetic Prism](https://eulershiddenl.ink/euler-identity-in-the-electromagnetic-prism/)
+
+Source record: [Standalone PDF](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion.pdf) · [TeX](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion.tex) · [Complete source and verification package](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion_Publication_v1.0.zip)
+
+Check / record: [Verification and provenance receipt](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion_Receipt.json) · [Archive manifest](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/SHA256SUMS.txt) · [Verification index](https://eulershiddenl.ink/verify#smooth-completion)
+
+Boundary: The finite register and real smooth proof have distinct carriers; the continuum Yang–Mills gap remains open; the xi-phase identification uses the critical-line hypothesis. Check counts overlap.
+
 <!-- topology:minimum-formal-architecture -->
 ### The Minimum Formal Architecture: Measurement and the Yang–Mills Mass Gap — Kernel Reader Edition and Companion
 

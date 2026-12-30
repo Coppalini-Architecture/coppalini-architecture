@@ -22,6 +22,8 @@ The external formalization page does not publish, link, or distribute the EARR-0
 
 <!-- topology:home -->
 - [Gravity and electromagnetism from one geometric field](https://eulershiddenl.ink/) — The formal relation between physical reality and what can be known about it: motion, time, measurement and information; exact metric return, Dirac clock, coupled field equations and fixed-lattice gap. The continuum Yang–Mills mass gap remains open.
+<!-- topology:smooth-completion-volume -->
+- [Smooth Completion: The Geometry and Dynamics of Endurance](https://eulershiddenl.ink/smooth-completion/) — Standalone illustrated synthesis of seven source-bound papers.
 <!-- topology:minimum-formal-architecture -->
 - [The Minimum Formal Architecture: Measurement and the Yang–Mills Mass Gap — Kernel Reader Edition and Companion](https://eulershiddenl.ink/minimum-formal-architecture/) — Recoverable distinction, exact finite algebra and specified physical realizations, spectral equivalence, fixed-spacing plaquette gap and conditional transfer. The continuum Yang–Mills mass gap remains open.
 <!-- topology:minimum-formal-architecture-quick-start -->

@@ -177,6 +177,7 @@
       "heading": "Start here",
       "routes": [
         "home",
+        "smooth-completion-volume",
         "minimum-formal-architecture",
         "minimum-formal-architecture-quick-start",
         "geometry-of-reference",
@@ -534,6 +535,82 @@
         }
       ],
       "boundary": "Physical inputs and analytic hypotheses retained; 83 symbolic checks and 49 Lean theorems have distinct scopes. Exact recovery is not stable inversion from noisy measurements."
+    },
+    {
+      "id": "smooth-completion-volume",
+      "route": "/smooth-completion/",
+      "source_files": [
+        "smooth-completion/index.html"
+      ],
+      "title": "Smooth Completion: The Geometry and Dynamics of Endurance",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-30",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": "library",
+      "group": "start",
+      "summary": "Standalone illustrated synthesis of seven source-bound papers.",
+      "detail": "28 comparison addresses, seven matchings, 34 contact receipts, classical real smooth Einstein–Maxwell constraint algebra, prepared clock, finite-scope Poisson recovery and electromagnetic duality.",
+      "formal_basis": [
+        {
+          "label": "The Minimum Formal Architecture",
+          "route": "/minimum-formal-architecture/"
+        },
+        {
+          "label": "The Geometry of Reference",
+          "route": "/geometry-of-reference/"
+        },
+        {
+          "label": "Exact-Read Physical Field Theory",
+          "route": "/unified-field-theory/"
+        },
+        {
+          "label": "The Endurance of Motion",
+          "route": "/endurance-of-motion/"
+        },
+        {
+          "label": "Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian",
+          "route": "/proper-time/"
+        },
+        {
+          "label": "The Riemann Processor",
+          "route": "/riemann-processor/"
+        },
+        {
+          "label": "Euler’s Identity in the Electromagnetic Prism",
+          "route": "/euler-identity-in-the-electromagnetic-prism/"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "Standalone PDF",
+          "route": "/papers/smooth-completion/2026-12-30/Smooth_Completion.pdf"
+        },
+        {
+          "label": "TeX",
+          "route": "/papers/smooth-completion/2026-12-30/Smooth_Completion.tex"
+        },
+        {
+          "label": "Complete source and verification package",
+          "route": "/papers/smooth-completion/2026-12-30/Smooth_Completion_Publication_v1.0.zip"
+        }
+      ],
+      "check": [
+        {
+          "label": "Verification and provenance receipt",
+          "route": "/papers/smooth-completion/2026-12-30/Smooth_Completion_Receipt.json"
+        },
+        {
+          "label": "Archive manifest",
+          "route": "/papers/smooth-completion/2026-12-30/SHA256SUMS.txt"
+        },
+        {
+          "label": "Verification index",
+          "route": "/verify#smooth-completion"
+        }
+      ],
+      "boundary": "The finite register and real smooth proof have distinct carriers; the continuum Yang–Mills gap remains open; the xi-phase identification uses the critical-line hypothesis. Check counts overlap."
     },
     {
       "id": "euler-identity-in-the-electromagnetic-prism",
