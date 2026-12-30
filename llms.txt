@@ -28,6 +28,8 @@ The external formalization page does not publish, link, or distribute the EARR-0
 - [Quick-start overview and historical context](https://eulershiddenl.ink/minimum-formal-architecture/quick-start/) — A first reading of the construction and measured historical comparison of selected field-level advances.
 <!-- topology:geometry-of-reference -->
 - [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) — Field geometry and the endurance of motion, from center to scope horizon.
+<!-- topology:euler-identity-in-the-electromagnetic-prism -->
+- [Euler’s Identity in the Electromagnetic Prism](https://eulershiddenl.ink/euler-identity-in-the-electromagnetic-prism/) — Three electromagnetic phase planes, one invariant stress tensor.
 <!-- topology:endurance-of-motion -->
 - [The Endurance of Motion — An Open Letter to Uncle Nick](https://eulershiddenl.ink/endurance-of-motion/) — An eleven-entry dependency map of the endurance of motion, with 32 exact Deck addresses.
 <!-- topology:condition-constraint -->

@@ -77,6 +77,21 @@ Check / record: [Symbolic receipt](https://eulershiddenl.ink/papers/geometry-of-
 
 Boundary: Physical inputs and analytic hypotheses retained; 83 symbolic checks and 49 Lean theorems have distinct scopes. Exact recovery is not stable inversion from noisy measurements.
 
+<!-- topology:euler-identity-in-the-electromagnetic-prism -->
+### Euler’s Identity in the Electromagnetic Prism
+
+URL: https://eulershiddenl.ink/euler-identity-in-the-electromagnetic-prism/
+
+Summary: Explicit Hodge quarter-turn blocks in a normalized null coframe, pointwise stress reconstruction up to duality phase, and the inherited coupled wave.
+
+Formal basis: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Formal Reference Deck](https://eulershiddenl.ink/roster/) · [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/)
+
+Source record: [Typeset publication PDF](https://eulershiddenl.ink/papers/euler-identity-in-the-electromagnetic-prism/2026-12-30/Euler_Identity_in_the_Electromagnetic_Prism.pdf) · [TeX source](https://eulershiddenl.ink/papers/euler-identity-in-the-electromagnetic-prism/2026-12-30/Euler_Identity_in_the_Electromagnetic_Prism.tex) · [Complete publication package](https://eulershiddenl.ink/papers/euler-identity-in-the-electromagnetic-prism/2026-12-30/Euler_Prism_Publication_v1.0.zip)
+
+Check / record: [Symbolic verifier](https://eulershiddenl.ink/papers/euler-identity-in-the-electromagnetic-prism/2026-12-30/verify_euler_prism.py) · [35-check receipt](https://eulershiddenl.ink/papers/euler-identity-in-the-electromagnetic-prism/2026-12-30/Euler_Prism_Verification.json) · [SHA-256 manifest](https://eulershiddenl.ink/papers/euler-identity-in-the-electromagnetic-prism/2026-12-30/SHA256SUMS.txt)
+
+Boundary: Standard Hodge duality and Rainich reconstruction, explicitly realized in the marked coframe. Pointwise phase invariance does not assert arbitrary sourced dynamical duality.
+
 <!-- topology:endurance-of-motion -->
 ### The Endurance of Motion — An Open Letter to Uncle Nick
 

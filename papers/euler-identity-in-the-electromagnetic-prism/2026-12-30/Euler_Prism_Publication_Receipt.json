@@ -1,0 +1,70 @@
+{
+  "title": "Euler's Identity in the Electromagnetic Prism",
+  "edition": "1.0",
+  "date": "2026-12-30",
+  "status": "publication candidate; not publicly deposited",
+  "changes": [
+    "reference 1 specifies numbered PDF edition",
+    "reference 3 publication date corrected to 2026-12-27, per registered metadata",
+    "TeX and typeset PDF prepared"
+  ],
+  "verification": {
+    "symbolic_checks_passed": 35,
+    "symbolic_checks_failed": 0,
+    "fresh_receipt_byte_match": true,
+    "numbered_equations_preserved": 13,
+    "display_equations_match_in_markdown_and_tex": 32,
+    "pdf_pages": 7,
+    "pdf_equation_tags_extracted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "pdf_visual_review": "all pages rendered and inspected",
+    "missing_glyph_warnings": 0,
+    "overfull_box_warnings": 0
+  },
+  "reference_checks": {
+    "geometry_of_reference": "user-supplied live review; local published Markdown and PDF; web retrieval unavailable",
+    "exact_read_field_theory": "v6 public edition page and publication register match date and DOI; page 40 of local PDF checked; DOI and Zenodo resolver not independently confirmed",
+    "minimum_formal_architecture": "public edition page and local published registry checked; registered date 2026-12-27",
+    "formal_reference_deck": "public page; cited deck entries preserved"
+  },
+  "scope": "Finite symbolic checks and publication-candidate custody only; general proofs in manuscript; inherited coupled solution not rerun in full by this script.",
+  "files": {
+    "Euler_Identity_in_the_Electromagnetic_Prism.md": {
+      "bytes": 16651,
+      "sha256": "259e02dc9b607846ed71ef1305a06536e2e752d51af77cadc75f6deaaa4eb59a"
+    },
+    "Euler_Identity_in_the_Electromagnetic_Prism.tex": {
+      "bytes": 19801,
+      "sha256": "c7928da8ea1092759a72b22ddae1f7ea78f7dcd8077f515a68fb73cc86eecaf7"
+    },
+    "Euler_Identity_in_the_Electromagnetic_Prism.pdf": {
+      "bytes": 84612,
+      "sha256": "d3bd5dc39e3476019327a60b720672016c96f42e75251d3a6e02b80f55f4b768"
+    },
+    "verify_euler_prism.py": {
+      "bytes": 5674,
+      "sha256": "84984da531502a0688eddfc82e1ad0e4b027226aff8eb3dc3a2616399beecffe"
+    },
+    "Euler_Prism_Verification.json": {
+      "bytes": 1657,
+      "sha256": "9d3ac6ec6a29b2ccaddf38be3e5495818c80bdaf933f9557fe6433ae987b9176"
+    },
+    "REPLAY.md": {
+      "bytes": 1455,
+      "sha256": "0107c13260e9f63f007244f975165bd61437e9e5b7beef21a291e392ce9a118b"
+    }
+  }
+}
