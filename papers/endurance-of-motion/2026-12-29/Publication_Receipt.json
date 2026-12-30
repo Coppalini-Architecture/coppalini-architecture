@@ -1,0 +1,39 @@
+{
+  "title": "The Endurance of Motion — An Open Letter to Uncle Nick",
+  "author": "Anthony Vito Coppa",
+  "edition": "2026-12-29",
+  "status": "Prepared publication edition",
+  "source_sha256": {
+    "Endurance_of_Motion.tex": "d949bc3fa23413c858f49951e9cd7fd90f2bc47d5d50afced94105fddaba8788",
+    "Endurance_of_Motion.pdf": "80da025e6143207dd4b2d3de77d3fbe43079f628ef7c8ebc11dd62719c15f3b7",
+    "Reference_Deck.tex": "4a3c78f39d6f4228dbc294809d8e6bf5502c14a445361d06297624586562c65e",
+    "Reference_Deck.pdf": "5892fd4d876e37c304d5a0f7fa2cab15a86e3461d1ee6944a5f255328301aa9b"
+  },
+  "files": {
+    "Endurance_of_Motion_Open_Letter.tex": "c984d358a33354bbede625272b3280c82f3db4d5d402cb65b103822b05747ac3",
+    "Endurance_of_Motion_Open_Letter.pdf": "d2df8ae813f7af1e38ef667dc43c0c6ffb4d574d6fd45fb5e46e7c772c1ee14f",
+    "Lineage.json": "60f86715e5226a994a538ec233686f09af38a2834d3e110816d56d7b1191e060",
+    "verify_endurance.py": "321e6d4a979c42fceacc32a8789878a2ca3b81db133064e9fc0fe4feee4983ca",
+    "Verification.json": "52580666298bd8f6738b00223823c38a6869ff12e38697ecab67e19a90ac0083",
+    "Reference_Deck.tex": "4a3c78f39d6f4228dbc294809d8e6bf5502c14a445361d06297624586562c65e",
+    "Reference_Deck.pdf": "5892fd4d876e37c304d5a0f7fa2cab15a86e3461d1ee6944a5f255328301aa9b"
+  },
+  "result": {
+    "exact_checks": 88,
+    "failed": 0,
+    "pdf_pages": 11,
+    "linked_deck_addresses": 32,
+    "deck_addresses": 122,
+    "deck_preserved_byte_for_byte": true,
+    "latex_build": "Three passes, final pass without compilation warnings; locally generated TeX format and font map."
+  },
+  "changes": [
+    "Open letter title and date; original invitation to identify first failing line retained.",
+    "Unresolved editorial comment about Uncle Davis omitted pending approval; no private correspondence quoted.",
+    "Separate H mirror, H_h physical Hamiltonian, and mathcal H dimensionless generator; distinguish physical momentum and Higgs doublet.",
+    "Specify continuous ray-bijection group, positive mass, Schrödinger convention and opposite clock sign; state exact E9 covariance and commutator bound.",
+    "E11 coframe representation retains independent field equations.",
+    "All 32 original Deck addresses and bibliography records preserved, with clickable links and reverse-entry anchors; Cayley usage includes E3."
+  ],
+  "boundary": "Executable verifies symbolic finite identities, differential identity and declared source addresses. Physical inputs and cited general theorems are retained; this is not independent validation of all bibliography claims or a new continuum construction."
+}

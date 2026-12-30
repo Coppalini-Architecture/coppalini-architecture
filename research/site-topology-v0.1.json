@@ -184,6 +184,7 @@
         "home",
         "minimum-formal-architecture",
         "minimum-formal-architecture-quick-start",
+        "endurance-of-motion",
         "condition-constraint",
         "proper-time",
         "if-nothing",
@@ -466,6 +467,62 @@
         }
       ],
       "boundary": "Preprint; exact finite, specified realizations, spectral-calculus and fixed-spacing results remain distinct from conditional continuum transfer. The reported continuum existence result is not a proof of the positive continuum mass gap."
+    },
+    {
+      "id": "endurance-of-motion",
+      "route": "/endurance-of-motion/",
+      "source_files": [
+        "endurance-of-motion/index.html"
+      ],
+      "title": "The Endurance of Motion — An Open Letter to Uncle Nick",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-29",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": "library",
+      "group": "start",
+      "summary": "An eleven-entry dependency map of the endurance of motion, with 32 exact Deck addresses.",
+      "detail": "Sign matrix, marked turn and mirror, prepared Dirac generator, structure, memory, uncertainty, Bianchi identity and specified coframe representation.",
+      "formal_basis": [
+        {
+          "label": "Formal Reference Deck",
+          "route": "/roster/"
+        },
+        {
+          "label": "The Minimum Formal Architecture",
+          "route": "/minimum-formal-architecture/"
+        },
+        {
+          "label": "Proper Time",
+          "route": "/proper-time/"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "Reader edition PDF",
+          "route": "/papers/endurance-of-motion/2026-12-29/Endurance_of_Motion_Open_Letter.pdf"
+        },
+        {
+          "label": "Reader edition TeX",
+          "route": "/papers/endurance-of-motion/2026-12-29/Endurance_of_Motion_Open_Letter.tex"
+        },
+        {
+          "label": "Complete publication package",
+          "route": "/papers/endurance-of-motion/2026-12-29/Endurance_of_Motion_Publication.zip"
+        }
+      ],
+      "check": [
+        {
+          "label": "Executable verification",
+          "route": "/papers/endurance-of-motion/2026-12-29/verify_endurance.py"
+        },
+        {
+          "label": "Publication receipt",
+          "route": "/papers/endurance-of-motion/2026-12-29/Publication_Receipt.json"
+        }
+      ],
+      "boundary": "Executable verifies symbolic finite identities, differential identity and declared source addresses. Physical inputs and cited general theorems are retained; this is not independent validation of all bibliography claims or a new continuum construction."
     },
     {
       "id": "realistic-unification",

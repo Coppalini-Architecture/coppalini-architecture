@@ -1,0 +1,277 @@
+{
+  "edition": "2026-12-29",
+  "reference_deck": "Reference_Deck.tex",
+  "records": [
+    {
+      "deck_id": 1,
+      "key": "euclid",
+      "used_in": [
+        "E2",
+        "E7"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d1"
+    },
+    {
+      "deck_id": 3,
+      "key": "fibonacci",
+      "used_in": [
+        "E2"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d3"
+    },
+    {
+      "deck_id": 5,
+      "key": "euler",
+      "used_in": [
+        "E6"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d5"
+    },
+    {
+      "deck_id": 7,
+      "key": "cauchy",
+      "used_in": [
+        "E9"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d7"
+    },
+    {
+      "deck_id": 13,
+      "key": "sylvester",
+      "used_in": [
+        "E3"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d13"
+    },
+    {
+      "deck_id": 15,
+      "key": "cayley",
+      "used_in": [
+        "E2",
+        "E3",
+        "E8"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d15"
+    },
+    {
+      "deck_id": 16,
+      "key": "maxwell",
+      "used_in": [
+        "E10",
+        "E11"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d16"
+    },
+    {
+      "deck_id": 21,
+      "key": "schwarz",
+      "used_in": [
+        "E9"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d21"
+    },
+    {
+      "deck_id": 23,
+      "key": "cartan",
+      "used_in": [
+        "E1",
+        "E10"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d23"
+    },
+    {
+      "deck_id": 24,
+      "key": "bianchi",
+      "used_in": [
+        "E10"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d24"
+    },
+    {
+      "deck_id": 25,
+      "key": "schmidt",
+      "used_in": [
+        "Definitions",
+        "E7"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d25"
+    },
+    {
+      "deck_id": 27,
+      "key": "minkowski",
+      "used_in": [
+        "E11"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d27"
+    },
+    {
+      "deck_id": 26,
+      "key": "einstein",
+      "used_in": [
+        "E11"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d26"
+    },
+    {
+      "deck_id": 34,
+      "key": "born",
+      "used_in": [
+        "Definitions",
+        "E6",
+        "E7"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d34"
+    },
+    {
+      "deck_id": 33,
+      "key": "heisenberg",
+      "used_in": [
+        "E6",
+        "E9"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d33"
+    },
+    {
+      "deck_id": 37,
+      "key": "dirac",
+      "used_in": [
+        "E5",
+        "E6"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d37"
+    },
+    {
+      "deck_id": 36,
+      "key": "pauli",
+      "used_in": [
+        "E1",
+        "E7"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d36"
+    },
+    {
+      "deck_id": 39,
+      "key": "weyl",
+      "used_in": [
+        "E1",
+        "E5"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d39"
+    },
+    {
+      "deck_id": 38,
+      "key": "robertson",
+      "used_in": [
+        "E9"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d38"
+    },
+    {
+      "deck_id": 35,
+      "key": "schrodinger",
+      "used_in": [
+        "E9"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d35"
+    },
+    {
+      "deck_id": 41,
+      "key": "huckel",
+      "used_in": [
+        "E2"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d41"
+    },
+    {
+      "deck_id": 42,
+      "key": "wigner",
+      "used_in": [
+        "E4"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d42"
+    },
+    {
+      "deck_id": 43,
+      "key": "neumann",
+      "used_in": [
+        "Definitions",
+        "E7"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d43"
+    },
+    {
+      "deck_id": 44,
+      "key": "stone",
+      "used_in": [
+        "E4",
+        "E8"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d44"
+    },
+    {
+      "deck_id": 46,
+      "key": "yukawa",
+      "used_in": [
+        "E1"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d46"
+    },
+    {
+      "deck_id": 49,
+      "key": "rabi",
+      "used_in": [
+        "E7"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d49"
+    },
+    {
+      "deck_id": 53,
+      "key": "bloch",
+      "used_in": [
+        "E7"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d53"
+    },
+    {
+      "deck_id": 58,
+      "key": "bargmann",
+      "used_in": [
+        "E4"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d58"
+    },
+    {
+      "deck_id": 60,
+      "key": "feynman",
+      "used_in": [
+        "E7"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d60"
+    },
+    {
+      "deck_id": 71,
+      "key": "englert",
+      "used_in": [
+        "E5"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d71"
+    },
+    {
+      "deck_id": 72,
+      "key": "higgs",
+      "used_in": [
+        "E5"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d72"
+    },
+    {
+      "deck_id": 75,
+      "key": "weinberg",
+      "used_in": [
+        "E1",
+        "E5"
+      ],
+      "url": "https://eulershiddenl.ink/roster/#d75"
+    }
+  ]
+}

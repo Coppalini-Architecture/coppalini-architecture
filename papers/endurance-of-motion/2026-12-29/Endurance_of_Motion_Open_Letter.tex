@@ -1,0 +1,398 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{array,tabularx}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue,citecolor=blue]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 1pt}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\size}[1]{\lVert #1\rVert^2}
+\newcommand{\ev}[1]{\langle #1\rangle}
+\newcommand{\entry}[2]{\hypertarget{entry-#1}{}\subsection*{#1. #2}}
+\newcommand{\dep}[1]{\textbf{Depends on.} #1\par}
+\newcommand{\source}[1]{\textbf{Source.} #1\par}
+\newcommand{\yields}[2]{\textbf{Yields.} #1\hfill\textsc{#2}\par}
+\newcommand{\doi}[1]{\newline{\small doi:\href{https://doi.org/#1}{\nolinkurl{#1}}}}
+\newcommand{\used}[1]{\newline\textit{Used in:} #1.}
+\newcommand{\deckref}[1]{\href{https://eulershiddenl.ink/roster/\#d#1}{Deck [#1]}}
+\hypersetup{pdftitle={The Endurance of Motion: An Open Letter to Uncle Nick},pdfauthor={Anthony Vito Coppa}}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries The Endurance of Motion}\\[6pt]
+{\large An Open Letter to Uncle Nick}\\[6pt]
+29 December 2026
+\end{center}
+\vspace{1em}
+Dear Uncle Nick,
+
+Enclosed is a map of the endurance of motion, stated with its sources. It answers the questions raised in your correspondence, with a reference at each point of use.
+
+The accompanying \href{https://eulershiddenl.ink/roster/}{Formal Reference Deck} supplies the chronological lineage. Each source in the enclosed map carries its exact Deck address.
+
+Please check it in order, and mark the first line that fails or that cannot be followed.
+
+With appreciation,\\[2.2em]
+Anthony
+
+\newpage
+\begin{center}
+{\LARGE\bfseries The Endurance of Motion}\\[4pt]
+A map with its sources\\[4pt]
+Anthony Vito Coppa \quad December 2026
+\end{center}
+
+\section*{Statement}
+
+The endurance of motion carries the whole dynamic account. Structure is the identity of enduring form. Motion admits its own smooth structural inversion: memory. The central signs of the electron's Yukawa interaction give the generator $Q$, and the Dirac block of the electron mode at $p_{\rm mom}=mc/2$, $h=-1$ returns the same matrix up to a constant shift. Along that motion the structure holds, and a mirror built from the same matrices inverts the motion exactly. Each line below is stated with its source, what it depends on, and what it yields.
+
+\section*{Marks}
+
+\begin{tabularx}{\textwidth}{@{}>{\scshape}p{2.6cm}X@{}}
+exact & an identity or theorem on the stated carrier.\\
+input & independently specified data supplied to the construction.\\
+condition & exact under a retained hypothesis, stated in the entry.\\
+definition & fixes the meaning of a term used afterwards.\\
+\end{tabularx}
+
+\section*{The map}
+
+\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\bfseries\arraybackslash}p{4.3cm}p{2cm}>{\raggedright\arraybackslash}X>{\scshape\raggedright\arraybackslash}p{2.2cm}@{}}
+\hline
+\normalfont\textbf{Entry} & \textbf{Depends on} & \textbf{Yields} & \normalfont\textbf{Mark}\\
+\hline
+E1. Yukawa central signs & --- & the sign table & input\\
+E2. The sign matrix & E1 & $Q$, with $Q^2=Q+I$ & exact\\
+E3. Higgs mark, turn, form & E1, E2 & $\Omega$, $G$, and the least value 5 & exact\\
+E4. Form of a unitary motion & --- & $U(s)=e^{-is\mathcal H}$ & condition\\
+E5. Electron generator & E1, E2, E4 & $\mathcal H=Q$ & condition\\
+E6. The motion & E3, E5 & the state $\rho(s)$ & exact\\
+E7. Structure & E6 & $\rho^2=\rho$, $p+c=1$ & exact\\
+E8. Memory & E3, E6 & $HU(s)H=e^{-is}U(s)^{-1}$ & exact\\
+E9. Uncertainty & E2, E3 & the commutator bound & exact\\
+E10. Bianchi identity & --- & $d(dA)=0$ & exact\\
+E11. Continuation & E3, E6 & $g$ and $f$ on a coframe & condition\\
+\hline
+\end{tabularx}
+
+\hypertarget{entry-Definitions}{}\section*{Definitions}
+
+\begin{description}
+\item[$I$] the $2\times2$ identity matrix.
+\item[$X^\dagger$] the transpose of the complex conjugate of $X$. $X$ is Hermitian when $X^\dagger=X$.
+\item[$\Tr X$] the sum of the diagonal entries.
+\item[$\size{X}$] $\Tr(X^\dagger X)$, the sum of the squared absolute values of the entries~\cite{schmidt}. Matrices $X,Y$ are at right angles when $\Tr(X^\dagger Y)=0$.
+\item[{$[A,B]$}] $AB-BA$. It vanishes exactly when order does not matter.
+\item[State] a column $\psi$ of length one, or $\rho=\psi\psi^\dagger$, with $\rho^\dagger=\rho$, $\rho^2=\rho$, $\Tr\rho=1$~\cite{neumann}.
+\item[Overlap] $|\phi^\dagger\psi|$. Its square is a probability~\cite{born}.
+\item[Unitary] $U^\dagger U=I$. A unitary matrix preserves every overlap.
+\item[$s$] dimensionless time.
+\item[$H$, $H_h$, $\mathcal H$] the involutive mirror (E3), dimensional helicity Hamiltonian (E5), and dimensionless phase-shifted generator (E4--E5), respectively.
+\item[$\Phi_H$, $\Phi$] the Higgs doublet (E1) and the golden ratio (E2), respectively. The speed of light $c$ in E5 and the squared norm $c$ in E7 belong to their respective entries.
+\item[Structure] the identity of enduring form: the relations that hold at every $s$.
+\item[Memory] the smooth structural inversion of motion: the smooth map that returns the motion to its reference.
+\item[$\ev A$, $\Var A$] $\ev A=\psi^\dagger A\psi$ and $\Var A=\ev{A^2}-\ev A^2$.
+\end{description}
+
+\section*{Entries}
+
+\entry{E1}{Yukawa central signs}
+\dep{nothing.}
+\source{Yukawa~\cite{yukawa}; Weinberg~\cite{weinberg}. Spinor and chiral representations: Cartan~\cite{cartan}, Pauli~\cite{pauli}, Weyl~\cite{weyl}.}
+The electron term is $\mathcal L_{Y,e}=-y_e\,\overline L_L\,\Phi_H\,e_R+\text{h.c.}$ Under the two central operations its factors carry
+\[
+\begin{array}{c|ccc|c}
+ & \overline L_L & \Phi_H & e_R & \overline L_L\Phi_H e_R\\\hline
+\text{spatial rotation by }2\pi & - & + & - & +\\
+\text{weak center }-I_2 & - & - & + & +
+\end{array}
+\]
+\yields{the sign table. The field content is supplied.}{input}
+
+\entry{E2}{The sign matrix}
+\dep{E1.}
+\source{Cayley~\cite{cayley}; Euclid~\cite{euclid}; Fibonacci~\cite{fibonacci}; H\"uckel~\cite{huckel}.}
+Record a reversal by 1, with rows (spatial turn $\sigma$, weak center $w$) and columns $(\overline L_L,e_R)$:
+\[
+Q=\begin{pmatrix}1&1\\1&0\end{pmatrix}.
+\]
+The reversals form the path $e_R-\sigma-\overline L_L-w$. Its one automorphism that exchanges the two sides preserves degree and pairs $\sigma$ with $\overline L_L$ and $w$ with $e_R$, which fixes $Q$ as a map of one two-label space into itself. Direct multiplication gives $Q^2=Q+I$. The eigenvalues are $\Phi=\tfrac{1+\sqrt5}{2}$ and $-1/\Phi$, Euclid's extreme and mean ratio. Repeated application is Fibonacci's recurrence.
+
+The path on four vertices is also the carbon skeleton of butadiene. In H\"uckel's method, with coefficients $(a,b,b,a)$, order (inner, outer), $\alpha=0$ and unit $\beta$, the symmetric block is the same matrix $Q$. This is an identity of matrices.
+
+\yields{$Q=Q^\dagger$ and $Q^2=Q+I$, with the degree-matched pairing of E1.}{exact}
+
+\entry{E3}{Higgs mark, turn and form}
+\dep{E1, E2.}
+\source{Sylvester~\cite{sylvester}; Cayley~\cite{cayley}.}
+The weak center, the second operation, reverses $\Phi_H$. Mark that label by $P_H=\operatorname{diag}(0,1)$. With the order as written,
+\[
+\Omega=[Q,P_H]=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+G=[Q,\Omega]=\begin{pmatrix}-2&1\\1&2\end{pmatrix},
+\]
+\[
+\Omega^2=-I,\qquad G^2=5I,\qquad \det G=-5 .
+\]
+$G$ has one positive and one negative direction, a count fixed under every change of coordinates.
+
+For any $A=\bigl(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\bigr)$, $-\det[A,\Omega]=(\Tr A)^2+(b-c)^2-4\det A$. Over integer $A$ with $\det A=-1$ and infinite order, $\Tr A\ne0$, so the value is at least 5, and $Q$ attains it.
+
+The mirror of the construction is $H=G/\sqrt5$, with
+\[
+H^2=I,\qquad HQH=I-Q=-Q^{-1}.
+\]
+\yields{$\Omega$, $G$, the mirror $H$ and the least value 5.}{exact}
+
+\entry{E4}{Form of a unitary motion}
+\dep{the definitions.}
+\source{Wigner~\cite{wigner}; Bargmann~\cite{bargmann}; Stone~\cite{stone}.}
+Hypotheses: $T_s$ is a continuous one-parameter group of bijections of rays, with $T_0=I$, $T_{s+t}=T_sT_t$, and preservation of every overlap. The unitary lift is strongly continuous. By Wigner each $T_s$ is unitary or antiunitary. Since $T_s=T_{s/2}T_{s/2}$, and either kind applied twice is unitary, $T_s$ is unitary. By Bargmann the phases compose over one time parameter. By Stone
+\[
+U(s)=e^{-is\mathcal H},\qquad \mathcal H^\dagger=\mathcal H .
+\]
+\yields{the form $e^{-is\mathcal H}$; the generator is supplied by E5.}{condition}
+
+\entry{E5}{The electron generator}
+\dep{E1, E2, E4.}
+\source{Dirac~\cite{dirac}; Weyl~\cite{weyl}. Vacuum mass: Englert and Brout~\cite{englert}; Higgs~\cite{higgs}; Weinberg~\cite{weinberg}.}
+At the neutral vacuum the term of E1 gives the mass $m=y_ev/\sqrt2>0$. For a free mode of helicity $h$ and momentum $p_{\rm mom}$, in the $L/R$ basis with relative phase $\operatorname{diag}(1,i)$,
+\[
+H_h=\begin{pmatrix}-hp_{\rm mom}c&mc^2\\mc^2&hp_{\rm mom}c\end{pmatrix}.
+\]
+Condition: $h=-1$, $p_{\rm mom}=mc/2$, and preparation in the right-chiral state. Then $H_h=mc^2\,(Q-\tfrac12 I)$. With $s=mc^2t/\hbar$ the term $-\tfrac12I$ changes only an overall phase.
+
+The couplings $y_e$ and $v$ are inputs. The momentum preparation is a retained hypothesis. The matrix obtained from the Dirac block and the matrix of E2 are equal.
+
+\yields{$\mathcal H=Q$.}{condition}
+
+\entry{E6}{The motion}
+\dep{E3, E5.}
+\source{Born and Jordan~\cite{born}; Heisenberg~\cite{heisenberg}; Dirac~\cite{dirac}; Euler~\cite{euler}.}
+Start from the right-chiral state of E5, $\rho_0=\operatorname{diag}(0,1)$, whose matrix is that of $P_H$. Use the Schr\"odinger convention $U(s)=e^{-isQ}$ (the opposite convention in the source clock is recovered by $s\mapsto -s$), and set $\rho(s)=U(s)\rho_0U(s)^\dagger$. Then
+\[
+\frac{d\rho}{ds}=-i\,[Q,\rho],\qquad \rho'(0)=-i\,\Omega,\qquad \rho''(0)=-G .
+\]
+With $K=(2Q-I)/\sqrt5$ one has $K^2=I$. Put $\theta=\sqrt5\,s/2$. Euler's formula gives $U(s)=e^{-is/2}(\cos\theta\,I-i\sin\theta\,K)$, and, up to phase,
+\[
+\psi(s)=\begin{pmatrix}-2i\sin\theta/\sqrt5\\ \cos\theta+i\sin\theta/\sqrt5\end{pmatrix},\qquad \rho(s)=\psi\psi^\dagger .
+\]
+\yields{the state at every $s$; its first two derivatives at $s=0$ are $-i\Omega$ and $-G$.}{exact}
+
+\entry{E7}{Structure}
+\dep{E6.}
+\source{Born~\cite{born}; von Neumann~\cite{neumann}; Schmidt~\cite{schmidt}; Euclid, I.47~\cite{euclid}; Rabi~\cite{rabi}; Pauli~\cite{pauli}; Bloch~\cite{bloch}; Feynman, Vernon and Hellwarth~\cite{feynman}.}
+Structure is the identity of enduring form. For every $s$, $\rho(s)^2=\rho(s)$ and $\Tr\rho(s)=1$. The probabilities of the left and right chiral states are $\tfrac45\sin^2\theta$ and $1-\tfrac45\sin^2\theta$.
+
+Let $\bar\rho$ be the time average of $\rho(s)$, $D(s)=\rho(s)-\bar\rho$, $p=\size{\bar\rho}$ and $c=\size{D(s)}$. The time average is the right-angle projection onto what the motion leaves fixed:
+\[
+\bar\rho=\frac15\begin{pmatrix}2&-1\\-1&3\end{pmatrix},\qquad \Tr(\bar\rho\,D)=0 .
+\]
+By Pythagoras,
+\[
+\boxed{\,f(p,c)=p+c=\size{\rho(s)}=1,\qquad p=\tfrac35,\quad c=\tfrac25\,}
+\]
+for every $s$. The speed is constant, $\size{d\rho/ds}=2$, and the period is $2\pi/\sqrt5$.
+
+Derivatives: $dp/ds=dc/ds=df/ds=0$, and $\partial f/\partial p=\partial f/\partial c=1$. For a start at angle $\alpha$ to the axis of the motion,
+\[
+p=\frac{1+\cos^2\alpha}{2},\qquad c=\frac{\sin^2\alpha}{2},\qquad
+\frac{dp}{d\alpha}=-\sin\alpha\cos\alpha=-\frac{dc}{d\alpha},
+\]
+with $\cos^2\alpha=\tfrac15$ in E6.
+\yields{the form that endures: one state, with $p+c=1$, at every $s$.}{exact}
+
+\entry{E8}{Memory}
+\dep{E3, E6.}
+\source{Stone~\cite{stone}; Cayley~\cite{cayley}.}
+Motion admits its own smooth structural inversion. The motion is a smooth one-parameter group, so $U(s)^{-1}=U(-s)=U(s)^\dagger$, and the reference returns from the carried state:
+\[
+\rho_0=U(s)^\dagger\,\rho(s)\,U(s).
+\]
+The mirror $H$ of E3 realizes the inversion within the structure. Since $HQH=I-Q$,
+\[
+\boxed{\,H\,U(s)\,H=e^{-is}\,U(s)^{-1}\,}
+\qquad\text{and}\qquad
+H\rho(s)H=U(-s)\,(H\rho_0H)\,U(-s)^\dagger .
+\]
+The phase $e^{-is}$ cancels in every state.
+\yields{memory: the inversion of the motion, smooth in $s$.}{exact}
+
+\entry{E9}{Uncertainty}
+\dep{E2, E3.}
+\source{Heisenberg~\cite{heisenberg}; Cauchy~\cite{cauchy}; Schwarz~\cite{schwarz}; Robertson~\cite{robertson}; Schr\"odinger~\cite{schrodinger}.}
+For Hermitian $A,B$ let $u=(A-\ev A)\psi$ and $v=(B-\ev B)\psi$. From $\size u\,\size v\ge|u^\dagger v|^2$,
+\[
+\Var A\,\Var B\ \ge\ \Big(\tfrac12\ev{AB+BA}-\ev A\ev B\Big)^{\!2}+\Big|\tfrac12\ev{[A,B]}\Big|^2 .
+\]
+Where $\ev{[A,B]}\ne0$, neither variance vanishes. For $A=Q$, $B=P_H$, $\psi=(1,i)^{T}/\sqrt2$, the variances are $\tfrac54$ and $\tfrac14$, $[A,B]=\Omega$, the covariance is $-\tfrac14$, and $\tfrac5{16}=(-\tfrac14)^2+(\tfrac12)^2$.
+\yields{the variance bound and the nonzero-commutator sufficient condition.}{exact}
+
+\entry{E10}{Bianchi identity}
+\dep{nothing.}
+\source{Maxwell~\cite{maxwell}; Cartan~\cite{cartan}; Bianchi~\cite{bianchi}.}
+For $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$,
+\[
+\partial_\lambda F_{\mu\nu}+\partial_\mu F_{\nu\lambda}+\partial_\nu F_{\lambda\mu}=0,
+\]
+because the second derivatives of $A$ cancel in pairs. In Cartan's notation this is $d(dA)=0$; it is two of Maxwell's four equations. The curvature of spacetime satisfies the identity that carries Bianchi's name.
+\yields{$d(dA)=0$.}{exact}
+
+\entry{E11}{Continuation to spacetime}
+\dep{E3, E6.}
+\source{Minkowski~\cite{minkowski}; Einstein~\cite{einstein}; Maxwell~\cite{maxwell}.}
+Condition: two further Euclidean directions, carrying $C_1=-\Omega$, are placed orthogonal to the plane of $G=-\rho''(0)$. For an invertible coframe $\Pi$ and a constant $\chi\ne0$,
+\[
+g=\Pi^{T}(G\oplus I_2)\,\Pi,\qquad f=\chi\,\Pi^{T}(0\oplus C_1)\,\Pi .
+\]
+Then $g$ has signature $(-,+,+,+)$, $f\wedge f=0$ and $\tfrac12 f_{\mu\nu}f^{\mu\nu}=\chi^2$. Einstein's and Maxwell's field equations are independently supplied; the coframe identities alone do not impose those differential equations.
+\yields{a metric and a two-form read from one coframe.}{condition}
+
+\section*{Lineage}
+The numbered Deck links below reproduce the source addresses of the supplied Formal Reference Deck, dated 29 December 2026. The local bibliography follows the dates of the works cited; Deck numbering remains fixed.
+
+Euclid gave the ratio and the right triangle; Fibonacci, the recurrence; Euler, phase. Cauchy and Schwarz gave the inequality; Sylvester, signature; Cayley, the matrix. Maxwell gave the field; Cartan, its forms and the spinors; Bianchi, the identity; Schmidt, right angles between operators. Minkowski and Einstein gave spacetime and its equations. Born, Jordan, Heisenberg, Dirac, Pauli and Schr\"odinger gave quantum mechanics; Weyl, the chiral spinor. Robertson gave the general bound; H\"uckel, the orbital method. Wigner, Bargmann, von Neumann and Stone gave what symmetries and averages can be. Yukawa, Englert, Brout, Higgs and Weinberg gave the coupling and the mass. Rabi, Bloch, Feynman, Vernon and Hellwarth gave the two-level system.
+
+\renewcommand{\refname}{Sources, in time order}
+\begin{thebibliography}{99}
+\raggedright
+
+% deck [1]
+\bibitem{euclid} \deckref{1}\enspace c.~300 BCE. Euclid, \emph{Elements}, Book VI, Proposition 30 (extreme and mean ratio) and Book I, Proposition 47 (the right triangle).
+\used{\hyperlink{entry-E2}{E2}, \hyperlink{entry-E7}{E7}}
+% deck [3]
+\bibitem{fibonacci} \deckref{3}\enspace 1202. Leonardo of Pisa (Fibonacci), \emph{Liber Abaci}, chapter 12: the sequence in which each term is the sum of the two before.
+\used{\hyperlink{entry-E2}{E2}}
+% deck [5]
+\bibitem{euler} \deckref{5}\enspace 1748. Leonhard Euler, \emph{Introductio in analysin infinitorum}, volume 1, chapter 8, \S138: $e^{ix}=\cos x+i\sin x$.
+\used{\hyperlink{entry-E6}{E6}}
+% deck [7]
+\bibitem{cauchy} \deckref{7}\enspace 1821. Augustin-Louis Cauchy, \emph{Cours d'analyse de l'\'Ecole Royale Polytechnique}, Note II: the inequality for sums.
+\used{\hyperlink{entry-E9}{E9}}
+% deck [13]
+\bibitem{sylvester} \deckref{13}\enspace 1852. J.~J.~Sylvester, ``A demonstration of the theorem that every homogeneous quadratic polynomial is reducible by real orthogonal substitutions to the form of a sum of positive and negative squares,'' \emph{Philosophical Magazine} \textbf{4}, 138: the count of signs is invariant.
+\doi{10.1080/14786445208647087}
+\used{\hyperlink{entry-E3}{E3}}
+% deck [15]
+\bibitem{cayley} \deckref{15}\enspace 1858. Arthur Cayley, ``A memoir on the theory of matrices,'' \emph{Philosophical Transactions of the Royal Society} \textbf{148}, 17: matrix algebra and the characteristic equation.
+\doi{10.1098/rstl.1858.0002}
+\used{\hyperlink{entry-E2}{E2}, \hyperlink{entry-E3}{E3}, \hyperlink{entry-E8}{E8}}
+% deck [16]
+\bibitem{maxwell} \deckref{16}\enspace 1865. James Clerk Maxwell, ``A dynamical theory of the electromagnetic field,'' \emph{Philosophical Transactions of the Royal Society} \textbf{155}, 459.
+\doi{10.1098/rstl.1865.0008}
+\used{\hyperlink{entry-E10}{E10}, \hyperlink{entry-E11}{E11}}
+% deck [21]
+\bibitem{schwarz} \deckref{21}\enspace 1885. H.~A.~Schwarz, ``\"Uber ein die Fl\"achen kleinsten Fl\"acheninhalts betreffendes Problem der Variationsrechnung,'' \emph{Acta Societatis Scientiarum Fennicae} \textbf{15}: the inequality for integrals.
+\used{\hyperlink{entry-E9}{E9}}
+% deck [23]
+\bibitem{cartan} \deckref{23}\enspace 1899. \'Elie Cartan, ``Sur certaines expressions diff\'erentielles et le probl\`eme de Pfaff,'' \emph{Annales de l'\'Ecole Normale Sup\'erieure} \textbf{16}, 239: the calculus of differential forms.
+\doi{10.24033/asens.467}
+\newline ``Les groupes projectifs qui ne laissent invariante aucune multiplicit\'e plane,'' \emph{Bulletin de la Soci\'et\'e Math\'ematique de France} \textbf{41} (1913), 53: the spinor representations.
+\doi{10.24033/bsmf.916}
+\used{\hyperlink{entry-E1}{E1}, \hyperlink{entry-E10}{E10}}
+% deck [24]
+\bibitem{bianchi} \deckref{24}\enspace 1902. Luigi Bianchi, ``Sui simboli a quattro indici e sulla curvatura di Riemann,'' \emph{Rendiconti della Reale Accademia dei Lincei} \textbf{11}, 3. Readable account: Misner, Thorne and Wheeler, \emph{Gravitation}, 1973, chapter 15.
+\used{\hyperlink{entry-E10}{E10}}
+% deck [25]
+\bibitem{schmidt} \deckref{25}\enspace 1907. Erhard Schmidt, ``Zur Theorie der linearen und nichtlinearen Integralgleichungen,'' \emph{Mathematische Annalen} \textbf{63}, 433: sizes and right angles between operators.
+\doi{10.1007/BF01449770}
+\used{\hyperlink{entry-Definitions}{Definitions}, \hyperlink{entry-E7}{E7}}
+% deck [27]
+\bibitem{minkowski} \deckref{27}\enspace 1908. Hermann Minkowski, ``Raum und Zeit,'' \emph{Physikalische Zeitschrift} \textbf{10} (1909): one interval for space and time.
+\used{\hyperlink{entry-E11}{E11}}
+% deck [26]
+\bibitem{einstein} \deckref{26}\enspace 1915. Albert Einstein, ``Die Feldgleichungen der Gravitation,'' \emph{Sitzungsberichte der Preussischen Akademie der Wissenschaften}, 844.
+\used{\hyperlink{entry-E11}{E11}}
+% deck [34]
+\bibitem{born} \deckref{34}\enspace 1925. Max Born and Pascual Jordan, ``Zur Quantenmechanik,'' \emph{Zeitschrift f\"ur Physik} \textbf{34}, 858: matrix mechanics and its equation of motion.
+\doi{10.1007/BF01328531}
+\newline Born, ``Zur Quantenmechanik der Sto\ss vorg\"ange,'' same journal \textbf{37} (1926), 863: the rule for chances.
+\doi{10.1007/BF01397477}
+\used{\hyperlink{entry-Definitions}{Definitions}, \hyperlink{entry-E6}{E6}, \hyperlink{entry-E7}{E7}}
+% deck [33]
+\bibitem{heisenberg} \deckref{33}\enspace 1925. Werner Heisenberg, ``\"Uber quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen,'' \emph{Zeitschrift f\"ur Physik} \textbf{33}, 879: quantities whose order matters.
+\doi{10.1007/BF01328377}
+\newline ``\"Uber den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik,'' same journal \textbf{43} (1927), 172: the uncertainty relation.
+\doi{10.1007/BF01397280}
+\used{\hyperlink{entry-E6}{E6}, \hyperlink{entry-E9}{E9}}
+% deck [37]
+\bibitem{dirac} \deckref{37}\enspace 1925. P.~A.~M.~Dirac, ``The fundamental equations of quantum mechanics,'' \emph{Proceedings of the Royal Society A} \textbf{109}, 642: motion by the commutator.
+\doi{10.1098/rspa.1925.0150}
+\newline ``The quantum theory of the electron,'' same journal \textbf{117} (1928), 610.
+\doi{10.1098/rspa.1928.0023}
+\used{\hyperlink{entry-E5}{E5}, \hyperlink{entry-E6}{E6}}
+% deck [36]
+\bibitem{pauli} \deckref{36}\enspace 1927. Wolfgang Pauli, ``Zur Quantenmechanik des magnetischen Elektrons,'' \emph{Zeitschrift f\"ur Physik} \textbf{43}, 601: the spin matrices.
+\doi{10.1007/BF01397326}
+\used{\hyperlink{entry-E1}{E1}, \hyperlink{entry-E7}{E7}}
+% deck [39]
+\bibitem{weyl} \deckref{39}\enspace 1929. Hermann Weyl, ``Elektron und Gravitation. I,'' \emph{Zeitschrift f\"ur Physik} \textbf{56}, 330: two-component chiral spinors.
+\doi{10.1007/BF01339504}
+\used{\hyperlink{entry-E1}{E1}, \hyperlink{entry-E5}{E5}}
+% deck [38]
+\bibitem{robertson} \deckref{38}\enspace 1929. H.~P.~Robertson, ``The uncertainty principle,'' \emph{Physical Review} \textbf{34}, 163: the bound from the commutator.
+\doi{10.1103/PhysRev.34.163}
+\used{\hyperlink{entry-E9}{E9}}
+% deck [35]
+\bibitem{schrodinger} \deckref{35}\enspace 1930. Erwin Schr\"odinger, ``Zum Heisenbergschen Unsch\"arfeprinzip,'' \emph{Sitzungsberichte der Preussischen Akademie der Wissenschaften}, 296: the sharper bound.
+\used{\hyperlink{entry-E9}{E9}}
+% deck [41]
+\bibitem{huckel} \deckref{41}\enspace 1931. Erich H\"uckel, ``Quantentheoretische Beitr\"age zum Benzolproblem,'' \emph{Zeitschrift f\"ur Physik} \textbf{70}, 204: the molecular-orbital method. For butadiene: A.~Streitwieser, \emph{Molecular Orbital Theory for Organic Chemists}, 1961.
+\doi{10.1007/BF01339530}
+\used{\hyperlink{entry-E2}{E2}}
+% deck [42]
+\bibitem{wigner} \deckref{42}\enspace 1931. Eugene Wigner, \emph{Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren}; in English, \emph{Group Theory}, 1959, appendix to chapter 20: overlap-keeping maps are unitary or antiunitary.
+\used{\hyperlink{entry-E4}{E4}}
+% deck [43]
+\bibitem{neumann} \deckref{43}\enspace 1932. John von Neumann, ``Proof of the quasi-ergodic hypothesis,'' \emph{Proceedings of the National Academy of Sciences} \textbf{18}, 70: the time average is a right-angle projection.
+\doi{10.1073/pnas.18.1.70}
+\newline \emph{Mathematische Grundlagen der Quantenmechanik}, 1932: states as matrices.
+\used{\hyperlink{entry-Definitions}{Definitions}, \hyperlink{entry-E7}{E7}}
+% deck [44]
+\bibitem{stone} \deckref{44}\enspace 1932. M.~H.~Stone, ``On one-parameter unitary groups in Hilbert space,'' \emph{Annals of Mathematics} \textbf{33}, 643: each such family is one exponential.
+\doi{10.2307/1968538}
+\used{\hyperlink{entry-E4}{E4}, \hyperlink{entry-E8}{E8}}
+% deck [46]
+\bibitem{yukawa} \deckref{46}\enspace 1935. Hideki Yukawa, ``On the interaction of elementary particles. I,'' \emph{Proceedings of the Physico-Mathematical Society of Japan} \textbf{17}, 48.
+\doi{10.11429/ppmsj1919.17.0_48}
+\used{\hyperlink{entry-E1}{E1}}
+% deck [49]
+\bibitem{rabi} \deckref{49}\enspace 1937. I.~I.~Rabi, ``Space quantization in a gyrating magnetic field,'' \emph{Physical Review} \textbf{51}, 652: the two-state transition formula.
+\doi{10.1103/PhysRev.51.652}
+\used{\hyperlink{entry-E7}{E7}}
+% deck [53]
+\bibitem{bloch} \deckref{53}\enspace 1946. Felix Bloch, ``Nuclear induction,'' \emph{Physical Review} \textbf{70}, 460: the turning magnetization.
+\doi{10.1103/PhysRev.70.460}
+\used{\hyperlink{entry-E7}{E7}}
+% deck [58]
+\bibitem{bargmann} \deckref{58}\enspace 1954. Valentine Bargmann, ``On unitary ray representations of continuous groups,'' \emph{Annals of Mathematics} \textbf{59}, 1: when phases can be chosen to compose.
+\doi{10.2307/1969831}
+\newline ``Note on Wigner's theorem on symmetry operations,'' \emph{Journal of Mathematical Physics} \textbf{5} (1964), 862: a complete proof.
+\doi{10.1063/1.1704188}
+\used{\hyperlink{entry-E4}{E4}}
+% deck [60]
+\bibitem{feynman} \deckref{60}\enspace 1957. R.~Feynman, F.~Vernon and R.~Hellwarth, ``Geometrical representation of the Schr\"odinger equation for solving maser problems,'' \emph{Journal of Applied Physics} \textbf{28}, 49.
+\doi{10.1063/1.1722572}
+\used{\hyperlink{entry-E7}{E7}}
+% deck [71]
+\bibitem{englert} \deckref{71}\enspace 1964. F.~Englert and R.~Brout, ``Broken symmetry and the mass of gauge vector mesons,'' \emph{Physical Review Letters} \textbf{13}, 321.
+\doi{10.1103/PhysRevLett.13.321}
+\used{\hyperlink{entry-E5}{E5}}
+% deck [72]
+\bibitem{higgs} \deckref{72}\enspace 1964. Peter Higgs, ``Broken symmetries and the masses of gauge bosons,'' \emph{Physical Review Letters} \textbf{13}, 508.
+\doi{10.1103/PhysRevLett.13.508}
+\used{\hyperlink{entry-E5}{E5}}
+% deck [75]
+\bibitem{weinberg} \deckref{75}\enspace 1967. Steven Weinberg, ``A model of leptons,'' \emph{Physical Review Letters} \textbf{19}, 1264: the electron's mass from the Higgs vacuum.
+\doi{10.1103/PhysRevLett.19.1264}
+\used{\hyperlink{entry-E1}{E1}, \hyperlink{entry-E5}{E5}}
+
+\end{thebibliography}
+
+\end{document}
