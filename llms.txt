@@ -21,7 +21,7 @@ The external formalization page does not publish, link, or distribute the EARR-0
 ## Start here
 
 <!-- topology:home -->
-- [Gravity and electromagnetism from one geometric field](https://eulershiddenl.ink/) — The formal relation between physical reality and what can be known about it: motion, time, measurement and information; exact metric return, Dirac clock, coupled field equations and fixed-lattice gap. The continuum Yang–Mills mass gap remains open.
+- [The Geometry of Reference](https://eulershiddenl.ink/) — The continuity of motion through time: contact, metric equivalence, ordered difference, the electromagnetic prism, coupled field dynamics, the prepared Dirac clock and exact analytic recovery. Seven capstone papers follow the reading order of Smooth Completion.
 <!-- topology:smooth-completion-volume -->
 - [Smooth Completion: The Geometry and Dynamics of Endurance](https://eulershiddenl.ink/smooth-completion/) — Standalone illustrated synthesis of seven source-bound papers.
 <!-- topology:minimum-formal-architecture -->
@@ -43,7 +43,7 @@ The external formalization page does not publish, link, or distribute the EARR-0
 <!-- topology:if-nothing -->
 - [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) — Empty mirror, silent phase, directed return: an 11-page paper, a 3-page constitution companion, editable sources and checks.
 <!-- topology:library -->
-- [Library](https://eulershiddenl.ink/library) — Selected papers and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.
+- [Library](https://eulershiddenl.ink/library) — Seven capstone papers in Smooth Completion reading order and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.
 <!-- topology:equations -->
 - [Equations](https://eulershiddenl.ink/equations/) — 28 familiar field-equation pairs, their mechanical minima, stated fits and sources.
 <!-- topology:roster -->

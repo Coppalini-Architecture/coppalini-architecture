@@ -16,3 +16,12 @@
 .smooth-red{--chapter:#B56460}.smooth-orange{--chapter:#C38D55}.smooth-yellow{--chapter:#CDBD70}.smooth-green{--chapter:#8EA99A}.smooth-blue{--chapter:#89A8BE}.smooth-indigo{--chapter:#8E92B8}.smooth-violet{--chapter:#B09AB9}
 .smooth-evidence td:last-child,.smooth-evidence th:last-child{text-align:right;white-space:nowrap}
 @media(max-width:480px){.smooth-volume-feature{grid-template-columns:90px minmax(0,1fr);gap:.8rem;align-items:start}.smooth-volume-feature h2{font-size:1.5rem}.smooth-volume-feature p{font-size:.91rem}.smooth-volume-feature .smooth-meta{font-size:.78rem}}
+
+/* The sevenfold reading sequence occupies the full width of the carousel. */
+.continuity-landing .orientation-publication.selected-publications{display:block}
+.continuity-landing .selected-heading{margin-bottom:.5rem}
+.continuity-landing .sevenfold-intro{max-width:76ch;margin:0 0 1.2rem;line-height:1.6}
+.continuity-landing .sevenfold-role{display:block;color:#625d55;font:400 .82rem/1.4 system-ui,sans-serif}
+.continuity-landing .home-formal-reference{max-width:73ch;margin:1.25rem 0 1.75rem}
+.continuity-landing .home-formal-reference summary{cursor:pointer;font-weight:600}
+.continuity-landing .home-formal-reference p{line-height:1.6;margin:.65rem 0}

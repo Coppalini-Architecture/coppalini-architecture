@@ -292,7 +292,7 @@
       "source_files": [
         "index.html"
       ],
-      "title": "Gravity and electromagnetism from one geometric field",
+      "title": "The Geometry of Reference",
       "area": "locked",
       "discovery": "sitemap",
       "lastmod": "2026-12-30",
@@ -300,8 +300,8 @@
       "nav_profile": "primary",
       "nav_active": "home",
       "group": "start",
-      "summary": "The formal relation between physical reality and what can be known about it: motion, time, measurement and information; exact metric return, Dirac clock, coupled field equations and fixed-lattice gap. The continuum Yang–Mills mass gap remains open.",
-      "detail": "The formal relation between physical reality and what can be known about it: motion, time, measurement and information; exact metric return, Dirac clock, coupled field equations and fixed-lattice gap. The continuum Yang–Mills mass gap remains open.",
+      "summary": "The continuity of motion through time: contact, metric equivalence, ordered difference, the electromagnetic prism, coupled field dynamics, the prepared Dirac clock and exact analytic recovery. Seven capstone papers follow the reading order of Smooth Completion.",
+      "detail": "The continuity of motion through time: contact, metric equivalence, ordered difference, the electromagnetic prism, coupled field dynamics, the prepared Dirac clock and exact analytic recovery. Seven capstone papers follow the reading order of Smooth Completion. The continuum Yang–Mills construction and uniform mass gap estimate remain open.",
       "formal_basis": [
         {
           "label": "Condition & Constraint",
@@ -309,6 +309,14 @@
         }
       ],
       "source_records": [
+        {
+          "label": "Smooth Completion: The Geometry and Dynamics of Endurance",
+          "route": "/smooth-completion/"
+        },
+        {
+          "label": "Original classical smooth geometric construction",
+          "route": "/proofs/smooth-completion/"
+        },
         {
           "label": "The Geometry of Reference",
           "route": "/geometry-of-reference/"
@@ -583,6 +591,10 @@
         }
       ],
       "source_records": [
+        {
+          "label": "Original classical smooth geometric construction",
+          "route": "/proofs/smooth-completion/"
+        },
         {
           "label": "Standalone PDF",
           "route": "/papers/smooth-completion/2026-12-30/Smooth_Completion.pdf"
@@ -1434,8 +1446,8 @@
       "nav_profile": "primary",
       "nav_active": "library",
       "group": "start",
-      "summary": "Selected papers and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.",
-      "detail": "Selected papers and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.",
+      "summary": "Seven capstone papers in Smooth Completion reading order and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.",
+      "detail": "Seven capstone papers in Smooth Completion reading order and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.",
       "boundary": "Source definitions, theorem hypotheses and receipt coverage specify each result.",
       "source_records": [
         {

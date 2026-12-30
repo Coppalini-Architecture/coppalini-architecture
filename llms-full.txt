@@ -20,15 +20,15 @@ Read each claim through its hypotheses, source address and map. Mathematical der
 ## Start here
 
 <!-- topology:home -->
-### Gravity and electromagnetism from one geometric field
+### The Geometry of Reference
 
 URL: https://eulershiddenl.ink/
 
-Summary: The formal relation between physical reality and what can be known about it: motion, time, measurement and information; exact metric return, Dirac clock, coupled field equations and fixed-lattice gap. The continuum Yang–Mills mass gap remains open.
+Summary: The continuity of motion through time: contact, metric equivalence, ordered difference, the electromagnetic prism, coupled field dynamics, the prepared Dirac clock and exact analytic recovery. Seven capstone papers follow the reading order of Smooth Completion. The continuum Yang–Mills construction and uniform mass gap estimate remain open.
 
 Formal basis: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/)
 
-Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Proper Time · Version 1.0](https://eulershiddenl.ink/proper-time/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) · [Exact-read calibration](https://eulershiddenl.ink/minimum-formal-architecture/quick-start/#minimum-trust-protocol)
+Source record: [Smooth Completion: The Geometry and Dynamics of Endurance](https://eulershiddenl.ink/smooth-completion/) · [Original classical smooth geometric construction](https://eulershiddenl.ink/proofs/smooth-completion/) · [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Proper Time · Version 1.0](https://eulershiddenl.ink/proper-time/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) · [Exact-read calibration](https://eulershiddenl.ink/minimum-formal-architecture/quick-start/#minimum-trust-protocol)
 
 Boundary: The principal works and published source editions retain their stated premises and receipt scopes.
 
@@ -41,7 +41,7 @@ Summary: 28 comparison addresses, seven matchings, 34 contact receipts, classica
 
 Formal basis: [The Minimum Formal Architecture](https://eulershiddenl.ink/minimum-formal-architecture/) · [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [The Endurance of Motion](https://eulershiddenl.ink/endurance-of-motion/) · [Proper Time, Gauge Transport and the Einstein–Maxwell Hamiltonian](https://eulershiddenl.ink/proper-time/) · [The Riemann Processor](https://eulershiddenl.ink/riemann-processor/) · [Euler’s Identity in the Electromagnetic Prism](https://eulershiddenl.ink/euler-identity-in-the-electromagnetic-prism/)
 
-Source record: [Standalone PDF](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion.pdf) · [TeX](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion.tex) · [Complete source and verification package](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion_Publication_v1.0.zip)
+Source record: [Original classical smooth geometric construction](https://eulershiddenl.ink/proofs/smooth-completion/) · [Standalone PDF](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion.pdf) · [TeX](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion.tex) · [Complete source and verification package](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion_Publication_v1.0.zip)
 
 Check / record: [Verification and provenance receipt](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/Smooth_Completion_Receipt.json) · [Archive manifest](https://eulershiddenl.ink/papers/smooth-completion/2026-12-30/SHA256SUMS.txt) · [Verification index](https://eulershiddenl.ink/verify#smooth-completion)
 
@@ -179,7 +179,7 @@ Boundary: Written proofs carry universal statements under their stated hypothese
 
 URL: https://eulershiddenl.ink/library
 
-Summary: Selected papers and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.
+Summary: Seven capstone papers in Smooth Completion reading order and supporting editions on visible subject shelves, with publication and source routes. The continuum Yang–Mills mass gap remains open.
 
 Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) · [The Riemann Processor](https://eulershiddenl.ink/riemann-processor/)
 
