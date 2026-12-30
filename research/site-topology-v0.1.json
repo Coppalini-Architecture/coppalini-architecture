@@ -1585,8 +1585,8 @@
       "nav_profile": "primary",
       "nav_active": "about",
       "group": "discipline",
-      "summary": "The architecture of reference, change, contact and recoverable distinction; chronology, research records and verification.",
-      "detail": "The architecture of reference, change, contact and recoverable distinction; chronology, research records and verification.",
+      "summary": "The geometry of reference: contact, difference, structure, geometry, endurance and recognition.",
+      "detail": "A concise account of the architecture, linked reading and verification routes, and retained research chronology and family provenance.",
       "formal_basis": [
         {
           "label": "Exact-Read Physical Field Theory",
@@ -1607,6 +1607,10 @@
       ],
       "boundary": "The chronology and provenance identify sources and lineage; each result retains its own stated carrier, evidence, and boundary.",
       "source_records": [
+        {
+          "label": "The Geometry of Reference",
+          "route": "/geometry-of-reference/"
+        },
         {
           "label": "Minimum Formal Architecture and companion",
           "route": "/minimum-formal-architecture/"

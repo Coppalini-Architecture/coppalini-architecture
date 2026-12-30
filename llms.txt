@@ -95,7 +95,7 @@ The external formalization page does not publish, link, or distribute the EARR-0
 <!-- topology:references -->
 - [Language Mechanics Reference Ledger](https://eulershiddenl.ink/references) — The complete reference ledger for Language Mechanics: Axiomatic Closure.
 <!-- topology:about -->
-- [About Coppalini Architecture](https://eulershiddenl.ink/about) — The architecture of reference, change, contact and recoverable distinction; chronology, research records and verification.
+- [About Coppalini Architecture](https://eulershiddenl.ink/about) — The geometry of reference: contact, difference, structure, geometry, endurance and recognition.
 
 ## Exact readers and finite checks
 

@@ -1,0 +1,52 @@
+/* Reference-reader refinement · 30 December 2026.
+   Keep historical fragment IDs without allowing empty alias spans to occupy
+   flex items or inherit the formatted protocol reader's panel decoration. */
+.continuity-landing .orientation-routes{position:relative;margin-top:0;border-top:0;padding-top:clamp(1.8rem,4vw,2.8rem)}
+.continuity-landing .orientation-routes .anchor-alias{
+  position:absolute;display:block;inset:auto;top:0;left:0;width:0;height:0;
+  margin:0!important;padding:0!important;border:0!important;background:none!important;
+  overflow:hidden;pointer-events:none
+}
+.continuity-landing .orientation-grid>a{min-width:0;align-items:flex-start;align-self:stretch;padding:1rem 0 1.25rem;gap:.35rem}
+.continuity-landing .orientation-grid>a strong{display:block;overflow-wrap:break-word}
+.continuity-landing .orientation-grid>a span:not(.anchor-alias){display:block}
+.continuity-landing .orientation-grid>a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+@media(max-width:540px){
+  .continuity-landing .orientation-grid{grid-template-columns:1fr;gap:0}
+  .continuity-landing .orientation-grid>a{padding:.85rem 0;gap:.2rem}
+}
+/* One reading surface: concise current architecture, source paths and
+   collapsed provenance. No inline separator sequences at mobile widths. */
+.about-page .about-hero{padding-block:clamp(1.7rem,4vw,3rem)}
+.about-page .about-section{padding-block:clamp(1.65rem,4vw,2.6rem);max-width:54rem}
+.about-page .about-section h2{max-width:none;font-size:clamp(1.4rem,2.2vw,1.85rem)}
+.about-page .reference-offices{margin:1.25rem 0 1rem;border-top:1px solid var(--line)}
+.about-page .reference-offices>div{display:grid;grid-template-columns:minmax(7rem,10rem) minmax(0,1fr);gap:.7rem 1.4rem;border-bottom:1px solid var(--line);padding:.9rem 0}
+.about-page .reference-offices dt{font:600 1.04rem/1.45 ui-serif,Georgia,serif;color:var(--ink)}
+.about-page .reference-offices dd{margin:0;color:var(--muted);font:.93rem/1.6 system-ui,sans-serif;min-width:0}
+.about-page .reference-return{color:var(--ink)!important;font-weight:600;padding-top:.5rem}
+.about-page .reference-reading-list{list-style:none;margin:1rem 0 1.3rem;padding:0;border-top:1px solid var(--line)}
+.about-page .reference-reading-list li{display:grid;grid-template-columns:minmax(10rem,18rem) minmax(0,1fr);gap:.45rem 1rem;align-items:baseline;border-bottom:1px solid var(--line);padding:.8rem 0}
+.about-page .reference-reading-list a,.about-page .reference-link-list a{color:var(--blue);text-underline-offset:.18em;overflow-wrap:anywhere}
+.about-page .reference-reading-list span{font:.85rem/1.45 system-ui,sans-serif;color:var(--muted)}
+.about-page .reference-link-list{list-style:none;padding:0;margin:.6rem 0 1rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1.15rem}
+.about-page .reference-link-list li{min-width:0;font:.88rem/1.5 system-ui,sans-serif}
+.about-page .about-record{margin:.75rem 0;background:var(--surface)}
+.about-page .about-record summary{padding:.85rem 1rem}
+.about-page .about-record-body{min-width:0;overflow-wrap:anywhere}
+.about-page .about-record-body p{line-height:1.6}
+.about-page .about-record-body h3{margin:1.1rem 0 .5rem}
+.about-page .about-record-body h3:first-child{margin-top:0}
+.about-page .about-contacts{margin-top:.8rem}
+@media(max-width:540px){
+  .about-page .reference-offices>div,.about-page .reference-reading-list li{grid-template-columns:1fr;gap:.25rem}
+  .about-page .reference-link-list{grid-template-columns:1fr;gap:.55rem}
+  .about-page .about-record summary{padding:.8rem}
+  .about-page .about-record-body{padding:.8rem}
+  .about-page .about-provenance-portrait{max-width:12rem}
+}
+/* Download links on the reader are individual links rather than run-on
+   prose separated by middots. */
+.geometry-reference .reference-file-links{display:flex;flex-wrap:wrap;gap:.55rem 1.2rem;list-style:none;padding:0;margin:.85rem 0 1.2rem;font:.85rem/1.5 system-ui,sans-serif}
+.geometry-reference .reference-file-links li{min-width:0}
+.geometry-reference .reference-file-links a{overflow-wrap:anywhere;text-underline-offset:.18em}

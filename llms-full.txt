@@ -476,11 +476,11 @@ Boundary: The reference ledger supplies citations; it does not extend the claims
 
 URL: https://eulershiddenl.ink/about
 
-Summary: The architecture of reference, change, contact and recoverable distinction; chronology, research records and verification.
+Summary: A concise account of the architecture, linked reading and verification routes, and retained research chronology and family provenance.
 
 Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [Research Library](https://eulershiddenl.ink/library) · [Proofs & Verification](https://eulershiddenl.ink/verify)
 
-Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/)
+Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/)
 
 Boundary: The chronology and provenance identify sources and lineage; each result retains its own stated carrier, evidence, and boundary.
 
