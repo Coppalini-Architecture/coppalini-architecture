@@ -20,7 +20,7 @@ Read each claim through its hypotheses, source address and map. Mathematical der
 ## Start here
 
 <!-- topology:home -->
-### Measurement, knowledge and physical law
+### Gravity and electromagnetism from one geometric field
 
 URL: https://eulershiddenl.ink/
 
@@ -28,7 +28,7 @@ Summary: The formal relation between physical reality and what can be known abou
 
 Formal basis: [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/)
 
-Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Proper Time · Version 1.0](https://eulershiddenl.ink/proper-time/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) · [Exact-read calibration](https://eulershiddenl.ink/minimum-formal-architecture/quick-start/#minimum-trust-protocol)
+Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Condition & Constraint](https://eulershiddenl.ink/condition-constraint/) · [Proper Time · Version 1.0](https://eulershiddenl.ink/proper-time/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/) · [Exact-read calibration](https://eulershiddenl.ink/minimum-formal-architecture/quick-start/#minimum-trust-protocol)
 
 Boundary: The principal works and published source editions retain their stated premises and receipt scopes.
 
@@ -61,6 +61,36 @@ Source record: [Version DOI](https://doi.org/10.5281/zenodo.25701171) · [All ve
 Check / record: [Four-file publication custody](https://eulershiddenl.ink/research/minimum-formal-architecture-2026-12-27.json) · [Verification scope](https://eulershiddenl.ink/verify#minimum-formal-architecture)
 
 Boundary: Preprint; exact finite, specified realizations, spectral-calculus and fixed-spacing results remain distinct from conditional continuum transfer. The reported continuum existence result is not a proof of the positive continuum mass gap.
+
+<!-- topology:geometry-of-reference -->
+### The Geometry of Reference
+
+URL: https://eulershiddenl.ink/geometry-of-reference/
+
+Summary: Contact and ordered transport, marked algebra, electromagnetic prism, coupled wave, finite-scope Poisson recovery.
+
+Formal basis: [Formal Reference Deck](https://eulershiddenl.ink/roster/) · [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [The Endurance of Motion](https://eulershiddenl.ink/endurance-of-motion/)
+
+Source record: [Reviewed manuscript PDF](https://eulershiddenl.ink/papers/geometry-of-reference/2026-12-30/The_Geometry_of_Reference.pdf) · [Reviewed Markdown manuscript](https://eulershiddenl.ink/papers/geometry-of-reference/2026-12-30/The_Geometry_of_Reference.md) · [Introduction](https://eulershiddenl.ink/papers/geometry-of-reference/2026-12-30/Introductory_Note.md) · [Complete source package](https://eulershiddenl.ink/papers/geometry-of-reference/2026-12-30/Geometry_of_Reference_Publication.zip)
+
+Check / record: [Symbolic receipt](https://eulershiddenl.ink/papers/geometry-of-reference/2026-12-30/Verification.json) · [Lean source](https://eulershiddenl.ink/papers/geometry-of-reference/2026-12-30/GeometryOfReference.lean) · [Lean receipt](https://eulershiddenl.ink/papers/geometry-of-reference/2026-12-30/GeometryOfReference_Lean_Receipt.json)
+
+Boundary: Physical inputs and analytic hypotheses retained; 83 symbolic checks and 49 Lean theorems have distinct scopes. Exact recovery is not stable inversion from noisy measurements.
+
+<!-- topology:endurance-of-motion -->
+### The Endurance of Motion — An Open Letter to Uncle Nick
+
+URL: https://eulershiddenl.ink/endurance-of-motion/
+
+Summary: Sign matrix, marked turn and mirror, prepared Dirac generator, structure, memory, uncertainty, Bianchi identity and specified coframe representation.
+
+Formal basis: [Formal Reference Deck](https://eulershiddenl.ink/roster/) · [The Minimum Formal Architecture](https://eulershiddenl.ink/minimum-formal-architecture/) · [Proper Time](https://eulershiddenl.ink/proper-time/)
+
+Source record: [Reader edition PDF](https://eulershiddenl.ink/papers/endurance-of-motion/2026-12-29/Endurance_of_Motion_Open_Letter.pdf) · [Reader edition TeX](https://eulershiddenl.ink/papers/endurance-of-motion/2026-12-29/Endurance_of_Motion_Open_Letter.tex) · [Complete publication package](https://eulershiddenl.ink/papers/endurance-of-motion/2026-12-29/Endurance_of_Motion_Publication.zip)
+
+Check / record: [Executable verification](https://eulershiddenl.ink/papers/endurance-of-motion/2026-12-29/verify_endurance.py) · [Publication receipt](https://eulershiddenl.ink/papers/endurance-of-motion/2026-12-29/Publication_Receipt.json)
+
+Boundary: Executable verifies symbolic finite identities, differential identity and declared source addresses. Physical inputs and cited general theorems are retained; this is not independent validation of all bibliography claims or a new continuum construction.
 
 <!-- topology:condition-constraint -->
 ### Condition & Constraint
@@ -108,20 +138,35 @@ URL: https://eulershiddenl.ink/library
 
 Summary: Sixty-eight cover placements on twelve shelves, with editions and linked source routes. The continuum Yang–Mills mass gap remains open.
 
-Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/)
+Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Current reading routes](https://eulershiddenl.ink/library) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/) · [If nothing then this · First edition 1.0](https://eulershiddenl.ink/if-nothing/)
 
 Boundary: Source definitions, theorem hypotheses and receipt coverage specify each result.
 
+<!-- topology:equations -->
+### Equations
+
+URL: https://eulershiddenl.ink/equations/
+
+Summary: Equation rows retain their native equations, carrier, conditions and stable addresses, with expandable fit and reference evidence.
+
+Formal basis: [Formal Reference Deck](https://eulershiddenl.ink/roster/) · [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
+
+Source record: [Pinned CHSH proof](https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean) · [Reference Deck · PDF](https://eulershiddenl.ink/papers/reference-deck/2026-12-29/Reference_Deck.pdf) · [Reference Deck · TeX](https://eulershiddenl.ink/papers/reference-deck/2026-12-29/Reference_Deck.tex)
+
+Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
+
+Boundary: A fit is a statement about this record's relation to a theory, and each theory keeps its own domain and sources. Continuum interacting dynamics, the spectral-gap obligation, whole-root action and flow, and observable transport remain separate obligations; the Riemann adapter entry is open.
+
 <!-- topology:roster -->
-### Back of the card: where the recognizable theories fit and how
+### Formal Reference Deck
 
 URL: https://eulershiddenl.ink/roster/
 
-Summary: Recognizable sentences and fit descriptions follow Exact-Read Physical Field Theory version 6 and Infinity Mirror Stick v0.20. The roster uses the source Dirac signature, sourced Maxwell form, neutral mass-squared matrix, prepared Q clock, observable gap criterion and selected-packet spin-two residue, with units and named continuum obligations retained.
+Summary: The original d1–d122 public citation addresses remain native to this reference library. Equation links connect to the dedicated Equations reader.
 
-Formal basis: [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
+Formal basis: [Equations](https://eulershiddenl.ink/equations/) · [Exact-Read Physical Field Theory](https://eulershiddenl.ink/unified-field-theory/) · [Continuum Dynamics](https://eulershiddenl.ink/continuum-dynamics/) · [The Theory of Everything v10](https://eulershiddenl.ink/theory-of-everything/) · [Lean checker release v9](https://eulershiddenl.ink/proofs/checker/START_HERE.html)
 
-Source record: [Pinned CHSH proof](https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean)
+Source record: [Pinned CHSH proof](https://eulershiddenl.ink/proofs/checker/sources/CHSH.lean) · [Reference Deck · PDF](https://eulershiddenl.ink/papers/reference-deck/2026-12-29/Reference_Deck.pdf) · [Reference Deck · TeX](https://eulershiddenl.ink/papers/reference-deck/2026-12-29/Reference_Deck.tex)
 
 Check / record: [Proofs & Verification](https://eulershiddenl.ink/verify)
 
@@ -134,7 +179,7 @@ URL: https://eulershiddenl.ink/verify
 
 Summary: Derivations, executable receipts, Lean statements and hash custody are indexed at their source editions. The new paired publication is linked at its fixed edition.
 
-Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Current reading routes](https://eulershiddenl.ink/verify) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/)
+Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Current reading routes](https://eulershiddenl.ink/verify) · [Published field lineage](https://eulershiddenl.ink/unified-field-theory/)
 
 Check / record: [Version 6 files and verification](https://eulershiddenl.ink/unified-field-theory/#release-files) · [Version 6 verification receipt](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/VERSION_6_VERIFICATION.json) · [Earlier R8 verification](https://eulershiddenl.ink/papers/unified-field-theory/v5.1/R8_VERIFICATION.json)
 
@@ -160,7 +205,7 @@ Boundary: Source definitions, theorem hypotheses and receipt coverage specify ea
 
 URL: https://eulershiddenl.ink/unified-field-theory/
 
-Summary: Version 6 opens with its approved cover and concise physical map, followed by its field solutions, clock construction and source verification. The detailed coframe theorem remains in the manuscript. Earlier editions are a compact archive link row, with legacy section addresses retained. The new paired publication is linked at its fixed edition.
+Summary: The current field paper, Version 6, opens with its approved cover and concise physical map, followed by its field solutions, clock construction and source verification. The detailed coframe theorem remains in the manuscript. Earlier editions are a compact archive link row, with legacy section addresses retained. The new paired publication is linked at its fixed edition.
 
 Formal basis: [Paper PDF](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.pdf) · [TeX source](https://eulershiddenl.ink/papers/exact-read-physical-field-theory/Exact_Read_Physical_Field_Theory.tex)
 
@@ -683,7 +728,7 @@ Summary: The new paired release and earlier dated editions, with exact DOI ident
 
 Formal basis: [Research Library](https://eulershiddenl.ink/library) · [Formal Correspondence](https://eulershiddenl.ink/formal-correspondence/)
 
-Source record: [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [All field-theory versions](https://doi.org/10.5281/zenodo.24771231) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049)
+Source record: [The Geometry of Reference](https://eulershiddenl.ink/geometry-of-reference/) · [Minimum Formal Architecture and companion](https://eulershiddenl.ink/minimum-formal-architecture/) · [Version 6 DOI](https://doi.org/10.5281/zenodo.24992022) · [All field-theory versions](https://doi.org/10.5281/zenodo.24771231) · [Preceding 8 December edition](https://doi.org/10.5281/zenodo.24988470) · [Earlier R8 DOI](https://doi.org/10.5281/zenodo.24954049)
 
 Boundary: A publication listing records the release and reading form; each release retains its own version, DOI, and claims.
 

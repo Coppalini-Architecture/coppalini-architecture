@@ -1,0 +1,65 @@
+{
+  "title": "The Geometry of Reference — Field geometry and the endurance of motion",
+  "author": "Anthony Vito Coppa",
+  "organization": "Coppalini Architecture",
+  "edition_date": "2026-12-30",
+  "release_route": "/geometry-of-reference/",
+  "status": "website edition candidate; publication requires authorized deployment",
+  "files": [
+    {
+      "name": "GeometryOfReference.lean",
+      "bytes": 17357,
+      "sha256": "62451e92ca18e0a370d8a63b9ea837a8d28791d4be6fa15c2f7e060dde482236"
+    },
+    {
+      "name": "GeometryOfReference_Lean_Receipt.json",
+      "bytes": 9778,
+      "sha256": "c5c12bcce760aef1db397f23f164bafcd2745da9ee65d74b28c26108dd6eaa27"
+    },
+    {
+      "name": "Introductory_Note.md",
+      "bytes": 2582,
+      "sha256": "ca5b4dcb5621b6307b7ad4e2b3acb1fcb942ae7a67dc1c9474137c480b5d9f9e"
+    },
+    {
+      "name": "REPLAY.md",
+      "bytes": 1180,
+      "sha256": "dc4672c53bc489b89ea60e1964dd1c176030ca08a89fff05662483125d5f5f0c"
+    },
+    {
+      "name": "The_Geometry_of_Reference.md",
+      "bytes": 27377,
+      "sha256": "91c32577df8cec90eb3c3b993a20d74d565d6cc26c770cd1c476971ff4a94635"
+    },
+    {
+      "name": "The_Geometry_of_Reference.pdf",
+      "bytes": 315755,
+      "sha256": "2b42ab6032d515fec4504884860332a10ed00c838d4546076a432ef2350f4288"
+    },
+    {
+      "name": "Verification.json",
+      "bytes": 6407,
+      "sha256": "a8d4693d828a34702254e3dc063f2fc4411806e84b8054e80fbf9f6fd997f93e"
+    },
+    {
+      "name": "verify_geometry_of_reference.py",
+      "bytes": 8892,
+      "sha256": "51c5555b45b3639bac284644aec4f5cd11182a566bce502ab897a5ef85c919a3"
+    }
+  ],
+  "verification": {
+    "python": {
+      "passed": 83,
+      "failed": 0,
+      "replayed": true
+    },
+    "lean": {
+      "passed": 49,
+      "failed": 0,
+      "receipt": "GeometryOfReference_Lean_Receipt.json",
+      "standard_axioms_only": true,
+      "prior_checked_run": true
+    }
+  },
+  "scope": "Reviewed manuscript unchanged; website introductory note supplied separately. No DOI assigned. Lean and Python receipts have distinct proof scopes."
+}

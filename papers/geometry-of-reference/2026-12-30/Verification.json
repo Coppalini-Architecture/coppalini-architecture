@@ -1,0 +1,345 @@
+{
+  "status": "PASS",
+  "date": "2026-12-30",
+  "command": "python verify_geometry_of_reference.py",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "sha256": "51c5555b45b3639bac284644aec4f5cd11182a566bce502ab897a5ef85c919a3",
+  "passed": 83,
+  "failed": 0,
+  "checks": [
+    {
+      "number": 1,
+      "name": "both Yukawa sign rows preserve the product"
+    },
+    {
+      "number": 2,
+      "name": "marked quarter-turn"
+    },
+    {
+      "number": 3,
+      "name": "second commutator"
+    },
+    {
+      "number": 4,
+      "name": "Q polynomial"
+    },
+    {
+      "number": 5,
+      "name": "quarter-turn square"
+    },
+    {
+      "number": 6,
+      "name": "metric square"
+    },
+    {
+      "number": 7,
+      "name": "metric determinant"
+    },
+    {
+      "number": 8,
+      "name": "integer transport sign"
+    },
+    {
+      "number": 9,
+      "name": "mirror involution"
+    },
+    {
+      "number": 10,
+      "name": "mirror reverses traceless generator"
+    },
+    {
+      "number": 11,
+      "name": "traceless generator square"
+    },
+    {
+      "number": 12,
+      "name": "first projector derivative"
+    },
+    {
+      "number": 13,
+      "name": "second projector derivative"
+    },
+    {
+      "number": 14,
+      "name": "center commutes with generator"
+    },
+    {
+      "number": 15,
+      "name": "initial oscillator equation"
+    },
+    {
+      "number": 16,
+      "name": "one-period traceless lift"
+    },
+    {
+      "number": 17,
+      "name": "two-period traceless lift"
+    },
+    {
+      "number": 18,
+      "name": "one-period projector"
+    },
+    {
+      "number": 19,
+      "name": "Q variance"
+    },
+    {
+      "number": 20,
+      "name": "P variance"
+    },
+    {
+      "number": 21,
+      "name": "covariance"
+    },
+    {
+      "number": 22,
+      "name": "commutator expectation"
+    },
+    {
+      "number": 23,
+      "name": "Robertson-Schrodinger equality"
+    },
+    {
+      "number": 24,
+      "name": "positive golden edge null"
+    },
+    {
+      "number": 25,
+      "name": "negative golden edge null"
+    },
+    {
+      "number": 26,
+      "name": "golden cross-pair"
+    },
+    {
+      "number": 27,
+      "name": "golden wedge coefficient"
+    },
+    {
+      "number": 28,
+      "name": "oriented metric volume"
+    },
+    {
+      "number": 29,
+      "name": "root covector model"
+    },
+    {
+      "number": 30,
+      "name": "six exterior-square components"
+    },
+    {
+      "number": 31,
+      "name": "electric norm"
+    },
+    {
+      "number": 32,
+      "name": "magnetic norm"
+    },
+    {
+      "number": 33,
+      "name": "non-null canonical norm"
+    },
+    {
+      "number": 34,
+      "name": "non-null canonical wedge square"
+    },
+    {
+      "number": 35,
+      "name": "mixed sector norm"
+    },
+    {
+      "number": 36,
+      "name": "mixed sector wedge square"
+    },
+    {
+      "number": 37,
+      "name": "one-edge light norm"
+    },
+    {
+      "number": 38,
+      "name": "one-edge light wedge square"
+    },
+    {
+      "number": 39,
+      "name": "two edges plus transverse"
+    },
+    {
+      "number": 40,
+      "name": "two edges minus transverse"
+    },
+    {
+      "number": 41,
+      "name": "mixed-sector exact determinant identity"
+    },
+    {
+      "number": 42,
+      "name": "golden coframe metric pullback"
+    },
+    {
+      "number": 43,
+      "name": "first golden edge is du"
+    },
+    {
+      "number": 44,
+      "name": "second golden edge is minus n"
+    },
+    {
+      "number": 45,
+      "name": "potential differential"
+    },
+    {
+      "number": 46,
+      "name": "wave in golden coframe"
+    },
+    {
+      "number": 47,
+      "name": "wave norm"
+    },
+    {
+      "number": 48,
+      "name": "wave wedge square"
+    },
+    {
+      "number": 49,
+      "name": "wave metric determinant"
+    },
+    {
+      "number": 50,
+      "name": "Maxwell source"
+    },
+    {
+      "number": 51,
+      "name": "Maxwell Bianchi 012"
+    },
+    {
+      "number": 52,
+      "name": "Maxwell Bianchi 013"
+    },
+    {
+      "number": 53,
+      "name": "Maxwell Bianchi 023"
+    },
+    {
+      "number": 54,
+      "name": "Maxwell Bianchi 123"
+    },
+    {
+      "number": 55,
+      "name": "Ricci tensor"
+    },
+    {
+      "number": 56,
+      "name": "scalar curvature"
+    },
+    {
+      "number": 57,
+      "name": "transverse geodesic connection x"
+    },
+    {
+      "number": 58,
+      "name": "transverse geodesic connection y"
+    },
+    {
+      "number": 59,
+      "name": "Maxwell stress"
+    },
+    {
+      "number": 60,
+      "name": "source orthonormal coframe metric"
+    },
+    {
+      "number": 61,
+      "name": "Clifford 00"
+    },
+    {
+      "number": 62,
+      "name": "Clifford 01"
+    },
+    {
+      "number": 63,
+      "name": "Clifford 02"
+    },
+    {
+      "number": 64,
+      "name": "Clifford 03"
+    },
+    {
+      "number": 65,
+      "name": "Clifford 11"
+    },
+    {
+      "number": 66,
+      "name": "Clifford 12"
+    },
+    {
+      "number": 67,
+      "name": "Clifford 13"
+    },
+    {
+      "number": 68,
+      "name": "Clifford 22"
+    },
+    {
+      "number": 69,
+      "name": "Clifford 23"
+    },
+    {
+      "number": 70,
+      "name": "Clifford 33"
+    },
+    {
+      "number": 71,
+      "name": "spin connection antisymmetry 0"
+    },
+    {
+      "number": 72,
+      "name": "spin connection antisymmetry 1"
+    },
+    {
+      "number": 73,
+      "name": "spin connection antisymmetry 2"
+    },
+    {
+      "number": 74,
+      "name": "spin connection antisymmetry 3"
+    },
+    {
+      "number": 75,
+      "name": "massless Dirac equation"
+    },
+    {
+      "number": 76,
+      "name": "spinor current equals Maxwell source"
+    },
+    {
+      "number": 77,
+      "name": "Dirac stress"
+    },
+    {
+      "number": 78,
+      "name": "Einstein equation all components"
+    },
+    {
+      "number": 79,
+      "name": "Poisson kernel is harmonic"
+    },
+    {
+      "number": 80,
+      "name": "angular primitive"
+    },
+    {
+      "number": 81,
+      "name": "unit mass per occurrence"
+    },
+    {
+      "number": 82,
+      "name": "endpoint weight"
+    },
+    {
+      "number": 83,
+      "name": "scope multiplier composition"
+    }
+  ],
+  "scope": "Finite symbolic identities and specified coupled wave, including full massless Dirac, sourced Maxwell, Einstein component balance. No independent replay of external RH proof or full general Poisson recovery."
+}

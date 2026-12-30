@@ -179,6 +179,7 @@
         "home",
         "minimum-formal-architecture",
         "minimum-formal-architecture-quick-start",
+        "geometry-of-reference",
         "endurance-of-motion",
         "condition-constraint",
         "proper-time",
@@ -305,6 +306,10 @@
         }
       ],
       "source_records": [
+        {
+          "label": "The Geometry of Reference",
+          "route": "/geometry-of-reference/"
+        },
         {
           "label": "Minimum Formal Architecture and companion",
           "route": "/minimum-formal-architecture/"
@@ -463,6 +468,70 @@
         }
       ],
       "boundary": "Preprint; exact finite, specified realizations, spectral-calculus and fixed-spacing results remain distinct from conditional continuum transfer. The reported continuum existence result is not a proof of the positive continuum mass gap."
+    },
+    {
+      "id": "geometry-of-reference",
+      "route": "/geometry-of-reference/",
+      "source_files": [
+        "geometry-of-reference/index.html"
+      ],
+      "title": "The Geometry of Reference",
+      "area": "locked",
+      "discovery": "sitemap",
+      "lastmod": "2026-12-30",
+      "canonical": "required",
+      "nav_profile": "primary",
+      "nav_active": "library",
+      "group": "start",
+      "summary": "Field geometry and the endurance of motion, from center to scope horizon.",
+      "detail": "Contact and ordered transport, marked algebra, electromagnetic prism, coupled wave, finite-scope Poisson recovery.",
+      "formal_basis": [
+        {
+          "label": "Formal Reference Deck",
+          "route": "/roster/"
+        },
+        {
+          "label": "Exact-Read Physical Field Theory",
+          "route": "/unified-field-theory/"
+        },
+        {
+          "label": "The Endurance of Motion",
+          "route": "/endurance-of-motion/"
+        }
+      ],
+      "source_records": [
+        {
+          "label": "Reviewed manuscript PDF",
+          "route": "/papers/geometry-of-reference/2026-12-30/The_Geometry_of_Reference.pdf"
+        },
+        {
+          "label": "Reviewed Markdown manuscript",
+          "route": "/papers/geometry-of-reference/2026-12-30/The_Geometry_of_Reference.md"
+        },
+        {
+          "label": "Introduction",
+          "route": "/papers/geometry-of-reference/2026-12-30/Introductory_Note.md"
+        },
+        {
+          "label": "Complete source package",
+          "route": "/papers/geometry-of-reference/2026-12-30/Geometry_of_Reference_Publication.zip"
+        }
+      ],
+      "check": [
+        {
+          "label": "Symbolic receipt",
+          "route": "/papers/geometry-of-reference/2026-12-30/Verification.json"
+        },
+        {
+          "label": "Lean source",
+          "route": "/papers/geometry-of-reference/2026-12-30/GeometryOfReference.lean"
+        },
+        {
+          "label": "Lean receipt",
+          "route": "/papers/geometry-of-reference/2026-12-30/GeometryOfReference_Lean_Receipt.json"
+        }
+      ],
+      "boundary": "Physical inputs and analytic hypotheses retained; 83 symbolic checks and 49 Lean theorems have distinct scopes. Exact recovery is not stable inversion from noisy measurements."
     },
     {
       "id": "endurance-of-motion",
@@ -1153,6 +1222,10 @@
       ],
       "source_records": [
         {
+          "label": "The Geometry of Reference",
+          "route": "/geometry-of-reference/"
+        },
+        {
           "label": "Minimum Formal Architecture and companion",
           "route": "/minimum-formal-architecture/"
         },
@@ -1184,6 +1257,10 @@
       "detail": "Sixty-eight cover placements on twelve shelves, with editions and linked source routes. The continuum Yang–Mills mass gap remains open.",
       "boundary": "Source definitions, theorem hypotheses and receipt coverage specify each result.",
       "source_records": [
+        {
+          "label": "The Geometry of Reference",
+          "route": "/geometry-of-reference/"
+        },
         {
           "label": "Minimum Formal Architecture and companion",
           "route": "/minimum-formal-architecture/"
@@ -2110,7 +2187,7 @@
       "title": "Publication Records",
       "area": "locked",
       "discovery": "sitemap",
-      "lastmod": "2026-12-27",
+      "lastmod": "2026-12-30",
       "canonical": "required",
       "nav_profile": "primary",
       "nav_active": "library",
@@ -2129,6 +2206,10 @@
       ],
       "boundary": "A publication listing records the release and reading form; each release retains its own version, DOI, and claims.",
       "source_records": [
+        {
+          "label": "The Geometry of Reference",
+          "route": "/geometry-of-reference/"
+        },
         {
           "label": "Minimum Formal Architecture and companion",
           "route": "/minimum-formal-architecture/"

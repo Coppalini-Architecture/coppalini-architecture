@@ -1,0 +1,15 @@
+/* The Geometry of Reference — shared edition and homepage section. */
+.geometry-reference .opening h1{max-width:30ch}
+.geometry-introduction{max-width:60rem}
+.geometry-introduction h2,.geometry-difference h2{max-width:none}
+.geometry-introduction h3{font-size:1.3rem;margin:1.65rem 0 .55rem}
+.geometry-introduction p{margin:.5rem 0 1rem;max-width:56rem}
+.geometry-difference dl{display:grid;grid-template-columns:minmax(6.5rem,11rem) minmax(0,1fr);gap:.9rem 1.5rem;max-width:60rem;margin:1.5rem 0}
+.geometry-difference dt{font-weight:700;color:var(--muted)}
+.geometry-difference dd{margin:0}
+.geometry-difference figure{margin:1.5rem 0;padding:1rem;background:var(--surface);border:1px solid var(--line);text-align:center}
+.geometry-difference figure svg{display:block;margin:auto}
+.geometry-difference figcaption{margin:.55rem 0 0;font-family:Georgia,serif;font-size:1.15rem}
+.geometry-difference details{margin:.8rem 0;border-top:1px solid var(--line);padding:.7rem 0}
+.geometry-difference math{max-width:100%;overflow-x:auto;padding:.35rem 0}
+@media(max-width:540px){.geometry-difference dl{display:block}.geometry-difference dd{margin:.15rem 0 1.15rem}.geometry-reference .actions{gap:.6rem}.geometry-difference figure{padding:.55rem}}
